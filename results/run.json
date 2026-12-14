@@ -1,0 +1,14 @@
+{
+  "id": "demo-001",
+  "code_commit": "9ea08728c2a0213b13dd90e6e751e247a44da6c3",
+  "protocol_commit": "e3ce374728eafd77f51063c2d2a142445f8e98e9",
+  "timestamp": "2026-12-14T20:27:50.837993+00:00",
+  "command": "make smoke",
+  "seed": null,
+  "python": "3.14.1",
+  "system": "Darwin",
+  "inputs": "configs/demo.json only. No empirical inputs.",
+  "hashes": "SHA256SUMS",
+  "status": "passed",
+  "diagnostics": "5 tests passed, SVG parses, deterministic pilot, no failed runs"
+}

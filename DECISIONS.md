@@ -1,0 +1,1 @@
+2026-12-14 · Use centered ramps to match exposure area. Include an early ramp to identify censoring. Hold the job-finding hazard fixed to establish a falsifiable baseline. Use deterministic arithmetic before introducing random shocks. Keep historical firm adoption separate from worker transitions.

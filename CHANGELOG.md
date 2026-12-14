@@ -1,0 +1,1 @@
+2026-12-14 · Pilot 01. Research brief, protocol draft, evidence screen, two historical firm observations, reference model, five unit tests, 20 path-hazard combinations and generated figure. No license grant or empirical forecast.

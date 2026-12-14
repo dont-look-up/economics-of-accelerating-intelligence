@@ -1,0 +1,40 @@
+UI slope, opportunity 2.817017246779822 0.2928384866010013
+UI effect-only 95% diagnostic 0.4118169784511663 5.210668324029343
+UI slope with 13-week remaining eligibility 4.994233679476252
+fixed-parameter slope ceiling 4.329807499999999 lag at ceiling weeks 9.758864341856826
+alternative slope using competing hazards and both marginal effects 3.0442237893702955
+H, rho, exit 13.444616456388 1.2646905089 0.07965846
+relative earnings reconstructed [0.7102013506376446, 1.1440273366805862, 0.9787131556895083]
+benefits with errors 30.18751507666984 3.2211195126230305e-08 37.67975229775597 3.0054444444444453e-07
+analytic upper U, lower r, upper CU 0.05531540391734008 0.4411955975684831 0.44866134300899396
+upper waiting and exit 0.29509703422555655 0.33741068602441726
+same delay 0 benefit 7.492237221086128 error 3.327556395706748e-07
+xi 0 cost range 0.894948 0.895697 max net at .1 -0.145724
+xi 0.3 cost range 0.712479 0.71288 max net at .1 0.036744
+xi 0.58 cost range 0.542176 0.542251 max net at .1 0.207048
+analytic weaker lower 0.5421757224240358
+xi 0.72 cost range 0.456843 0.457117 max net at .1 0.292381
+half delay 5.126857347117846 benefit 0.5059135969830031 error 2.770307309852163e-07
+xi 0 cost range 0.611737 0.729623 max net at .1 -0.561146
+xi 0.3 cost range 0.481869 0.580703 max net at .1 -0.431278
+xi 0.58 cost range 0.360659 0.44171 max net at .1 -0.310068
+analytic weaker lower 0.33139507622812375
+xi 0.72 cost range 0.299906 0.372361 max net at .1 -0.249315
+switch delay 5.542361125023552 benefit 0.0 error 2.7299541993166665e-07
+xi 0 cost range 0.591229 0.717597 max net at .1 -0.591229
+xi 0.3 cost range 0.46517 0.571131 max net at .1 -0.46517
+xi 0.58 cost range 0.347514 0.43443 max net at .1 -0.347514
+analytic weaker lower 0.31613142675682326
+xi 0.72 cost range 0.288542 0.366224 max net at .1 -0.288542
+mean delay 5.96966505591049 benefit -0.5115852518957027 error 2.6891487014190277e-07
+xi 0 cost range 0.57049 0.705436 max net at .1 -0.621649
+xi 0.3 cost range 0.448283 0.561452 max net at .1 -0.499441
+xi 0.58 cost range 0.334223 0.427067 max net at .1 -0.385381
+analytic weaker lower 0.30069666080827095
+xi 0.72 cost range 0.27705 0.360017 max net at .1 -0.328209
+nine delay 10.253714694235692 benefit -5.18505337522387 error 2.316379562796496e-07
+xi 0 cost range 0.381038 0.594341 max net at .1 -0.899543
+xi 0.3 cost range 0.294017 0.473033 max net at .1 -0.812522
+xi 0.58 cost range 0.212798 0.359811 max net at .1 -0.731303
+analytic weaker lower 0.15969594512247737
+xi 0.72 cost range 0.172068 0.303321 max net at .1 -0.690573

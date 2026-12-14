@@ -1,0 +1,72 @@
+% Standalone research manuscripts. Use pdfLaTeX with TeX Live 2022 or newer.
+\usepackage[a4paper,top=27mm,bottom=26mm,left=25mm,right=25mm,headheight=15pt,headsep=9mm,footskip=13mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amsthm,mathtools}
+\usepackage{newpxtext,newpxmath}
+\usepackage[scaled=.95]{sourcesanspro}
+\usepackage[final]{microtype}
+\usepackage{booktabs,tabularx,array,ragged2e,enumitem}
+\usepackage[table]{xcolor}
+\usepackage{pgfplots,pgfplotstable}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{calc,arrows.meta,positioning}
+\usepgfplotslibrary{fillbetween,groupplots}
+\usepackage{fancyhdr,titlesec,caption,xurl}
+\definecolor{ink}{HTML}{182E40}
+\definecolor{blue}{HTML}{224D78}
+\definecolor{sea}{HTML}{006961}
+\definecolor{coral}{HTML}{B54524}
+\definecolor{fog}{HTML}{E7F2F1}
+\definecolor{faint}{HTML}{DDE5E9}
+\definecolor{slate}{HTML}{465E70}
+\usepackage[colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=blue,bookmarksopen=false,pdfdisplaydoctitle=true]{hyperref}
+\ifdefined\pdfinfoomitdate\pdfinfoomitdate=1\pdftrailerid{}\pdfsuppressptexinfo=15\fi
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{1.8pt plus .6pt}
+\setlength{\emergencystretch}{1.8em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.12}
+\raggedbottom
+\renewcommand{\topfraction}{.93}
+\renewcommand{\bottomfraction}{.9}
+\renewcommand{\textfraction}{.06}
+\renewcommand{\floatpagefraction}{.83}
+\setlength{\textfloatsep}{14pt plus 3pt minus 3pt}
+\clubpenalty=10000 \widowpenalty=10000 \displaywidowpenalty=10000
+\setlist{leftmargin=1.35em,nosep,topsep=4pt,itemsep=3pt}
+\titleformat{\section}{\sffamily\bfseries\color{ink}\fontsize{16}{18}\selectfont}{\textcolor{sea}{\thesection}}{.65em}{}
+\titleformat{\subsection}{\sffamily\bfseries\large\color{sea}}{\thesubsection}{.7em}{}
+\titleformat{\subsubsection}{\sffamily\bfseries\normalsize\color{ink}}{\thesubsubsection}{.7em}{}
+\titlespacing*{\section}{0pt}{15pt plus 3pt minus 3pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 1pt}{3pt}
+\captionsetup{font={small,sf},labelfont={bf,color=sea},labelsep=space,justification=raggedright,singlelinecheck=false,skip=6pt}
+\newtheorem{prop}{Proposition}
+\newtheorem{lem}{Lemma}
+\newtheorem{cor}{Corollary}
+\newtheorem{result}{Result}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcommand{\seriesname}{The Economics of Accelerating Intelligence}
+\newcommand{\draftdate}{14 December 2026}
+\newcommand{\gitroot}{https://github.com/dont-look-up/economics-of-accelerating-intelligence}
+\newcommand{\paperhead}[2]{%
+\pagestyle{fancy}\fancyhf{}%
+\fancyhead[L]{\sffamily\small\color{slate}\seriesname}
+\fancyhead[R]{\sffamily\small\bfseries\color{sea}#1}
+\fancyfoot[L]{\sffamily\small\color{slate}#2}
+\fancyfoot[R]{\sffamily\bfseries\color{ink}\thepage}
+\renewcommand{\headrulewidth}{.35pt}
+\fancypagestyle{first}{\fancyhead{}\renewcommand{\headrulewidth}{0pt}}}
+\newcommand{\opening}[4]{\thispagestyle{first}
+\noindent{\color{sea}\rule{\linewidth}{1.45pt}}\par\vspace{3pt}
+\noindent{\sffamily\bfseries\small\color{sea}GLOBAL WORKING PAPER SERIES \hfill #1}\par
+\vspace{12pt}\noindent{\sffamily\bfseries\fontsize{28}{30}\selectfont\color{ink}#2\par}
+\vspace{5pt}\noindent{\sffamily\fontsize{15}{18}\selectfont\color{sea}#3\par}
+\vspace{10pt}\noindent{\small\sffamily\color{slate}\seriesname \hfill #4}\par
+\noindent{\color{faint}\rule{\linewidth}{.6pt}}\par\vspace{5pt}}
+\newcommand{\minor}[1]{\par\smallskip\noindent{\RaggedRight\sffamily\small\color{slate}#1\par}\smallskip}
+\newcommand{\statement}[2]{\par\smallskip\noindent\begingroup\setlength{\fboxsep}{8pt}\colorbox{fog}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\sffamily\small\color{ink}\textbf{\color{sea}#1}\quad#2}}\endgroup\par\smallskip}
+\newcommand{\record}[2]{\par\noindent\hangindent=1.4em\hangafter=1\textbf{#1}\enspace#2\par}
+\newcommand{\statusline}{AI-assisted research draft 0.2. Internal computational checks. Human review pending.}
+\pgfplotsset{journal/.style={width=.97\linewidth,height=5.6cm,scale only axis=false,axis line style={slate!70},axis x line*=bottom,axis y line*=left,ymajorgrids=true,grid style={faint,line width=.35pt},tick style={draw=none},enlarge x limits=false,legend style={draw=none,fill=none,font=\sffamily\small,cells={anchor=west}},tick label style={font=\sffamily\footnotesize,color=slate},label style={font=\sffamily\small,color=slate},title style={font=\sffamily\bfseries\small,color=ink},scaled ticks=false},a/.style={sea,thick,no marks},b/.style={coral,thick,dashed,no marks},c/.style={blue,thick,dotted,no marks}}

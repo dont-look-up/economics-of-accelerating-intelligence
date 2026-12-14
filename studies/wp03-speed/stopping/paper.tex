@@ -1,0 +1,410 @@
+\documentclass[a4paper,11pt]{article}
+\input{../../../publications/v02/preamble.tex}
+\hypersetup{pdftitle={How much of a speed premium is a head start?},pdfsubject={Independent reimplementation, timing and partial identification of adoption benefits}}
+\newcommand{\E}{\mathbb E}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\fast}{\mathrm f}
+\newcommand{\slow}{\mathrm s}
+\newcommand{\ey}{Levy Yeyati (2026, November)}
+\paperhead{WP03\enspace / \enspace R}{Adoption timing and the value of speed \enspace / \enspace Research draft 0.2}
+\begin{document}
+\opening{WP03-R \quad / \quad REPLICATION AND THEORY}{How much of a speed premium\\is a head start?}{Adoption schedules, job loss and the timing of productivity gains}{Research draft 0.2 \quad / \quad \draftdate}
+
+\noindent\textbf{Abstract.}
+Faster automation can release productivity gains sooner while crowding out workers who need time to retrain. How much of its apparent advantage comes from starting both alternatives on the same day? We reimplement the stopping model of \ey{} and change only the policy clock. With simultaneous onset and reference adjustment capacity, the reconstructed final productivity gain needed to offset the extra cost is 7.235\% under the paper's earnings-based welfare measure. Matching the average displacement date instead reverses the relative benefit for any positive discount rate when gains track automation. The comparison continues to favor slower adoption for every concave realization of the same final gain.
+
+We derive sharp bounds when the timing of gains is unknown. A delayed, concentrated transition can win if gains require complementary adoptions. With a 10\% final gain in the reference calculation, some such paths win only once the permitted departure from proportional realization exceeds about 22.8 percentage points somewhere along the adoption path. The most favorable admissible shapes are extreme. The sign of a discounted benefit difference and the sign of a net welfare comparison can disagree. The thresholds are properties of a maintained valuation, a displacement schedule and a chosen model of adjustment. They cannot be applied as a growth forecast or an empirical speed limit.
+
+\statement{Decision margin}{A firm that can accelerate today and an authority that must keep the average date of disruption fixed face different alternatives. A reported break-even gain should identify which date is constrained and how gains arrive.}
+\minor{\textbf{JEL}\quad J24, J64, O33, C63 \quad\textbf{Keywords}\quad Automation, optimal stopping, partial identification, technology diffusion.}
+\minor{\textbf{Research status}\quad \statusline{} The WP code denotes a workstream. No institutional endorsement, original microdata replication or policy authorization is implied.}
+\minor{\textbf{Replication}\quad \href{\gitroot/tree/main/studies/wp03-speed/stopping}{Code, plans, numerical results and critical reviews} \quad / \quad \href{\gitroot/blob/main/studies/wp03-speed/stopping/DE.md}{Deutsche Zusammenfassung}.}
+\clearpage
+
+\section{The policy comparison}
+A call center can introduce automated resolution for one class of requests at a time. In the first plan, it starts today, spends several years linking records and slowly retires tasks. In the second it also starts today, but completes the same work rapidly. Compare a third plan that waits for the links to be ready and then switches quickly. Relative to the first, the second and third plans can have the same maximum pace and the same number of workers displaced. Only the second unambiguously brings every technical milestone forward. The third can reach the last milestones first while delivering the first ones late.
+
+This distinction matters even with no uncertainty and no strategic preemption. Rapid adoption earns a present-value dividend under common onset. Whether it earns one under a fixed mean date depends on \emph{when an additional unit of adoption becomes valuable}. Benefits may arrive early if the cheapest substitutions come first. They may arrive late if integration needs a critical mass of complementary tasks. Investment in complementary intangibles also complicates the timing of measured productivity (Brynjolfsson, Rock and Syverson, 2021). A temporary decline in measured productivity need not imply negative true gains. We model monotone realization of a net flow, excluding actual early net losses from the shape class.
+
+\subsection{Which result belongs to whom?}
+\ey{} already asks what happens when an identical automation envelope is reached faster. He models finite adjustment throughput, wage feedback and voluntary labor-force exit. That is the closest predecessor. The April IDB and November preprint versions are one research family. Parameter definitions and welfare claims differ across versions. We use the November equations throughout. In particular we do not take a statement about an interior optimum from an earlier version as a result of the later one.
+
+Our first contribution is a documented numerical check. Two newly written implementations yield similar substantive answers but disagree with some printed digits. Our second is a timing comparison that admits a proof without solving the labor market again. Our third is a bound on how much the gain profile must depart from proportionality to change the decision. A credible counterexample requires a gain that actually covers costs, alongside a technically feasible schedule.
+
+\subsection{What is held fixed?}
+We compare two deterministic paths from the same initial level. The total volume of displaced tasks, their conversion into displaced people, realized eventual productivity gain, adjustment capacity and private exit rule are held fixed. The displacement date varies by rank along the path. Conditional on rank, the productivity payoff follows one common function across speeds. This separates concentration from timing within a particular model. The number of tasks lost can itself respond to speed in applications. That requires an additional mechanism.
+
+Throughout, \emph{welfare} denotes the cited earnings-based functional. It gives no extra weight to low-income households. Wages proxy productive value. Exit has a nonmarket offset. A policy ranking under a different social objective need not agree.
+
+\section{Reconstructing the benchmark}
+\subsection{Flows, stocks and wages}
+Time is measured in years. A unit initial workforce faces an automation envelope $\tau=.35$ and initial adoption $a_0=.10$. With onset at zero and speed $k$,
+\begin{equation}
+ a_k(t)=\frac{1}{1+9e^{-kt}},\qquad \phi_k(t)=\tau\dot a_k(t),\qquad
+ D_0=\int_0^\infty\phi_k(t)\dd t=\tau(1-a_0)=.315 .
+ \label{eq:mass}
+\end{equation}
+Here $D_0$ measures remaining displacement. This conversion is imposed. No evidence that 31.5\% of any economy will be displaced is supplied. The peak arrives at $\log(9)/k$. Reducing the time between any fixed pair of milestones by 70\% means changing $k$ from .30 to 1. Both speeds are annual parameters, distinct from adoption shares or measured productivity growth.
+
+Let $U$ be the stock in adjustment, $R$ cumulative reallocation and $D$ cumulative exit. All three start at zero. Successful adjustment has aggregate rate $M$ and individual rate $r$. The completion hazard tends to $\rho$ as $U$ shrinks.
+\begin{align}
+ M(U)&=Z(1-e^{-\rho U/Z}),& r(U)&=M(U)/U,\qquad r(0)=\rho,\\
+ \dot U&=\phi_k-M(U)-\mu U,& \dot R&=M(U),\qquad \dot D=\mu U .
+ \label{eq:stocks}
+\end{align}
+Summing establishes $U+R+D=\tau(a_k-a_0)$. A nonnegative trajectory stays inside a simplex of mass $D_0$. Destination wage $w=[(1-\tau)/(1-\tau+R)]^{1/\sigma}$ falls with the mass already reallocated. The parameter $\sigma=1.5$ governs absorption. Installed throughput $Z=.02625/\ell$ uses the reference peak $\tau(.30)/4$. Load $\ell=1$ equates that peak with the asymptote of the service rate. Actual completions are below $Z$ at every finite positive stock. Crossing load one is not a dynamical bifurcation.
+
+\subsection{Completion value and stopping}
+Age shares $s_j$, earnings scales $b_j$ and discounted work factors $A_j$ determine the rolling value of a completion. Define $\bar b=\sum_j s_j b_j$, $H=\sum_j s_j b_j A_j$, $\beta=.04$ and
+\begin{equation}
+ T_j=-\log(1-\beta A_j)/\beta,\qquad
+ J(t)=\sum_j s_j b_j\int_0^{T_j}e^{-\beta v}w(t+v)\dd v.
+\end{equation}
+This clock starts again on resolution. Waiting does not shorten remaining working life. A direct application to older workers would likely require fixed retirement dates. The same assumption also makes delay a clean translation later in the paper.
+
+The dimensionless continuation value $V$ satisfies
+\begin{align}
+ -\dot V&=r(J/H-V)-\beta V+\frac{\chi}{\lambda}
+       \log(1+e^{\gamma-\lambda V}),\label{eq:bell}\\
+ \mu(V)&=\frac{\chi}{1+e^{\lambda V-\gamma}} .
+\end{align}
+At each opportunity the worker compares the continuation value to a logistic outside option. Opportunities arrive at rate $\chi=.293$. The last term of \eqref{eq:bell} integrates the excess value of stopping. Its derivative in $V$ is $-\mu$. As the queue grows a lower completion rate reduces the value of staying, all else equal. Changing future wages or the path of exit can offset that effect. Equations \eqref{eq:stocks} and \eqref{eq:bell} therefore form a coupled forward and backward problem.
+
+\subsection{A distinction between accounting and social choice}
+With $u_k=(a_k-a_0)/(1-a_0)$ the completed fraction of remaining automation, let $G(u)$ be the realized fraction of the final \emph{flow} benefit. The benchmark uses $G(u)=u$. The benefit coefficient, waiting loss and exit loss are
+\begin{align}
+ B_k(G)&=\alpha^{-1}\int_0^\infty e^{-\beta t}G(u_k(t))\dd t,\qquad \alpha=.60,\\
+ C_{U,k}&=\int_0^\infty e^{-\beta t}\bar b\,w(t)U(t)\dd t,\qquad
+ C_{D,k}=\int_0^\infty e^{-\beta t}J(t)\mu(t)U(t)\dd t .\label{eq:cost}
+\end{align}
+For eventual net productivity gain $g$ and credit $\xi$ for the nonmarket value after exit, compare $W_k=gB_k-C_k$ where $C_k=C_{U,k}+(1-\xi)C_{D,k}$. The market criterion sets $\xi=0$ and the reference welfare criterion sets $\xi=.58$. Units are mean annual earnings per initial worker, discounted to the same calendar origin. A ten percent level gain means $g=.10$.
+
+A worker contributes waiting losses only while in $U$. Exit starts a prospective loss stream, so the two accounting items do not overlap contemporaneously. The valuation nevertheless leaves out earlier job-specific capital, evolving age, distributional weights, utility while searching and economy-wide demand. Relative earnings are a proxy for marginal product. A reallocation of income between firms and workers need not be a loss of aggregate production. Output as used here is the paper's earnings-based index.
+
+\begin{table}[htbp]
+\caption{Inputs to the two continuation-value calculations}\label{tab:age}
+\centering\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Age at survey & Share $s_j$ & Scale $b_j$ & Work factor $A_j$ & Rate per year\\
+\midrule
+20--34 & .3777 & .7102 &19.7497&1.371473\\
+35--54 & .4138 &1.1440&14.6844&1.266131\\
+55--67 & .2085 & .9787&5.8586&1.068394\\
+\bottomrule
+\end{tabular*}
+\minor{Source\enspace \ey{}, Appendices B.1--2. Weighted products give $H=13.44462$. The weighted completion proxy is $\rho=1.26469$ per year. Program training completions followed by second-quarter employment anchor this rate. They do not measure installed economy-wide capacity.}
+\end{table}
+
+\section{What replicates, and how closely?}
+\subsection{Targets and scope}
+We recorded numerical tolerances after reading the November paper and before implementing the main solver. The primary comparison uses reported parameters and separately refits two stopping parameters to the same published targets. Each run fixes the resulting rule across the speed and capacity grid. Re-fitting a common exit share separately under fast and slow adoption would change the experiment.
+
+The first target is a cross-sectional proxy. Among displaced workers aged 20--67, the paper counts a nonparticipant in its exit numerator if the respondent reports benefit receipt or paid work since displacement. The denominator includes that group and currently employed respondents, excluding unresolved unemployment. The resulting age-weighted share is .07966. The model interprets it as the eventual fraction absorbed in $D$. The second target is a stock-weighted response,
+\begin{equation}
+ \frac{\int_0^{100}U(t)\lambda\mu(t)[1-\mu(t)/\chi]\dd t}
+ {\int_0^{100}U(t)\dd t}=2.82 .
+ \label{eq:mom}
+\end{equation}
+These moment restrictions apply at $k=.30$ and $\ell=1$. Table~\ref{tab:age} reconstructs weighted inputs. Our replication takes the published CPS and WIOA summaries as given. Our separate check of displaced-worker status uses another age, tenure and resolution definition. Substituting its unconditional fraction outside the labor force as a replacement target here would be a denominator error.
+
+\begin{table}[htbp]
+\caption{Replication at common onset. Hurdles are percentages of initial labor productivity.}\label{tab:rep}
+\centering\small
+\begin{tabular*}{.98\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Exit share (\%)} & \multicolumn{2}{c}{.30 to 1} & 1 to 2 \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-6}
+Reference capacity & Slow & Fast & Market & Welfare & Welfare\\
+\midrule
+November, \S5.1 and Table 8 & 8.0 & 26.0 & 11.95 & 7.237 & 11.020\\
+Printed parameters, .025 & 7.979 & 26.006 & 11.947 & 7.234 & 11.019\\
+Re-estimated, .025 & 7.966 & 25.991 & 11.946 & 7.235 & 11.019\\
+Re-estimated, .0125 & 7.966 & 26.003 & 11.966 & 7.247 & 11.051\\
+Alternative RK4, .0125 & 7.984 & 26.034 & 11.986 & 7.258 & --\\
+\bottomrule
+\end{tabular*}
+\minor{First two share columns use $k=.30$ and 1, respectively, as a percentage of .315. Decimal step sizes are in years. The last row uses the printed stopping parameters and numerical integration of the continuous system. The alternative implementation covers the first speed pair. \texttt{results/precision.csv} and \texttt{review/continuous/out.txt} report additional digits.}
+\end{table}
+
+The stated material tolerance for each first-pair focal hurdle was 0.2 percentage point and for each exit share 0.5 point. All pass. A closer comparison of the original grid to Table~8 gives a less uniform answer. Both welfare thresholds miss the printed last digit. The first market hurdle matches the finer table yet rounds to 11.9\% from our unrounded result when reported to one decimal. The paper's Table~3 gives 12.0\%. This is possible near a rounding boundary. We cannot attribute the discrepancy to a specific coding choice.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.18cm},journal,width=.5\linewidth,height=5.55cm,xmin=0,xmax=30,xtick={0,5,10,15,20,25,30},xlabel={Years from onset}]
+\nextgroupplot[title={Waiting / initial workforce (\%)},ymin=0,ymax=14,ytick={0,4,8,12},legend pos=north east]
+\addplot[a] table[x=year,y=slow,col sep=comma] {results/queue.csv};
+\addlegendentry{$k=.30$}
+\addplot[b] table[x=year,y=fast,col sep=comma] {results/queue.csv};
+\addlegendentry{$k=1$}
+\nextgroupplot[title={Exited / all eventual arrivals (\%)},ymin=0,ymax=30,ytick={0,5,10,15,20,25,30}]
+\addplot[a] table[x=year,y=s_exit,col sep=comma] {results/queue.csv};
+\addplot[b] table[x=year,y=f_exit,col sep=comma] {results/queue.csv};
+\end{groupplot}
+\end{tikzpicture}
+\caption{Refitted paths at reference capacity and common onset. The left panel measures a temporary stock. The right panel cumulates exits which the model designates as absorbing. Its denominator is common across dates and paths. Curves are sampled quarterly.}\label{fig:queue}
+\end{figure}
+
+\subsection{The role of capacity}
+The main algorithm recovers 18 of the 20 hurdle cells across both speed pairs and five loads in Table~3 of \ey{} to half the final displayed unit, under both parameter rules. The two misses are the market thresholds at reference capacity. Maximum discrepancy for the refit is .0593 percentage point. Halving the step, adding 50 years and re-estimating changes results by at most .0532 point for the market criterion and .0316 for welfare. These checks test numerics conditional on the model. They furnish no sampling interval.
+
+The reference capacity is a scenario. Tightening it can hurt the slow path substantially, reducing the difference between the two. At loads .5, 1, 2, 4 and 6 our first-pair welfare hurdles in percent are respectively 3.42, 7.23, 8.95, 8.12 and 7.62. The nonmonotonicity is informative. In the tightest case about 62\% of slow-path arrivals and 72\% of fast-path arrivals exit. The smaller incremental penalty relative to load two accompanies worse levels for workers. Neither a small difference nor a large one measures absolute welfare.
+
+\section{Removing the head start}
+\subsection{An invariance and a choice of origin}
+For a faster speed $k_f>k_s$ let $d\geq0$ be the delay in its onset. Until $d$ the faster path stays at $a_0$ with an empty queue. There is no anticipation effect on training, investment, outside options, wage formation or hazard rates. The problem from its onset is stationary under a common translation of the time argument. The prospective horizons roll with resolution. For a given continuation equilibrium, translating that equilibrium thus multiplies both benefit and cost by $z=e^{-\beta d}$. This also holds for costs truncated at a fixed \emph{age since onset}. For a fixed terminal calendar date one must subtract the omitted terminal part. We use full relative-to-onset paths here.
+
+The comparison at the common valuation origin is
+\begin{equation}
+ \Delta W(g,G,d)=g\underbrace{[zB_f(G)-B_s(G)]}_{K_G(d)}
+            -\underbrace{[zC_f-C_s]}_{C(d)}. \label{eq:decision}
+\end{equation}
+Multiplying the \emph{difference} $C_f-C_s$ by $z$ would delay the wrong path as well. For $K_G>0$, strict preference for speed requires $g>C(d)/K_G(d)$. For $K_G<0$ the inequality reverses. If $K_G=0$, only costs distinguish the alternatives. Negative ratios can therefore be meaningful algebraic roots while yielding no feasible gain under $g\geq0$.
+
+\begin{prop}[Mean-date matching]\label{prop:mean}
+Suppose remaining adoption is the distribution function of $X/k$ for a nonnegative, nondegenerate $X$ with finite mean. Suppose $G(u)=u$ and discount is exponential with $\beta>0$. Simultaneous onset favors the faster path in gross present benefits. Matching mean arrival dates strictly favors the slower path in gross present benefits. The benefit difference has exactly one zero in the open interval between these delays.
+\end{prop}
+\begin{proof}
+Use nonnegative integration in either order to obtain
+$B_k=\E[\exp(-\beta X/k)]/(\alpha\beta)$. Faster adoption advances each positive arrival under the rank coupling. At the common mean $m=\E[X]/k_s$, let $d_m=m-\E[X]/k_f$. The delayed fast date equals
+\[
+ d_m+X/k_f=m+(k_s/k_f)(X/k_s-m).
+\]
+Strict convexity of the discount factor implies that the expectation for this contraction is strictly lower. The relative benefit decreases continuously in delay. Its unique zero is
+$d_B=\log(B_f/B_s)/\beta$.
+\end{proof}
+
+This argument applies beyond the logistic path. Equal mean displacement holds fixed the integral of remaining adoption shortfalls from the common date. It leaves the first and last phases free to differ. Under our logistic convention, survival of the unit-speed remaining adoption time is $10/(9+e^t)$ and $\E X=\log(10)/.9$. The median remaining arrival corresponds to $a=.55$. The peak displacement date corresponds to $a=.50$. The distinction arises because ten percent was already adopted at the initial date.
+
+\subsection{Separating the benefit crossing from the decision crossing}
+In the reference solution, $B_s=30.187515$ and $B_f=37.679752$. For equal onset the $g=.10$ example pays $0.7492$ in additional gross benefit and incurs .5420 in additional cost. Move the fast onset back until the two paths cross half of the full automation envelope on the same date. The relative gross benefit at the same gain falls to .0506. Relative costs also fall, to .3855. The net comparison changes sign before the benefit difference does.
+
+More directly, put $Q_j=gB_j-C_j$ for path $j$ valued at its own onset. When $Q_f>Q_s>0$, strict preference for speed survives a delay only up to $\log(Q_f/Q_s)/\beta$. At $g=.10$, $Q_f=2.92380$ and $Q_s=2.71661$. The decision switches after 1.837 years, long before the gross benefit difference reaches zero at 5.542 years. This additional calculation is conditional on a specified gain and reference credit.
+
+\begin{table}[htbp]
+\caption{Four policy alignments and the point at which the benefit difference vanishes}\label{tab:clock}
+\centering\small
+\begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Comparison & Delay & $K_{\rm lin}$ & $C(d)$ & Net at 10\% & Gain required\\
+\midrule
+Common onset &0 &7.4922&.5420& .2072& $>7.235\%$\\
+Half of the envelope & 5.127 & .5059 &.3855&$-.3349$& $>76.20\%$\\
+Gross benefit equality & 5.542 &0&.3742&$-.3742$& None feasible\\
+Mean displacement &5.970&$-.5116$&.3627&$-.4139$& None feasible\\
+90\% of the envelope &10.254&$-5.1851$&.2580&$-.7765$& None feasible\\
+\bottomrule
+\end{tabular*}
+\minor{Refitted rule, .025 years, $\ell=1$, $k_s=.30$, $k_f=1$, $\xi=.58$. Delay is in years. Costs and differences are in discounted baseline earnings per worker. Gain thresholds are rounded, with equality implying indifference. Feasibility refers to nonnegative gains with $G(u)=u$. Ninety percent is a milestone on an asymptotic path.}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[journal,width=.96\linewidth,height=6.0cm,xmin=0,xmax=11,ymin=-1,ymax=.9,xtick={0,2,4,6,8,10},xlabel={Years of delay before the faster transition},ylabel={Discounted difference},legend columns=3,legend style={at={(.5,1.01)},anchor=south,draw=none,font=\sffamily\footnotesize}]
+\addplot[a] table[x=year,y=benefit,col sep=comma] {results/delay.csv};
+\addlegendentry{Gross benefit at $g=.10$}
+\addplot[b] table[x=year,y=cost,col sep=comma] {results/delay.csv};
+\addlegendentry{Extra cost}
+\addplot[blue,line width=1.25pt,no marks] table[x=year,y=net,col sep=comma] {results/delay.csv};
+\addlegendentry{Net}
+\draw[slate,thin] (axis cs:0,0)--(axis cs:11,0);
+\draw[blue,dotted,thick] (axis cs:1.837455,-1)--(axis cs:1.837455,.9);
+\node[anchor=south west,font=\sffamily\footnotesize,text=blue] at (axis cs:1.86,-.96) {Net equality};
+\draw[slate,dashed] (axis cs:5.969665,-1)--(axis cs:5.969665,.9);
+\node[anchor=south west,font=\sffamily\footnotesize,text=slate] at (axis cs:6,-.96) {Common mean};
+\end{axis}
+\end{tikzpicture}
+\caption{The benefit comparison crosses zero after the net comparison. The guides mark net indifference and equal mean displacement. Every point keeps the earnings horizon relative to the date of resolution fixed. Source \texttt{results/delay.csv}.}
+\end{figure}
+
+\subsection{Can the conclusion be checked without our solver?}
+The printed simultaneous-onset difference restricts $C_f-C_s$, while the delayed comparison also needs the level $C_s$. It is possible to bound the missing level. At load one, slow displacement is
+$\phi_s(t)=Z\,\mathrm{sech}^2[k_s(t-t_{50})/2]$. Put $u_0=Z\log(5)/1.26$. At or above $u_0$, throughflow is at least $.8Z$ since $\rho\geq1.26$. Exit only reduces the stock. From the last upward crossing, cumulate the positive part of the excess of displacement over $.8Z$. Extending the integral to the real line gives the upper bound
+\[
+ U(t)\leq u_0+\frac{4Z}{k_s}
+ \left[\sqrt{.2}-.8\operatorname{atanh}(\sqrt{.2})\right]<.055316 .
+\]
+Use the unrounded expression to obtain $r>.44119$. Integrating the discounted stock equation with $w\leq1$ gives
+\[
+ C_{U,s}\leq \frac{\bar b\,D_0\alpha\beta B_s}{\beta+.44119}<.451.
+\]
+The slow exit share rounded to 8.0\% and $J(t)<13.45$ imply $C_{D,s}<.342$ on the reported horizon. The remaining tail is negligible under the stock bound and exponential decline in inflow. In particular at year 100 the undisplaced share is below $3\times10^{-13}$ of the workforce. The archived model leaves fewer than $4\times10^{-13}$ of the initial workforce either waiting or yet to be displaced on the slow reference path.
+
+Let $G_C$ denote the extra cost under simultaneous onset implied by the two published first-pair hurdles. For $p=\xi/.58$ it is $(B_f-B_s)[(1-p).1195+p\,.07237]$, up to rounding. Taking the lower endpoint after allowing half the printed unit in each entry yields
+\[
+ C(d)\geq z\,\underline G_C-(1-z)[.451+.342(1-\xi)].
+\]
+The right-hand side decreases in $d$ here. At the 90\% milestone it exceeds .1596 for $\xi=.58$. Checking the endpoints and the rounding kink at .58 gives a positive lower bound over $0\leq\xi\leq.72$. Thus for the linear gain profile, there is no compensating nonnegative gain anywhere between the benefit switch and that milestone, conditional on the printed restrictions. This proof establishes a direction independently of last-digit numerical errors. It does not extrapolate to arbitrary waiting. As $d\to\infty$, $C(d)\to-C_s$. A zero-gain policy can then win just by postponing losses.
+
+\section{Allowing the gain to arrive in pieces}
+A changing mix of easy and hard tasks or complements may separate the adoption curve from the realized productivity curve. Suppose $G$ is nondecreasing, $G(0)=0$ and $G(1^-)=G(1)=1$. Assume the same curve at either speed and hold the labor allocation problem fixed. Gains affect accounting but do not alter the private decision to exit. A different wage-setting or investment response would break this separability.
+
+\subsection{Milestones}
+Write $x(u)=\log[(1+9u)/(1-u)]$ for time to complete share $u$ of remaining adoption at speed one. A unit of the final flow realized upon reaching $u$ earns a present value difference
+\begin{equation}
+ K(u)=\frac{z e^{-a x(u)}-e^{-b x(u)}}{\alpha\beta},
+ \qquad a=\frac{\beta}{k_f}< b=\frac{\beta}{k_s} .
+ \label{eq:kernel}
+\end{equation}
+Here $a,b$ are discount-to-speed ratios. They are distinct from the indexed adoption path $a_k(t)$. Extend $K$ continuously to $K(1)=0$. For $Q(v)=\inf\{u:G(u)\geq v\}$ and $v$ uniform on $(0,1)$, integration in the order of benefit increments gives
+\begin{equation}
+ K_G(d)=\int_0^1 K(Q(v))\dd v=\int_{[0,1]} K(u)\dd G(u).
+ \label{eq:layer}
+\end{equation}
+The first equality follows by writing $G(u)$ as the measure of layers reached by share $u$, integrating the discounted time each layer is active, and subtracting paths. This construction represents one deterministic gain curve. It introduces no random technology scenarios. For integration, take the right-continuous version at interior jumps and assign any immediate post-onset increment to rank zero.
+
+\begin{prop}[Nondecreasing and concave gains]\label{prop:shape}
+The sharp lower and upper limits over nondecreasing gain functions are $K(0)$ and $K(c)$ with
+\[
+ x(c)=\frac{\log(b/a)+\beta d}{b-a}.
+\]
+For the equal-mean clock, every concave gain function has a strictly negative gross contrast. The largest such contrast is the linear one.
+\end{prop}
+\begin{proof}
+As a function of $x$, the derivative of the numerator in \eqref{eq:kernel} is $b e^{-b x}-az e^{-a x}$. It is positive until $x(c)$, then negative. The left endpoint has value $(z-1)/(\alpha\beta)\leq0$. Concentrating benefit increments at the peak or arbitrarily near zero proves sharpness. With continuous $G$ any jump can be approximated by a short ramp.
+
+For $d>0$ the kernel changes sign once, from negative to positive. For the equal-mean delay its uniform average is negative by Proposition~\ref{prop:mean}. Every prefix average is at most that full average. Indeed, while $K$ is increasing the prefix mean increases, and beyond its maximum $K$ remains positive while each prefix mean is negative. Every continuous concave gain with these endpoints mixes prefix-uniform increments. To see this, approximate by concave polygons. A drop in slope at $u$ assigns its size times $u$ as mixture weight to the uniform law on $[0,u]$. The final slope supplies the full uniform mass. Passing to a limit and allowing an initial jump preserves the inequality.
+\end{proof}
+
+At the mean date, $K(0)=-8.85071$ and the maximum is 12.37792. A step at $c=.9999980653$ attains the latter, while the slow path is still far from the date on which that same tiny residual is eliminated. The implied gain boundary $C(d_m)/K(c)=.029304$ is an \emph{infimum}. Equality gives indifference. An economy realizing essentially its whole benefit at the last two millionths of adoption is a stringent example of complementarity. This bound deliberately gives the argument for acceleration every advantage.
+
+\subsection{How far must gains stray from proportionality?}
+Suppose a study could establish $|G(u)-u|\leq e$ at all ranks. An error of .10 means ten points of the normalized final gain. With a 5\% eventual productivity gain, that is a maximum gap of half a percentage point of the initial productivity level. This restriction concerns realized flows before discounting.
+
+\begin{prop}[Sharp bands]\label{prop:band}
+For each benefit rank $v$ put $L(v)=\max(0,v-e)$ and $R(v)=\min(1,v+e)$. Let $P_{[L,R]}(c)$ be the projection of $c$ onto $[L,R]$. The sharp limits of the benefit coefficient in the uniform band are
+\begin{align}
+ \underline K(e)&=\int_0^1\min\{K(L(v)),K(R(v))\}\dd v,\\
+ \overline K(e)&=\int_0^1K(P_{[L(v),R(v)]}(c))\dd v .
+\end{align}
+\end{prop}
+\begin{proof}
+Inverting the band puts each rank $v$ in the indicated interval, up to null sets. Conversely a nondecreasing choice of ranks in these intervals produces an admissible distribution of gain increments, allowing endpoint limits. The largest possible kernel value in each interval is at the projection of its peak. This choice is nondecreasing in $v$. The lowest lies at an endpoint. On intervals entirely to the left of the peak choose $L$, on intervals entirely to its right choose $R$. In between, $K(L)-K(R)$ is nondecreasing. Thus a minimizing choice switches from left to right at most once, preserving order. These jointly feasible choices establish sharpness via \eqref{eq:layer}.
+
+Point masses at 1 would postpone gains forever. When such a choice appears in the lower envelope, approximate the corresponding distribution function by continuous piecewise-linear interpolation on meshes tending to zero, including the prescribed endpoints. Chords stay inside the band. Bounded convergence of discounted flows preserves the limit. The maximum uses no point mass at 1 and the same construction applies if continuity is required.
+\end{proof}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.4cm},journal,width=.49\linewidth,height=6.1cm,xmin=0,xmax=50,xtick={0,10,20,30,40,50},xlabel={Allowed departure (points)}]
+\nextgroupplot[title={Feasible benefit coefficient},ymin=-7,ymax=8,ytick={-6,-3,0,3,6}]
+\addplot[a,name path=top] table[x=epsilon,y=hi,col sep=comma] {results/envelope.csv};
+\addplot[blue,thick,no marks,name path=bottom] table[x=epsilon,y=lo,col sep=comma] {results/envelope.csv};
+\addplot[fill=sea,fill opacity=.10,draw=none] fill between[of=top and bottom];
+\draw[slate] (axis cs:0,0)--(axis cs:50,0);
+\nextgroupplot[title={Best available net difference},ymin=-.5,ymax=.5,ytick={-.4,-.2,0,.2,.4},legend pos=north west]
+\addplot[a] table[x=epsilon,y=net10,col sep=comma] {results/envelope.csv};
+\addlegendentry{10\% final gain}
+\addplot[b] table[x=epsilon,y=net5,col sep=comma] {results/envelope.csv};
+\addlegendentry{5\% final gain}
+\draw[slate] (axis cs:0,0)--(axis cs:50,0);
+\end{groupplot}
+\end{tikzpicture}
+\caption{Sharp limits for an equal mean displacement date. On the left the region contains all gross benefit contrasts per unit gain. The right panel subtracts the fixed extra cost. A positive upper limit allows a reversal. An interval spanning zero also allows the original ranking. These are feasibility bounds, without probability weights.}\label{fig:band}
+\end{figure}
+
+At $e=.01$ the gross interval is $[-.7710,-.3014]$. A wider $e=.05$ gives $[-1.5809,.5037]$. This permits a positive gross comparison. With $g=.10$ even its upper endpoint yields only .0504 before subtracting .3627. For an admissible shape to beat the slow option, $g\overline K(e)>C(d)$ is necessary and sufficient. At the mean date the boundary in $e$ is .227969 for a 10\% final gain and .479040 for a 5\% final gain. The conditional threshold is about 2.28 or 2.40 points of initial productivity, respectively, after rescaling to productivity units. A single deviation this large does not suffice. The entire curve must put enough weight on the favorable dates.
+
+\subsection{A smooth counterexample and a limit}
+A step may be implausible. Let $G(u)=u^p$, $p>0$. Its benefit contrast at any strictly positive delay has one sign crossing in $p$. To verify, write $u_0$ for the unique interior zero of $K$. Divide $K_G$ by $p u_0^{p-1}$. The integrand $(u/u_0)^{p-1}K(u)$ increases strictly with $p$ on both sides. As $p$ falls to zero, the original contrast converges to $K(0)<0$. At large $p$ a fixed positive interval above $u_0$ dominates the negative part of the rescaled integral. Yet as $p\to\infty$ the original contrast tends back to zero by concentration at 1. A positive cost can therefore overturn a favorable sign at very large $p$.
+
+\begin{table}[htbp]
+\caption{Late gains can reverse the net comparison even at the same mean displacement date}\label{tab:pow}
+\centering\small
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+$p$ & Gain realized at $u=.5$ & Gross coefficient & Net at 5\% & Net at 10\%\\
+\midrule
+.50 &70.71\% &$-2.9570$&$-.5106$&$-.6584$\\
+1 &50.00\% &$-.5116$&$-.3883$&$-.4139$\\
+1.25 &42.04\% & .2459&$-.3504$&$-.3381$\\
+2 &25.00\% &1.7151&$-.2770$&$-.1912$\\
+4 &6.25\% &3.5396&$-.1857$&$-.0088$\\
+10 &.10\% &5.4553&$-.0900$&$+.1828$\\
+\bottomrule
+\end{tabular*}
+\minor{Same refitted paths and $\xi=.58$ throughout. A 10\% final gain with $p=10$ is an existence example chosen to put nearly all productivity benefits late. The 50\% here refers to remaining adoption, equivalent to $a=.55$.}
+\end{table}
+
+The estimated numerical zero of the gross coefficient is $p=1.16143$. At $p=2$ the sign has switched but a 10\% eventual gain falls well short. At $p=10$ the gain hurdle falls to 6.65\% and the same final gain suffices. A complementarity story must therefore address both the curvature of the payoff and the magnitude available. Monotonicity alone cannot rank the schedules.
+
+\section{How empirically grounded are the two sides?}
+\subsection{What does the exit slope measure?}
+The behavioral response in \eqref{eq:mom} is anchored in evidence on unemployment insurance. Valletta (2014, Table~5B, column 2) estimates how potential benefit duration changes the monthly probability that long-duration job losers move out of the labor force. The 2015 correction is essential. The reported marginal effect for ten additional weeks carries a \emph{negative} sign, $-.00514$ with standard error .00224. The earlier Federal Reserve working paper shows that sign directly. Job losers are an eligibility proxy. Participation at the next interview is a different event from irrevocable stopping.
+
+The conversion uses a monthly total exit probability of .171, consisting of .078 into employment and .093 into nonparticipation. A continuous annual rate $h=-12\log(1-.171)$ discounts the extra benefit stream in addition to $\beta$. If a benefit extension is available immediately at replacement rate .52, the increment in private value is
+\[
+ \Delta V=\frac{.52}{H}
+ \frac{1-\exp[-(\beta+h)10/52]}{\beta+h}.
+\]
+Mapping the withdrawal probability to an annual intensity and assigning one quarter of its change to persistent exit reconstructs the approximate slope of 2.82. The paper's use of independent probability-to-rate conversions and our check are documented in the clock review.
+
+Three sensitivities matter. First, using only the effect estimate plus or minus 1.96 standard errors gives mapped slopes from .412 to 5.211, holding the rest fixed. This is a one-input sensitivity. It does not quantify uncertainty in a multi-input welfare comparison. Second, suppose the same marginal extension begins after 13 weeks of entitlement. Discounting that extra quarter raises the implied slope to 4.994. The printed logistic rule cannot attain it because $\lambda\chi/4=4.330$ bounds the local derivative. A different calibration would be required. Third, allowing monthly employment and withdrawal to be competing events and updating both changes the diagnostic slope to 3.044. These checks expose sensitivity to the mapping between studies.
+
+\subsection{What does the value of nonwork measure?}
+Mas and Pallais (2019, Table~1) estimate a ratio of .58 with standard error .04 for full-time work relative to predicted pretax pay. Their broader .72 benchmark uses a different denominator and adds costs including commuting and child care. Permanent withdrawal by an older worker and a job applicant's choice over schedules need not have comparable values. For that reason we use .30, .58 and .72 as value scenarios. At the mean date the additional cost falls from .4863 to .3627 to .3009 as the credit increases. The market criterion gives .6188. Larger nonwork credits change the cost term in this exercise. They leave the privately calibrated response fixed.
+
+\subsection{What evidence could reject the favorable gain shapes?}
+A useful study would observe dated milestones for a fixed baseline basket and output valued at common quality and prices. It would record hours of integration, audit and repair, external service fees, capital user cost and net operating surplus. Gains need the same valuation on the adoption and comparison paths. If firms advance the easy work first, early gains overstate the payoff of the remaining tasks. If late integration connects previously isolated steps, simple addition understates it.
+
+One approach is a randomized rollout order across independent production lines with planned common milestones and randomized access dates within eligible lines. Record the intention-to-treat schedule, actual verified autonomous completion, complaints and rework, vendor prices and paid labor separately. Pre-announce whether any response in wages or retraining invalidates the fixed-cost comparison. Line-level assignments are insufficient if workers, capacity or orders move across lines. A saturation design across local markets would be needed to identify such externalities.
+
+Realized rank is a post-assignment variable. Regressing realized profit on realized adoption will generally mix selection, scale and anticipation. Estimating a common $G$ requires credible exclusion of direct schedule effects on margins, or else explicit bounds on the difference between speed-specific curves. Endpoint normalization also requires a credible range for the eventual gain. With a maintained upper bound $g=.10$, ruling out an envelope width of .228 everywhere would be informative under this model. A handful of measured milestones cannot certify that restriction without interpolation constraints. A feasible alternative is to use upper and lower monotone extensions between observed ranks and optimize the same layer integral.
+
+\section{Interpretation}
+The narrow claim is strong. Holding the mean date fixed, a proportional or front-loaded gain cannot compensate for a positive excess cost of the fast transition in this benchmark. Concentrating late benefits can reverse the ranking, as a smooth example demonstrates. The result is about the shape of a proposed mechanism. No prevalence is assigned to either class of curves.
+
+The broader claim needs restraint. A faster economy could create new jobs, attract international capital, lose tradable demand to earlier adopters or face lower imported service prices. An early commitment could alter expected returns to training before any worker is displaced. Private payoffs might respond to a common productivity gain. A fixed calendar date for retirement would introduce a cost of postponement even without congestion. Each possibility changes at least one term in \eqref{eq:decision}. An empirical ranking would have to estimate or bound those terms. The reference model alone cannot establish that society should delay adoption.
+
+A useful reporting rule follows. Give an onset, a mean arrival date, the time to a specified milestone, and an account of which economic flows are being discounted. Include a test of whether the assumed gain path, conditional on the same final gain, is doing most of the work. The largest change in this exercise comes from the definition of the alternatives.
+
+\appendix
+\section{Numerical and evidentiary audit}
+\subsection{Forward and backward passes}
+The main implementation uses C++17 with double precision. For interval length $h$, exact incoming mass $m_i=\tau(a_{i+1}-a_i)$, $\ell_i=r_i+\mu_i$ and $F_i=(1-e^{-h\ell_i})/(h\ell_i)$, the within-interval calculation is
+\[
+ U_{i+1}=e^{-h\ell_i}U_i+m_i F_i,\qquad
+ O_i=U_i(1-e^{-h\ell_i})+m_i(1-F_i).
+\]
+The shares of $O_i$ entering $R,D$ are $r_i/\ell_i$ and $\mu_i/\ell_i$. The formula solves uniform within-step entry with start-of-step hazards exactly. It is only an approximation to continuously changing hazards. Nonnegativity and the accounting identity are checked at every date.
+
+For prospective earnings we use discounted trapezoidal suffix sums, interpolating the last interval at each $T_j$. A constant wage beyond the terminal date supplies the extra tail needed in the backward pass. For $F(t,V)$ equal to the right side of \eqref{eq:bell}, solve
+\[
+ V_i=V_{i+1}+\tfrac h2 \{F(t_i,V_i)+F(t_{i+1},V_{i+1})\}
+\]
+by Newton steps. The scalar residual has derivative $1+h(r_i+\beta+\mu_i)/2>0$. This establishes uniqueness of each backward step given stocks. It leaves global uniqueness of the coupled equilibrium open. Update the value path with weight .10 until the maximum undamped difference over cost dates is below $10^{-9}$. Use terminal value zero after 145 years for 100 cost years and 195 for 150. For the refit, a two-variable Newton iteration uses centered differences of .001 and internal relaxation .25. The final paths return to .10. The original grid fit gives $(\gamma,\lambda)=(43.78667,59.12474)$ compared with $(43.78,59.11)$ in print.
+
+The alternative implementation uses a fourth-order Runge--Kutta method with interpolated functions. An undamped run failed on the fast path. Its failure is archived alongside the damped runs. The main production code tests two initial value guesses at reference load, .8 and .05, on both grids. Agreement from these starts does not rule out other solutions.
+
+\subsection{Benefit calculations}
+For the linear benchmark, apply Simpson quadrature to year 200 and add the tail at full adoption. Since $1-u_k(t)\leq10 e^{-kt}$, the overestimate of the remaining tail is bounded by $10 e^{-(\beta+k)200}/[\alpha(\beta+k)]$. A second midpoint calculation with a second-derivative bound on discounted survival independently places both linear coefficients within $10^{-6}$ of the reported values.
+
+For the nonlinear integral use the transformation $u=1-\exp(-y^4)$, which avoids evaluating a logarithm at one and regularizes the tested small powers. Use adaptive Simpson integration for each interval between kinks, and integrate the realized flow again over calendar time on a separately constructed grid. The independent review expands the kernel in powers of $1-u$ and uses beta moments. All 35 band pairs and the eight mean-date power cases agree to $10^{-8}$ across implementations. This comparison is a numerical diagnostic. We have not used interval arithmetic to certify all floating-point operations.
+
+\subsection{A guide to the replication archive}
+\begin{tabularx}{\linewidth}{@{}L{.18\linewidth}YL{.36\linewidth}@{}}
+\toprule
+Claim & Object tested & File in the study folder\\
+\midrule
+R1 & Solver, equilibrium and alternative starts & \texttt{solver.cpp}, \texttt{results/paths.csv}\\
+R2 & Printed hurdles and discrepancies & \texttt{compare.py}, \texttt{results/precision.csv}\\
+R3 & Timing and nonwork credits & \texttt{results/clocks.csv}, \texttt{review/clock/}\\
+R4 & Nonlinear feasibility and reversal & \texttt{gains.py}, \texttt{results/gain\_bands.csv}\\
+R5 & Independent continuous-time and shape checks & \texttt{review/continuous/}, \texttt{review/shape/}\\
+\bottomrule
+\end{tabularx}
+\minor{All numerical experiments are deterministic. Plans \texttt{design.md} and \texttt{gains-design.md} separate target-aware replication from the subsequent extension. No worker-level causal effect or sampling probability is estimated.}
+
+\section{References and disclosure}
+\begingroup\small
+\record{Brynjolfsson, E., D. Rock and C. Syverson (2021).}{\href{https://doi.org/10.1257/mac.20180386}{The Productivity J-Curve. How Intangibles Complement General Purpose Technologies}. \emph{American Economic Journal: Macroeconomics} 13(1), 333--372. Motivation for the timing of complementary investment. No curvature parameter is taken from this paper.}
+\record{Levy Yeyati, E. (2026).}{\href{https://arxiv.org/abs/2611.38254v1}{Too fast to adjust. AI adoption speed and finite adjustment capacity}. November 27, arXiv 2611.38254v1. Equations 1--23 and 31--33, sections 4--5, Tables 3 and 8 and Appendices B--C. Earlier related \href{https://doi.org/10.18235/0014025}{IDB paper}, April. The archive identifies the two mirrors used to check the November text when direct retrieval failed.}
+\record{Mas, A. and A. Pallais (2019).}{\href{https://doi.org/10.1257/aeri.20180070}{Labor Supply and the Value of Non-work Time. Experimental Estimates from the Field}. \emph{American Economic Review: Insights} 1(1), 111--126. Table 1 and discussion on p.~123.}
+\record{Valletta, R. G. (2014, 2015).}{\href{https://doi.org/10.1186/2193-9004-3-18}{Recent extensions of US unemployment benefits. Search responses in alternative labor market states}. \emph{IZA Journal of Labor Policy} 3, 18. Table 5B with the \href{https://doi.org/10.1186/s40173-015-0031-z}{2015 erratum}. See also \href{https://www.frbsf.org/wp-content/uploads/sites/4/wp2014-13.pdf}{FRBSF Working Paper 2014-13}, PDF pp.~41 and 44. These versions represent one study.}
+\endgroup
+
+\minor{\textbf{Scope of verification}\quad This paper uses published factual parameters and original code. The numerical and analytical reviewers worked from the specified problems. The main implementation received preliminary summaries during development. Shared sources and a shared AI environment limit independence. Review histories, access limitations and failure logs are public. No author of a cited source has endorsed this analysis.}
+\end{document}

@@ -1,0 +1,10 @@
+cell,group,direct_n,missing,web_residual,radius,necessary_check
+X11,Lower middle income,4,ESH,-11795505,2.5,fail
+X12,Upper middle income,1,,12042384,1.0,fail
+X14,Low income,20,CAF ERI SSD,-7377018,10.5,fail
+X15,Lower middle income,18,,16477429,9.5,fail
+X16,Upper middle income,5,GNQ,33648,3.0,pass
+X94,Low income,1,SYR,5713037,1.0,pass
+X37,Lower middle income,0,LBN PSE,2768235,0.5,pass
+X38,Upper middle income,2,,0,1.5,pass
+X39,High income,6,,0,3.5,pass

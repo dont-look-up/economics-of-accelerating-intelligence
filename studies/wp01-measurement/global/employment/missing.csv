@@ -1,0 +1,37 @@
+case,code,label,matched,tail,direct,min_persons,max_persons
+direct,AFG,Afghanistan,1,low,,,
+direct,CAF,Central African Republic,1,low,,,
+direct,ERI,Eritrea,0,,,,
+direct,GUF,French Guiana,0,,,,
+direct,LBN,Lebanon,1,,,,
+direct,SDN,Sudan,1,low,,,
+direct,SSD,South Sudan,0,,,,
+direct,SYR,Syria,0,,,,
+direct,UKR,Ukraine,1,,,,
+world,AFG,Afghanistan,1,low,,0,69836502
+world,CAF,Central African Republic,1,low,,0,69836502
+world,ERI,Eritrea,0,,,0,69836502
+world,GUF,French Guiana,0,,,,
+world,LBN,Lebanon,1,,,0,69836502
+world,SDN,Sudan,1,low,,0,69836502
+world,SSD,South Sudan,0,,,0,69836502
+world,SYR,Syria,0,,,0,69836502
+world,UKR,Ukraine,1,,,0,69836502
+geography,AFG,Afghanistan,1,low,,7904727,7904727
+geography,CAF,Central African Republic,1,low,,0,2634741
+geography,ERI,Eritrea,0,,,0,6499318
+geography,GUF,French Guiana,0,,,,
+geography,LBN,Lebanon,1,,,0,8481272
+geography,SDN,Sudan,1,low,,0,10357391
+geography,SSD,South Sudan,0,,,0,6499318
+geography,SYR,Syria,0,,,0,8481272
+geography,UKR,Ukraine,1,,,17576284,17576284
+crossed,AFG,Afghanistan,1,low,,7904727,7904727
+crossed,CAF,Central African Republic,1,low,,1879675,1879675
+crossed,ERI,Eritrea,0,,,0,6499318
+crossed,GUF,French Guiana,0,,,,
+crossed,LBN,Lebanon,1,,,0,2768235
+crossed,SDN,Sudan,1,low,,10110512,10110512
+crossed,SSD,South Sudan,0,,,0,6499318
+crossed,SYR,Syria,0,,,5713037,5713037
+crossed,UKR,Ukraine,1,,,17576284,17576284

@@ -144,7 +144,7 @@ class Frame(unittest.TestCase):
             row=next(csv.DictReader(f))
             self.assertEqual(round(float(row['work_population']),1),15.1)
         with (HERE/'results/survey_checks.csv').open() as f:
-            self.assertEqual([r['code'] for r in csv.DictReader(f) if float(r['firms_revision'])!=0],['NLD'])
+            self.assertEqual([r['code'] for r in csv.DictReader(f) if float(r['firms_display_difference'])!=0],['NLD'])
 
     def test_tables(self):
         with tempfile.TemporaryDirectory() as name:

@@ -197,7 +197,7 @@ def supplement(dest, data_dir=HERE/'data'):
     for k,v in sorted(frame.items()):
         if 'firms' in v and 'firms_later' in v:
             audit.append(dict(code=k,matched=int(k in main),
-                firms_revision=v['firms_later']-v['firms'],
+                firms_display_difference=v['firms_later']-v['firms'],
                 large_minus_small=v['large']-v['small'] if 'large' in v and 'small' in v else None))
     write(dest/'survey_checks.csv',audit)
 

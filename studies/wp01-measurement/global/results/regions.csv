@@ -1,0 +1,8 @@
+region,wdi_labels,matched,lower,upper,duplicates,population_coverage_of_observed_pct,population_missing_n,age_coverage_of_observed_pct,age_missing_n,employment_coverage_of_observed_pct,employment_missing_n,gdp_coverage_of_observed_pct,gdp_missing_n
+East Asia & Pacific,37,16,1,5,0,98.3031458610,0,98.3197868912,0,99.5096639791,9,98.3987711731,4
+Europe & Central Asia,58,41,1,21,2,98.8907004199,0,98.8670852776,0,99.0545046431,11,98.9238494491,5
+Latin America & Caribbean,42,22,1,2,3,97.3037579460,0,97.3078191452,0,97.6434249503,12,97.0155483542,4
+Middle East & North Africa,23,17,2,5,1,90.9156809227,0,91.2613152400,0,96.5295282337,4,98.1782960552,2
+North America,3,2,0,2,0,99.9830498857,0,99.9830849443,0,100.0000000000,1,99.9708825525,0
+South Asia,6,4,1,0,0,99.9213464191,0,99.9143938848,0,99.8986171529,0,99.7615123449,0
+Sub-Saharan Africa,48,39,29,0,27,98.3248379603,0,98.2245016640,0,99.7024801818,6,97.9567451154,2

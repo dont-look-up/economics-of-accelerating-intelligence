@@ -1,0 +1,61 @@
+{
+  "JPN": {
+    "change": 2.2,
+    "ranks": [
+      48,
+      45
+    ],
+    "relative_pct": 9.777778
+  },
+  "KOR": {
+    "change": 3.5,
+    "ranks": [
+      16,
+      12
+    ],
+    "relative_pct": 9.433962
+  },
+  "SAU": {
+    "change": 2.0,
+    "ranks": [
+      30,
+      25
+    ],
+    "relative_pct": 6.802721
+  },
+  "age_all": {
+    "h1_25": 15.0961512,
+    "h2_25": 16.31326364,
+    "q1_26": 17.80338027,
+    "q2_26": 18.71879124
+  },
+  "age_frame": {
+    "h1_25": 15.15125777,
+    "h2_25": 16.37354191,
+    "q1_26": 17.8695755,
+    "q2_26": 18.79025722
+  },
+  "common": 136,
+  "countries_by_change": {
+    "down": 2,
+    "up": 145
+  },
+  "exclusions": {
+    "CUB": "no 2024 GDP",
+    "ERI": "no 2024 GDP",
+    "GUF": "no WDI population",
+    "SSD": "no 2024 GDP",
+    "SYR": "no 2024 GDP",
+    "TWN": "no WDI population"
+  },
+  "labels": 147,
+  "matched": 141,
+  "n_age_all": 145,
+  "n_age_frame": 141,
+  "pooled_lower": 26,
+  "pooled_upper": 1,
+  "repeated_rows": 36,
+  "revisions": [],
+  "unique_paths": 117,
+  "vintage_comparisons": 441
+}

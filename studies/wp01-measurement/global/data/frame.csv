@@ -1,0 +1,221 @@
+code,label,mapping,wdi,region,wdi_income_group,status,population,age,employment,gdp,repeated,h1_25,h2_25,q1_26,q2_26,prior_h1_25,prior_h2_25,prior_q1_26
+ABW,,,Aruba,Latin America & Caribbean,High income,no use series,107995,71383,,4167588070.29217,,,,,,,,
+AFG,Afghanistan,exact,Afghanistan,Middle East & North Africa,Low income,in frame,42647492,23333093,,17778508875.7396,C1,5.10,5.60,6.10,6.3,5.10,5.60,6.10
+AGO,Angola,exact,Angola,Sub-Saharan Africa,Lower middle income,in frame,37885849,20002446,13664208,103080538044.058,C6,8.90,9.70,10.90,11.4,8.90,9.70,10.90
+ALB,Albania,exact,Albania,Europe & Central Asia,Upper middle income,in frame,2377128,1574525,1349675,27037474263.2977,,15.80,16.50,18.50,19.2,15.80,16.50,18.50
+AND,,,Andorra,Europe & Central Asia,High income,no use series,81938,59134,,4044249678.65625,,,,,,,,
+ARE,United Arab Emirates,exact,United Arab Emirates,Middle East & North Africa,High income,in frame,10986400,9022258,7384677,552324919095.872,,59.40,64.00,70.10,73.3,59.40,64.00,70.10
+ARG,Argentina,exact,Argentina,Latin America & Caribbean,Upper middle income,in frame,45696159,30150350,20771146,638365455340.04,,17.80,19.60,21.90,23.4,17.80,19.60,21.90
+ARM,Armenia,exact,Armenia,Europe & Central Asia,Upper middle income,in frame,3033500,2034270,1242455,25955275380.0321,,6.20,6.60,7.40,7.7,6.20,6.60,7.40
+ASM,,,American Samoa,East Asia & Pacific,High income,no use series,46765,30373,,,,,,,,,,
+ATG,,,Antigua and Barbuda,Latin America & Caribbean,High income,no use series,93772,66030,,2162366666.66667,,,,,,,,
+AUS,Australia,exact,Australia,East Asia & Pacific,High income,in frame,27194286,17520772,14065700,1757022451652.83,,34.50,36.90,39.50,40.7,34.50,36.90,39.50
+AUT,Austria,exact,Austria,Europe & Central Asia,High income,in frame,9177982,5980887,4485423,534790720466.822,,29.10,31.40,34.10,35.4,29.10,31.40,34.10
+AZE,Azerbaijan,exact,Azerbaijan,Europe & Central Asia,Upper middle income,in frame,10202830,7104496,5030883,74426000000,,14.20,15.50,17.70,18.7,14.20,15.50,17.70
+BDI,Burundi,exact,Burundi,Sub-Saharan Africa,Low income,in frame,14047786,7412918,6039389,3037579858.38142,C2,6.40,6.80,7.60,8.0,6.40,6.80,7.60
+BEL,Belgium,exact,Belgium,Europe & Central Asia,High income,in frame,11858610,7523789,5061124,670983130618.828,,33.50,36.00,39.00,40.3,33.50,36.00,39.00
+BEN,Benin,exact,Benin,Sub-Saharan Africa,Lower middle income,in frame,14462724,8002133,6316499,21482643706.4249,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+BFA,Burkina Faso,exact,Burkina Faso,Sub-Saharan Africa,Low income,in frame,23548781,13080453,9184647,23136514855.7646,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+BGD,Bangladesh,exact,Bangladesh,South Asia,Lower middle income,in frame,173562364,113705228,70390789,450119432068.852,,6.50,7.10,7.80,8.0,6.50,7.10,7.80
+BGR,Bulgaria,exact,Bulgaria,Europe & Central Asia,High income,in frame,6441421,4089993,3152342,113349149166.793,,25.40,27.30,29.70,30.7,25.40,27.30,29.70
+BHR,,,Bahrain,Middle East & North Africa,High income,no use series,1588670,1230105,933364,47210732712.766,,,,,,,,
+BHS,,,"Bahamas, The",Latin America & Caribbean,High income,no use series,401283,282148,228370,15832800000,,,,,,,,
+BIH,Bosnia And Herzegovina,alias,Bosnia and Herzegovina,Europe & Central Asia,Upper middle income,in frame,3164253,2048283,1225898,29737363103.0492,,18.20,19.50,22.10,23.2,18.20,19.50,22.10
+BLR,Belarus,exact,Belarus,Europe & Central Asia,Upper middle income,in frame,9132629,6030842,4716231,78591839299.7087,,7.60,8.40,9.60,10.3,7.60,8.40,9.60
+BLZ,,,Belize,Latin America & Caribbean,Upper middle income,no use series,417072,285268,158811,3203631800,,,,,,,,
+BMU,,,Bermuda,North America,High income,no use series,64636,41787,,9194499000,,,,,,,,
+BOL,Bolivia,exact,Bolivia,Latin America & Caribbean,Lower middle income,in frame,12413315,8015521,6744403,54881327452.9667,,10.90,11.60,12.70,13.3,10.90,11.60,12.70
+BRA,Brazil,exact,Brazil,Latin America & Caribbean,Upper middle income,in frame,211998573,146884644,100536104,2185821610689.31,,15.60,17.10,19.10,20.2,15.60,17.10,19.10
+BRB,,,Barbados,Latin America & Caribbean,High income,no use series,282467,187017,145369,7597571450,,,,,,,,
+BRN,,,Brunei Darussalam,East Asia & Pacific,High income,no use series,462721,334579,223927,15340808592.48,,,,,,,,
+BTN,,,Bhutan,South Asia,Lower middle income,no use series,791524,574618,386098,3346603858.7495,,,,,,,,
+BWA,Botswana,exact,Botswana,Sub-Saharan Africa,Upper middle income,in frame,2521139,1609356,895294,19286251067.5078,,12.80,13.70,14.80,15.0,12.80,13.70,14.80
+CAF,Central African Republic,exact,Central African Republic,Sub-Saharan Africa,Low income,in frame,5330690,2603806,,2751494281.06887,C3,7.00,7.80,8.70,9.1,7.00,7.80,8.70
+CAN,Canada,exact,Canada,North America,High income,in frame,41262329,26857274,20445455,2270076189683.46,,33.50,35.00,37.30,38.5,33.50,35.00,37.30
+CHE,Switzerland,exact,Switzerland,Europe & Central Asia,High income,in frame,9005582,5856342,4870681,969919786394.884,,32.40,34.80,37.80,39.1,32.40,34.80,37.80
+CHI,,,Channel Islands,Europe & Central Asia,High income,no use series,168126,110570,,,,,,,,,,
+CHL,Chile,exact,Chile,Latin America & Caribbean,High income,in frame,19764771,13617680,9346093,329260633698.726,,19.60,20.80,22.70,24.0,19.60,20.80,22.70
+CHN,China,exact,China,East Asia & Pacific,Upper middle income,in frame,1408975000,976798955,738286813,18729668435848,,15.40,16.30,16.40,17.5,15.40,16.30,16.40
+CIV,Cote D'Ivoire,alias,Cote d'Ivoire,Sub-Saharan Africa,Lower middle income,in frame,31934230,18049122,12256242,87113179149.284,,10.80,11.70,13.10,13.7,10.80,11.70,13.10
+CMR,Cameroon,exact,Cameroon,Sub-Saharan Africa,Lower middle income,in frame,29123744,16240266,10736703,53296694320.2057,C3,7.00,7.80,8.70,9.1,7.00,7.80,8.70
+COD,Congo (DRC),alias,"Congo, Dem. Rep.",Sub-Saharan Africa,Low income,in frame,109276265,55612277,35454384,75716176105.0704,C3,7.00,7.80,8.70,9.1,7.00,7.80,8.70
+COG,Congo,alias,"Congo, Rep.",Sub-Saharan Africa,Lower middle income,in frame,6332961,3582468,2127351,15719986076.6464,C3,7.00,7.80,8.70,9.1,7.00,7.80,8.70
+COL,Colombia,exact,Colombia,Latin America & Caribbean,Upper middle income,in frame,52886363,36993721,24656802,420504033143.211,,20.40,22.00,24.50,25.9,20.40,22.00,24.50
+COM,,,Comoros,Sub-Saharan Africa,Lower middle income,no use series,866628,506166,288746,1610082688.26617,,,,,,,,
+CPV,,,Cabo Verde,Sub-Saharan Africa,Upper middle income,no use series,524877,354788,194961,2713721857.39153,,,,,,,,
+CRI,Costa Rica,exact,Costa Rica,Latin America & Caribbean,High income,in frame,5129910,3538385,2306175,96715644330.6612,,25.10,26.50,28.50,29.7,25.10,26.50,28.50
+CUB,Cuba,exact,Cuba,Latin America & Caribbean,Upper middle income,no 2024 GDP,10979783,7481292,4795286,,,5.70,6.10,6.70,6.8,5.70,6.10,6.70
+CUW,,,Curacao,Latin America & Caribbean,High income,no use series,155967,106510,,3561178212.2905,,,,,,,,
+CYM,,,Cayman Islands,Latin America & Caribbean,High income,no use series,74457,55705,,7765336505.34319,,,,,,,,
+CYP,,,Cyprus,Europe & Central Asia,High income,no use series,1358282,941447,728686,37634551820.7367,,,,,,,,
+CZE,Czech Republic,alias,Czechia,Europe & Central Asia,High income,in frame,10905028,6952754,5368665,347082562221.377,,26.00,27.80,30.10,31.2,26.00,27.80,30.10
+DEU,Germany,exact,Germany,Europe & Central Asia,High income,in frame,83516593,52527137,43092292,4685592577804.69,,26.50,28.60,31.10,32.3,26.50,28.60,31.10
+DJI,,,Djibouti,Middle East & North Africa,Lower middle income,no use series,1168722,771113,231049,4152145939.98458,,,,,,,,
+DMA,,,Dominica,Latin America & Caribbean,Upper middle income,no use series,66205,45794,,688881481.481481,,,,,,,,
+DNK,Denmark,exact,Denmark,Europe & Central Asia,High income,in frame,5976992,3791657,3090707,424524722037.047,,26.60,28.70,31.20,32.4,26.60,28.70,31.20
+DOM,Dominican Republic,exact,Dominican Republic,Latin America & Caribbean,Upper middle income,in frame,11427557,7489835,5359878,124282245638.568,,22.00,22.70,24.80,25.8,22.00,22.70,24.80
+DZA,Algeria,exact,Algeria,Middle East & North Africa,Upper middle income,in frame,46814308,29534577,12042384,269322281664.773,,11.30,12.00,13.20,13.8,11.30,12.00,13.20
+ECU,Ecuador,exact,Ecuador,Latin America & Caribbean,Upper middle income,in frame,18135478,12187069,8776568,123802374000,,17.00,17.70,19.50,20.3,17.00,17.70,19.50
+EGY,Egypt,alias,"Egypt, Arab Rep.",Middle East & North Africa,Lower middle income,in frame,116538258,73289803,35745992,389059910593.1,,12.50,13.40,14.80,15.5,12.50,13.40,14.80
+ERI,Eritrea,exact,Eritrea,Sub-Saharan Africa,Low income,no 2024 GDP,3535603,2038633,,,C2,6.40,6.80,7.60,8.0,6.40,6.80,7.60
+ESP,Spain,exact,Spain,Europe & Central Asia,High income,in frame,48848840,32207413,21227242,1725671652742.19,,39.70,41.80,44.20,45.1,39.70,41.80,44.20
+EST,,,Estonia,Europe & Central Asia,High income,no use series,1372341,865468,700353,43130419829.35,,,,,,,,
+ETH,Ethiopia,exact,Ethiopia,Sub-Saharan Africa,Low income,in frame,132059767,76211823,52596217,149740297952.375,C2,6.40,6.80,7.60,8.0,6.40,6.80,7.60
+FIN,Finland,exact,Finland,Europe & Central Asia,High income,in frame,5619911,3454536,2622173,298729432711.719,,25.60,27.30,29.50,30.6,25.60,27.30,29.50
+FJI,,,Fiji,East Asia & Pacific,Upper middle income,no use series,928784,616896,351375,5968125909.27126,,,,,,,,
+FRA,France,exact,France,Europe & Central Asia,High income,in frame,68551653,42055285,29556723,3160442622465.08,,40.90,44.00,47.80,49.6,40.90,44.00,47.80
+FRO,,,Faroe Islands,Europe & Central Asia,High income,no use series,54640,34039,,4052937169.76536,,,,,,,,
+FSM,,,"Micronesia, Fed. Sts.",East Asia & Pacific,Upper middle income,no use series,113160,70388,,481121300,,,,,,,,
+GAB,Gabon,exact,Gabon,Sub-Saharan Africa,Upper middle income,in frame,2538952,1508973,677940,20895684425.6752,,12.30,13.40,15.00,15.7,12.30,13.40,15.00
+GBR,United Kingdom,exact,United Kingdom,Europe & Central Asia,High income,in frame,69281000,43865394,33707906,3695539513534.15,,36.40,38.90,42.20,43.7,36.40,38.90,42.20
+GEO,Georgia,exact,Georgia,Europe & Central Asia,Upper middle income,in frame,3812518,2423372,1867476,34189423333.141,,17.30,18.20,20.50,21.6,17.30,18.20,20.50
+GHA,Ghana,exact,Ghana,Sub-Saharan Africa,Lower middle income,in frame,34427414,20819475,13774200,83288585604.0268,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+GIB,,,Gibraltar,Europe & Central Asia,High income,no use series,39329,25461,,,,,,,,,,
+GIN,Guinea,exact,Guinea,Sub-Saharan Africa,Lower middle income,in frame,14754785,8210112,4223883,25008678293.4073,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+GMB,Gambia,alias,"Gambia, The",Sub-Saharan Africa,Low income,in frame,2759988,1564189,774349,2404888737.54853,,10.60,10.90,11.40,11.5,10.60,10.90,11.40
+GNB,Guinea-Bissau,exact,Guinea-Bissau,Sub-Saharan Africa,Low income,in frame,2201352,1277274,849641,2197777209.94218,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+GNQ,,,Equatorial Guinea,Sub-Saharan Africa,Upper middle income,no use series,1892516,1117089,,13254388261.1258,,,,,,,,
+GRC,Greece,exact,Greece,Europe & Central Asia,High income,in frame,10405134,6538672,4105961,256238371778.118,,17.70,19.10,20.80,21.5,17.70,19.10,20.80
+GRD,,,Grenada,Latin America & Caribbean,Upper middle income,no use series,117207,80075,,1351270370.37037,,,,,,,,
+GRL,,,Greenland,Europe & Central Asia,High income,no use series,56836,38869,,,,,,,,,,
+GTM,Guatemala,exact,Guatemala,Latin America & Caribbean,Upper middle income,in frame,18406359,11701574,8378687,113215575150.885,,13.70,14.80,16.40,17.3,13.70,14.80,16.40
+GUF,French Guiana,alias,,,,no WDI population,,,,,C4,8.30,9.00,10.30,11.3,8.30,9.00,10.30
+GUM,,,Guam,East Asia & Pacific,High income,no use series,167777,103040,72972,,,,,,,,,
+GUY,Guyana,exact,Guyana,Latin America & Caribbean,High income,in frame,831087,532764,297694,24662714628.2974,C4,8.30,9.00,10.30,11.3,8.30,9.00,10.30
+HKG,,,"Hong Kong SAR, China",East Asia & Pacific,High income,no use series,7524100,5027982,3658928,408368682415.423,,,,,,,,
+HND,Honduras,exact,Honduras,Latin America & Caribbean,Lower middle income,in frame,10825703,7032493,4040567,36980171442.0603,,12.40,13.10,14.00,14.5,12.40,13.10,14.00
+HRV,Croatia,exact,Croatia,Europe & Central Asia,High income,in frame,3866200,2431415,1685403,92981894167.9687,,21.80,23.70,26.10,27.2,21.80,23.70,26.10
+HTI,Haiti,exact,Haiti,Latin America & Caribbean,Lower middle income,in frame,11772557,7546932,4469797,24255657481.2502,,7.10,7.60,8.50,8.9,7.10,7.60,8.50
+HUN,Hungary,exact,Hungary,Europe & Central Asia,High income,in frame,9562065,6177612,4834831,222848211034.367,,27.90,29.80,32.20,33.3,27.90,29.80,32.20
+IDN,Indonesia,exact,Indonesia,East Asia & Pacific,Upper middle income,in frame,283487931,193093840,139632243,1396301788461.69,,11.70,12.70,14.10,14.8,11.70,12.70,14.10
+IMN,,,Isle of Man,Europe & Central Asia,High income,no use series,84160,52704,,,,,,,,,,
+IND,India,exact,India,South Asia,Lower middle income,in frame,1450935791,989967399,581823152,3760813470500.86,,14.20,15.70,17.60,18.5,14.20,15.70,17.60
+IRL,Ireland,exact,Ireland,Europe & Central Asia,High income,in frame,5395790,3537072,2669202,609157459747.205,,41.70,44.60,48.40,49.9,41.70,44.60,48.40
+IRN,Iran,alias,"Iran, Islamic Rep.",Middle East & North Africa,Upper middle income,in frame,91567738,63475136,27144915,475252089215.416,,9.60,10.70,12.60,12.8,9.60,10.70,12.60
+IRQ,Iraq,exact,Iraq,Middle East & North Africa,Upper middle income,in frame,46042015,27627172,10279370,279641257615.385,,10.30,11.20,12.50,13.0,10.30,11.20,12.50
+ISL,,,Iceland,Europe & Central Asia,High income,no use series,386506,257381,241956,33186621855.0053,,,,,,,,
+ISR,Israel,exact,Israel,Middle East & North Africa,High income,in frame,10002200,6005125,4237320,542284494490.778,,33.90,36.10,38.10,38.7,33.90,36.10,38.10
+ITA,Italy,exact,Italy,Europe & Central Asia,High income,in frame,58952704,37424897,24207684,2383435562458.12,,25.80,27.80,30.20,31.4,25.80,27.80,30.20
+JAM,Jamaica,exact,Jamaica,Latin America & Caribbean,Upper middle income,in frame,2839175,2075097,1482397,22014429050.9995,,22.20,22.10,24.00,25.0,22.20,22.10,24.00
+JOR,Jordan,exact,Jordan,Middle East & North Africa,Upper middle income,in frame,11552876,7487234,2720173,58618380563.3803,,25.40,27.00,29.70,31.2,25.40,27.00,29.70
+JPN,Japan,exact,Japan,East Asia & Pacific,High income,in frame,123975371,72876601,67190588,4190008188358.57,,16.70,19.10,22.50,24.7,16.70,19.10,22.50
+KAZ,Kazakhstan,exact,Kazakhstan,Europe & Central Asia,Upper middle income,in frame,20592571,12761934,9430535,291480274648.826,,12.70,13.70,15.90,16.9,12.70,13.70,15.90
+KEN,Kenya,exact,Kenya,Sub-Saharan Africa,Lower middle income,in frame,56432944,33971376,22956609,120397537849.826,,7.80,8.10,8.70,8.9,7.80,8.10,8.70
+KGZ,Kyrgyzstan,alias,Kyrgyz Republic,Europe & Central Asia,Lower middle income,in frame,7221868,4475861,2683668,18161630698.9052,,7.60,8.20,9.50,10.0,7.60,8.20,9.50
+KHM,Cambodia,exact,Cambodia,East Asia & Pacific,Lower middle income,in frame,17638801,11296444,9864063,46352647037.2406,,4.60,5.10,5.70,6.1,4.60,5.10,5.70
+KIR,,,Kiribati,East Asia & Pacific,Lower middle income,no use series,134518,82149,,343153235.077124,,,,,,,,
+KNA,,,St. Kitts and Nevis,Latin America & Caribbean,High income,no use series,46843,33064,,1122388888.88889,,,,,,,,
+KOR,South Korea,alias,"Korea, Rep.",East Asia & Pacific,High income,in frame,51751065,36307699,28986207,1875388209406.8,,25.90,30.70,37.10,40.6,25.90,30.70,37.10
+KWT,Kuwait,exact,Kuwait,Middle East & North Africa,High income,in frame,4897263,3852988,2869534,160903106639.233,,17.70,19.10,21.10,22.6,17.70,19.10,21.10
+LAO,Laos,alias,Lao PDR,East Asia & Pacific,Lower middle income,in frame,7769819,5060934,3565752,16502933121.3379,,6.00,6.70,7.80,8.4,6.00,6.70,7.80
+LBN,Lebanon,exact,Lebanon,Middle East & North Africa,Lower middle income,in frame,5805962,3696945,,25971643441.3408,,24.80,25.70,27.30,27.7,24.80,25.70,27.30
+LBR,Liberia,exact,Liberia,Sub-Saharan Africa,Low income,in frame,5612817,3208590,1514397,4779300900,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+LBY,Libya,exact,Libya,Middle East & North Africa,Upper middle income,in frame,7381023,4987238,2109844,48487151215.345,,12.70,13.70,15.00,15.5,12.70,13.70,15.00
+LCA,,,St. Lucia,Latin America & Caribbean,Upper middle income,no use series,179744,130937,91688,2605148148.14815,,,,,,,,
+LIE,,,Liechtenstein,Europe & Central Asia,High income,no use series,40450,26297,,8905764270.4054,,,,,,,,
+LKA,Sri Lanka,exact,Sri Lanka,South Asia,Upper middle income,in frame,21916000,14435143,8487885,99616111265.7633,,6.20,6.60,7.30,7.6,6.20,6.60,7.30
+LSO,Lesotho,exact,Lesotho,Sub-Saharan Africa,Lower middle income,in frame,2337423,1440421,826465,2391282547.80028,,8.80,9.10,9.80,9.9,8.80,9.10,9.80
+LTU,Lithuania,exact,Lithuania,Europe & Central Asia,High income,in frame,2888278,1881064,1439544,85503938573.5664,,21.00,22.40,24.30,25.1,21.00,22.40,24.30
+LUX,,,Luxembourg,Europe & Central Asia,High income,no use series,677012,465421,325380,93279851863.4062,,,,,,,,
+LVA,,,Latvia,Europe & Central Asia,High income,no use series,1866124,1172875,897864,44001275012.6141,,,,,,,,
+MAC,,,"Macao SAR, China",East Asia & Pacific,High income,no use series,687000,493413,410747,49467258923.3244,,,,,,,,
+MAF,,,St. Martin (French part),Latin America & Caribbean,High income,no use series,26129,15745,,,,,,,,,,
+MAR,Morocco,exact,Morocco,Middle East & North Africa,Lower middle income,in frame,38081173,25220566,11369263,160610994054.734,,10.50,10.90,11.70,12.0,10.50,10.90,11.70
+MCO,,,Monaco,Europe & Central Asia,High income,no use series,38631,19455,,11125788838.2812,,,,,,,,
+MDA,Moldova,exact,Moldova,Europe & Central Asia,Upper middle income,in frame,2402306,1537470,1711113,18206842140.7615,,16.60,17.00,18.50,19.1,16.60,17.00,18.50
+MDG,Madagascar,exact,Madagascar,Sub-Saharan Africa,Low income,in frame,31964956,18328064,14181398,17592832696.1336,C6,8.90,9.70,10.90,11.4,8.90,9.70,10.90
+MDV,,,Maldives,South Asia,Upper middle income,no use series,527799,399901,292391,7061608267.25451,,,,,,,,
+MEX,Mexico,exact,Mexico,Latin America & Caribbean,Upper middle income,in frame,130861007,87993476,60230711,1830489311088.89,,16.70,17.80,20.10,21.4,16.70,17.80,20.10
+MHL,,,Marshall Islands,East Asia & Pacific,Upper middle income,no use series,37548,22861,,285000000,,,,,,,,
+MKD,,,North Macedonia,Europe & Central Asia,Upper middle income,no use series,1824359,1188616,692208,16951682221.3962,,,,,,,,
+MLI,Mali,exact,Mali,Sub-Saharan Africa,Low income,in frame,24478595,12600039,7947224,26761281076.7658,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+MLT,,,Malta,Middle East & North Africa,High income,no use series,568847,379746,293742,25042712191.3281,,,,,,,,
+MMR,Myanmar,exact,Myanmar,East Asia & Pacific,Lower middle income,in frame,54500091,37275361,24341372,74068349523.8095,,8.40,9.10,10.00,10.4,8.40,9.10,10.00
+MNE,,,Montenegro,Europe & Central Asia,Upper middle income,no use series,623525,399312,294779,8274290505.96367,,,,,,,,
+MNG,Mongolia,exact,Mongolia,East Asia & Pacific,Upper middle income,in frame,3524788,2208951,1381495,23794540024.5132,,12.60,14.30,16.70,17.9,12.60,14.30,16.70
+MNP,,,Northern Mariana Islands,East Asia & Pacific,High income,no use series,44278,30218,,,,,,,,,,
+MOZ,Mozambique,exact,Mozambique,Sub-Saharan Africa,Low income,in frame,34631766,18274202,14154850,22752244245.473,C6,8.90,9.70,10.90,11.4,8.90,9.70,10.90
+MRT,Mauritania,exact,Mauritania,Sub-Saharan Africa,Lower middle income,in frame,5169395,2794594,1083417,10879212033.4823,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+MUS,,,Mauritius,Sub-Saharan Africa,Upper middle income,no use series,1245779,892766,600894,14938055690.3609,,,,,,,,
+MWI,Malawi,exact,Malawi,Sub-Saharan Africa,Low income,in frame,21655286,12280351,8495857,11311971400.3864,C6,8.90,9.70,10.90,11.4,8.90,9.70,10.90
+MYS,Malaysia,exact,Malaysia,East Asia & Pacific,Upper middle income,in frame,35557673,25059539,17325115,422227005428.688,,18.30,19.70,21.80,22.6,18.30,19.70,21.80
+NAM,Namibia,exact,Namibia,Sub-Saharan Africa,Lower middle income,in frame,3030131,1798301,916379,13641190683.4641,,13.00,13.80,15.10,15.4,13.00,13.80,15.10
+NCL,,,New Caledonia,East Asia & Pacific,High income,no use series,292639,196852,121914,8548919387.12607,,,,,,,,
+NER,Niger,exact,Niger,Sub-Saharan Africa,Low income,in frame,27032412,13733709,11440627,19729786046.7618,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+NGA,Nigeria,exact,Nigeria,Sub-Saharan Africa,Lower middle income,in frame,232679478,130155065,108353537,252261880140.271,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+NIC,Nicaragua,exact,Nicaragua,Latin America & Caribbean,Lower middle income,in frame,6916140,4544425,3589215,19696311850.3289,,10.00,10.70,11.80,12.5,10.00,10.70,11.80
+NLD,Netherlands,exact,Netherlands,Europe & Central Asia,High income,in frame,17993485,11601889,10162693,1213936238063.28,,36.30,38.90,42.10,43.5,36.30,38.90,42.10
+NOR,Norway,exact,Norway,Europe & Central Asia,High income,in frame,5572279,3623431,2937509,500886328034.123,,45.30,46.40,48.60,49.4,45.30,46.40,48.60
+NPL,Nepal,exact,Nepal,South Asia,Lower middle income,in frame,29651054,19293162,7854195,43298911699.9284,,12.30,13.00,14.20,14.6,12.30,13.00,14.20
+NRU,,,Naoero,East Asia & Pacific,High income,no use series,11947,7093,,167833414.846177,,,,,,,,
+NZL,New Zealand,exact,New Zealand,East Asia & Pacific,High income,in frame,5290000,3421867,2865947,261497198363.906,,37.60,40.50,43.00,44.1,37.60,40.50,43.00
+OMN,Oman,exact,Oman,Middle East & North Africa,High income,in frame,5281538,3836566,2539491,107137198699.61,,22.60,24.20,26.50,27.6,22.60,24.20,26.50
+PAK,Pakistan,exact,Pakistan,Middle East & North Africa,Lower middle income,in frame,251269164,148335347,81920969,371747087751.306,,9.70,10.30,11.40,11.9,9.70,10.30,11.40
+PAN,Panama,exact,Panama,Latin America & Caribbean,High income,in frame,4515577,2969081,1945829,86523959100,,20.30,21.50,23.30,24.2,20.30,21.50,23.30
+PER,Peru,exact,Peru,Latin America & Caribbean,Upper middle income,in frame,34217848,22858026,18049085,291751523018.903,,13.40,14.70,16.40,17.3,13.40,14.70,16.40
+PHL,Philippines,exact,Philippines,East Asia & Pacific,Upper middle income,in frame,115843670,77198220,49194938,461671157904.74,,17.10,18.30,20.10,20.7,17.10,18.30,20.10
+PLW,,,Palau,East Asia & Pacific,High income,no use series,17695,12460,,321501812.5,,,,,,,,
+PNG,Papua New Guinea,exact,Papua New Guinea,East Asia & Pacific,Lower middle income,in frame,10576502,6669106,3626070,30803971189.4102,,7.20,7.30,7.70,7.6,7.20,7.30,7.70
+POL,Poland,exact,Poland,Europe & Central Asia,High income,in frame,36559233,23782080,18833098,917767106146.761,,26.40,28.50,31.00,32.3,26.40,28.50,31.00
+PRI,,,Puerto Rico (US),Latin America & Caribbean,High income,no use series,3202521,2038489,1152624,126029527033.705,,,,,,,,
+PRK,,,"Korea, Dem. People's Rep.",East Asia & Pacific,Low income,no use series,26498823,18192245,,,,,,,,,,
+PRT,Portugal,exact,Portugal,Europe & Central Asia,High income,in frame,10694681,6702135,4965672,313656884870.859,,22.40,24.20,26.40,27.4,22.40,24.20,26.40
+PRY,Paraguay,exact,Paraguay,Latin America & Caribbean,Upper middle income,in frame,6929153,4495248,3352380,44738819362.3269,,10.10,11.00,12.20,12.6,10.10,11.00,12.20
+PSE,,,West Bank and Gaza,Middle East & North Africa,Lower middle income,no use series,5289152,3073799,,16016900000,,,,,,,,
+PYF,,,French Polynesia,East Asia & Pacific,High income,no use series,281807,196066,106942,6323716355.05009,,,,,,,,
+QAT,Qatar,exact,Qatar,Middle East & North Africa,High income,in frame,2857822,2379235,2274683,216294505494.505,,35.70,38.30,41.80,43.5,35.70,38.30,41.80
+ROU,Romania,exact,Romania,Europe & Central Asia,High income,in frame,19051804,12250927,7827225,382564217988.866,,15.30,16.20,17.50,18.0,15.30,16.20,17.50
+RUS,Russia,alias,Russian Federation,Europe & Central Asia,High income,in frame,143669648,94167097,72737128,2186462268813.08,,7.60,8.00,9.50,9.9,7.60,8.00,9.50
+RWA,Rwanda,exact,Rwanda,Sub-Saharan Africa,Low income,in frame,14256567,8370477,5029795,15111064181.9687,,6.00,6.30,7.20,7.6,6.00,6.30,7.20
+SAU,Saudi Arabia,exact,Saudi Arabia,Middle East & North Africa,High income,in frame,35300280,25850598,16548529,1254140800000,,23.70,26.20,29.40,31.4,23.70,26.20,29.40
+SDN,Sudan,exact,Sudan,Sub-Saharan Africa,Low income,in frame,50448963,28365906,,49672435513.1126,C2,6.40,6.80,7.60,8.0,6.40,6.80,7.60
+SEN,Senegal,exact,Senegal,Sub-Saharan Africa,Lower middle income,in frame,18501984,10768138,4802112,32169996051.8502,,12.40,12.90,13.90,14.4,12.40,12.90,13.90
+SGP,Singapore,exact,Singapore,East Asia & Pacific,High income,in frame,6036860,4506976,3397461,572877260178.427,,58.60,60.90,63.40,64.3,58.60,60.90,63.40
+SLB,,,Solomon Islands,East Asia & Pacific,Lower middle income,no use series,819198,486528,428829,1583964703.75061,,,,,,,,
+SLE,Sierra Leone,exact,Sierra Leone,Sub-Saharan Africa,Low income,in frame,8642022,5070151,3456907,6971127234.07241,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+SLV,El Salvador,exact,El Salvador,Latin America & Caribbean,Upper middle income,in frame,6338193,4249458,2782105,34879730000,,14.60,16.20,18.30,20.1,14.60,16.20,18.30
+SMR,,,San Marino,Europe & Central Asia,High income,no use series,33977,22198,,,,,,,,,,
+SOM,Somalia,alias,"Somalia, Fed. Rep.",Sub-Saharan Africa,Low income,in frame,19009151,9659535,2910222,11967000000,C2,6.40,6.80,7.60,8.0,6.40,6.80,7.60
+SRB,Serbia,exact,Serbia,Europe & Central Asia,Upper middle income,in frame,6586476,4149673,3174343,90088366320.4062,,19.70,21.50,24.10,25.3,19.70,21.50,24.10
+SSD,South Sudan,exact,South Sudan,Sub-Saharan Africa,Low income,no 2024 GDP,11943408,6938028,,,C2,6.40,6.80,7.60,8.0,6.40,6.80,7.60
+STP,,,Sao Tome and Principe,Sub-Saharan Africa,Lower middle income,no use series,235536,137250,42685,824992558.045383,,,,,,,,
+SUR,Suriname,exact,Suriname,Latin America & Caribbean,Upper middle income,in frame,634431,421653,239222,4416775112.72266,C4,8.30,9.00,10.30,11.3,8.30,9.00,10.30
+SVK,Slovakia,alias,Slovak Republic,Europe & Central Asia,High income,in frame,5422069,3562375,2679691,140934076532.375,,22.10,23.80,26.10,27.1,22.10,23.80,26.10
+SVN,Slovenia,exact,Slovenia,Europe & Central Asia,High income,in frame,2127400,1351170,1011783,72972015197.3859,,24.60,26.50,29.00,30.1,24.60,26.50,29.00
+SWE,Sweden,exact,Sweden,Europe & Central Asia,High income,in frame,10569709,6581488,5361326,604827393488.582,,31.20,33.30,36.10,37.3,31.20,33.30,36.10
+SWZ,,,Eswatini,Sub-Saharan Africa,Lower middle income,no use series,1242822,775344,282710,4858885840.77236,,,,,,,,
+SXM,,,Sint Maarten (Dutch part),Latin America & Caribbean,High income,no use series,43350,30745,,1797836648.04469,,,,,,,,
+SYC,,,Seychelles,Sub-Saharan Africa,High income,no use series,121354,86780,,2228608684.29911,,,,,,,,
+SYR,Syria,alias,Syrian Arab Republic,Middle East & North Africa,Low income,no 2024 GDP,24672760,16307424,,,,6.70,7.10,7.50,7.4,6.70,7.10,7.50
+TCA,,,Turks and Caicos Islands,Latin America & Caribbean,High income,no use series,46535,33820,,1745378000,,,,,,,,
+TCD,Chad,exact,Chad,Sub-Saharan Africa,Low income,in frame,20299123,10522017,5609983,19906706689.7582,C3,7.00,7.80,8.70,9.1,7.00,7.80,8.70
+TGO,Togo,exact,Togo,Sub-Saharan Africa,Lower middle income,in frame,8406558,4678923,3973433,10643440332.2445,C5,8.70,9.30,10.10,10.4,8.70,9.30,10.10
+THA,Thailand,exact,Thailand,East Asia & Pacific,Upper middle income,in frame,71668011,50087170,40693434,529385520941.539,,9.10,10.70,12.40,13.4,9.10,10.70,12.40
+TJK,Tajikistan,exact,Tajikistan,Europe & Central Asia,Lower middle income,in frame,10590927,6342581,2463543,14425113699.7925,C1,5.10,5.60,6.10,6.3,5.10,5.60,6.10
+TKM,Turkmenistan,exact,Turkmenistan,Europe & Central Asia,Upper middle income,in frame,7494498,4793698,2190338,44249447717.2312,C1,5.10,5.60,6.10,6.3,5.10,5.60,6.10
+TLS,,,Timor-Leste,East Asia & Pacific,Lower middle income,no use series,1400638,855284,317481,1865608515.41321,,,,,,,,
+TON,,,Tonga,East Asia & Pacific,Upper middle income,no use series,104175,60298,33931,647488243.847291,,,,,,,,
+TTO,,,Trinidad and Tobago,Latin America & Caribbean,High income,no use series,1368333,955936,649058,25633544529.4849,,,,,,,,
+TUN,Tunisia,exact,Tunisia,Middle East & North Africa,Lower middle income,in frame,12277109,8155858,3592470,51412122479.8468,,12.30,12.70,13.50,13.9,12.30,12.70,13.50
+TUR,Türkiye,alias,Turkiye,Europe & Central Asia,Upper middle income,in frame,85518661,58380949,34093717,1359123768774.12,,13.40,14.60,17.40,18.9,13.40,14.60,17.40
+TUV,,,Tuvalu,East Asia & Pacific,Upper middle income,no use series,9646,5825,,56752265.8012166,,,,,,,,
+TWN,Taiwan,alias,,,,no WDI population,,,11700161,,,26.40,28.40,31.80,33.8,26.40,28.40,31.80
+TZA,Tanzania,exact,Tanzania,Sub-Saharan Africa,Lower middle income,in frame,68560157,37309677,32698125,79235713444.9777,C2,6.40,6.80,7.60,8.0,6.40,6.80,7.60
+UGA,Uganda,exact,Uganda,Sub-Saharan Africa,Low income,in frame,50015092,27142399,21698632,53911907079.0485,C2,6.40,6.80,7.60,8.0,6.40,6.80,7.60
+UKR,Ukraine,exact,Ukraine,Europe & Central Asia,Upper middle income,in frame,37860221,25422766,,190833835445.1,,9.10,9.00,9.40,9.5,9.10,9.00,9.40
+URY,Uruguay,exact,Uruguay,Latin America & Caribbean,High income,in frame,3386588,2223696,1649971,82322859144.2816,,20.90,22.50,24.60,25.7,20.90,22.50,24.60
+USA,United States,exact,United States,North America,High income,in frame,340003797,220141214,169828947,29298013000000,,26.30,28.30,31.30,33.0,26.30,28.30,31.30
+UZB,Uzbekistan,exact,Uzbekistan,Europe & Central Asia,Lower middle income,in frame,36361859,22919628,13741440,121356065241.228,,5.70,6.30,7.20,7.6,5.70,6.30,7.20
+VCT,,,St. Vincent and the Grenadines,Latin America & Caribbean,Upper middle income,no use series,100616,67229,42851,1157207407.40741,,,,,,,,
+VEN,Venezuela,alias,"Venezuela, RB",Latin America & Caribbean,Lower middle income,in frame,28405543,18405026,11977482,120566112397.063,C4,8.30,9.00,10.30,11.3,8.30,9.00,10.30
+VGB,,,British Virgin Islands,Latin America & Caribbean,High income,no use series,39471,29952,,,,,,,,,,
+VIR,,,Virgin Islands (U.S.),Latin America & Caribbean,High income,no use series,104377,63475,,,,,,,,,,
+VNM,Vietnam,alias,Viet Nam,East Asia & Pacific,Upper middle income,in frame,100987686,68397760,56014470,476324572783.807,,21.20,23.50,26.50,27.9,21.20,23.50,26.50
+VUT,,,Vanuatu,East Asia & Pacific,Lower middle income,no use series,327777,188112,132995,1297956614.77783,,,,,,,,
+WLD,,,World,,,denominator,8140897523,5297482794,3570841082,111669432109121,,,,,,,,
+WSM,,,Samoa,East Asia & Pacific,Upper middle income,no use series,218019,121338,55112,1175749785.65113,,,,,,,,
+XKX,,,Kosovo,Europe & Central Asia,Upper middle income,no use series,1594353,1103532,,11203038332.3359,,,,,,,,
+YEM,,,"Yemen, Rep.",Middle East & North Africa,Low income,no use series,40583164,22868019,6551315,,,,,,,,,
+ZAF,South Africa,exact,South Africa,Sub-Saharan Africa,Upper middle income,in frame,64007187,43157289,17909188,401144998373.585,,19.30,21.10,23.10,23.9,19.30,21.10,23.10
+ZMB,Zambia,exact,Zambia,Sub-Saharan Africa,Lower middle income,in frame,21314956,12063392,7558695,25303185342.2511,,11.70,12.30,13.10,13.3,11.70,12.30,13.10
+ZWE,Zimbabwe,exact,Zimbabwe,Sub-Saharan Africa,Lower middle income,in frame,16634373,9236166,5417870,41521975830.2351,,6.90,7.60,8.50,8.9,6.90,7.60,8.50

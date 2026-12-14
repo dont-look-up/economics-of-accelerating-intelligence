@@ -1,0 +1,42 @@
+# WP02-P · The timing of the software advertising correction
+
+**Research draft 0.2.** Relative demand as expressed in the advertising on one platform was already falling before the public ChatGPT launch. The sign over the next four years depends on where the comparison starts. The actual first-job rate cannot be recovered from these observations. [Deutsch](DE.md) · [original design](design.md) · [clarifications](timing-amendment.md) · [independent calculation](review/review.md) · [response](review/response.md).
+
+The new-postings Software Development index relative to Installation & Maintenance fell in Australia, Canada, France, Germany, the UK and the US from 2022 Q1 to Q3, before the launch. The equal-market geometric change was −15.59%. Over 2022 Q3 to 2026 Q3 it was −28.28%. Replacing the start with 2023 Q3 yields +9.56% while both component indices fall. These are differently sized intervals and retrospective comparisons. The annual 2025–26 Q3 comparison is almost flat in relative terms despite declining demand on both sides.
+
+## Data and scope
+
+Source [Indeed Hiring Lab Job Postings Index](https://github.com/hiring-lab/job_postings_tracker/tree/783e77fd9dde68e3144043dbc051fd327e05fe4c), update dated 11 December 2026, and the separate [AI Tracker](https://github.com/hiring-lab/ai-tracker/tree/f80c70685a53184b5e7c7b5744956517785fd74a), through October 2026. Data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Custom aggregation, category and date filtering, log transforms and derived indicators by this project. [File versions, units, hashes and licenses](../../../shared/data/README.md).
+
+The Job Postings Index is based on trailing seven-day averages relative to 1 February 2020, set to 100. “New” refers to listings on Indeed for seven days or less. “Total” includes recently posted jobs. It is not a second disjoint set. Only national seasonally adjusted (SA) series and separately adjusted occupation indices are used. Revisions can affect pre-event observations. The source identifies a November 2024 seasonal-method change. This vintage does not recreate the information set of a 2022 forecaster.
+
+* [Scope](data/support.csv) counts 1,374,450 source rows, including the first four days of December 2026 used to audit the file. The analysis covers 82 full months, February 2020 through November 2026. One market, occupation, posting type and date per record. The national file stores SA and NSA on the same row. No subnational indices. Never pool index levels across categories or interpret them as national counts.
+* [Crosswalk](data/categories.csv) lists every label, example titles when present, and market support. All six markets use identical English labels. The 27 common occupations include Software Development. The “Other common median” takes the median of changes in the other 26. Driving has only two markets. Missing categories remain missing.
+* **Market CSVs** use a sector ID and n/t for new/total. The seven weekday columns are sums in hundredths of an index point. For a daily mean sum all seven, divide by the number of calendar days, then by 100. For a weekday mean divide just that column by the number of occurrences of that weekday and by 100. The complete daily spine, repeated keys, positivity, scale and coverage are checked against raw files in [prepare.py](prepare.py). Negative values are retained in the sums with a warning count. [147 nonpositive days](data/nonpositive.csv) exclude [12 monthly cells](results/suppressed.csv) in 2020 from logarithms. Neither focal occupation loses a month.
+* [Keyword series](data/keyword.csv) uses the arithmetic monthly mean of trailing AI mentions as a percentage of *all* postings. The broad classifier is neither a generative-only measure nor an employer adoption series. [Annual Q3 means](results/mentions.csv) are separate from sector changes. [Canadian check](results/disclosure.csv) uses October–May changes after reading [Woessner and Bernard, July 2026](https://hiringlab.indeed.com/en-ca/2026/07/08/ontario-job-postings-highlight-the-widespread-use-of-ai-in-hiring-processes/). National figures here and province-level figures there have different units. [Ontario ESA §8.4](https://www.ontario.ca/laws/statute/00e41) and [Reg. 476/24](https://www.ontario.ca/laws/regulation/240476) illustrate why some advertisements disclose recruitment practices. No policy coefficient is estimated.
+
+## Reproduce
+
+Python 3.10+ standard library, inside this directory, without optimization.
+
+```sh
+python3 -m unittest -v
+python3 analyze.py --out build/check
+diff -r results build/check
+```
+
+With the [external originals](../../../shared/data/README.md) replace the path below.
+
+```sh
+python3 prepare.py /path/to/upstream build/panel
+diff -r data build/panel
+python3 review/audit.py /path/to/upstream
+```
+
+## Interpretation and traceability
+
+The [primary record](https://github.com/dont-look-up/economics-of-accelerating-intelligence/commit/16b475adc5bf8ffdd36631dc122f430510e5891a) preceded calculation. [Post-inspection decisions](https://github.com/dont-look-up/economics-of-accelerating-intelligence/commit/7ae2f9937197b16f275bbfd14d8b9da98b0ba374) define the last two completely pre-launch months and separate the October–November inclusive check. The [event](https://openai.com/index/chatgpt/) is a public date, not a country-specific intervention. No assumption of equal trends.
+
+* [Markets](results/markets.csv) and [windows](results/windows.csv) give the natural log change of the index ratio, its percentage transformation, the two separate component changes and, for means, the country subset and leave-one-out range. Names such as `2023base` denote Q3 starts. [Subsampling](results/weekday.csv) checks every weekday. Reported digits support replication.
+* [Paths](results/paths.csv) rebases each country's *ratio* to a geometric mean of 100 in Q3 2022. [Rolling](results/rolling.csv) includes every three-month pair separated by six months from start to start. [Sector changes](results/changes.csv) and [software ranks](results/ranks.csv) use within-market mid-distribution percentiles.
+* [Lag choices](results/lags.csv) and [conditional envelopes](results/identified.csv) explore alignment with potential hires. Shift the advertising windows back by a fixed zero to three months, including a common lag, a market-specific lag shared by sectors or distinct lags by market and sector. This range is exploratory. A log cap bounds the change in *relative effective advertising per hire*. It is not estimated. Endpoints of the union over discrete lags need not include its interior. A half-sample sum search separately computes distance to zero and attainability. Without restrictions on hiring, these indices alone cannot rule out either sign.

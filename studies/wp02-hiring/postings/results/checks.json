@@ -1,0 +1,25 @@
+{
+  "common_sectors": 27,
+  "main": {
+    "log_cap_4cells": 0.08308612,
+    "primary_pct": -28.27598065,
+    "stable": true
+  },
+  "months": 82,
+  "nonpositive_days": 147,
+  "pre": {
+    "log_cap_4cells": 0.04237292,
+    "primary_pct": -15.59062165,
+    "stable": true
+  },
+  "sectors": {
+    "AU": 47,
+    "CA": 47,
+    "DE": 45,
+    "FR": 34,
+    "GB": 49,
+    "US": 47
+  },
+  "source_rows": 1374450,
+  "suppressed_months": 12
+}

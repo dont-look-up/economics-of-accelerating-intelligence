@@ -1,0 +1,55 @@
+sector,label,example,AU,CA,DE,FR,GB,US
+0,Accounting,"accountant, financial analyst",1,1,1,1,1,1
+1,Administrative Assistance,"administrative assistant, receptionist",1,1,1,1,1,1
+2,Agriculture & Forestry,,1,1,1,1,0,0
+3,Architecture,"architect, interior designer",1,1,1,0,1,1
+4,Arts & Entertainment,"designer, artist",1,1,1,1,1,1
+5,Aviation,,0,1,0,0,0,1
+6,Banking & Finance,"risk manager, relationship banker",1,1,1,1,1,1
+7,Beauty & Wellness,"hair stylist, salon manager",0,1,0,1,0,0
+8,Chemical Engineering,,0,0,1,0,0,0
+9,Childcare,"preschool teacher, baby-sitter",1,1,1,1,1,1
+10,Civil Engineering,"civil engineer, environmental health and safety specialist",1,1,1,0,1,1
+11,Cleaning & Sanitation,"housekeeper, cleaner",1,1,1,1,1,1
+12,Community & Social Service,"case manager, social worker",1,1,1,0,1,1
+13,Construction,"laborer, equipment operator",1,1,1,1,1,1
+14,Customer Service,"customer service representative, front desk agent",1,1,1,1,1,1
+15,Data & Analytics,,1,1,1,0,1,1
+16,Dental,"dental assistant, dental hygenist",1,1,1,0,1,1
+17,Driving,"truck driver, delivery driver",0,0,0,0,1,1
+18,Education & Instruction,"teacher, instructor",0,1,1,1,1,1
+19,Electrical Engineering,"electrical engineer, controls engineer",1,1,1,0,1,1
+20,Food Preparation & Service,"cook, server",1,1,0,1,1,1
+21,Hospitality & Tourism,"porter, concierge",1,1,1,0,1,1
+22,Human Resources,"recruiter, human resources manager",1,1,1,1,1,1
+23,"IT Infrastructure, Operations & Support",,1,1,1,1,1,1
+24,IT Systems & Solutions,,1,1,1,1,1,1
+25,Industrial Engineering,"system engineer, process engineer",1,1,1,1,1,1
+26,Installation & Maintenance,"technician, maintenance technician",1,1,1,1,1,1
+27,Insurance,"insurance agent, underwriter",1,1,1,1,1,1
+28,Legal,"compliance officer, legal assistant",1,1,1,1,1,1
+29,Loading & Stocking,"warehouse worker, forklift operator",1,0,1,1,1,1
+30,Logistic Support,"supply chain specialist, dispatcher",1,1,1,1,1,1
+31,Management,"shift manager, general manager",1,1,1,1,1,1
+32,Marketing,"marketing manager, digital marketer",1,1,1,1,1,1
+33,Mechanical Engineering,,0,1,1,0,1,1
+34,Media & Communications,"photographer, writer",1,1,1,1,1,1
+35,Medical Information,"patient services representative, coding specialist",1,1,0,0,1,1
+36,Medical Technician,"medical assistant, patient care technician",1,1,1,0,1,1
+37,National index,,1,1,1,1,1,1
+38,Nursing,"registered nurse, licensed practical nurse",1,1,1,1,1,1
+39,Personal Care & Home Health,"caregiver, support worker",1,1,0,0,1,1
+40,Pharmacy,"pharmacy technician, pharmacist",1,1,1,1,1,1
+41,Physicians & Surgeons,"optometrist, physician",1,1,0,1,1,1
+42,Production & Manufacturing,"machine operator, assembler",1,1,1,1,1,1
+43,Project Management,"project manager, program manager",1,1,1,1,1,1
+44,Real Estate,,1,0,1,1,1,0
+45,Retail,"retail sales associate, cashier",1,1,1,1,1,1
+46,Sales,"sales associate, sales representative",1,1,1,1,1,1
+47,Scientific Research & Development,"scientist, laboratory assistant",1,1,1,0,1,1
+48,Security & Public Safety,"security officer, security guard",1,1,1,1,1,1
+49,Social Science,,1,1,1,0,1,1
+50,Software Development,"software engineer, full stack developer",1,1,1,1,1,1
+51,Sports,"coach, fitness instructor",1,0,1,0,1,0
+52,Therapy,"physical therapist, occupational therapist",1,1,1,0,1,1
+53,Veterinary,"veterinary technician, veterinarian",1,0,0,0,1,0

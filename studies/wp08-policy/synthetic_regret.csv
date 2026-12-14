@@ -1,0 +1,8 @@
+design,uniform_share,max_regret,min_uniform_regret,all_uniform_regret,worst_states
+full,0.200758605,0.289831819,0.400500000,1.443683168,accurate-0-1|accurate-3-1|perverse-9-1
+accurate,0.165220824,0.238526523,0.312603280,1.443683168,accurate-0-1|accurate-3-1|accurate-9-1
+exclude_perverse,0.169921172,0.245312336,0.328990017,1.443683168,accurate-0-1|accurate-3-1|noisy-9-1
+immediate,0.106796720,0.154180628,0.172615385,1.443683168,accurate-0-1|perverse-0-1
+low_revenue,0.106796720,0.061672251,0.069046154,0.577473267,accurate-0-0.4|accurate-3-0.4|perverse-0-0.4|perverse-3-0.4|perverse-9-0.4
+floor,0.569980520,0.086298238,0.119250000,0.707110123,accurate-0-1|accurate-3-1|perverse-9-1
+proportional,0.096567696,0.143974734,0.166044776,1.490920245,accurate-0-1|accurate-3-1|perverse-9-1

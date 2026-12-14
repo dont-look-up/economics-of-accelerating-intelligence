@@ -1,0 +1,13 @@
+wave,survey,first,last,total_thousands,E_pct,U_pct,N_pct,released,table,pdf_page,url
+2000,2000-02,1997-01,1999-12,3314,73.4,10.4,16.3,2004-07-30,1,2,https://www.bls.gov/cps/disprv00-07302004.pdf
+2002,2002-01,1999-01,2001-12,4024,63.4,21.2,15.4,2004-07-30,1,2,https://www.bls.gov/cps/disprv02-07302004.pdf
+2004,2004-01,2001-01,2003-12,5329,64.8,20.2,15.0,2004-07-30,1,5,https://www.bls.gov/news.release/archives/disp_07302004.pdf
+2006,2006-01,2003-01,2005-12,3815,69.9,13.4,16.7,2006-08-17,1,5,https://www.bls.gov/news.release/archives/disp_08172006.pdf
+2008,2008-01,2005-01,2007-12,3641,67.1,18.0,15.0,2008-08-20,1,,https://www.bls.gov/news.release/archives/disp_08202008.htm
+2010,2010-01,2007-01,2009-12,6938,48.8,36.1,15.2,2010-08-26,1,,https://www.bls.gov/news.release/archives/disp_08262010.htm
+2012,2012-01,2009-01,2011-12,6121,56.0,26.7,17.4,2012-08-24,1,,https://www.bls.gov/news.release/archives/disp_08242012.htm
+2014,2014-01,2011-01,2013-12,4292,61.3,20.8,17.9,2014-08-26,1,,https://www.bls.gov/news.release/archives/disp_08262014.htm
+2016,2016-01,2013-01,2015-12,3191,65.5,15.9,18.6,2016-08-25,1,,https://www.bls.gov/news.release/archives/disp_08252016.htm
+2018,2018-01,2015-01,2017-12,2981,66.4,14.4,19.3,2018-08-28,1,,https://www.bls.gov/news.release/archives/disp_08282018.htm
+2020,2020-01,2017-01,2019-12,2672,70.1,12.4,17.5,2020-08-27,1,6,https://www.bls.gov/news.release/archives/disp_08272020.pdf
+2022,2022-01,2019-01,2021-12,3596,65.2,12.4,22.3,2022-08-26,1,,https://www.bls.gov/news.release/archives/disp_08262022.htm

@@ -1,1 +1,3 @@
 2026-12-14 · Pilot 01. Research brief, protocol draft, evidence screen, two historical firm observations, reference model, five unit tests, 20 path-hazard combinations and generated figure. No license grant or empirical forecast.
+
+2026-12-14 · Collection 0.1. Expanded the archive to eight exploratory notes. Pilot arithmetic audit, measurement samples, published-summary reconstructions, calendar decomposition, distribution, trade, credit guarantees, innovation delays and transfer allocation. Added RD-01, offline explorer and combined PDF. Incomplete empirical and external validation documented in STATUS.md.

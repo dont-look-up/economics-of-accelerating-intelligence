@@ -1,0 +1,92 @@
+{
+  "version": "0.1.0",
+  "status": "exploratory",
+  "publication": "publications/Research-0.1.pdf",
+  "studies": [
+    {
+      "id": "WP01",
+      "title": "WP01 · Can more workers use AI while fewer hours receive assistance?",
+      "entry": "studies/wp01-measurement/README.md",
+      "depends_on": [],
+      "results": [
+        "studies/wp01-measurement/changes.csv",
+        "studies/wp01-measurement/selected.csv"
+      ]
+    },
+    {
+      "id": "WP02",
+      "title": "WP02 · Can employment growth reveal a hiring freeze?",
+      "entry": "studies/wp02-hiring/README.md",
+      "depends_on": [],
+      "results": [
+        "studies/wp02-hiring/data/coefficients.csv",
+        "studies/wp02-hiring/international/diagnostic.csv",
+        "studies/wp02-hiring/international/inputs.csv",
+        "studies/wp02-hiring/results/contrasts.csv",
+        "studies/wp02-hiring/results/intervals.csv"
+      ]
+    },
+    {
+      "id": "WP03",
+      "title": "WP03 · When does faster displacement increase total time out of work?",
+      "entry": "studies/wp03-speed/README.md",
+      "depends_on": [],
+      "results": [
+        "studies/wp03-speed/synthetic_calendar.csv",
+        "studies/wp03-speed/synthetic_decomposition.csv",
+        "studies/wp03-speed/synthetic_focus.csv",
+        "studies/wp03-speed/synthetic_grid.csv"
+      ]
+    },
+    {
+      "id": "WP04",
+      "title": "WP04 / T1 · Can a service export boom leave most residents worse off?",
+      "entry": "studies/wp04-distribution/README.md",
+      "depends_on": [
+        "WP05"
+      ],
+      "results": [
+        "studies/wp04-distribution/synthetic_households.csv",
+        "studies/wp04-distribution/synthetic_scenarios.csv"
+      ]
+    },
+    {
+      "id": "WP05",
+      "title": "WP05 / T1 · Who receives the income from an AI-assisted service export?",
+      "entry": "studies/wp05-trade/README.md",
+      "depends_on": [],
+      "results": [
+        "studies/wp05-trade/synthetic.csv"
+      ]
+    },
+    {
+      "id": "WP06",
+      "title": "WP06 · Who finances the guarantee?",
+      "entry": "studies/wp06-fiscal/README.md",
+      "depends_on": [],
+      "results": [
+        "studies/wp06-fiscal/synthetic.csv"
+      ]
+    },
+    {
+      "id": "WP07",
+      "title": "WP07 · When AI accelerates its own development",
+      "entry": "studies/wp07-innovation/README.md",
+      "depends_on": [],
+      "results": [
+        "studies/wp07-innovation/synthetic_feedback.csv",
+        "studies/wp07-innovation/synthetic_jones.csv"
+      ]
+    },
+    {
+      "id": "WP08",
+      "title": "WP08 · Relief while eligibility is being verified",
+      "entry": "studies/wp08-policy/README.md",
+      "depends_on": [],
+      "results": [
+        "studies/wp08-policy/synthetic_losses.csv",
+        "studies/wp08-policy/synthetic_regret.csv"
+      ]
+    }
+  ]
+}

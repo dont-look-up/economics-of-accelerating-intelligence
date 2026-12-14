@@ -1,0 +1,15 @@
+{
+  "id": "collection-0.1-verification",
+  "prepared_at": "2026-12-14T21:07:12.434845+00:00",
+  "environment": {
+    "python": "3.14.1",
+    "node": "v25.2.1",
+    "os": "Darwin"
+  },
+  "inputs": "series/SHA256SUMS",
+  "command": "make series",
+  "seed": null,
+  "source_snapshot": "0ee17dff64d66270bd5cd2ff8a1f37aeaaa27fdb",
+  "protocol_wp03": "69f7229dcb7adf4e72acfb5ee7eb0a9d154b2796",
+  "diagnostics": "Deterministic. See STATUS.md for validity boundaries. The verification log is separate."
+}

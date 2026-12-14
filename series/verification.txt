@@ -1,0 +1,247 @@
+python3 -m unittest discover -s tests -v
+test_exact (test_demo.Benchmark.test_exact) ... ok
+test_invalid (test_demo.Benchmark.test_invalid) ... ok
+test_matched (test_demo.Benchmark.test_matched) ... ok
+test_no_reentry (test_demo.Benchmark.test_no_reentry) ... ok
+test_zero_displacement (test_demo.Benchmark.test_zero_displacement) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+python3 src/demo.py
+shasum -a 256 -c results/SHA256SUMS
+configs/demo.json: OK
+data/sources.csv: OK
+src/demo.py: OK
+tests/test_demo.py: OK
+results/monthly.csv: OK
+results/sensitivity.csv: OK
+results/demo.svg: OK
+results/run.json: OK
+python3 series/reviews/check_pilot.py
+Synthetic paths: first month, width, peak %, month 60 %, sum through 60, lifetime
+1 48 2.0700777 0.5846511 0.9473814 1.0000000
+19 12 5.9797539 0.2534887 0.9771860 1.0000000
+1 60 1.6636716 1.6636716 0.8502696 1.0000000
+1 12 5.9797539 0.0380473 0.9965757 1.0000000
+25 12 5.9797539 0.4769837 0.9570715 1.0000000
+49 12 5.9797539 5.9797539 0.4618222 1.0000000
+Month 37 rate, fast lifetime, slow lifetime, lifetime difference
+0.0500000 1.0298988 1.0081456 0.0217532
+0.1000000 1.0000000 1.0000000 0.0000000
+0.1500000 0.9701012 0.9918544 -0.0217532
+python3 series/data/check.py
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+fy_end,us_mix_pct,mode1_ex_presence_pct,us_mode1_low_bn,us_mode1_high_bn
+2023,54.663,90.027,82.9,101.4
+2024,54.116,89.827,83.8,103.2
+2025,52.907,90.572,89.0,108.3
+2026,54.065,91.554,101.0,119.7
+ USD billion change interval: -0.4 36.8
+cd series/replication && python3 test_audit.py && python3 audit.py | diff -u checks.json -
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
+python3 studies/wp01-measurement/check.py
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK
+base,user_change_pp,assisted_change_pp,saving_change_pp,reach_term_pp,ratio_term_pp
+2024-10-01,8.479959,1.207923,0.671969,1.306561,-0.098638
+2025-07-01,2.832596,-0.420101,0.328568,0.469565,-0.889666
+2026-04-01,-4.389492,-0.959136,-0.088088,-0.685460,-0.273676
+
+2024-10-01 restricted upper endpoint (%) 1.392842184603345646369831503
+2025-07-01 restricted upper endpoint (%) 1.725617264025256574022691348
+2026-04-01 restricted upper endpoint (%) 2.126376488451660807001482796
+2026-07-01 restricted upper endpoint (%) 2.041921820147164034806889007
+cd studies/wp02-hiring && python3 analyze.py && python3 -m unittest && shasum -a 256 -c SHA256SUMS
+...
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
+data/coefficients.csv: OK
+analyze.py: OK
+test_analysis.py: OK
+results/contrasts.csv: OK
+results/intervals.csv: OK
+cd studies/wp02-hiring/international && python3 check.py && shasum -a 256 -c SHA256SUMS
+check.py: OK
+inputs.csv: OK
+diagnostic.csv: OK
+cd studies/wp03-speed && python3 speed.py && python3 decomposition.py && python3 -m unittest
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.182s
+
+OK
+cd studies/wp05-trade && python3 synthetic.py && python3 -m unittest && shasum -a 256 -c SHA256SUMS
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+protocol.md: OK
+synthetic.py: OK
+test_chain.py: OK
+synthetic.csv: OK
+cd studies/wp04-distribution && python3 distribution.py && python3 -m unittest && shasum -a 256 -c SHA256SUMS
+.....
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK
+protocol.md: OK
+../wp05-trade/synthetic.py: OK
+distribution.py: OK
+test_distribution.py: OK
+synthetic_households.csv: OK
+synthetic_scenarios.csv: OK
+cd studies/wp06-fiscal && python3 -m unittest && python3 fiscal.py
+.......
+----------------------------------------------------------------------
+Ran 7 tests in 0.080s
+
+OK
+python3 studies/wp07-innovation/verify.py
+test_exact (__main__.Checks.test_exact) ... ok
+test_fixed_cap (__main__.Checks.test_fixed_cap) ... ok
+test_grid (__main__.Checks.test_grid) ... ok
+test_guard (__main__.Checks.test_guard) ... ok
+test_jones (__main__.Checks.test_jones) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.281s
+
+OK
+synthetic_jones.csv: 6 rows verified
+synthetic_feedback.csv: 288 rows verified
+python3 studies/wp08-policy/policy.py
+test_budget (__main__.Test.test_budget) ... ok
+test_floor (__main__.Test.test_floor) ... ok
+test_grid (__main__.Test.test_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.384s
+
+OK
+node synthesis/test_explorer.js
+Explorer matches ten Python paths
+shasum -a 256 -c series/SHA256SUMS
+.gitignore: OK
+AGENTS.md: OK
+CHANGELOG.md: OK
+CITATION.cff: OK
+DECISIONS.md: OK
+Makefile: OK
+README.md: OK
+REPRODUCING.md: OK
+RESEARCH_BRIEF.md: OK
+ROADMAP.md: OK
+SERIES_BRIEF.md: OK
+STATUS.md: OK
+archive/pilot-001/README.md: OK
+configs/demo.json: OK
+data/sources.csv: OK
+publications/Research-0.1.pdf: OK
+publications/build.py: OK
+publications/figure-caption.tex: OK
+publications/figure.py: OK
+publications/header.tex: OK
+research/evidence.md: OK
+research/protocol.md: OK
+results/SHA256SUMS: OK
+results/demo.svg: OK
+results/monthly.csv: OK
+results/run.json: OK
+results/sensitivity.csv: OK
+series/catalog.yml: OK
+series/data/README.md: OK
+series/data/SHA256SUMS: OK
+series/data/bounds.csv: OK
+series/data/check.py: OK
+series/data/labour.csv: OK
+series/data/margins.csv: OK
+series/data/sources.csv: OK
+series/design/RD-01.md: OK
+series/evidence/README.md: OK
+series/evidence/evidence_matrix.csv: OK
+series/evidence/searches.csv: OK
+series/release.py: OK
+series/replication/README.md: OK
+series/replication/audit.py: OK
+series/replication/checks.json: OK
+series/replication/test_audit.py: OK
+series/reviews/RD01-review.md: OK
+series/reviews/check_pilot.py: OK
+series/run.json: OK
+src/demo.py: OK
+studies/wp01-measurement/README.md: OK
+studies/wp01-measurement/SHA256SUMS: OK
+studies/wp01-measurement/changes.csv: OK
+studies/wp01-measurement/check.py: OK
+studies/wp01-measurement/paper.tex: OK
+studies/wp01-measurement/selected.csv: OK
+studies/wp02-hiring/README.md: OK
+studies/wp02-hiring/SHA256SUMS: OK
+studies/wp02-hiring/analyze.py: OK
+studies/wp02-hiring/data/README.md: OK
+studies/wp02-hiring/data/coefficients.csv: OK
+studies/wp02-hiring/international/README.md: OK
+studies/wp02-hiring/international/SHA256SUMS: OK
+studies/wp02-hiring/international/check.py: OK
+studies/wp02-hiring/international/diagnostic.csv: OK
+studies/wp02-hiring/international/inputs.csv: OK
+studies/wp02-hiring/results/contrasts.csv: OK
+studies/wp02-hiring/results/intervals.csv: OK
+studies/wp02-hiring/test_analysis.py: OK
+studies/wp03-speed/README.md: OK
+studies/wp03-speed/decomposition.py: OK
+studies/wp03-speed/protocol.md: OK
+studies/wp03-speed/speed.py: OK
+studies/wp03-speed/synthetic_calendar.csv: OK
+studies/wp03-speed/synthetic_decomposition.csv: OK
+studies/wp03-speed/synthetic_focus.csv: OK
+studies/wp03-speed/synthetic_grid.csv: OK
+studies/wp03-speed/test_speed.py: OK
+studies/wp04-distribution/README.md: OK
+studies/wp04-distribution/SHA256SUMS: OK
+studies/wp04-distribution/distribution.py: OK
+studies/wp04-distribution/protocol.md: OK
+studies/wp04-distribution/synthetic_households.csv: OK
+studies/wp04-distribution/synthetic_scenarios.csv: OK
+studies/wp04-distribution/test_distribution.py: OK
+studies/wp05-trade/README.md: OK
+studies/wp05-trade/SHA256SUMS: OK
+studies/wp05-trade/protocol.md: OK
+studies/wp05-trade/synthetic.csv: OK
+studies/wp05-trade/synthetic.py: OK
+studies/wp05-trade/test_chain.py: OK
+studies/wp06-fiscal/README.md: OK
+studies/wp06-fiscal/fiscal.py: OK
+studies/wp06-fiscal/synthetic.csv: OK
+studies/wp06-fiscal/test_fiscal.py: OK
+studies/wp07-innovation/README.md: OK
+studies/wp07-innovation/protocol.md: OK
+studies/wp07-innovation/synthetic_feedback.csv: OK
+studies/wp07-innovation/synthetic_jones.csv: OK
+studies/wp07-innovation/verify.py: OK
+studies/wp08-policy/README.md: OK
+studies/wp08-policy/policy.py: OK
+studies/wp08-policy/protocol.md: OK
+studies/wp08-policy/synthetic_losses.csv: OK
+studies/wp08-policy/synthetic_regret.csv: OK
+synthesis/README.md: OK
+synthesis/explorer.html: OK
+synthesis/test_explorer.js: OK
+tests/test_demo.py: OK

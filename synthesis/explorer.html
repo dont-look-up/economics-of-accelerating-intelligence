@@ -1,0 +1,59 @@
+<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wie schnell findet man wieder Arbeit? · WP03</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:clamp(16px,4vw,48px);max-width:1100px;background:#f6f5f0;color:#16344d;font:16px/1.5 system-ui,sans-serif}
+header{display:flex;justify-content:space-between;border-top:4px solid #006b63;padding-top:14px;letter-spacing:1.4px;font-size:12px;font-weight:650}h1{font:500 clamp(31px,4.2vw,55px)/1.07 Georgia;max-width:850px;margin:32px 0 15px}
+p{max-width:790px}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;margin:28px 0}
+label{display:block;font-weight:600}input{width:100%;accent-color:#006b63}small{display:block;font-weight:400;color:#455f70}output{color:#006b63}
+main{background:white;border:1px solid #dfe1e0;border-radius:8px;padding:clamp(10px,2vw,24px)}
+svg{width:100%;height:auto}button{color:#fff;background:#153555;border:none;border-radius:6px;padding:8px 14px;cursor:pointer;font:inherit}
+table{width:100%;font-size:clamp(13px,1.8vw,16px);border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:9px 5px;text-align:right;border-bottom:1px solid #ddd}td:first-child,th:first-child{text-align:left}
+.fast{color:#006b63}.slow{color:#ad491b}#interpretation{padding:12px 0;font:21px/1.45 Georgia}summary{cursor:pointer}a{color:#006b63}
+</style>
+<header><span>ACCELERATING INTELLIGENCE · WP03</span><span>MODELLVERSUCH</span></header>
+<h1>Wenn viele gleichzeitig Arbeit suchen</h1>
+<p>Von 100 Beschäftigten verlieren insgesamt zehn ihre Stelle. Was ändert sich, wenn das in einem Jahr statt in fünf Jahren passiert? Beide Verläufe haben denselben zeitlichen Mittelpunkt. Alle Zahlen sind hypothetisch.</p>
+<section>
+<label>Monatliche Grundchance <output id="pv"></output><input type="range" min="5" max="20" value="10" id="p"><small>Wiederbeschäftigung bei wenigen Suchenden</small></label>
+<label>Reaktion auf Andrang <output id="bv"></output><input type="range" min="-80" max="80" step="5" value="40" id="b"><small>Links verlangsamt sich die Vermittlung, rechts beschleunigt sie sich.</small></label>
+<label>Beobachtungsende <output id="tv"></output><input type="range" min="6" max="120" value="60" id="t"><small>Die Gesamtdauer schließt auch spätere Monate ein.</small></label>
+</section>
+<main><b>Anteil der ursprünglichen Gruppe auf Arbeitssuche</b><div style="margin-top:8px"><b class="fast">━ 12 Monate</b> &nbsp; <b class="slow">┄ 60 Monate</b></div>
+<svg id="chart" viewBox="0 0 780 320" role="img" aria-label="Anteil Arbeitssuchender über 120 Monate"></svg>
+<table><thead><tr><th>Verlauf</th><th>Spitze</th><th id="cut"></th><th>Gesamtdauer</th></tr></thead><tbody id="rows"></tbody></table>
+<small>Spitze in Prozent. Dauer in Monaten pro Person, die ihre Stelle verloren hat. Die Tabelle teilt die Pro-Kopf-Werte der Studie durch den betroffenen Anteil von 10 %.</small>
+<div aria-live="polite" id="interpretation"></div>
+<button id="reset">Zurück zum Beispiel</button></main>
+<p><strong>Zum Ausprobieren.</strong> Setze die Reaktion auf null. Die Spitzen unterscheiden sich, doch die Gesamtdauer ist gleich. Verschiebe das Beobachtungsende, um den Unterschied zwischen einer Zwischenbilanz und dem vollständigen Verlauf zu sehen.</p>
+<details><summary>Rechenweg und Grenzen</summary><p>Die monatliche Chance für bereits Suchende ist p × (1 + b × x / (0,02 + x)). Dabei ist x der Anteil noch Suchender an der Ausgangsgruppe. Neue Betroffene kommen nach der Vermittlung hinzu. Die kurze Umstellung läuft von Monat 25 bis 36. Neueintritte, Löhne und andere Arbeitsuchende sind ausgeschlossen. Die Rechnung endet, sobald die Restdauer kleiner als 10⁻⁹ Monate pro betroffener Person ist.</p></details>
+<p><a href="https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/main/studies/wp03-speed">Herleitung, Modellcode und Sensitivitätsanalysen</a></p>
+<script>
+const $=id=>document.getElementById(id);
+function path(n,p,b){
+ let x=0,xs=[0],s=[0];
+ for(let i=1;i<=20000;i++){
+  x=x*(1-p*(1+b*x/(.02+x)))+((i>(60-n)/2&&i<=(60+n)/2)?.1/n:0);
+  xs.push(x);s.push(s[i-1]+10*x);
+  if(i>=120&&x/(p*(1+Math.min(b,0)))<1e-11)break;
+ }
+ return {xs,s,peak:Math.max(...xs)*100,total:s.at(-1)};
+}
+const fmt=x=>x.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2});
+function draw(){
+ let p=+$('p').value/100,b=+$('b').value/100,t=+$('t').value;
+ let f=path(12,p,b),l=path(60,p,b);
+ $('pv').value=$('p').value+' %'; $('bv').value=fmt(b); $('tv').value='Monat '+t;
+ const X=i=>54+i*5.8,Y=x=>270-x*2400;
+ let html='<g fill="#455f70" font-size="16">';
+ for(let j=0;j<=10;j+=2)html+='<path stroke="#dce4e5" d="M54 '+Y(j/100)+'h696"/><text x="4" y="'+(Y(j/100)+5)+'">'+j+'%</text>';
+ for(let j=0;j<=120;j+=12)html+='<text x="'+X(j)+'" y="298" text-anchor="middle">'+j+'</text>';
+ html+='<path d="M'+X(t)+' 30v240" stroke="#647581" stroke-dasharray="3 4"/><text x="'+X(t)+'" y="20" text-anchor="middle">M'+t+'</text>';
+ for(let r of [l,f])html+='<polyline stroke="'+(r===f?'#006b63':'#b9511e')+'" stroke-dasharray="'+(r===f?'none':'9 4')+'" fill="none" stroke-width="3.5" points="'+r.xs.slice(0,121).map((v,i)=>X(i)+','+Y(v)).join(' ')+'"/>';
+ $('chart').innerHTML=html+'</g>';$('cut').textContent='Dauer bis M'+t;
+ $('rows').innerHTML=[f,l].map(r=>'<tr><th class="'+(r===f?'fast':'slow')+'">'+(r===f?'12':'60')+' Monate</th><td>'+fmt(r.peak)+' %</td><td>'+fmt(r.s[t])+'</td><td>'+fmt(r.total)+'</td></tr>').join('');
+ let delta=f.total-l.total,now=f.s[t]-l.s[t];
+ $('interpretation').textContent=(Math.abs(delta)<1e-8?'Über den gesamten Verlauf ist die mittlere Suchdauer gleich.':'Bei schneller Umstellung dauert die Suche im Mittel '+fmt(Math.abs(delta))+' Monate '+(delta>0?'länger.':'kürzer.'))+(delta*now < -1e-8?' Die Zwischenbilanz führt hier zum gegenteiligen Schluss.':'');
+}
+for(let id of ['p','b','t'])$(id).oninput=draw;
+$('reset').onclick=()=>{$('p').value=10;$('b').value=40;$('t').value=60;draw()};draw();
+</script></html>

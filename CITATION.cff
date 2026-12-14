@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite the research draft version and the specific study path. The author entry identifies the repository account."
+title: "The Economics of Accelerating Intelligence"
+authors:
+  - name: "dont-look-up"
+version: "0.1.0"
+date-released: 2026-12-14
+repository-code: "https://github.com/dont-look-up/economics-of-accelerating-intelligence"
+type: software

@@ -1,0 +1,7 @@
+definition,statistic,value_pp,lo95_pp,hi95_pp
+standard,descriptive_gap_change,0.0,,
+standard,trend,-0.7,-2.268,0.868
+standard,event,-0.5,-2.264,1.264
+expanded,descriptive_gap_change,0.9,,
+expanded,trend,0.2,-1.564,1.964
+expanded,event,0.4,-1.56,2.36

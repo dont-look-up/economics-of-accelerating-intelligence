@@ -1,0 +1,79 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{booktabs,amsmath,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\begin{document}
+{\small THE ECONOMICS OF ACCELERATING INTELLIGENCE \hfill WP01 / DRAFT 0.1}
+
+{\LARGE\bfseries Can more workers use AI while fewer hours receive assistance?\par}
+{\large Measurement and partial identification in US survey aggregates}
+
+14 December 2026 \quad Research note for review \quad AI-assisted, unrefereed
+
+\textbf{Abstract.} Between the third quarters of 2025 and 2026, the share of employed US adults aged 18--64 reporting recent generative AI use at work rose by 2.83 percentage points. The midpoint estimate of assisted hours fell by 0.42 points, while perceived time savings rose by 0.33 points. An accounting decomposition reconciles the first two changes. A constructive identification argument shows why the published aggregates fail to determine even the direction of change in autonomous execution. Results describe four selected waves and make no claim of statistical significance.
+
+\section*{1. An empirical check on a proposed measure of speed}
+Suppose a global diffusion model assigns faster task automation to any country with faster growth in the fraction of workers using AI. Even before transport across countries, this rule requires a link between the number of users and the volume of affected work. We check whether three candidate indicators move together in a single population. The limited objective is to test an accounting shortcut, not to forecast employment.
+
+The Real-Time Population Survey (RPS) is an online survey. Its public US tracker [1--4] gives the following seasonally unadjusted estimates. We use the first common quarter, the comparable quarter one year before the last observation, the penultimate quarter and the latest observation of this vintage. Selection is retrospective. The two shorter comparisons share their endpoint with the long one.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Quarter & Recent users $u$ & Assisted midpoint $h$ & Reported savings $s$\\
+\midrule
+2024 Q4 &26.36&4.10&1.41\\
+2025 Q3 &32.01&5.73&1.76\\
+2026 Q2 &39.23&6.27&2.17\\
+2026 Q3 &34.84&5.31&2.08\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Entries in percent. $u$ uses employed persons as denominator. The other two series use work hours. Calculations use unrounded source entries.}
+
+Recent use means use on at least one workday last week. Assisted hours come from brackets for days and time using AI. The tracker reports the midpoint of lower and upper estimates. Savings are self-reported additional hours needed to complete the same work without AI. Both hour measures assign zero to nonusers. A worker can report savings after a brief query, or extensive use without any saving. Active usage time and forgone effort need not be nested intervals.
+
+\newpage
+\section*{2. Reconciling movements across denominators}
+Write $z=h/u$ for positive $u$. A bar denotes the arithmetic mean across two dates. Expanding the products gives the exact symmetric identity
+\[
+  \Delta h=\bar z\,\Delta u+\bar u\,\Delta z .
+\]
+When numerator and denominator use consistent survey weights, $z$ equals assisted hours per user divided by actual hours per employed person. It is not the fraction of users' own hours assisted. Calculating the latter requires total hours worked by users. With differing weights, only the algebraic interpretation survives.
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Base to 2026 Q3 & $\Delta u$ & $\Delta h$ & $\Delta s$ & $\bar z\,\Delta u$ & $\bar u\,\Delta z$\\
+\midrule
+2024 Q4 & 8.480 & 1.208 & 0.672 & 1.307 & $-0.099$\\
+2025 Q3 & 2.833 & $-0.420$ & 0.329 & 0.470 & $-0.890$\\
+2026 Q2 & $-4.389$ & $-0.959$ & $-0.088$ & $-0.685$ & $-0.274$\\
+\bottomrule
+\end{tabular}
+\end{center}
+{\small Changes in percentage points of each column's denominator. Last two columns sum to the second change up to rounding.}
+
+Over the year, the negative ratio term more than offsets the contribution of a wider user base. Over the longest interval all three published measures rise. Over the shortest all fall. These contrasts rule out interchangeable use of the published series. They do not establish that actual assisted hours declined. If a number $h$ is the midpoint of an unknown interval in $[0,100]$, every feasible value lies in $[\max(0,2h-100),\min(100,2h)]$. These loose outer bounds include 5 percent in every wave. The questionnaire could narrow them. We do not possess the individual brackets here.
+
+\section*{3. What fraction of work became autonomous?}
+Consider a restricted accounting exercise. Assume reported savings are accurate net hours at unchanged output and quality, relative to 100 actual human hours. Assume no missing displaced workers, no unobserved autonomous production, no simultaneous task losses offsetting gains, and a common task basket. Then counterfactual human effort is $100+s$. Let $\alpha$ be the fraction of saved hours attributable to full task execution without human intervention. With all remaining savings attributed to assistance, the percentage of that counterfactual workload autonomously replaced is
+\[
+ B = 100\,\alpha s/(100+s),\qquad 0\leq\alpha\leq1 .
+\]
+This construction requires a ratio-of-totals interpretation of $s$. If that normalization fails, the exercise is illustrative only.
+
+\newpage
+\section*{4. A constructive failure of identification}
+At the latest wave the restricted interval is $[0,2.042]$ percent. In one allocation, each saved minute comes from faster human completion of the same tasks. In another, a software process completes separate subtasks responsible for every saved minute, while workers spend identical observed interaction time on remaining work. Both allocations preserve $u,h,s$. Splitting the forgone minutes realizes any intermediate value if tasks are divisible. Thus the endpoints are attainable under the stated restrictions. Choosing the first allocation initially and the second finally produces a positive change. Reversing them produces a negative one. The resulting annual change spans $[-1.726,2.042]$ points. Imposing time-invariant positive $\alpha$ forces an increase because $s$ rose. That restriction supplies the sign.
+
+These bounds do not apply to economy-wide autonomy. Consider two economies sharing exactly the surveyed active workforce, with one operating additional fully automated production that has no surveyed employee. Changing this output alters economy-wide automation without moving any of the three aggregates. A fixed historical task basket also requires observations on discontinued work. Neither the denominator nor the numerator of that broader estimand is recovered here.
+
+\section*{5. What would change the conclusion?}
+Link a probability sample of establishments to worker diaries and completed output, including tasks no longer assigned to employees. Fix task weights before rollout, audit quality blind to tool use, record supervision and rework, and retain exits. Randomized access could estimate net effort for comparable output under limited interference. Measuring autonomous execution additionally requires task logs and a rule for human intervention. A preregistered comparison of activity logs with reported bracket endpoints would test measurement error. International comparisons require local survey frames, harmonized translations, informal-work coverage and separate tests of transportability. The US exercise supplies no parameter for India or Germany.
+
+\small
+\textbf{References and audit trail.} [1] A. Bick, A. Blandin and D. J. Deming, \href{https://doi.org/10.1287/mnsc.2025.02523}{The Rapid Adoption of Generative AI}, Management Science (2026), as cited by the tracker. Estimates here are from the authors' RPS tracker via FRED, 20 October 2026 vintage, retrieved 14 December 2026. [2] \href{https://fred.stlouisfed.org/data/RPSGENAIUSAGESHARELWWORK}{Use Last Week for Work}, [3] \href{https://fred.stlouisfed.org/data/RPSGENAIASSISTWRKHRSALL}{Work Hours Assisted}, [4] \href{https://fred.stlouisfed.org/data/RPSGENAITSALL}{Time Savings}. See the series notes and date rows. The accompanying script verifies the accounting and regenerates changes. Sampling errors and cross-wave covariance are absent from this extract. The study is exploratory and has no independent review.
+\end{document}

@@ -1,0 +1,3 @@
+country,year,indicator,percent,source,release,used_for_calibration
+DE,2023,enterprise_ai_use,12,https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/11/PD24_444_52911.htm,2024-11-25,false
+DE,2024,enterprise_ai_use,20,https://www.destatis.de/DE/Presse/Pressemitteilungen/2024/11/PD24_444_52911.htm,2024-11-25,false

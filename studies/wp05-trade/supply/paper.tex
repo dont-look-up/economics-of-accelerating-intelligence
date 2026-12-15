@@ -1,0 +1,640 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={A stake in a sole supplier},
+  pdfsubject={WP05 T5. Ownership, substitution and the limits of AI profit attribution}}
+\captionsetup{hypcap=false}
+\paperhead{WP05 \enspace / \enspace T5}{A stake in a sole supplier}
+\newcommand{\eur}{\textsc{eur}\,}
+\newcommand{\nt}{\ifmmode\text{NT\$}\else NT\$\fi}
+\newcommand{\mt}[2]{\par\medskip\noindent\begin{minipage}{\linewidth}\small
+  \captionof{table}{#1}\input{tables/#2.tex}\end{minipage}\par\medskip}
+\newcommand{\heading}[1]{\par\smallskip\noindent\textbf{\color{sea}#1}\enspace}
+\linespread{1.105}
+\begin{document}
+\opening{WP05 \quad T5}{A stake in a sole supplier}
+{German optics, a Dutch equipment group and the income from AI chips}
+{Exploratory draft 0.2 \enspace / \enspace 15 December 2026}
+
+\noindent A manufacturer that owns part of its supplier can get some of a
+price increase back. If the supplier stops delivering, the manufacturer can
+lose both sales and its share of the supplier's profits. This distinction
+matters for the physical infrastructure behind artificial intelligence (AI).
+An ownership map can reveal where some profits accrue. It cannot tell us
+how many machines a factory could replace.
+
+ASML reports that it buys optical columns for its lithography systems
+from a single supplier, Carl Zeiss SMT GmbH in Germany. For those
+columns, ASML is also the supplier's sole customer. The Dutch group holds
+24.9\% of the German partnership above that supplier [1, 4]. Between
+2024 and 2025, its purchases from the related group rose by
+\eur460.4 million. What came back?
+
+\statement{Three different answers}{ASML's proportionate share of investee
+income rose by \eur91.5 million. Its income recognized from the investment
+rose by \eur6.9 million. Its cash dividend rose by \eur95.1 million.
+Per \eur100 purchased, recognized income fell while the two other measures
+rose. The three measures overlap and cannot be added.}
+
+\section{The question a trade table leaves open}
+
+The equipment has an international market. In 2025 Taiwan and South Korea
+accounted for 50.5\% of ASML sales by customer facility, yet only 4.1\%
+of the non-current assets in its geographic table [1]. Our first task
+is to follow the financial claim across entities and reporting periods.
+We then ask how ownership changes the choice between staying and
+switching suppliers, conditional on another source being available.
+
+Finally, consider the chipmaker. Taiwan Semiconductor Manufacturing
+Company (TSMC) reports both a broad computing business and a narrower
+category of AI accelerators [5, 6]. Under a 20\% sales ceiling for the
+latter and nonnegative costs allocated to each business, the accelerator
+category can account for at most 39.35\% of 2025 operating income.
+The answer for the \emph{change} in income depends on how much margins
+can move. We derive the exact boundary and show where allowing losses
+alters it. Neither result allocates ASML's or ZEISS's earnings to AI.
+
+The unit of inference is deliberately small. The comparison links a
+published procurement relationship to an ownership claim on the same
+group. It does not establish national net income. In particular, more
+sales at a Taiwanese factory can coexist with a German supplier's profit
+and a payment to a subsidiary of a Dutch firm. A country trade balance
+alone cannot allocate those claims.
+
+\minor{One selected supplier relationship and one downstream reporting check.
+Nominal local currencies. No causal estimate or investment recommendation.
+Initial computations replicated internally. Extensions and manuscript await outside review.}
+
+\clearpage
+\section{Which firms and which rights?}
+
+The underlying component, the investment and the reported financial
+results sit at different levels of the chain. The OECD places ASML alone
+in the supply of extreme ultraviolet (EUV) lithography equipment and
+identifies other firms in the wider photolithography market [8].
+ASML's disclosure concerns optical columns for lithography systems.
+These two descriptions cover different products. The EUV observation
+does not turn all lithography sales into AI sales.
+
+\heading{The supplier.}
+ASML identifies two German sites for producing and testing the columns.
+It reports limited capacity, a variable purchase price linked to both
+firms' performance and mutual approval rights over specified decisions.
+It makes advances and provides financing on agreed terms [1, 2].
+ZEISS reports further construction in 2026 [7]. This documents a
+concentrated physical dependency. We found no disclosure of how
+many 2025 machine deliveries, if any, were lost to a shortage of columns.
+
+Independent of the column question, delays have occurred. In 2022 ASML
+reported that supply constraints delayed production starts. Under its
+accelerated shipment procedure, acceptance shifted some sales recognition
+into 2023, affecting about \eur3.1 billion. This measures timing. ASML's
+2026 discussion of future shortfalls is a forecast [9].
+
+\heading{The owners.}
+Carl Zeiss SMT Holding GmbH \& Co.\ KG owns all of Carl Zeiss SMT GmbH.
+The 2017 partnership agreement named ASML Participations Germany GmbH
+as the 24.9\% limited partner. Carl Zeiss AG and the general partner
+held the other 75\% and 0.1\%. The agreement provides for proportionate
+profits and losses and permits retention by unanimous decision of the
+limited partners. It also allows transfers within a group [4].
+ASML's 2025 report confirms an indirect interest through wholly owned
+subsidiaries, significant influence and an absence of control [1].
+
+The contract therefore identifies a German holder at entry. The annual report identifies a claim of a Dutch-headed group.
+Neither identifies the ultimate recipients or demonstrates a 2025
+remittance from Germany to the Netherlands. Attributing the entire
+dividend to Dutch residents would require evidence about subsequent
+distributions and the residence of the recipients.
+
+\mt{Three company groups on their own reporting bases [1, 3, 5]}{groups}
+\noindent ZEISS reports group EBIT to September. ASML and TSMC report
+operating income to December. Divide each by its own consolidated sales.
+We use ASML's EU-IFRS accounts throughout, including its treatment of
+development expenditure. The company also publishes US GAAP results
+with a different operating subtotal [1, 2]. ZEISS spans several businesses.
+None of the three ratios measures an input markup, a return on invested
+capital or profit in excess of the cost of capital.
+
+\clearpage
+\section{From a 24.9\% interest to reported income}
+
+ASML recognizes the investee with a one-quarter lag. The net income
+in the first part of Table 2 comes from ASML's summary before policy
+alignment and acquisition adjustments. Calendar-year purchases
+cover the holding company and its subsidiaries. Inventory can separate
+purchase, use, customer acceptance and expense recognition. The ratios
+below compare annual magnitudes across these reporting boundaries.
+
+\mt{One stake, three numerators. ASML's IFRS notes [1, 2]}{ledger}
+
+\noindent Let \(S\) denote the reported share of income, \(A\) policy
+alignment, \(B\) the adjustment for differences in the acquisition basis
+and \(E\) the elimination of intercompany profit. The signed entries
+sum exactly to recognized income \(I=S+A+B+E\) in each year. In
+millions of euros, the last annual change was
+\[
+  \Delta I=91.5+14.9-2.3-97.2=6.9.
+\]
+The change in elimination alone exceeded the rise in \(S\). Only
+\(6.9/91.5=7.54\%\) of that rise appears in the change in \(I\).
+Allowing independent rounding of each printed level to the nearest
+\eur0.1 million puts this descriptive ratio inside 7.42--7.66\%.
+It gives no marginal recovery rate. In the preceding year \(S\)
+\emph{fell} by 1.8 while \(I\) rose by 18.5.
+
+Multiplying 2025 purchases by 24.9\% gives \eur1,097.3 million.
+The stake applies to profit, whereas invoices include supplier costs.
+
+To erase the fall per \eur100 with 2024 fixed would require reducing
+the 2025 denominator to \(3{,}946.5(216.7/209.8)=4{,}076.3\).
+The 330.6 gap exceeds the 22.5 of reported research funding [1].
+
+\heading{What about investor tax?}
+The income statement lists the associate result below income after taxes.
+A related tax expense can still sit above it. In 2024 the tax reconciliation
+identifies \eur41.6 million for associates. In 2025 this item shares
+a \eur114.6 million line with foreign tax effects including credits [1].
+If the earlier entry measures the relevant charge, the increase in
+\(I\) disappears at a 2025 charge of \(41.6+6.9=48.5\).
+Charges of 41.6 and 70 both fit the reported bundle with different
+residuals. The corresponding changes after that charge are \(+6.9\)
+and \(-21.5\). The accounts do not select one allocation.
+
+\clearpage
+\section{From a partnership liability to a cash receipt}
+
+ZEISS reports what was due to ASML at each September close and what
+it paid during each fiscal year. In both observable transitions, the
+payment equals the previous September's liability [3]. A calendar-year
+cash receipt can therefore be closer to the liability at that year's
+September close than to the amount paid by September.
+
+\mt{Two fiscal calendars and a check on the investment balance [1--3]}{money}
+
+\noindent In 2025 the liability exceeded ASML's annual receipt by
+\eur56,000. Independent rounding to the nearest thousand and hundred
+thousand euros could explain up to \eur50,500. At least \eur5,500 remains unexplained by rounding. We lack a transaction date
+and a settlement reconciliation. Treating the liability as simply
+24.9\% of the holding company's profit also fails. Even allowing an
+imprecisely reported stake, the three annual ratios have disjoint
+rounding intervals, centered near 24.891\%, 24.898\% and 24.915\%.
+The partnership's statutory distribution base can differ from a reported
+IFRS profit [4]. Conversely, ASML's reported proportionate income and
+lagged net income admit a common rate of 24.897--24.903\% after rounding
+the interval limits outward. No change in the stake need be inferred.
+
+\heading{A failed balance check.}
+A dividend reduces the book investment. Subtracting recognized income
+and the share of other comprehensive income (OCI) from the change in
+book value and adding the dividend gives the first gap in Table 3.
+It lies well outside the \eur0.25 million rounding allowance. We then
+checked ASML's indirect cash flow statement. Its adjustment \(J\)
+also covers other equity movements and capitalized research funding [1].
+Using \(\Delta V-\mathrm{OCI}+J\) instead leaves residuals within
+\eur0.2 million of zero. This resolves the arithmetic at printed precision.
+The separate components remain unknown.
+
+\heading{Financing runs in the opposite direction.}
+In 2025 ASML's reported dividend plus related-party loan repayments less
+the related-party outflow in loans and other investments comes to
+\(320.5+256.9-703.7=-126.3\) million euros. Including the 121.8 million
+discount excluded from that outflow gives \(-248.1\). The corresponding
+gross 825.5 matches three new loan amounts, one repaid that year.
+These partial sums mix financing with a distribution. A loan creates
+a claim, and the cash lines can cover more than the named supplier.
+Neither sum measures the economic gain on the holding.
+\clearpage
+\section{Would both sides call it a loan?}
+
+In 2024 ASML's related-party outflow of \eur528.4 million plus the
+discount of 81.6 matches the 610.0 increase in ZEISS's ASML loans at
+September. In 2025 the signs differ. ASML describes loans of
+169 in June, 444 in July and 212.5 in November. The first was repaid
+in November [1]. Gross funding less related-party repayments was \(825.5-256.9=568.6\) million. Yet the cash change in ZEISS's named loan column
+was \(-17.771\) million for the year to September [3]. Could the
+different year-ends alone explain this?
+
+\heading{A deliberately generous repayment allowance.}
+Assume that the first two payments arrived before September closed.
+Allow every euro of ASML's related-party repayment inflows for 2024
+and 2025 to be from ZEISS. Assume these gross amounts cover principal
+repayments on these loans. The 2024 inflow was zero. Of the 256.9 in
+2025, 169 is then spoken for after September. That leaves at most
+87.9 for the year to September.
+
+Let \(M\) be the amount of the June and July payments entering the
+supplier's loan column as cash inflows. Let \(O\ge0\) be other inflows
+there and \(R\) repayments. Then, in millions of euros,
+\[
+      M+O-R=-17.771,\qquad M\le87.9-17.771=70.129.
+\]
+Of \(169+444=613\), at least 542.871 must therefore fall outside
+that column. The lower bound is attained in this cash equation with
+\(O=0\) and \(R=87.9\). Allowing independent rounding gives a conservative
+floor of 541.2705. The June amount enters twice because the same
+principal is repaid in November.
+
+\mt{How much would have to be repaid by September? EUR million [1, 3]}{funding}
+
+\noindent If each draw enters in full or stays outside, neither can enter
+under the first allowance. Even reserving nothing for November and
+allowing all 256.9 through September still rules out July. The test
+fails if the cash statement excludes relevant repayments, reports
+them net of other flows or uses another basis for the two sides.
+
+\heading{A plausible difference in classification.}
+ZEISS attributes 444 of the 475.888 increase in order prepayments to
+ASML. The September amount due beyond one year was also 444.
+ASML records the July 444 at an amortized cost of 333.2, with 110.8
+of remaining discount among advances. The amounts and timing fit
+a possible match across different categories. No transaction identifier
+ties them uniquely, and the public figures do not locate June's payment.
+
+Adding discount to carrying cost is itself an imperfect check. For the
+November loan \(208.1+4.8=212.9\), versus a draw of 212.5. The 0.4
+gap exceeds the 0.15 rounding allowance. A complete reconciliation
+would need each side's entries and subsequent adjustments. We do not
+add loan and prepayment disclosures to measure new investment.
+
+
+\clearpage
+\section{How concentrated was sales growth?}
+
+ASML assigns sales to the locations of customer facilities, including
+services and field options. Its non-current assets table uses asset
+location and excludes designated financial, tax and compensation items.
+Neither geography identifies the buyer's owners, final chip users or
+where the production network created value.
+
+\mt{Sales by facility and the change outside each area, EUR million [1]}{geography}
+
+\noindent In 2024--25 growth remained positive after excluding any single area.
+Outside Taiwan and South Korea together, sales fell by \eur1,330.3
+million. ASML cites both areas' capacity expansions for AI-related
+demand [1]. The annual comparison depends heavily on its starting point.
+From 2023 to 2025 sales outside the pair \emph{rose} by
+\eur3,635.1 million. In 2023--24, omitting China alone changed a
+global increase of 704.4 to a decrease of 2,238.9 million.
+
+The locations of customers and of assets also differ. Of
+\eur21.73 billion of non-current assets in this geographic breakdown,
+65.34\% were in the Netherlands, compared with 0.014\% of sales to
+customers' facilities there. An asset-location weight would produce
+a different exposure measure. Neither weight locates indirect owners.
+
+Even the two sales tables use different conventions. ASML records
+12.52\% of sales at US facilities. TSMC places 74.42\% in its US row,
+mainly by customer headquarters [5]. Joining these labels would silently
+change the geographic unit midway through the chain.
+
+\subsection{What would it take to erase the increase?}
+Let \(f\) be the affected fraction of an area's 2025 sales \(R_1\).
+Let \(r\) be the fraction recovered elsewhere in the year at the same
+value, without displacing other sales. The increase \(G\) disappears if
+\[
+                       f(1-r) \ge G/R_1 .
+\]
+The required net loss is 26.70\% of the Taiwan--South Korea pair's sales
+or 46.27\% of China's. If instead the same proportional loss applies
+to \emph{both} years, it must remove \(G\) from the area's own increase.
+That requires 76.80\% for the pair. For China it is impossible because
+sales there fell.
+
+This is an accounting stress. The Netherlands announced its 2025 expansion
+of authorization requirements in January, effective 1 April, with
+individual decisions on specified categories [10]. Sales to an entire
+location are a particularly broad denominator. Exposure, delivery
+delays, displaced orders and possible recovery markets require
+product and customer data.
+
+\clearpage
+\section{When ownership changes the supplier choice}
+
+Consider one block of inputs initially costing 100. The customer is a
+manufacturer with a fixed stake \(\theta\) in the incumbent supplier.
+The incumbent earns a contribution \(m\) on the block before the shock.
+The stake is already paid for. Evaluate incremental income over a period
+long enough for all profit claims to accrue. Ignore financing costs,
+inventory lags and investor taxes. Those simplifications separate the
+incentive from the reporting effects in Tables 2 and 3.
+
+\subsection{A higher input price}
+After a surcharge \(x\), the manufacturer can recover fraction \(\rho\)
+from its own customers without changing their orders. Fraction \(\alpha\)
+of the surcharge accrues to supplier profit. The rest covers costs or
+taxes. The manufacturer's loss including its equity claim is
+\[
+                    L_P=x(1-\rho-\theta\alpha).
+\]
+The manufacturer's change \(-L_P\), final buyers' \(-\rho x\), other
+owners' \((1-\theta)\alpha x\) and other recipients' \((1-\alpha)x\)
+sum to zero. A pure transfer with no pass-through thus leaves a buyer
+owning 24.9\% exposed to 75.1\% of the surcharge. If the increase
+entirely pays higher supplier costs, this protection vanishes.
+
+A qualified alternative could cover at most \(q\in[0,1]\) of the block.
+It costs an extra \(p\) per whole block relative to the original price,
+plus fixed setup \(F\ge0\). For any switched fraction the manufacturer
+forgoes its surcharge recovery. The incumbent can replace fraction \(r\)
+of the corresponding contribution through other business. With
+\(h=(1-r)m\), using all available alternative capacity yields a gain
+relative to staying of
+\[
+                     q(L_P-p-\theta h)-F,\qquad q>0 .
+\]
+A smaller positive quantity cannot strictly dominate both zero and
+\(q\), since the gain after paying \(F\) is affine in quantity. Break
+ties by staying. A switch is chosen precisely when
+\[
+               q>0,\qquad p<p^*=L_P-\theta h-F/q.
+\]
+
+\subsection{A physical interruption}
+Suppose instead that the incumbent cannot deliver any of the block.
+Write \(v\) for the manufacturer's lost contribution after avoiding
+the original purchase. Without a replacement, its loss is \(v+\theta h\).
+If the incumbent loses the same business either way, restoring fraction
+\(q>0\) saves \(q(v-p)-F\). Ownership increases the original loss whenever
+\(h>0\), yet drops out of the restoration decision. At \(q=0\) neither
+decision incurs a setup cost.
+
+These comparisons hold other business fixed. If the alternative
+displaces another order or requires a binding resource, its opportunity
+cost must enter \(p\). If the incumbent remains owed the original price
+even without delivery, include the unavoidable payment in lost
+contribution and revise the supplier's lost profit accordingly.
+The choice criterion measures private income. It excludes the value
+of missing output to final customers.
+
+\clearpage
+\section{A reversal and its limits}
+
+Set \(x=10,\ p=6,\ v=15\). Hold final prices fixed and let the entire
+surcharge accrue to the incumbent. All values in Table 6 refer to one
+original block costing 100. Only the 24.9\% stake comes from the accounts. The other numbers illustrate a decision boundary.
+
+\mt{How a supplier stake can reverse a voluntary switch}{switch}
+
+\noindent With no ownership and an available full replacement, the
+manufacturer switches and saves 4. With a 24.9\% stake and no
+redeployment, it would save 4 on the invoice but forgo its share
+of 20 in supplier contribution including the surcharge. That costs
+4.98. It stays. Under a complete interruption it instead pays to
+restore production in either ownership case. If the incumbent can
+redeploy its business in full, the voluntary switch becomes attractive
+again. In the last two rows setup costs 1. With a full replacement the
+switch still saves 0.51. At one-quarter capacity it loses 0.62.
+
+\heading{Which conditions do the accounts support?}
+Exclusivity today makes a positive \(q\) speculative for columns over
+a short production horizon. Even the ability to reroute the same
+column to another customer lacks support. ASML's framework includes
+variable pricing, capital funding, advance payments and mutual decision
+rights [1]. Loans and advances together represented 79.0\% of the four
+asset amounts listed for this relationship in 2025. Some loan discounts
+appear among advances. Treat the ratio as a description of the reported
+lines. ASML reports gross assets and potential future
+operating losses it cannot quantify [2].
+
+\heading{What else might ownership change?}
+The filed agreement provides information rights [4]. Under private
+disruption risk, earlier information can improve backup reservations [13].
+If ownership changes bargaining or control, even the price \(x\) and
+competitors' access may change [14]. If the manufacturer keeps its
+downstream surcharge after switching, \(p^*\) rises by \(\rho x\).
+When a replacement also changes incumbent losses, restoration must
+include that difference. The simple cancellation then fails.
+
+\heading{Open trade alone cannot certify substitution.}
+After Japan's 2011 earthquake, US affiliates of Japanese multinationals
+showed little short-run scope to replace disrupted inputs [12].
+Evidence from the 2019 Japan--Korea semiconductor dispute includes
+changes in sourcing and local production over a longer horizon [11].
+The products, shocks and time scales differ. An open market can still
+have \(q=0\) pending qualification. Fragmentation can restrict both
+alternative capacity and the incumbent's ability to redeploy. Local
+supply can raise \(q\) while imposing a large \(F\).
+
+\clearpage
+\section{How much belongs to AI accelerators?}
+
+TSMC names ASML as a supplier [7]. Its public tables separate a broad
+computing platform (HPC) but give no allocation of equipment purchases
+by production line. We can test what the chipmaker's own results imply.
+
+TSMC put AI accelerators near the mid-teens of revenue in 2024 and in the
+high teens in 2025 [6]. This category covers processors and high-bandwidth
+memory controllers for training and inference in data centers. It excludes
+server CPUs whose uses management could not distinguish. We interpret
+the 2025 label as at most 20\% of sales in current Taiwan dollars.
+
+\mt{TSMC's operating account and the bounds implied by sales [5, 6]}{tsmc}
+
+\subsection{From sales to operating income}
+Write \(T\) for group sales, \(Y\) for group operating income and
+\(s\) for sales of one activity. Allocate net operating costs
+\(C=T-Y\) exhaustively and nonnegatively across that activity and the
+remainder. Activity operating income \(P\) then satisfies
+\[
+                  s-C\le P\le s .
+\]
+Both ends are attainable by allocating all costs to one side, and any
+intermediate value follows by splitting costs. If both sides must
+break even or better, intersect this interval with \([0,Y]\).
+
+On the rounded tables the 2025 HPC floor is \nt319.969 billion. The
+more precise accounts put it at \nt319.9684 billion. No such positive floor follows for
+accelerators. Even at zero net cost, half of group income would require
+25.41\% of sales. At a 20\% sales ceiling the shortfall is
+\nt206.235 billion. Assigning the entire positive group line for other
+operating income and expenses (\nt0.447 billion net) separately to
+accelerators would barely change that conclusion. Larger offsetting
+credits across activities could break the rule. The accounting bound
+also says little about incremental profit if AI demand improves
+utilization across shared facilities.
+
+A common currency conversion leaves the share unchanged. If translation
+rates differ by product or sale date, a 20\% share measured in another
+currency must rise by a factor of \(25.414/20\simeq1.271\) to reach half.
+
+\heading{A geographic counterexample.}
+Assigning all costs to the US customer category [5] leaves 49.67\% of
+2025 operating income there despite 74.42\% of sales. Allocating even
+\nt6.317 billion to the other sales, about 0.65\% of their value, would
+force the US row above half. Neither case locates investors' income.
+
+\clearpage
+\section{The change is a different question}
+
+Group operating income rose by \(G=\nt614.039\) billion. Let \(s_0,s_1\)
+be accelerator sales in 2024 and 2025, \(m_0,m_1\) the corresponding
+operating margins. First impose nonnegative profits in each business
+and \(|m_1-m_0|\le d\), \(0\le d\le1\). In the ranges below accelerator
+sales never exceed group income or net costs, so the other business
+can absorb any residual when \(0\le m_i\le1\).
+
+\heading{A sharp upper bound.}
+Choose the smallest eligible initial sales \(a\) and the largest eligible
+final sales \(B\). For nonnegative margins this maximizes
+\(s_1m_1-s_0m_0\) at any fixed margins. Here \(B\ge a\), so
+\[
+ Bm_1-am_0=(B-a)m_1+a(m_1-m_0)\le B-a+ad.
+\]
+The margins \(m_1=1,\ m_0=1-d\) attain it. Thus \(U(d)=(B-a+ad)/G\)
+is the highest possible share of the group increase.
+The least change allowed for a target share \(k\) is
+\(\max\{0,(kG-B+a)/a\}\) when \(a>0\) and \(kG\le B\).
+A larger target is impossible under these restrictions.
+
+\mt{Upper shares of growth (\%) and required margin changes (percentage points)}{thresholds}
+
+\noindent\begin{minipage}{\linewidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[journal,width=.99\linewidth,height=5.9cm,
+  xmin=0,xmax=100,ymin=35,ymax=130,xtick={0,20,...,100},ytick={40,60,...,120},
+  xlabel={Allowed change in accelerator margin (percentage points)},
+  ylabel={Upper share of growth (\%)},
+  legend style={at={(.03,.97)},anchor=north west,draw=none,fill=none,
+    font=\sffamily\footnotesize,legend columns=3,column sep=5pt}]
+\addplot[slate,thin,forget plot] coordinates {(0,100) (100,100)};
+\input{tables/curves.tex}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{The markers show where all the increase first fits.
+Outer, narrow and example refer to the rows above, in order. A share over
+100\% requires a decline in the rest of the business.}
+\end{minipage}\par\medskip
+
+\noindent Even the 10--20\% envelope requires a 48.94 percentage point
+margin change for full attribution. The example requires 83.51 points.
+These intervals are assumptions about approximate labels. In the
+example a ten-point allowance rules out even half of the increase.
+At the widest sales limits, full attribution with nonnegative profits
+still requires a final margin of at least \(614.039/761.811\simeq80.60\%\).
+A stricter margin ceiling would rule it out regardless of \(d\).
+
+These are possibility bounds. A boundary witness with a 100\% final
+margin allocates all costs to the rest of the business. More information
+on unavoidable production costs could tighten the upper bound before
+any assumption about the speed of margin changes.
+
+\clearpage
+\section{What if accelerators lost money?}
+
+Allowing losses while maintaining the same net cost rule does not
+raise the upper growth bound in these ranges. It makes the lower bound
+much more negative. An independent internal reviewer found that the
+worst case can occur strictly inside a sales interval. Here is a second
+derivation, conditional on that review.
+
+\heading{Eliminate the margins first.}
+For a gain in either direction, write the objective \(xm-yn\),
+with sales \(x\in[a,A]\), \(y\in[b,B]\), net group costs \(C_x,C_y\)
+and margins \(m,n\). With losses allowed,
+\(1-C_x/x\le m\le1\) and \(1-C_y/y\le n\le1\).
+If \(x\ge y\), the preceding argument gives \(x-(1-d)y\), attained
+at margins \(1,1-d\). Its maximum is \(A-(1-d)b\) when \(A\ge b\).
+
+For \(x\le y\), use \(m\le n+d\) and the lower bound on \(n\) to get
+\[
+ xm-yn\le C_y-y+x(1+d-C_y/y).
+\]
+Here \(C_y\ge2B\) for either year in every range, so the right side
+decreases weakly with \(x\). Choose \(x=a\). If \(a\le B\), maximize
+over \(y\in[\max(a,b),B]\). The derivative is
+\(-1+aC_y/y^2\), so the maximizing \(y\) is \(\sqrt{aC_y}\)
+clipped to this interval. At the selected points the margins
+\(n=1-C_y/y,\ m=n+d\) satisfy the remaining cost constraint.
+The code checks feasibility and dominance at both ends of \(0\le d\le1\).
+Since the branch values are affine in \(d\), the same ordering holds
+throughout. Reverse the years and negate the maximum for the lower bound.
+
+\heading{Why checking only endpoints fails.}
+With equal margins and both sales shares in 10--20\%, put 2024 sales
+at 10\% and assign all 2025 net cost to accelerators. The minimizing
+2025 sales share is 19.33\%. The common margin is about \(-154.39\%\).
+The category change can reach \(-\nt689.854\) billion, versus
+\(-\nt197.956\) billion with nonnegative margins. Pushing the higher
+sales share to 20\% gives only \(-\nt688.997\) billion. These extreme
+allocations diagnose how little a broad sales label identifies.
+
+\heading{A failed counterexample.}
+We tried to assign the entire rise in group income to shrinking sales
+of a loss-making category at a constant margin. Using 20\% then 10\%
+of sales gives a required margin of about \(-310\%\). It clears the
+equation for the change but requires more than all 2024 net operating
+costs. Enforcing the two annual accounts rules it out.
+
+\heading{What the two tests share.}
+The holding percentage and the accelerator sales share each have a
+defined denominator. A high payout can coexist with a small rise in
+recognized profit, just as a minority of current operating income could
+account for much of its increase. Linking the two numerically would
+require evidence that specific foundry orders changed supplier profits.
+Neither annual comparison identifies that causal link.
+
+\statement{What would resolve the question?}{For the chipmaker, match
+product revenue to attributable costs, shared capacity and its alternative
+uses. For the equipment chain, match orders to acceptance dates, effective
+prices, inventory, financing and replacement options. For residents,
+trace the investment through intermediaries and taxes. A customer's
+country, a supplier's factory and the legal holder of a claim answer
+different questions.}
+
+\clearpage
+\section{Sources and verification}
+
+\noindent The companion files contain the exact search strings, screening
+decisions, hashed data extracts, variable definitions, computations,
+counterexamples and review record. The numbers below refer to the source
+families used in the text. The links identify public versions used here.
+
+\setlength{\parskip}{4pt}
+\record{[1]}{ASML, \href{https://www.sec.gov/Archives/edgar/data/937966/000162828026011377/asml-2025xannualxreportx.htm}{Annual Report 2025, EU-IFRS}.
+Statements on pp.~270--275, geographic reporting on p.~281, investments
+in associates on pp.~285--286, tax reconciliation on pp.~301--302,
+related parties and subsidiary holdings on pp.~320--322.}
+\record{[2]}{ASML, \href{https://www.sec.gov/Archives/edgar/data/937966/000093796625000011/a2024annualreportbasedon.htm}{2024 report}, pp.~343 and 379, and
+\href{https://www.sec.gov/Archives/edgar/data/937966/000093796624000010/a2023annualreportbasedon.htm}{2023 report}, p.~248. Checks against the
+\href{https://www.sec.gov/Archives/edgar/data/937966/0001628280-26-011378-index.htm}{2025 Form 20-F}, including \href{https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R37.htm}{related parties},
+\href{https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/R11.htm}{cash receipts} and the index of contracts.}
+\record{[3]}{ZEISS Group, annual reports
+\href{https://asset-downloads.zeiss.com/catalogs/download/cco/50c66eb3-a236-408f-aa6f-7ef28d0242a4/zeiss-group-annual-report-2023-24.pdf.pdf}{2023/24} and \href{https://asset-downloads.zeiss.com/catalogs/download/cco/be77ce3f-0239-4c03-93c2-d7d0895ff88e/zeiss_group_annual_report_2024-25.pdf.pdf}{2024/25}, pp.~46 and 58,
+for the group and separate entities. See also 2024/25 notes 21, 22 and 24,
+pp.~80--81 and 92, on loans and prepayments.}
+\record{[4]}{Filed \href{https://www.sec.gov/Archives/edgar/data/937966/000093796617000007/exhibit415.htm}{2016 investment agreement}, B.1 and B.6.8,
+and \href{https://www.sec.gov/Archives/edgar/data/937966/000093796618000007/exhibit414.htm}{2017 partnership and joint venture agreement}, recitals C--D
+and sections 4, 5, 10.1, 14, 15 and 19.}
+\record{[5]}{TSMC, \href{https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/tsm-20251231.htm}{2025 Form 20-F}, pp.~20 and 32,
+operating results and platform sales. See also pp.~F-7 and F-57,
+statement of profit or loss and note 22 on sales by geography and platform.}
+\record{[6]}{TSMC, earnings discussions of \href{https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2025-01/84aeb15bbe33894365d33f52e027c5268ba95dcf/TSMC\%204Q24\%20Transcript.pdf}{16 January 2025},
+p.~5, \href{https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2026-01/51d09df96cd89ac19d65af39032b038dc2896a24/TSMC\%204Q25\%20Transcript.pdf}{15 January 2026}, p.~5, and
+\href{https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-04/3cef85204275f94fd111485cfdf4adb3c0263c45/TSMC\%201Q26\%20Transcript.pdf}{16 April 2026}, p.~19, including the corrected scope of CPU sales.}
+\record{[7]}{TSMC, \href{https://pr.tsmc.com/english/news/3274}{2025 supplier forum}, list of recognized suppliers.
+ZEISS SMT, \href{https://www.zeiss.com/semiconductor-manufacturing-technology/news-and-events/smt-press-releases/2026/smt-capacity-expansion.html}{24 July 2026 capacity update}.}
+\record{[8]}{OECD, \href{https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/06/mapping-the-semiconductor-value-chain_5ba52971/4154cdbf-en.pdf}{Mapping the semiconductor value chain}
+(2025), subsection on fabrication equipment, advanced photolithography.}
+\record{[9]}{ASML, \href{https://investor.asml.com/news-releases/news-release-details/asml-reports-eu5.4-billion-net-sales-and-eu1.4-billion-net-income-q2-2022}{second quarter 2022}, \href{https://www.asml.com/en/news/press-releases/2023/q4-2022-financial-results}{full year 2022}
+and \href{https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026}{third quarter 2026} results. The last is used only to identify
+a forward-looking statement about capacity.}
+\record{[10]}{Government of the Netherlands,
+\href{https://www.government.nl/latest/news/2025/01/15/klever-export-controls-on-advanced-semiconductor-manufacturing-equipment-to-be-tightened}{15 January 2025 announcement}, scope and authorizations.}
+\record{[11]}{RIETI, \href{https://www.rieti.go.jp/jp/publications/dp/23e017.pdf}{Discussion Paper 23-E-017}, section 5,
+and \href{https://www.rieti.go.jp/en/publications/summary/23030011.html}{publication record}, Japan--Korea trade dispute.}
+\record{[12]}{Federal Reserve, \href{https://www.federalreserve.gov/econresdata/feds/2015/files/2015094pap.pdf}{FEDS 2015-094}, conclusions,
+and \href{https://ideas.repec.org/a/tpr/restat/v101y2019i1p60-75.html}{publication record}, input linkages after the Tohoku earthquake.}
+\record{[13]}{\href{https://www.mdpi.com/2079-8954/14/7/866}{Operational Hedging Against Supply Disruptions},
+\emph{Systems} 14 (2026), 866, prop.~6.}
+\record{[14]}{\href{https://www.aeaweb.org/articles?id=10.1257\%2Fmic.20160058}{Partial Vertical Integration, Ownership Structure,
+and Foreclosure}, \emph{AEJ Microeconomics} 10 (2018), abstract.}
+
+\minor{Targeted search, 15 December 2026. One pair selected after viewing
+disclosures. The design was hashed locally before panel calculations.
+The stock and tax investigation, expanded loss analysis and bilateral
+funding test followed the first run. The funding and customer grouping checks came
+after internal review. Separate internal AI implementations share the original extracts.
+No outside replication or financial audit.}
+\end{document}

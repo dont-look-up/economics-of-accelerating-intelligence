@@ -1,0 +1,288 @@
+file,layer,column,unit,observed_missing
+data/associate.csv,extract,year,year,0
+data/associate.csv,extract,ownership_pct,percent,0
+data/associate.csv,extract,lagged_sales_eurm,EUR million,0
+data/associate.csv,extract,lagged_net_income_eurm,EUR million,0
+data/associate.csv,extract,proportionate_income_eurm,EUR million,0
+data/associate.csv,extract,policy_alignment_eurm,EUR million,0
+data/associate.csv,extract,basis_adjustment_eurm,EUR million,0
+data/associate.csv,extract,intercompany_elimination_eurm,EUR million,0
+data/associate.csv,extract,recognized_income_eurm,EUR million,0
+data/associate.csv,extract,oci_share_eurm,EUR million,0
+data/associate.csv,extract,dividend_received_eurm,EUR million,0
+data/associate.csv,extract,purchases_eurm,EUR million,0
+data/associate.csv,extract,advance_eurm,EUR million,0
+data/associate.csv,extract,loans_eurm,EUR million,0
+data/associate.csv,extract,investment_eurm,EUR million,0
+data/associate.csv,extract,receivable_eurm,EUR million,0
+data/associate.csv,extract,payable_eurm,EUR million,0
+data/associate.csv,extract,accrual_eurm,EUR million,0
+data/associate.csv,extract,source,identifier,0
+data/counterparty.csv,extract,year,year,0
+data/counterparty.csv,extract,holding_revenue_eurk,EUR thousand,0
+data/counterparty.csv,extract,holding_profit_eurk,EUR thousand,0
+data/counterparty.csv,extract,gmbh_revenue_eurk,EUR thousand,0
+data/counterparty.csv,extract,gmbh_profit_eurk,EUR thousand,0
+data/counterparty.csv,extract,paid_to_asml_eurk,EUR thousand,0
+data/counterparty.csv,extract,payable_to_asml_eurk,EUR thousand,0
+data/counterparty.csv,extract,source,identifier,0
+data/groups.csv,extract,year,year,0
+data/groups.csv,extract,asml_sales_eurm,EUR million,0
+data/groups.csv,extract,asml_operating_income_eurm,EUR million,0
+data/groups.csv,extract,zeiss_revenue_eurk,EUR thousand,0
+data/groups.csv,extract,zeiss_ebit_eurk,EUR thousand,0
+data/groups.csv,extract,tsmc_net_revenue_twdm,NT$ million,0
+data/groups.csv,extract,tsmc_operating_income_twdm,NT$ million,0
+data/groups.csv,extract,tsmc_hpc_twdm,NT$ million,0
+data/groups.csv,extract,tsmc_other_operating_net_twdm,NT$ million,0
+data/groups.csv,extract,tsmc_accelerator_label,identifier,0
+data/groups.csv,extract,source,identifier,0
+data/regions.csv,extract,region,identifier,0
+data/regions.csv,extract,sales_2023_eurm,EUR million,0
+data/regions.csv,extract,assets_2023_eurm,EUR million,0
+data/regions.csv,extract,sales_2024_eurm,EUR million,0
+data/regions.csv,extract,assets_2024_eurm,EUR million,0
+data/regions.csv,extract,sales_2025_eurm,EUR million,0
+data/regions.csv,extract,assets_2025_eurm,EUR million,0
+data/regions.csv,extract,source,identifier,0
+fine.csv,extract,year,year,0
+fine.csv,extract,tsmc_net_revenue_twdm,NT$ million,0
+fine.csv,extract,tsmc_operating_income_twdm,NT$ million,0
+fine.csv,extract,tsmc_hpc_twdm,NT$ million,0
+fine.csv,extract,tsmc_other_operating_net_twdm,NT$ million,0
+fine.csv,extract,Taiwan,NT$ million,0
+fine.csv,extract,United States,NT$ million,0
+fine.csv,extract,China,NT$ million,0
+fine.csv,extract,Japan,NT$ million,0
+fine.csv,extract,EMEA,NT$ million,0
+fine.csv,extract,Others,NT$ million,0
+fine.csv,extract,source,identifier,0
+funding-lines.csv,extract,year,year,0
+funding-lines.csv,extract,opening_loan_eurk,EUR thousand,0
+funding-lines.csv,extract,loan_net_cash_eurk,EUR thousand,0
+funding-lines.csv,extract,loan_noncash_eurk,EUR thousand,0
+funding-lines.csv,extract,closing_loan_eurk,EUR thousand,0
+funding-lines.csv,extract,order_prepaid_eurk,EUR thousand,0
+funding-lines.csv,extract,within_year_eurk,EUR thousand,0
+funding-lines.csv,extract,asml_attribution_eurm,EUR million,1
+funding-lines.csv,extract,source,identifier,0
+loans.csv,extract,draw,identifier,0
+loans.csv,extract,start_or_cumulative_eurm,EUR million,0
+loans.csv,extract,carrying_eurm,EUR million,0
+loans.csv,extract,end_discount_eurm,EUR million,0
+loans.csv,extract,source,identifier,0
+results/assignment.csv,result,november_in_total,indicator,0
+results/assignment.csv,result,june_in_column,indicator,0
+results/assignment.csv,result,july_in_column,indicator,0
+results/assignment.csv,result,needed_repayment_eurm,EUR million,0
+results/assignment.csv,result,repayment_slack_eurm,EUR million,0
+results/assignment.csv,result,upper_slack_eurm,EUR million,0
+results/assignment.csv,result,attainable,indicator,0
+results/assignment.csv,result,attainable_outer,indicator,0
+results/categories.csv,result,year,year,0
+results/categories.csv,result,scope,identifier,0
+results/categories.csv,result,sales_frac_lo,ratio,0
+results/categories.csv,result,sales_frac_hi,ratio,0
+results/categories.csv,result,income_floor_twdm,NT$ million,0
+results/categories.csv,result,income_cap_twdm,NT$ million,0
+results/categories.csv,result,floor_nonnegative_twdm,NT$ million,0
+results/categories.csv,result,cap_nonnegative_twdm,NT$ million,0
+results/categories.csv,result,share_cap_pct,percent,0
+results/categories.csv,result,share_cap_outer_pct,percent,0
+results/categories.csv,result,income_floor_outer_twdm,NT$ million,0
+results/categories.csv,result,cap_with_other_net_twdm,NT$ million,0
+results/categories.csv,result,sales_share_for_half,ratio,0
+results/categories.csv,result,sales_share_for_half_outer,ratio,0
+results/categories.csv,result,extra_income_for_half_twdm,NT$ million,0
+results/changes.csv,result,start,year,0
+results/changes.csv,result,end,year,0
+results/changes.csv,result,item,identifier,0
+results/changes.csv,result,delta_eurm,EUR million,0
+results/changes.csv,result,lo_eurm,EUR million,0
+results/changes.csv,result,hi_eurm,EUR million,0
+results/changes.csv,result,amount_direction,sign after rounding,0
+results/changes.csv,result,delta_per100,EUR per 100 purchased,12
+results/changes.csv,result,lo_per100,EUR per 100 purchased,12
+results/changes.csv,result,hi_per100,EUR per 100 purchased,12
+results/changes.csv,result,per100_direction,sign after rounding,12
+results/changes.csv,result,share_change_ratio,ratio,18
+results/changes.csv,result,lo_ratio,ratio,18
+results/changes.csv,result,hi_ratio,ratio,18
+results/coverage.csv,result,november_in_total,indicator,0
+results/coverage.csv,result,dated_draws_eurm,EUR million,0
+results/coverage.csv,result,earlier_repayment_ceiling_eurm,EUR million,0
+results/coverage.csv,result,supplier_net_eurm,EUR million,0
+results/coverage.csv,result,at_most_included_eurm,EUR million,0
+results/coverage.csv,result,at_least_outside_eurm,EUR million,0
+results/coverage.csv,result,included_outer_hi_eurm,EUR million,0
+results/coverage.csv,result,outside_outer_lo_eurm,EUR million,0
+results/financing.csv,result,year,year,0
+results/financing.csv,result,test,identifier,0
+results/financing.csv,result,left_eurm,EUR million,0
+results/financing.csv,result,right_eurm,EUR million,0
+results/financing.csv,result,difference_eurm,EUR million,0
+results/financing.csv,result,max_rounding_eurm,EUR million,0
+results/financing.csv,result,exact,indicator,0
+results/financing.csv,result,compatible,indicator,0
+results/finer_bounds.csv,result,statistic,identifier,0
+results/finer_bounds.csv,result,year,year,18
+results/finer_bounds.csv,result,scope,identifier,0
+results/finer_bounds.csv,result,growth_target,ratio,28
+results/finer_bounds.csv,result,drift_ceiling,ratio,22
+results/finer_bounds.csv,result,summary,unit of statistic,0
+results/finer_bounds.csv,result,detail,unit of statistic,0
+results/finer_bounds.csv,result,difference,unit of statistic,0
+results/frontier.csv,result,scope,identifier,0
+results/frontier.csv,result,max_margin_drift,ratio,0
+results/frontier.csv,result,group_change_twdm,NT$ million,0
+results/frontier.csv,result,lower_twdm,NT$ million,0
+results/frontier.csv,result,upper_twdm,NT$ million,0
+results/frontier.csv,result,lower_growth_share_pct,percent,0
+results/frontier.csv,result,upper_growth_share_pct,percent,0
+results/frontier.csv,result,low_start_margin,ratio,0
+results/frontier.csv,result,low_end_margin,ratio,0
+results/frontier.csv,result,high_start_margin,ratio,0
+results/frontier.csv,result,high_end_margin,ratio,0
+results/frontier.csv,result,low_start_sales_frac,ratio,0
+results/frontier.csv,result,low_end_sales_frac,ratio,0
+results/frontier.csv,result,high_start_sales_frac,ratio,0
+results/frontier.csv,result,high_end_sales_frac,ratio,0
+results/geography.csv,result,start,year,0
+results/geography.csv,result,end,year,0
+results/geography.csv,result,region,identifier,0
+results/geography.csv,result,start_sales_eurm,EUR million,0
+results/geography.csv,result,end_sales_eurm,EUR million,0
+results/geography.csv,result,global_change_eurm,EUR million,0
+results/geography.csv,result,block_change_eurm,EUR million,0
+results/geography.csv,result,change_outside_eurm,EUR million,0
+results/geography.csv,result,outside_direction,sign after rounding,0
+results/geography.csv,result,end_sales_pct,percent,0
+results/geography.csv,result,end_asset_pct,percent,0
+results/geography.csv,result,fraction_erasing_growth,ratio,0
+results/geography.csv,result,cutoff_lo,ratio,0
+results/geography.csv,result,cutoff_hi,ratio,0
+results/geography.csv,result,feasible,indicator,0
+results/ledger.csv,result,year,year,0
+results/ledger.csv,result,test,identifier,0
+results/ledger.csv,result,left_eurm,EUR million,0
+results/ledger.csv,result,right_eurm,EUR million,0
+results/ledger.csv,result,difference_eurm,EUR million,0
+results/ledger.csv,result,max_rounding_eurm,EUR million,0
+results/ledger.csv,result,exact,indicator,0
+results/ledger.csv,result,compatible,indicator,0
+results/location.csv,result,year,year,0
+results/location.csv,result,us_sales_pct,percent,0
+results/location.csv,result,floor_twdm,NT$ million,0
+results/location.csv,result,floor_as_pct_of_income,percent,0
+results/location.csv,result,other_cost_for_half_twdm,NT$ million,0
+results/location.csv,result,radius_twdm,NT$ million,0
+results/location.csv,result,share_of_other_sales_pct,percent,0
+results/loss.csv,result,scope,identifier,0
+results/loss.csv,result,max_margin_drift,ratio,0
+results/loss.csv,result,bound,identifier,0
+results/loss.csv,result,change_twdm,NT$ million,0
+results/loss.csv,result,start_sales_twdm,NT$ million,0
+results/loss.csv,result,end_sales_twdm,NT$ million,0
+results/loss.csv,result,start_margin,ratio,0
+results/loss.csv,result,end_margin,ratio,0
+results/loss.csv,result,branch,identifier,0
+results/loss.csv,result,witness_max_gap_before_display,display precision,0
+results/operating.csv,result,year,year,0
+results/operating.csv,result,group,identifier,0
+results/operating.csv,result,unit,identifier,0
+results/operating.csv,result,reported_operating_income,currency and scale in unit,0
+results/operating.csv,result,sales,currency and scale in unit,0
+results/operating.csv,result,margin_pct,percent,0
+results/operating.csv,result,lo_pct,percent,0
+results/operating.csv,result,hi_pct,percent,0
+results/ownership.csv,result,year,year,0
+results/ownership.csv,result,lagged_net_margin_pct,percent,0
+results/ownership.csv,result,pro_rata_per100,EUR per 100 purchased,0
+results/ownership.csv,result,recognized_per100,EUR per 100 purchased,0
+results/ownership.csv,result,receipt_per100,EUR per 100 purchased,0
+results/ownership.csv,result,cash_less_recognized_eurm,EUR million,0
+results/ownership.csv,result,purchase_times_stake_eurm,EUR million,0
+results/ownership.csv,result,assets_listed_eurm,EUR million,0
+results/ownership.csv,result,loans_plus_advances_eurm,EUR million,0
+results/ownership.csv,result,loan_advance_pct,percent,0
+results/ownership.csv,result,liabilities_listed_eurm,EUR million,0
+results/persistent.csv,result,region,identifier,0
+results/persistent.csv,result,start,year,0
+results/persistent.csv,result,end,year,0
+results/persistent.csv,result,end_year_threshold,ratio,0
+results/persistent.csv,result,common_fraction_needed,ratio,4
+results/persistent.csv,result,feasible_common,indicator,0
+results/precision.csv,result,year,year,0
+results/precision.csv,result,item,identifier,0
+results/precision.csv,result,summary_twdm,NT$ million,0
+results/precision.csv,result,detail_twdm,NT$ million,0
+results/precision.csv,result,difference_twdm,NT$ million,0
+results/prepaid.csv,result,year,year,0
+results/prepaid.csv,result,order_prepayment_gain_eurm,EUR million,0
+results/prepaid.csv,result,noncurrent_eurm,EUR million,0
+results/prepaid.csv,result,asml_contribution_eurm,EUR million,0
+results/prepaid.csv,result,asml_share_pct,percent,0
+results/prepaid.csv,result,outer_lo_pct,percent,0
+results/prepaid.csv,result,outer_hi_pct,percent,0
+results/substitution.csv,result,x,currency per initial 100,0
+results/substitution.csv,result,premium,currency per initial 100,0
+results/substitution.csv,result,theta,ratio,0
+results/substitution.csv,result,margin,currency per initial 100,0
+results/substitution.csv,result,reroute,ratio,0
+results/substitution.csv,result,rho,ratio,0
+results/substitution.csv,result,alpha,ratio,0
+results/substitution.csv,result,q,ratio,0
+results/substitution.csv,result,fixed,currency per initial 100,0
+results/substitution.csv,result,lost,currency per initial 100,0
+results/substitution.csv,result,incumbent_price_loss,currency per initial 100,0
+results/substitution.csv,result,part_switch_loss,currency per initial 100,0
+results/substitution.csv,result,switch_premium_cutoff,currency per initial 100,64
+results/substitution.csv,result,switch_advantage,currency per initial 100,0
+results/substitution.csv,result,choose_switch,indicator,0
+results/substitution.csv,result,outage_loss,currency per initial 100,0
+results/substitution.csv,result,part_restore_loss,currency per initial 100,0
+results/substitution.csv,result,restore_advantage,currency per initial 100,0
+results/substitution.csv,result,choose_restore,indicator,0
+results/supplement.csv,result,year,year,0
+results/supplement.csv,result,change_eurm,EUR million,0
+results/supplement.csv,result,simple_gap_eurm,EUR million,0
+results/supplement.csv,result,simple_rounding_eurm,EUR million,0
+results/supplement.csv,result,adjustment_eurm,EUR million,0
+results/supplement.csv,result,extended_gap_eurm,EUR million,0
+results/supplement.csv,result,extended_rounding_eurm,EUR million,0
+results/supplement.csv,result,compatible_extended,indicator,0
+results/supplement.csv,result,related_outflow_plus_discount_eurm,EUR million,0
+results/supplement.csv,result,identified_2025_originations_eurm,EUR million,2
+results/supplement.csv,result,partial_sum_eurm,EUR million,0
+results/supplement.csv,result,partial_sum_radius_eurm,EUR million,0
+results/supplement.csv,result,partial_sum_full_principal_eurm,EUR million,0
+results/supplement.csv,result,full_principal_radius_eurm,EUR million,0
+results/tax.csv,result,assumed_tax_2025_eurm,EUR million,0
+results/tax.csv,result,balance_bundle_eurm,EUR million,0
+results/tax.csv,result,threshold_eurm,EUR million,0
+results/tax.csv,result,threshold_radius_eurm,EUR million,0
+results/tax.csv,result,proxy_2024_eurm,EUR million,0
+results/tax.csv,result,proxy_2025_eurm,EUR million,0
+results/tax.csv,result,change_eurm,EUR million,0
+results/thresholds.csv,result,scope,identifier,0
+results/thresholds.csv,result,share_of_change,ratio,0
+results/thresholds.csv,result,target_twdm,NT$ million,0
+results/thresholds.csv,result,min_margin_drift,ratio,0
+results/thresholds.csv,result,min_drift_outer_lo,ratio,0
+results/thresholds.csv,result,min_drift_outer_hi,ratio,0
+results/thresholds.csv,result,possible,indicator,0
+results/thresholds.csv,result,best_at_min_twdm,NT$ million,0
+results/thresholds.csv,result,unrestricted_losses_lo_twdm,NT$ million,0
+results/thresholds.csv,result,unrestricted_losses_hi_twdm,NT$ million,0
+supplement.csv,extract,year,year,0
+supplement.csv,extract,opening_investment_eurm,EUR million,0
+supplement.csv,extract,associate_cfo_adjustment_eurm,EUR million,0
+supplement.csv,extract,related_loan_outflow_eurm,EUR million,0
+supplement.csv,extract,excluded_discount_eurm,EUR million,0
+supplement.csv,extract,repayment_inflow_eurm,EUR million,0
+supplement.csv,extract,associate_tax_expense_eurm,EUR million,1
+supplement.csv,extract,other_foreign_expense_eurm,EUR million,2
+supplement.csv,extract,june_loan_eurm,EUR million,2
+supplement.csv,extract,july_loan_eurm,EUR million,2
+supplement.csv,extract,november_loan_eurm,EUR million,2
+supplement.csv,extract,source,identifier,0

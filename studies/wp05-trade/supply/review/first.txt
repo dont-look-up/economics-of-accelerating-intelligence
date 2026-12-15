@@ -1,0 +1,74 @@
+EUR m. Flows in order | proportionate_income | policy_alignment | basis_adjustment | intercompany_elimination | recognized_income | dividend_received
+Stock changes in order | advance | loans | investment | receivable | payable | accrual
+2023 | share minus prediction, bridge, dividend less paid or due | 0.0163 rounded | 0 exact | 39.271 outside | -0.023 rounded
+2023 | ownership rounded, implied share %, lagged sales less GmbH sales, lagged profit less holding profit | True | 24.90173165 | 3.086 outside | 65.398 outside
+2023 | per 100 purchases | 7.04771641 | -0.6704952 | -0.80279022 | 0.17739559 | 5.75182657 | 6.5546168
+2024 | share minus prediction, bridge, dividend less paid or due | -0.0407 rounded | 0 exact | 7.377 outside | 0.009 rounded
+2024 | ownership rounded, implied share %, lagged sales less GmbH sales, lagged profit less holding profit | True | 24.8956438 | -0.036 rounded | 29.036 outside
+2024 | per 100 purchases | 5.89382998 | -0.41049031 | -0.69428608 | 0.52704928 | 5.31610288 | 5.71138984
+2024 | roll-forward residue, settlement less prior due | 11.1 outside | 0 exact
+2025 | share minus prediction, bridge, dividend less paid or due | 0.0265 rounded | 0 exact | 95.109 outside | -0.056 outside
+2025 | ownership rounded, implied share %, lagged sales less GmbH sales, lagged profit less holding profit | True | 24.90203611 | -1.463 outside | 14.883 outside
+2025 | per 100 purchases | 7.35437609 | -0.02949919 | -0.67394313 | -1.73364497 | 4.9172888 | 7.27268602
+2025 | roll-forward residue, settlement less prior due | 9.3 outside | 0 exact
+2023 | 2024 | flow changes | -1.8 | 6.1 | -0.7 | 14.9 | 18.5 | 7.4 | purchases | 620.6 | survival % | -1027.77777778
+2023 | 2024 | per 100 changes | -1.15388643 | 0.2600049 | 0.10850415 | 0.34965369 | -0.4357237 | -0.84322696
+2023 | 2024 | balance changes | 233 | 528.4 | -16.6 | 63 | 951.8 | 0 | assets sum change | 807.8 | obligations sum change | 951.8
+2023 | 2025 | flow changes | 89.7 | 21 | -3 | -82.3 | 25.4 | 102.5 | purchases | 1081 | survival % | 28.31661093
+2023 | 2025 | per 100 changes | 0.30665968 | 0.64099601 | 0.12884709 | -1.91104056 | -0.83453778 | 0.71806922
+2023 | 2025 | balance changes | 9.2 | 995.1 | -97 | -6.7 | 1081.8 | -76.9 | assets sum change | 900.6 | obligations sum change | 1004.9
+2024 | 2025 | flow changes | 91.5 | 14.9 | -2.3 | -97.2 | 6.9 | 95.1 | purchases | 460.4 | survival % | 7.54098361
+2024 | 2025 | per 100 changes | 1.46054612 | 0.38099111 | 0.02034294 | -2.26069425 | -0.39881408 | 1.56129618
+2024 | 2025 | balance changes | -223.8 | 466.7 | -80.4 | -69.7 | 130 | -76.9 | assets sum change | 92.8 | obligations sum change | 53.1
+2023 | operating % ASML, ZEISS, TSMC, investee net %, HPC sales % | 34.51530381 | 16.68098964 | 42.62620412 | 26.90120317 | 43.24158917
+2023 | pair | sales and assets % | 54.51602954 | 3.32614293
+2023 | China | sales and assets % | 26.31420433 | 0.28150126
+2024 | operating % ASML, ZEISS, TSMC, investee net %, HPC sales % | 35.15952008 | 13.25183717 | 45.67768876 | 23.04807953 | 51.02743039
+2024 | pair | sales and assets % | 38.08101787 | 4.02500826
+2024 | China | sales and assets % | 36.07237757 | 0.41808968
+2025 | operating % ASML, ZEISS, TSMC, investee net %, HPC sales % | 36.89928461 | 13.04339493 | 50.82868345 | 26.09262229 | 57.57153876
+2025 | pair | sales and assets % | 50.50157191 | 4.10587553
+2025 | China | sales and assets % | 29.14137379 | 0.41100178
+Omissions | Japan | South Korea | Singapore | Taiwan | China | Rest of Asia | Netherlands | EMEA | United States | pair
+2023 | 2024 | growth, leave-out growth | 704.4 | 162 | 1244.8 | 701.5 | 4425 | -2238.9 | 704.8 | 712.9 | 589.1 | -666 | 4965.4
+2023 | 2024 | pair | minimum net haircut, end year or both years | 0.06544765 | infeasible
+2023 | 2024 | China | minimum net haircut, end year or both years | 0.06909201 | 0.23932321
+2023 | 2025 | growth, leave-out growth | 5108.8 | 4301.5 | 3898.4 | 4782.5 | 4845.5 | 2840.9 | 5110 | 5129.2 | 5791.3 | 4171.1 | 3635.1
+2023 | 2025 | pair | minimum net haircut, end year or both years | 0.30967116 | infeasible
+2023 | 2025 | China | minimum net haircut, end year or both years | 0.53665557 | infeasible
+2024 | 2025 | growth, leave-out growth | 4404.4 | 4139.5 | 2653.6 | 4081 | 420.5 | 5079.8 | 4405.2 | 4416.3 | 5202.2 | 4837.1 | -1330.3
+2024 | 2025 | pair | minimum net haircut, end year or both years | 0.26697378 | 0.76802623
+2024 | 2025 | China | minimum net haircut, end year or both years | 0.46266164 | infeasible
+NT$ m. Operating growth and half | 614039 | 307019.5
+2024 | upper income at 20%, half profit less expense-free upper and credit upper | 578861.6 | 82164.9 | 82164.9
+2025 | upper income at 20%, half profit less expense-free upper and credit upper | 761810.8 | 206235.2 | 205788.2
+wide | level bounds allowing losses, 2024 then 2025 | -1282824.2 | 578861.6 | -1492056.6 | 761810.8
+wide | d | 0 | nonnegative, then losses | -197956.2 | 472380 | -689853.6459812 | 472380
+wide | d | 0.1 | nonnegative, then losses | -236046.74 | 501323.08 | -718796.7259812 | 501323.08
+wide | d | 0.25 | nonnegative, then losses | -293182.55 | 544737.7 | -762211.3459812 | 544737.7
+wide | d | 1 | nonnegative, then losses | -578861.6 | 761810.8 | -979284.4459812 | 761810.8
+wide | minimum cap for | 307019.5 | 0
+wide | minimum cap for | 614039 | 0.48943996
+narrow | level bounds allowing losses, 2024 then 2025 | -1195994.96 | 492032.36 | -1225422.82 | 761810.8
+narrow | d | 0 | nonnegative, then losses | 0 | 385550.76 | -562351.16335304 | 385550.76
+narrow | d | 0.1 | nonnegative, then losses | -49203.236 | 423176.764 | -599977.16735304 | 423176.764
+narrow | d | 0.25 | nonnegative, then losses | -123008.09 | 479615.77 | -656416.17335304 | 479615.77
+narrow | d | 1 | nonnegative, then losses | -492032.36 | 761810.8 | -938611.20335304 | 761810.8
+narrow | minimum cap for | 307019.5 | 0
+narrow | minimum cap for | 614039 | 0.60726151
+example | level bounds allowing losses, 2024 then 2025 | -1138108.8 | 434146.2 | -1187332.28 | 685629.72
+example | d | 0 | nonnegative, then losses | 0 | 251483.52 | -435504.02276031 | 251483.52
+example | d | 0.1 | nonnegative, then losses | -43414.62 | 294898.14 | -478918.64276031 | 294898.14
+example | d | 0.25 | nonnegative, then losses | -108536.55 | 360020.07 | -544040.57276031 | 360020.07
+example | d | 1 | nonnegative, then losses | -434146.2 | 685629.72 | -869650.22276031 | 685629.72
+example | minimum cap for | 307019.5 | 0.12792
+example | minimum cap for | 614039 | 0.83509997
+synthetic | 0 | 0 | 1 | 0 | critical premium with no redeployment | 10 | gain at 6 | 4
+synthetic | 0 | 0 | 1 | 10 | critical premium with no redeployment | 10 | gain at 6 | 4
+synthetic | 0 | 0.5 | 1 | 0 | critical premium with no redeployment | 5 | gain at 6 | -1
+synthetic | 0 | 0.5 | 1 | 10 | critical premium with no redeployment | 5 | gain at 6 | -1
+synthetic | 0.249 | 0 | 1 | 0 | critical premium with no redeployment | 7.51 | gain at 6 | 1.51
+synthetic | 0.249 | 0 | 1 | 10 | critical premium with no redeployment | 5.02 | gain at 6 | -0.98
+synthetic | 0.249 | 0.5 | 1 | 0 | critical premium with no redeployment | 2.51 | gain at 6 | -3.49
+synthetic | 0.249 | 0.5 | 1 | 10 | critical premium with no redeployment | 0.02 | gain at 6 | -5.98
+Passed exact flow, capacity, tie and zero-option checks.

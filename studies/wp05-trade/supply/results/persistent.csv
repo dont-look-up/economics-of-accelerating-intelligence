@@ -1,0 +1,7 @@
+region,start,end,end_year_threshold,common_fraction_needed,feasible_common
+China,2024,2025,0.46266164,,0
+Taiwan + South Korea,2024,2025,0.26697378,0.76802623,1
+China,2023,2024,0.06909201,0.23932321,1
+Taiwan + South Korea,2023,2024,0.06544765,,0
+China,2023,2025,0.53665557,,0
+Taiwan + South Korea,2023,2025,0.30967116,,0

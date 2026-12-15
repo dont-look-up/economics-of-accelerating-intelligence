@@ -1,0 +1,10 @@
+Common reported fields match. Checked all nonnegative frontiers, changes, threshold rows, geography, three-company margins and synthetic choices.
+2023 proportionate_income_eurm percentage between 24.89509747 24.90836653
+2024 proportionate_income_eurm percentage between 24.88896024 24.90232807
+2025 proportionate_income_eurm percentage between 24.89723791 24.90683468
+Common rate interval 24.89723791 24.90232807
+2023 payable_to_asml_eurk percentage between 24.89118366 24.89132625
+2024 payable_to_asml_eurk percentage between 24.89775088 24.89788885
+2025 payable_to_asml_eurk percentage between 24.91459194 24.91468903
+No constant rate for all three due/profit ratios.
+Post-freeze cash and tax identities checked.

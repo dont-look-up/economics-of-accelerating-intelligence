@@ -1,0 +1,4 @@
+year,asml_sales_eurm,asml_operating_income_eurm,zeiss_revenue_eurk,zeiss_ebit_eurk,tsmc_net_revenue_twdm,tsmc_operating_income_twdm,tsmc_hpc_twdm,tsmc_other_operating_net_twdm,tsmc_accelerator_label,source
+2023,27558.5,9511.9,10108471,1686193,2161736,921466,934769,189,unused,A25+Z24+T25
+2024,28262.9,9937.1,10893765,1443624,2894308,1322053,1476891,-1230,near mid-teens,A25+Z25+T25+Q24
+2025,32667.3,12054.0,11895561,1551585,3809054,1936092,2192931,447,high teens,A25+Z25+T25+Q25

@@ -15,3 +15,5 @@ studies/wp01-measurement/exposure/audit/before.txt -whitespace
 *.tsv whitespace=-blank-at-eol
 # Preserve the final space in this frozen program transcript.
 studies/synthesis/history/review/before.txt -whitespace
+# Frozen analysis source listed in the pre-existing RUN.sha256.
+studies/wp05-trade/supply/supply.py whitespace=-blank-at-eof

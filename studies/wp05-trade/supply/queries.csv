@@ -1,0 +1,71 @@
+query,date_utc,query_as_sent,displayed_hits,budget_tokens
+s1,2026-12-15,site:sec.gov ASML 2025 20-F share income Zeiss SMT dividends purchases 24.9,10,3400
+s2,2026-12-15,site:zeiss.com 2024/25 financial report Semiconductor Manufacturing Technology ASML non-controlling interests SMT income group report pdf,10,3400
+s3,2026-12-15,site:asml.com 2025 annual report SMT purchases Zeiss sole supplier income equity dividends,10,3400
+stsm,2026-12-15,site:investor.tsmc.com 2025 AI accelerators high teens revenue Q4 2025 transcript server inference AI definition GPU,10,3400
+stsm2,2026-12-15,site:sec.gov TSMC 2025 annual report ASML major supplier 2025 advanced packaging AI accelerator supply constraints Taiwan capital expenditures source contracts lithography equipment,10,3400
+s4,2026-12-15,site:asml.com 2024 annual report based on IFRS Net income basis difference ASML Carl Zeiss SMT share intercompany profit elimination 2023 2024,10,3400
+s5,2026-12-15,site:asml.com ASML lithography supply constrained demand exceeds capacity 2022 2023 shipments fast shipment throughput bottleneck Zeiss optics demand exceeds production capacity,10,3400
+s6,2026-12-15,site:asml.com ASML 2025 annual report 2026 2025 export licenses 2024 China revocation DUV shipments shipments limited export control Dutch government,10,3400
+s7,2026-12-15,site:zeiss.com SMT ASML ZEISS optics capacity constraints production expansion EUV 2025 demand lithography systems 2024 bottlenecks,10,3400
+s8,2026-12-15,site:investor.tsmc.com ASML TSMC 2025 equipment supplier lithography systems award ASML Semiconductor 2025,10,3400
+s9,2026-12-15,site:asml.com 2025 annual report ASML Zeiss SMT Holding investment carrying value tax equity method difference 9.3 million intercompany profits related party investment 2025,10,3400
+s10,2026-12-15,site:pr.tsmc.com ASML TSMC 2025 supplier award lithography ASML 2025 supplier Taiwan TSMC recognition,10,3400
+s11,2026-12-15,"""Carl Zeiss SMT Holding"" ""ASML"" Veldhoven partner ASML Netherlands B.V. Handelsregister Kommanditist shareholding indirect GmbH Germany ASML optical stake",10,3400
+s12,2026-12-15,site:asml.com investment 24.9 percent Carl Zeiss SMT holding ASML Netherlands BV equity stake company 2017 financial statements acquire shares,10,3400
+s13,2026-12-15,"""ASML"" ""Carl Zeiss SMT"" Partners 24,9 Kommanditistin Oberkochen Zeiss SMT Holding GmbH & Co KG ASML Holding NV Veldhoven Kommanditanteil",10,3400
+s14,2026-12-15,site:sec.gov 2025 ASML Group Veldhoven Netherlands B.V. Carl Zeiss SMT Holding partnerships subsidiaries associates 24.9% Germany transaction,10,3400
+s15,2026-12-15,"site:sec.gov ""Carl Zeiss"" ""ASML"" 2017 ""Share"" holding limited partner ASML Investment agreement GmbH transaction minority stake 24.9% scheduled closing purchaser share sale",10,3400
+s16,2026-12-15,site:sec.gov 2025 ASML Carl Zeiss SMT fiscal year 2025 net cash paid dividend cash flows noncontrolling R37 R63 revenue distribution 320.5,10,3400
+s17,2026-12-15,"""ASML Participations Germany"" ""Carl Zeiss SMT Holding"" Anteil Kommanditistin ASML Deutschland Gewinnabführung ZEISS KG Gesellschaft 2025",10,3400
+s18,2026-12-15,"site:sec.gov ""SMT Holding"" ""ASML Participations"" shareholder amendment partnership operations agreement ASML GmbH ZEISS 2017 2021",10,3400
+s19,2026-12-15,"site:sec.gov ""ASML"" ""Carl Zeiss SMT Holding"" ""designee"" shares agreement voting rights variable pricing 2021 2017 assignment 24.9% subsidiaries ASML Netherlands",2,3400
+s20,2026-12-15,"""ASML Participations Germany GmbH"" ""SMT"" Steuer Carl Zeiss Holding Beteiligung Minderheitsgesellschafter Anteile Register Oberkochen",10,3400
+s21,2026-12-15,"site:sec.gov ""ASML Participations Germany GmbH"" Amendment Partnership and Joint Venture Agreement SMT Holding KG 2025 20F Exhibit agreement 2017 recast",10,3400
+s22,2026-12-15,site:zeiss.com ZEISS Group annual report 2025/26 2025-26 published December 2026 ASML dividend 320556 2026 Carl Zeiss SMT Holding,10,3400
+s23,2026-12-15,site:zeiss.de Geschäftsbericht ZEISS Konzern 2025/26 2026 Dezember ASML 320.556 TEUR Minderheitsgesellschafter SMT KG ZEISS Holding 2026,10,3400
+s24,2026-12-15,"site:asml.com 2025 Annual Report IFRS investments associates ""9.3"" 2025 profits intercompany elimination included taxes OCI net contribution tax Carl Zeiss Holding ASML",10,3400
+s25,2026-12-15,site:sec.gov ASML 2025 investment in associates other changes 9.3 tax acquisition net adjustments deferred tax equity method investment 11.1 profit elimination FY 2025 statement of cash flows dividend,6,3400
+s26,2026-12-15,"site:asml.com 2023 annual report IFRS ""Investments in associates"" ""919.6"" 2022 ASML 2023 participation Zeiss Holding",3,3400
+s27,2026-12-15,site:sec.gov 2023 ASML 2022 equity method investments balance 2022 EUR 919.6 2023 related party SMT Holding 919.6,10,3400
+s28,2026-12-15,"site:sec.gov asml ""Investment agreement for 24.9% equity"" 2023 2022 Carl Zeiss SMT 2022 ASML 919.6 2022 advance payments",10,3400
+s29,2026-12-15,partial vertical ownership passive downstream interest upstream firm vertical integration upstream incentives markup Greenlee Raskovich Flath 2006 publication economics model,10,3400
+s30,2026-12-15,site:ideas.repec.org partial vertical ownership upstream suppliers vertical integration access substitute inputs customer incentive firm ownership profit participation suppliers,10,3400
+s31,2026-12-15,site:nber.org Boehm Flaaen Pandalai-Nayar input substitution Japan earthquakes transmission shocks 2011 plant linkages input substitution evidence,10,3400
+s32,2026-12-15,site:oecd.org mapping semiconductor value chain production equipment lithography upstream suppliers market concentration 2025 bottleneck suppliers geographic concentration,10,3400
+s33,2026-12-15,site:academic.oup.com Barrot Sauvagnat input specificity propagation shocks 2016 sales losses suppliers firms economic journal network,10,3400
+s34,2026-12-15,site:cepr.org semiconductor equipment global value chains lithography export controls fragmentation substitution chip value chains industrial policy estimates,10,3400
+s35,2026-12-15,Japan Korea export controls semiconductor inputs substitution sourcing 2019 South Korean firms hydrogen fluoride ex post evidence Bank of Korea RIETI detailed empirical analysis global restructuring,10,3400
+s36,2026-12-15,"site:doj.gov ""Partial Vertical Ownership"" Greenlee Raskovich upstream input cost affiliate industry model supplier consumers downstream pdf",0,3400
+s37,2026-12-15,site:federalreserve.gov Input Linkages transmission shocks earthquake Japan Tohoku Boehm Flaaen elasticities paper production US 2011,10,3400
+s38,2026-12-15,site:aeaweb.org Partial Vertical Integration Ownership Structure Foreclosure Levy Spiegel Gilo 2018 equity returns passive stake downstream holding upstream,10,3400
+s39,2026-12-15,site:government.nl 2025 semiconductor manufacturing equipment Netherlands export controls licences not ban semiconductor industry official Dutch government,10,3400
+s40,2026-12-15,"site:asml.com ""Investments in associates"" ""320.5"" ""Investments in associates²"" Annual report 2025 based on IFRS cash flows",1,3400
+s41,2026-12-15,"site:asml.com ""ASML Annual Report 2025"" ""Operating income"" 12054.0 ""12,054.0"" 2025 consolidated statement profit IFRS",0,3400
+s42,2026-12-15,"site:asml.com ASML annual report 2025 Netherlands customers' facilities 14,197.4 8,337.9 8,159.6 IFRS 2025",10,3400
+s43,2026-12-15,"site:asml.com 2025 annual report ASML 14.1 12.1 ""Proportionate share of other comprehensive income from associates"" 2025 IFRS 2025 903 822.6",6,3400
+s44,2026-12-15,"site:asml.com ""ASML Annual Report 2025"" ""Investments in associates"" 42.6 41.6 tax 114.6 IFRS expense Carl Zeiss investment",0,3400
+s45,2026-12-15,"site:zeiss.com ""1,551,585"" 11,895,561 ZEISS 2024 25 consolidated statement EBIT",2,3400
+s46,2026-12-15,"site:asml.com 2025 2024 ""Income from operations"" IFRS 12,054.0 consolidated statements 2025 ""9,937.1""",0,3400
+s47,2026-12-15,"site:asml.com 2025 ASML ""Other foreign jurisdictions"" ""114.6"" year 2025 IFRS",1,3400
+s48,2026-12-15,"site:asml.com ""ASML Annual Report 2025"" ""ASML's share of net income"" 324.1 profit related to investments in associates",0,3400
+s49,2026-12-15,site:sec.gov ASML 2024 report asml 20241231 IFRS 234.4 216.4 191.3 profit from investments in associates intercompany profit elimination,10,3400
+s50,2026-12-15,"site:asml.com 2025 ""Operating income"" ""12,054.0"" 2023 2024 2025",2,3400
+s51,2026-12-15,"site:asml.com ""ASML"" ""Other foreign jurisdictions"" ""Carl Zeiss SMT Holding"" tax income expense foreign 2025",0,3400
+s52,2026-12-15,"site:zeiss.com 2023/24 ""1,686,193"" 10,108,471 consolidated income statement ZEISS Group",2,3400
+s53,2026-12-15,"site:investor.tsmc.com ""2025"" ""Operating Margin"" 1,936,092 Consolidated annual report 20F 50.8 HPC",10,3400
+s54,2026-12-15,"site:asml.com 2024 Annual Report IFRS ""Investment agreement for 24.9% equity"" ""1,182.7"" related parties 2023",2,3400
+s55,2026-12-15,"site:asml.com 2025 ""1,301.5"" 324.1 accounting policy alignment EU IFRS ASML 216.7",1,3400
+s56,2026-12-15,site:investor.tsmc.com TSMC AI accelerator 2025 high teens percent definition changed HBM AI training and inference data center GPU AI ASIC revenue January 2026 revised,10,3400
+s57,2026-12-15,"site:investor.tsmc.com ""AI accelerators"" 2025 ""definition"" continue define AI accelerator HBM controllers high teens 2025 scope investor conference",7,3400
+s58,2026-12-15,site:asml.com 2025 supply ASML actual operators production capacity bottlenecks AI customer demand 2026 shipment constraints latest throughput production versus orders Q2 2026,10,3400
+s59,2026-12-15,site:asml.com 2022 actual fast shipments revenue recognition delayed 2023 2022 annual report fast shipments 2022 resulting supply constraints,10,3400
+s60,2026-12-15,site:investor.tsmc.com Q3 2026 definition AI accelerators CPU historical revenue categories GPU training inference platform,10,3400
+s61,2026-12-15,site:direct.mit.edu Input Linkages and the Transmission of Shocks Firm-Level Evidence from the 2011 Tohoku Earthquake 2019 101,10,3400
+s62,2026-12-15,site:crossref.org partial vertical ownership upstream cost Greenlee Raskovich partial ownership pricing,10,3400
+s63,2026-12-15,site:openalex.org partial vertical ownership upstream supply contracts pricing partial interest Greenlee,10,3400
+s64,2026-12-15,site:papers.ssrn.com partial ownership Vertical upstream Greenlee Raskovich supplier input supply,10,3400
+s65,2026-12-15,site:arxiv.org lithography trade supply chain ownership supplier optical columns supplier disruption,10,3400
+s66,2026-12-15,site:aeaweb.org econlit ownership upstream firms equity integration input substitution Gilo,10,3400
+s67,2026-12-15,"""Operational Hedging Against Supply Disruptions"" partial vertical ownership abstract authors manuscript upstream 2026",10,3400
+s68,2026-12-15,"""Input Linkages and the Transmission of Shocks"" 2019 American Economic Journal earthquake Boehm Pandalai title DOI",10,3400

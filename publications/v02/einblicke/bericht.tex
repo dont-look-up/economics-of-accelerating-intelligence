@@ -26,7 +26,7 @@
 \newcommand{\gross}[1]{{\sffamily\color{ink}\fontsize{15}{18.6}\selectfont\RaggedRight #1\par}}
 \newcommand{\absatz}[1]{\par\vspace{2pt}{\sffamily\bfseries\fontsize{14.2}{16}\selectfont\color{sea}#1\par}\vspace{-2pt}}
 \newcommand{\grafik}[1]{{\sffamily\bfseries\fontsize{11.6}{13.4}\selectfont\color{ink}#1\par}\vspace{-2pt}}
-\newcommand{\lese}[1]{{\small\sffamily\color{muted}\RaggedRight #1\par}}
+\newcommand{\lese}[1]{\par{\small\sffamily\color{muted}\RaggedRight #1\par}}
 \newcommand{\fuss}[1]{\par\vfill\noindent{\color{faint}\rule{\linewidth}{.6pt}}\par\vspace{-4pt}\lese{#1}}
 \newcommand{\schluss}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{mint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\sffamily\color{ink}\RaggedRight #1}}\par\endgroup}
 \newcommand{\thema}[3]{\newpage\phantomsection\pdfbookmark[1]{#2}{#1}\topline{#2}\titel{#3}}
@@ -98,10 +98,10 @@ Wählt man das dritte Quartal 2023 als Ausgangspunkt, fällt der Softwareindex b
 \schluss{\textbf{Wie groß ist der Anteil der KI?} Die Daten zeigen, dass eine Erklärung allein über den Start von ChatGPT zeitlich nicht aufgeht. Sie lassen zusätzlichen Einfluss durch KI ebenso zu wie eine Abkühlung nach dem Einstellungsboom oder veränderte Investitionen.}
 \fuss{\studie{wp02-hiring/postings}{WP02-P · Internationale Anzeigenreihe}. Sechs gleich gewichtete Märkte, geometrische Mittel saisonbereinigter Indizes für neue Ausschreibungen. Eine Anzeige kann mehrere Stellen betreffen. Tatsächliche Einstellungen sind hier unbeobachtet.}
 
-\thema{zeit}{03 \quad Arbeitsmarkt \quad / \quad Modell mit historischen Daten}{Mehr Menschen warten gleichzeitig. Der Einzelne kann früher Arbeit finden.}
-\gross{Was passiert, wenn gleich viele Menschen in einem statt in fünf Jahren ihre Stelle verlieren? Wir haben beide Verläufe durch 251 historische US-Arbeitsmarktphasen geschickt.}
+\thema{zeit}{03 \quad Arbeitsmarkt \quad / \quad Modell mit historischen Daten}{Mehr Menschen gleichzeitig ohne Job, im Schnitt früher wieder in Arbeit}
+\gross{Was passiert, wenn gleich viele Menschen in einem statt in fünf Jahren ihre Stelle verlieren? Wir vergleichen beide Verläufe für 251 verschiedene Startmonate am US-Arbeitsmarkt.}
 
-\grafik{Wie viele von 100 Betroffenen warten gleichzeitig auf eine neue Arbeit?}
+\grafik{Wie viele von 100 haben noch keine neue Stelle gefunden?}
 \begin{tikzpicture}
 \begin{axis}[journal,width=15.8cm,height=5.43cm,xmin=1,xmax=60,ymin=0,ymax=50,
 xtick={1,12,24,36,48,60},ytick={0,10,20,30,40,50},xlabel={Monat seit Oktober 2004},clip=false]
@@ -113,7 +113,7 @@ xtick={1,12,24,36,48,60},ytick={0,10,20,30,40,50},xlabel={Monat seit Oktober 200
 \end{tikzpicture}
 \lese{Die kurze Entlassungsphase liegt in der Mitte der langen. Das Beispiel mit dem größten rechnerischen Zeitgewinn wurde nach der Auswertung ausgewählt.}
 
-In der Spitze warten rund \textbf{46 statt 18 Personen}. Trotzdem sinkt die durchschnittliche Zeit bis zur ersten beobachteten Beschäftigung von 10,28 auf 9,65 Monate. Denn die Chancen auf neue Arbeit ändern sich im Lauf der Jahre. Die kurze Welle kann auf besonders günstige oder ungünstige Monate treffen.
+In der Spitze sind rund \textbf{46 statt 18 Personen} noch ohne neuen Job. Trotzdem sinkt die mittlere Zeit bis zur ersten Beschäftigung von 10,28 auf 9,65 Monate. Davon zählen 2,70 bzw. 2,44 Monate als arbeitslos. In der übrigen Zeit gehören die Betroffenen statistisch nicht zur Erwerbsbevölkerung.
 
 \grafik{Wie verändert sich die mittlere Wartezeit in allen 251 Vergleichen?}
 \begin{tikzpicture}
@@ -124,9 +124,9 @@ xticklabels={1995,2000,2005,2010,2015},ytick={-.6,0,.6},yticklabels={$-0{,}6$,0,
 \draw[slate,line width=.45pt] (axis cs:0,0)--(axis cs:250,0);
 \end{axis}
 \end{tikzpicture}
-\lese{Die Jahreszahlen bezeichnen den Beginn des Fünfjahresfensters. Gegenüber der langsamen Variante ist die Wartezeit in Monaten \textcolor{sea}{\textbf{145-mal kürzer}} und \textcolor{warm}{\textbf{106-mal länger}}. Die Spitze ist 251-mal höher.}
+\lese{Die Jahreszahlen markieren den Beginn des jeweiligen Zeitfensters. Bei schneller Umstellung ist die Wartezeit \textcolor{sea}{\textbf{in 145 von 251 Fällen kürzer}} und \textcolor{warm}{\textbf{in 106 Fällen länger}}. Die Spitze ist in allen Fällen höher.}
 \par
-Das Modell lässt die Arbeitssuchenden hier noch nicht um dieselbe Stelle konkurrieren. Genau das ändert die nächste Rechnung.
+Zählt man nur Arbeitslosigkeit, dreht sich in 16 Fällen die Richtung um. Im Schnitt aller 251 Vergleiche unterscheidet sich die gesamte Wartezeit um weniger als einen Tag.
 \fuss{\studie{wp03-speed/calendar}{WP03-C · Arbeitsmarkt im Zeitverlauf}. US-Monatsdaten 1995 bis 2025, künstliche Jobverluste, jede Person höchstens 60 Monate beobachtet. Die Fenster überlappen sich stark. Bereits die Annahme eines ersten Monats in Arbeitslosigkeit passt schlecht zu Befragungsdaten.}
 
 \thema{vermittlung}{04 \quad Arbeitsvermittlung \quad / \quad Modell}{Wenn die KI mir eine Stelle verschafft, wer wartet dann länger?}
@@ -160,7 +160,7 @@ Die Geförderten sparen zusammen 129 Monate. Genau diese Zeit verlieren alle and
 Die Suchzeit sinkt insgesamt. Die übrigen Bewerber brauchen trotzdem 53 Monate mehr. Wer nur den Gesamtgewinn meldet, übersieht ihre Nachteile.
 
 \absatz{C \quad Arbeitgeber suchen zusätzlich Personal}
-Wenn mehr passende Bewerbungen die Unternehmen dazu bringen, ihre Personalsuche auszuweiten, können beide Gruppen Zeit gewinnen. Der kleine Vorteil für die übrigen Bewerber hängt von dieser Reaktion ab. Die neuen Stellen verursachen Kosten.
+Wenn mehr passende Bewerbungen die Unternehmen dazu bringen, ihre Personalsuche auszuweiten, können beide Gruppen Zeit gewinnen. Der kleine Vorteil für die übrigen Bewerber hängt von dieser Reaktion ab. Die zusätzliche Personalsuche kostet Geld.
 
 \fuss{\studie{wp03-speed/matching/calculated/challenges}{WP03-L · Zugang und Konkurrenz}. Obere Balken für die geförderte Gruppe, untere für alle übrigen Bewerber. Ein Suchmonat entspricht einem Monat Wartezeit einer Person. Die drei Wirkungsweisen sind Annahmen. Welcher tatsächlich wirkt, muss man auch bei Arbeitgebern und nicht geförderten Personen prüfen.}
 
@@ -199,7 +199,7 @@ Fünf Haushalte beziehen Lohn und zum Teil Gewinne aus Unternehmen. Nach der Ums
 \gross{Eine Aufgabe ist erst fertig, wenn das Ergebnis brauchbar ist. Ein gemessener Vorsprung kann beim Prüfen oder Nacharbeiten verloren gehen.}
 
 \absatz{Knapp sieben Minuten Vorsprung}
-Bei einer schwierigen Beratungsaufgabe sparte eine Gruppe mit KI im Durchschnitt 6,79 Minuten. Zugleich stieg der Anteil falscher Empfehlungen um 13,9 Prozentpunkte. Stellen wir uns vor, Beschäftigte müssten jede Abgabe fünf Minuten lang kontrollieren und würden dabei alle Fehler entdecken.
+Bei einer schwierigen Beratungsaufgabe sparte eine Gruppe mit KI im Durchschnitt 6,79 Minuten. Zugleich stieg der Anteil falscher Empfehlungen um 13,9 Prozentpunkte. Nehmen wir an, jede mit KI erstellte Abgabe erfordert fünf Minuten zusätzliche Kontrolle gegenüber dem bisherigen Verfahren. Dabei werden alle Fehler entdeckt.
 
 \begin{tikzpicture}[x=1cm,y=1cm]
 \fill[sky] (.2,0) rectangle (11.47,.83);
@@ -209,7 +209,7 @@ Bei einer schwierigen Beratungsaufgabe sparte eine Gruppe mit KI im Durchschnitt
 \end{tikzpicture}
 \lese{Von 6,79 Minuten Ersparnis bleiben im Beispiel 1,79 Minuten je Empfehlung für zusätzliche Reparaturen. Die Kontrollzeit ist eine Annahme.}
 
-Bei 100 Empfehlungen wären das 179 Minuten für rund 14 zusätzliche Fehler. Wenn eine Korrektur im Schnitt länger als \textbf{12,87 Minuten} dauert, ist der Zeitgewinn weg. Wie oft sich die Kontrolle verkürzen lässt, ohne die Ergebnisqualität zu verschlechtern, wäre für einen Betrieb entscheidend.
+Bei 100 Empfehlungen wären das 179 Minuten für rund 14 zusätzliche Fehler. Dauert die Korrektur eines Fehlers im Schnitt länger als \textbf{12,87 Minuten}, ist der Zeitgewinn weg. Bei gleichem Prüfaufwand mit und ohne KI läge diese Grenze bei 48,84 Minuten.
 
 \absatz{Was bei erfahrenen Entwicklern passierte}
 Anfang 2025 bearbeiteten 16 erfahrene Entwickler 246 Aufgaben in ihnen vertrauten Open-Source-Projekten. Per Los wurde festgelegt, bei welchen Aufgaben KI erlaubt war. Unsere Nachrechnung ergibt mit dem statistischen Verfahren der Originalstudie einen \textbf{um 18,8\,\% höheren Zeitaufwand} bei erlaubter KI. Ein nach Entwicklern gruppiertes 95-Prozent-Intervall reicht von rund 1,6 bis 39,0\,\% mehr Zeit.
@@ -219,7 +219,7 @@ Das ist ein enger Test für damalige Werkzeuge und erfahrene Menschen mit viel V
 \schluss{\textbf{Eine brauchbare Messung im eigenen Betrieb} vergleicht dieselbe Menge abgenommener Arbeit und zählt auch Prüfung, Fehlerbehebung und die Arbeitszeit der Kollegen mit.}
 \fuss{\studie{wp01-measurement/field}{WP01-F · Beratung} und \studie{wp01-measurement/selective}{WP01-S · Softwareentwicklung}. Die Entwickler dokumentierten ihre eigene Zeit. Arbeitsstunden der prüfenden Personen wurden nicht vollständig erfasst.}
 
-\thema{welt}{07 \quad Welthandel \quad / \quad Modell mit Handelsdaten}{Wie ein fehlendes Land das Ergebnis umkehrt}
+\thema{welt}{07 \quad Welthandel \quad / \quad Modell mit Handelsdaten}{Wenn ein Land das Vorzeichen ändert}
 \gross{Ein US-Hersteller von Elektronik kommt mit einem Fünftel weniger Arbeit je Produktionseinheit aus und senkt den Preis. Wie viel Arbeit steckt anschließend in einem US-Investitionsauftrag?}
 
 Unser Modell verfolgt den Auftrag durch die Lieferketten der OECD. Es lässt die Kunden auf die veränderten Preise reagieren. Für eine übersichtliche Rechnung skalieren wir den Auftrag von einer auf 100 Millionen US-Dollar. In dieser Variante bleibt die Gesamtausgabe gleich.
@@ -264,7 +264,7 @@ Bei durchgehend 900 Megawatt möglich &7.884&1.988,1\\
 Damit kann man die Testgrenze anhand der Quartale ausschließen, sofern die Strommengen den jeweiligen Zeiträumen korrekt zugeordnet sind. Daraus folgt kein tatsächlicher Stromausfall. Rechenzentren erledigen außerdem viele andere Aufgaben als KI.
 
 \absatz{Ein Staat, der Kreditausfälle überbrückt}
-In einem getrennten, bewusst schweren Modellversuch verlieren 30 von 100 Beschäftigten einmal ihre Stelle. Der Staat schießt einen Teil der entfallenden Kreditraten vor. Bei schnellerer Umstellung ist er insgesamt weniger lange mit Schulden belastet. Trotzdem steigt der größte Betrag, den er auf einmal in einem Quartal aufnehmen muss, von 12,43 auf 13,31\,\% einer Quartalsproduktion.
+In einem schweren Modellversuch verlieren 30 von 100 Beschäftigten einmal ihre Stelle. Der Staat schießt einen Teil der ausfallenden Kreditraten vor. Bei schnellerer Umstellung ist die über alle Quartale summierte Zusatzschuld kleiner. Bei fünf Jahren Laufzeit steigt aber die größte Kreditaufnahme eines Quartals einschließlich Anschlussfinanzierung von 12,43 auf 13,31\,\% einer Quartalsproduktion.
 
 Verkürzt man die Laufzeit der Anleihen von fünf Jahren auf drei Monate, dreht sich dieser Vergleich um. Dann zählt auch, wie oft der Staat bestehende Schulden neu finanzieren muss.
 \fuss{\studie{wp07-innovation/power}{WP07-P · Strom} und \studie{wp06-fiscal/balances}{WP06-F · Finanzierung}. Das Finanzmodell hält die Produktion konstant und unterstellt Käufer für alle Anleihen. Die 30\,\% sind eine gesetzte Belastung. Die beiden Rechnungen betreffen verschiedene Systeme.}
@@ -298,7 +298,7 @@ Im finnischen Grundeinkommensversuch gaben Befragte mit Grundeinkommen mehr Vert
 \gross{Für eine weltweite Zahl gefährdeter Arbeitsplätze oder ein Jahr, in dem die Wirtschaft das Tempo der KI nicht mehr verkraftet, reichen die bisherigen Messungen nicht aus. Vier Prüfungen würden die Diagnose voranbringen.}
 
 \absatz{1 \quad Werden weniger Menschen eingestellt?}
-Ersteinstellungen, Wechsel zwischen Firmen und die Besetzung frei werdender Stellen sollten separat erfasst werden. In Kanada verbesserte die geplante KI-Nutzung von Betrieben die Vorhersage späterer offener Stellen in einem historischen Test mit zwölf Branchen nicht. Der mittlere Fehler stieg von 0,42 auf 0,61 Prozentpunkte. Für 2027 sind neue Vorhersagen bereits vorab festgehalten.
+Wie gut ließ sich vorhersagen, wie sich der Anteil offener Stellen verändert? Das haben wir rückblickend für zwölf Branchen in Kanada geprüft. Mit zwei früheren Quoten betrug der mittlere absolute Fehler 0,42 Prozentpunkte, mit zusätzlichen KI-Plänen der Betriebe 0,61. Wer eine unveränderte Quote erwartete, lag nur 0,36 Punkte daneben. Für 2027 liegen neue Vorhersagen vor.
 
 \absatz{2 \quad Wer bekommt die neuen Aufgaben?}
 Wenn die Chancen der Berufseinsteiger sinken, während erfahrene Mitarbeiter bleiben, kann der Personalbestand zunächst stabil wirken. Wichtig sind deshalb auch Bewerber, die keine Stelle finden. Ein schnellerer Erfolg einzelner Bewerber kann zulasten anderer gehen.

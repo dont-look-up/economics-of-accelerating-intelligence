@@ -2,6 +2,7 @@
 import argparse
 import csv
 import hashlib
+import lzma
 from math import fsum
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -14,7 +15,8 @@ SOURCES = {}
 def read(path):
     src = ST/path
     SOURCES[path] = hashlib.sha256(src.read_bytes()).hexdigest()
-    with src.open(newline='') as file:
+    opener=lzma.open if src.suffix=='.xz' else open
+    with opener(src, mode='rt', encoding='utf-8', newline='') as file:
         return list(csv.DictReader(file))
 
 
@@ -32,6 +34,10 @@ def rebuild(folder):
     assert len(data)==251 and all(float(row['gap_peak'])>0 for row in data)
     assert sum(float(row['gap_wait'])<0 for row in data)==145
     assert sum(float(row['gap_wait'])>0 for row in data)==106
+    assert sum(float(r['gap_wait'])*float(r['gap_unemployed'])<0 for r in data)==16
+    assert round(fsum(float(r['gap_wait']) for r in data)/len(data),3)==-.009
+    example, = (r for r in data if r['start']=='2004-10')
+    assert [round(float(example[k]),2) for k in ('slow_unemployed','fast_unemployed')]==[2.70,2.44]
     table(folder,'fenster','i kurz lang',
           ((i,min(0,float(row['gap_wait'])),max(0,float(row['gap_wait'])))
            for i,row in enumerate(data)))
@@ -123,6 +129,36 @@ def rebuild(folder):
     metr = read('wp01-measurement/selective/tables/replication.csv')
     assert [round(float(r['recovered'])*100,2) for r in metr
             if r['quantity'] in ('log_transform','cluster_lo','cluster_hi')]==[18.84,1.63,38.96]
+    households = read('wp04-distribution/income/results/welfare.csv')
+    five, = (q for q in households if q['theta']=='0' and q['order']=='51234')
+    assert five['losses']=='4'
+    assert [round(float(five[k]),2) for k in ('median_pct','individual_pct')]==[13.68,-1.53]
+
+    intervals = read('wp01-measurement/field/results/plot-repair.csv')
+    first, = (r for r in intervals if r['repair']=='0')
+    later, = (r for r in intervals if r['repair']=='5')
+    slope = (float(first['gain1'])-float(later['gain1']))/5
+    assert round(slope*100,1)==13.9
+    assert round(float(first['gain1']),2)==6.79
+    assert [round(float(first[k])/slope,2) for k in ('extra1','gain1')]==[12.87,48.84]
+
+    balance = read('wp06-fiscal/balances/arrears/histories.csv.xz')
+    mapping = {(int(r['maturity']),int(r['n'])):r for r in balance
+               if (r['D'],r['writeoff'],r['claim'],r['eta'],r['finance'])==
+               ('0.3','0.1','0.054','0.004','advance')}
+    assert [round(float(mapping[20,i]['max_sale'])*100,2) for i in [4,20]]==[13.31,12.43]
+    assert float(mapping[20,4]['gross_area'])<float(mapping[20,20]['gross_area'])
+    assert float(mapping[1,4]['max_sale'])<float(mapping[1,20]['max_sale'])
+
+    trial = read('wp08-policy/social/original/inputs.csv')
+    bd, = (r for r in trial if r['source']=='BD2' and r['measure']=='psychosocial')
+    assert (bd['estimate_a'],bd['estimate_b'])==('0.211','0.056')
+
+    checks = read('wp01-measurement/business/tables/ca_transfer.csv')
+    ca = {r['model']:r for r in checks
+          if (r['group'],r['screen'],r['weight'],r['series'],r['n'])==
+          ('strict','all','equal','vacancy','12')}
+    assert [round(float(ca[k]['mae']),2) for k in ('history','history_plan','zero')]==[.42,.61,.36]
     with (folder/'quellen.sha256').open('w') as out:
         for k,v in sorted(SOURCES.items()):
             out.write(f'{v}  ../../../studies/{k}\n')

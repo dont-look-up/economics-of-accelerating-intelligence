@@ -4,6 +4,10 @@
 
 **15. Dezember 2026.** Dieser Zwischenbericht erklärt Ergebnisse der laufenden internationalen Forschungsreihe in Alltagssprache. Er ist als Einstieg gedacht. Er enthält ausgewählte Beobachtungen, Modellvergleiche und eine ergänzende Auswertung der Lieferketten. Die eigentliche Synthese muss auch die Einwände, Grenzen der Übertragbarkeit und die Abhängigkeit zwischen den Arbeiten berücksichtigen.
 
+### Präzisierungen der Lesefassung
+
+Die [erste Fassung](https://github.com/dont-look-up/economics-of-accelerating-intelligence/blob/2f730d2ec7a7810cc9c072715ab7bdab5f6e96ed/publications/v02/einblicke/KI-und-Arbeit-Zwischenstand.pdf) ist archiviert. Seite 3 trennt jetzt Monate bis zum nächsten Job von den Monaten, in denen eine Person als arbeitslos zählt. 145 ist die Zahl der Zeitfenster mit kürzerer Wartezeit. Seite 6 gibt den zusätzlichen Prüfaufwand gegenüber dem bisherigen Verfahren an und zeigt den alternativen Fall gleicher Prüfung. Seite 8 stellt die summierte Zusatzschuld der Kreditaufnahme inklusive Anschlussfinanzierung gegenüber. Über die Dauer der Verschuldung wurde nichts geschätzt. Auf Seite 10 betrifft der mittlere absolute Vorhersagefehler die Änderung der Quote offener Stellen. Die einfache Prognose einer unveränderten Quote steht jetzt daneben. Die zugrunde liegenden Studienzahlen bleiben gleich.
+
 ## Wie die Zahlen zustande kommen
 
 | Seite | Rechnung und Aussagegrenze |

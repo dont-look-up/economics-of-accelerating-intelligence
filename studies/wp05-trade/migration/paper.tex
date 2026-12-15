@@ -1,0 +1,521 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={When migrant earnings fall, how much money stops arriving?},
+  pdfsubject={WP05 T4. Philippine workers, Gulf employers and household remittances}}
+\paperhead{WP05 \enspace / \enspace T4}{Migrant earnings and household receipts}
+\newcommand{\smalltable}[1]{\par\smallskip\noindent{\sffamily\small\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\datafile}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\psaterms}{\href{https://psa.gov.ph/terms-of-use}{PSA terms}}
+\renewcommand{\draftdate}{15 December 2026}
+\begin{document}
+\opening{WP05 \quad T4}{When migrant earnings fall,\\how much money stops arriving?}
+{Filipino workers in the Gulf and the families they support}
+{Exploratory draft 0.2 \enspace / \enspace \draftdate}
+
+\noindent Suppose a Gulf employer automates a service and cuts the hours of
+Filipino workers. The Philippines can lose spending power even if every
+Philippine export contract stays in place. To measure that loss we need to
+know which workers sent money home, how much of the payment they maintain
+and what their families can buy with it.
+
+\statement{What the public figures allow}{Suppose one in ten Filipino workers
+in Saudi Arabia and the United Arab Emirates stops sending money for six
+months. The 2025 margins used here allow losses from zero to 40.52\% of
+all cash sent by covered workers worldwide. Under equal risk within the
+two destinations, the expected range shrinks to 0.35--5.62\%. The main
+unknown is which senders lose paid hours. We have no estimate of how
+many jobs AI will affect.}
+
+\section{Whose payment stops?}
+A smaller study shows why selection matters. De Arcangelis and Yang
+(2022, Tables 1, 5 and 7) followed Filipino migrants in Dubai and Sharjah
+in 2018--20. Suppose payments stop for a tenth of control-group person-weeks. The control mean of weekly transfers in Philippine pesos
+(PHP) was 2,338.50. The authors split migrants by reported monthly income
+before treatment, with the upper category starting at 3,001 UAE dirhams.
+The outcome sums transactions and limits extreme weeks at the 99th percentile
+of positive amounts. Zero-payment weeks count.
+
+\smalltable{Table 1 \quad Moving the same exposure across income groups}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Risk concentrated in & Mean PHP & Within group & Lost share & Half restored\\
+\midrule
+Lower income & 1,821.71 & 22.05\% & 7.79\% & 3.90\%\\
+All equally at risk & 2,338.50 & 10.00\% & 10.00\% & 5.00\%\\
+Higher income & 2,767.24 & 18.30\% & 11.83\% & 5.92\%\\
+\bottomrule
+\end{tabular*}
+\minor{Our calculation from the control means in column 3. Within group is the
+probability of interruption among eligible person-weeks. Both loss columns
+use the same denominator of total control payments.}
+
+\noindent If $\bar c_L,\bar c_H,\bar c$ are means on the same control weeks
+with common weighting, the implied high-income weight is $(\bar c-\bar c_L)/(\bar c_H-\bar c_L)=54.66\%$.
+Each group can accommodate the full shock. With equal risk inside group $j$,
+expected loss is $0.1\bar c_j/\bar c$. No wage elasticity enters this
+calculation. A permanent exit by a worker can disrupt many consecutive weeks.
+The next test uses workers over six months and drops equal risk.
+
+\smallskip\noindent\textbf{A household budget test.}
+To offset a lost fraction $\ell$ of money sent at constant prices and fees,
+uninterrupted payments must grow by $\ell/(1-\ell)$. The required increase is
+8.45\% under the first assignment and 13.42\% under the last. Even a full
+aggregate offset could bypass the households that lost money.
+
+\newpage
+\section{The survey records fewer workers and more cash per worker}
+The Philippine Statistics Authority (PSA) Survey on Overseas Filipinos covers
+workers who left within five years and worked abroad at some point between
+April and September. In the 2025 survey, that departure window ran from
+October 2020 through September 2025. A worker home on leave may qualify.
+Only workers with family still in the Philippines enter the report. A relative can answer on their behalf. The October household survey
+completed 45,246 of 45,482 eligible household interviews. These counts cover
+the survey frame, including households without an overseas worker.
+
+The current sampling design dates from October 2023. We compare the last two
+confirmed windows. The PSA's 29 October 2026 advisory validated the 9 October
+release without changes. The survey does not collect total pay, so a change in
+cash per worker can reflect hours abroad, wages, saving, family needs or the
+mix of workers.
+
+\smalltable{Table 2 \quad What families reported, April--September \hfill PHP billion unless shown}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Measure & 2024 & 2025 & Change\\
+\midrule
+Covered workers, millions & 2.19 & 2.05 & $-0.14$\\
+Sent cash, including all channels & 214.31 & 206.90 & $-7.41$\\
+\quad From workers in Asia &133.08&125.81&$-7.27$\\
+\quad From workers outside Asia &81.23&81.09&$-0.14$\\
+Carried home & 40.56 & 27.64 & $-12.92$\\
+Goods & 7.33 & 6.19 & $-1.14$\\
+\textbf{Total of sent cash, carried cash and goods} & \textbf{262.20} & \textbf{240.73} & $\mathbf{-21.47}$\\
+\midrule
+Sent cash per covered worker, PHP thousands &97.86&100.93&$+3.07$\\
+Sent cash per cash sender, PHP thousands &110.70&113.53&$+2.83$\\
+\bottomrule
+\end{tabular*}
+\minor{PSA releases 2026-330 and 2025-437, Figure 6 and discussion of Tables
+6--9. The regional rows partition sent cash. Changes and the final two rows
+are our calculations. The official headcount decline of 138,000 is consistent
+with the rounded levels shown.}
+
+\noindent Put $C=N\mu$, with $N$ in millions and mean sent cash $\mu$ in
+thousands of pesos, including zeros. Splitting the interaction equally gives
+\[
+ C_1-C_0=(N_1-N_0)\frac{\mu_0+\mu_1}{2}
+       +(\mu_1-\mu_0)\frac{N_0+N_1}{2}
+       =-13.91+6.50=-7.41.
+\]
+Sent cash fell 3.46\% while cash per covered worker rose 3.14\%. The share sending no cash fell from 11.6\% to 11.1\%. Using only implied
+senders gives $-12.73+5.32$. In each calculation a smaller count outweighs
+a higher mean. Neither component measures layoffs. A missed departure,
+earlier return or loss of eligibility can also shrink the count.
+
+\subsection{The choice of flow changes the diagnosis}
+Carried cash accounts for 60.2\% of the fall in the broad total. Among sent
+cash, bank mode fell by PHP 0.55 billion and money transfer services by
+9.92 billion, while other channels rose by 3.06 billion. The PSA's reported
+average remittance fell from PHP 128,610 to 127,460. We keep that broader
+measure separate. Our denominator covers every eligible worker and our
+numerator excludes cash carried and goods. The precise denominator for the
+published broader average could not be reconstructed from the release.
+
+\smallskip\noindent\textbf{Location and composition.} In Asia, the estimated
+number of covered workers fell from 1.632 million to 1.507 million and
+mean cash rose from PHP 81,567 to 83,498. Outside Asia the corresponding
+means were PHP 145,456 and 149,268. Both regions saw higher means while
+the lower-mean region also lost weight in the national average.
+
+\newpage
+\section{What two Gulf destinations reveal together}
+Saudi Arabia accounted for 24.1\% of all covered workers in 2025 and the
+United Arab Emirates (UAE) for 11.3\%. Both sit inside Asia's 73.5\%.
+Asia contributed 60.8\% of sent cash. Assigning each country's worker share
+to its transfers would already fail at the regional level.
+
+The accessible PSA releases report the regional amount and national cash
+brackets. The detailed workbooks could not be verified here. We therefore
+ask what follows from these particular margins alone. Suppose the brackets,
+geographic shares and sent cash describe the same weighted workers and the
+same six months. Each worker belongs to one place of work. There is no claim
+that these are the only margins a national statistical office could supply.
+
+\subsection{A lower bound from ordered cash amounts}
+Measure shares relative to all workers. In 2025, $b=0.383$ sent PHP 40,000
+to under 100,000, and $t=0.352$ sent at least 100,000. The other 26.5\%
+include the 11.1\% sending zero. At most $1-b-t$ of workers can be assigned
+below the first threshold and at most $1-t$ below the second. Thus any
+subset of size $x$ must send at least the following in PHP billion,
+with $[z]_+=\max(z,0)$ and $N=2.05$ million.
+\begin{equation}
+ L(x)=N\{40[x-(1-b-t)]_+ +60[x-(1-t)]_+\}.
+ \label{eq:floor}
+\end{equation}
+Let $a=0.735$ be Asia's worker share and $B=125.81$ its sent cash.
+The complement \emph{within Asia} must also meet its minimum, so a group
+of mass $x$ inside Asia has cash $C_x$ satisfying
+\begin{equation}
+ L(x)\le C_x\le B-L(a-x).
+ \label{eq:region}
+\end{equation}
+
+\smalltable{Table 3 \quad Cash consistent with the released margins \hfill PHP billion}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Worker locations & National share & Lower limit & Upper limit\\
+\midrule
+Saudi Arabia, 2025 &24.1\%&0&107.03\\
+UAE, 2025 &11.3\%&0&96.54\\
+\textbf{Both, 2025} &\textbf{35.4\%}&\textbf{7.30}&\textbf{116.30}\\
+Both, 2024 &34.3\%&2.80&125.11\\
+\bottomrule
+\end{tabular*}
+\minor{PSA releases, Figure 5 and discussion of Tables 6 and 8. Each row
+solves a separate allocation. The individual limits cannot be added.
+The 2024 inputs are $N=2.19$, $a=0.745$, $B=133.08$, $b=0.359$ and $t=0.330$.}
+
+\subsection{Why these limits are sharp with the stated information}
+Either country alone fits within the lowest brackets. Together they exceed
+that mass by 8.9 percentage points. Even at PHP 40,000 each, the excess
+requires PHP 7.298 billion. To approach either limit, assign every worker
+outside Asia to the highest bracket. Their observed mean exceeds PHP 100,000
+and enough top-bracket workers remain in Asia. Fill the group being minimized
+from the cheapest available brackets. The other group retains some of the
+open top bracket and can absorb the remaining Asian cash. The same argument
+works in 2024. A strictly positive small payment may approach zero, so these
+are limits in the closure. If the classifications differ, only $[0,B]$ survives
+from the regional cash total.
+
+\smallskip\noindent\textbf{A numerical check.} The residual share below
+PHP 40,000 and above zero is 15.4\%. Put the 26.5\% outside Asia in the
+top bracket, leaving 8.7\% of all workers in that bracket inside Asia.
+The minimum for the 38.1\% in Asia outside our two hosts then uses all
+26.5\% in the two lowest groups and 11.6\% in the middle group. It is
+$2.05\times40\times0.116=9.512$ billion, giving the upper limit in
+Table 3. The calculation assumes the residual represents low payments.
+If it also includes unclassified cases, the minimum still applies when the
+two higher brackets are known, but its sharpness would need rechecking.
+
+\newpage
+\section{A ten percent interruption among workers in the two hosts}
+Hold the baseline cohort fixed. Suppose one in ten workers in the pair
+ceases sending for the entire six-month window. Leave all other transfers unchanged.
+With $h=0.354$, the affected share of the national cohort is $d=0.1h$,
+roughly 72,600 people. We stipulate a complete interruption to measure what
+was at stake on these payments. An actual job loss may interrupt much less.
+
+\smalltable{Table 4 \quad Money lost from April to September \hfill PHP billion, 2025 amounts}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Assignment among workers in the pair & No recovery & Half restored\\
+\midrule
+Assign the Asian average to each & 6.06 & 3.03\\
+Assign the national average to each & 7.32 & 3.66\\
+Equal risk within the pair, expected & 0.73--11.63 & 0.36--5.81\\
+Any selection, PHP 250,000 ceiling & 0--18.14 & 0--9.07\\
+\textbf{Any selection, open top bracket} & \textbf{0--83.83} & \textbf{0--41.91}\\
+\bottomrule
+\end{tabular*}
+\minor{Rounded inputs. The first two rows assign the indicated mean to affected workers. The ceiling is an illustrative
+restriction on every worker's six-month cash. Recovery replaces a fixed
+fraction of forgone cash. No range is a confidence interval.}
+
+\noindent Under equal inclusion probabilities, expected lost cash is
+$0.1C_h$. Under unrestricted selection the relevant object is $C_d$.
+Equation~\eqref{eq:region} applied to $d=0.0354$ gives
+\[
+ L(d)=0,\qquad B-L(a-d)=125.81-41.984=83.826.
+\]
+One permissible assignment affects only workers who sent nothing. Another
+puts almost all the discretionary amount above the Asian minimum into the
+affected group. The upper limit equals 40.52\% of \emph{national} sent cash.
+At this limit, the affected workers would have sent an average of about
+PHP 1.16 million each in six months. The range reflects the missing upper
+tail. It carries no probability assessment.
+
+\subsection{Three checks on the size of the range}
+\record{Concentration.}{A cap of PHP 250,000 cuts the upper limit to
+$250Nd=18.1425$ billion, or 8.77\% of national cash. This allocation fits.
+Place all affected workers at the cap in the high bracket, keep workers
+outside Asia in that bracket and spread the remaining Asian amount across
+its bands. The replication tests construct feasible allocations with exact
+fractions. The cap was chosen after inspecting the published brackets.}
+\record{Population.}{Using 2024 instead gives an uncapped upper limit of
+PHP 92.72 billion for the pair. If the shock covers 10\% of \emph{all}
+2025 workers, the equal-risk expectation is PHP 20.69 billion and the
+unrestricted interval is zero to PHP 123.83 billion.}
+\record{Rounding.}{Across 128 corners moving seven published inputs by
+half their final displayed unit, the 2025 pair's baseline lower limit ranges
+from PHP 7.12 to 7.48 billion. The uncapped disruption upper limit ranges
+from 83.45 to 84.20 billion. Sampling error and reporting error can be larger.}
+
+\statement{The missing link}{The most useful next tabulation joins pre-shock
+remittance amounts and work location to the tasks of the workers who lose
+paid hours. A host total alone resolves the equal-risk calculation and still
+leaves the selection of workers open.}
+
+\smallskip\noindent\textbf{Duration matters.} A six-month interruption
+does not imply six months of lost employment. Workers can remit from
+savings, or wait until a contract ends. These data cannot compare adoption
+over one year with adoption over five years.
+
+\newpage
+\section{How much could a credible ceiling tell us?}
+What evidence would make a loss below 10\% of national cash defensible?
+Suppose each worker's total sent cash over six months has a known ceiling
+$K$, in thousands of pesos. Keep the previous two-host stress and allow
+any workers in the pair to be selected. Denote the positive share below
+40 by $l=1-z-b-t$, where $z$ is the share sending nothing.
+
+\subsection{The data rule out some attractive assumptions}
+Even if every worker paid at the top of their bracket, cash could reach
+only $N(40l+100b+Kt)$. Thus the limiting floor for $K$ is
+\[
+ K_0=\frac{C/N-40l-100b}{t}=160.417\quad\text{in 2025}.
+\]
+The two lower positive brackets exclude their upper endpoints, so $K$
+must exceed this value. For these margins every higher ceiling works.
+In the closure the interruption can cost anything from zero to
+\[
+ U(K)=\min\{NdK,\ B-L(a-d)\}.
+\]
+The first constraint prices every affected transfer at the ceiling.
+The second reserves the minimum needed by other Asian workers. At about
+PHP 1,155,105 the second takes over.
+
+\noindent\begin{tikzpicture}
+\begin{axis}[journal,width=\linewidth,height=6cm,xmin=0,xmax=1375,
+  ymin=0,ymax=46,xtick={0,250,500,750,1000,1250},ytick={0,10,20,30,40},
+  xlabel={Ceiling per worker over six months (PHP thousands)},
+  ylabel={National cash at risk (\%)},
+  legend style={at={(0.5,1.02)},anchor=south,draw=none,font=\sffamily\small},
+  legend columns=2,legend cell align=left,clip=true]
+  \fill[slate!12] (axis cs:0,0) rectangle (axis cs:160.417,46);
+  \node[rotate=90,font=\sffamily\footnotesize,text=slate] at (axis cs:80,24) {Infeasible};
+  \addplot[a,very thick] table[col sep=comma,x=cap_k,y=worst_pct]{audit/cap_2025.csv};
+  \addlegendentry{No recovery\quad}
+  \addplot[b,thick] table[col sep=comma,x=cap_k,y=half_pct]{audit/cap_2025.csv};
+  \addlegendentry{Half restored}
+  \draw[blue,thick,dotted] (axis cs:285.104,0)--(axis cs:285.104,10)--(axis cs:0,10);
+  \fill[blue] (axis cs:285.104,10) circle (2pt);
+  \node[anchor=west,font=\sffamily\footnotesize,text=blue] at (axis cs:305,9) {PHP 285,104};
+  \draw[sea,fill=white,thick] (axis cs:160.417,5.627) circle (1.6pt);
+  \draw[coral,fill=white,thick] (axis cs:160.417,2.813) circle (1.6pt);
+\end{axis}
+\end{tikzpicture}
+\minor{Figure 1 \quad Largest loss consistent with the 2025 survey margins.
+Open points show limits. The smallest possible loss remains zero throughout
+the feasible region. This extension followed inspection of the original results.}
+
+\noindent\textbf{Why this is feasible.} Near $K_0$, workers outside Asia
+can occupy a mix of the middle and highest brackets. Above PHP 194,376
+they can all occupy the top bracket while Asian workers still have enough
+capacity. In either case, reserve $d$ of the top group in Asia for those
+affected. Vary remaining payouts within their brackets to match the totals.
+The proof and exact optimization checks appear in \datafile{review.md}.
+
+\statement{A testable requirement}{With no recovery, a universal ceiling
+alone could guarantee a loss of at most 10\% only if it were about
+PHP 285,104 or less. A 5\% guarantee is impossible this way. Even at the
+limiting floor, the worst case is 5.63\% in 2025 and 5.75\% in 2024.
+Both targets are illustrations. No ceiling is estimated here.}
+
+\newpage
+\section{A different signal from the banking system}
+Bangko Sentral ng Pilipinas (BSP) records cash sent through the banking
+system by land- and sea-based workers. Its totals can include payments
+routed through intermediaries and workers beyond the survey's departure
+window. The survey records the channel the family names. A transfer
+operator can itself settle through a bank. Neither a ratio of these totals
+nor their difference identifies an informal share.
+
+\subsection{From dollars to the quantity of goods a payment can buy}
+Let $U_{ym}$ be unadjusted cash in US dollars, $F_{ym}$ the monthly average
+peso price of a dollar and $\pi_{ym}$ the Philippine year-on-year inflation
+rate in month $m$. For April through September use
+\[
+ I_y=\frac{\sum_m U_{ym} F_{ym}/(1+\pi_{ym})}
+             {\sum_m U_{y-1,m} F_{y-1,m}} .
+\]
+This averages matched real growth factors with prior-year peso weights.
+Each month has its own prior-year price reference. The index measures what
+the recorded money could buy at benchmark rates and national consumer
+prices. A particular household can face different rates, costs and prices.
+
+\noindent\begin{tikzpicture}
+\begin{axis}[journal,width=\linewidth,height=5.35cm,xmin=3.9,xmax=9.1,
+  ymin=-3,ymax=6.4,xtick={4,5,6,7,8,9},xticklabels={Apr,May,Jun,Jul,Aug,Sep},
+  ytick={-2,0,2,4,6},ylabel={Year-on-year change (\%)},
+  legend style={at={(0.5,1.04)},anchor=south,draw=none,font=\sffamily\small},
+  legend columns=3,legend cell align=left]
+  \draw[slate!70] (axis cs:3.9,0)--(axis cs:9.1,0);
+  \addplot[blue,thick,dashed,mark=square*,mark size=1.5pt] table[col sep=comma,x=month,y=usd25]{results/chart.csv};
+  \addlegendentry{2025 dollars\quad}
+  \addplot[sea,very thick,mark=*,mark size=1.8pt] table[col sep=comma,x=month,y=real25]{results/chart.csv};
+  \addlegendentry{2025 real pesos\quad}
+  \addplot[coral,thick,dotted,mark=triangle*,mark size=2pt] table[col sep=comma,x=month,y=real26]{results/chart.csv};
+  \addlegendentry{2026 real pesos}
+\end{axis}
+\end{tikzpicture}
+\minor{Figure 2 \quad Bank cash rose in dollars in each month of 2025 shown.
+The real peso comparison fell in May, June and July. Each line connects
+monthly observations. Sources are BSP cash transfers, BSP Table 12 and
+PSA headline inflation (release 2026-351, Table B). The 2025 and 2026 bank
+data are preliminary.}
+
+\smalltable{Table 5 \quad Six-month bank growth relative to the same months one year earlier}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Year & USD & Nominal PHP & Real PHP & Equal months & 1\% extra loss\\
+\midrule
+2025 &3.41\%&1.92\%&0.55\%&0.56\%&$-0.46$\%\\
+2026 &2.05\%&10.60\%&3.72\%&3.70\%&2.68\%\\
+\bottomrule
+\end{tabular*}
+\minor{Bank data only. The final column multiplies the matched index by 0.99.
+The additional reduction is hypothetical. No observed charge is deducted twice.}
+
+\noindent Monthly dollar totals sum to 17,006, 17,586 and 17,947 million
+respectively in 2024--26. Subtracting March cumulative totals from
+September gives differences of at most one million from these sums. In
+2025, half-unit input rounding gives 0.46--0.63\% real growth, or
+0.48--0.60\% respecting monthly cumulative totals too. A common
+deterioration of $1-1/I_{2025}=0.54\%$ in the fraction reaching families
+would erase the gain. The 2026 threshold rises to 3.58\%.
+
+\smallskip\noindent\textbf{Which trend?} In 2025 nominal bank cash rose in
+pesos while surveyed sent cash fell, even before deflation. The sign gap is
+consistent with different populations, a channel shift or reporting error.
+The more inclusive BSP \emph{personal remittances} series already combines
+net compensation with personal and capital transfers. Adding it to bank
+cash would count the same resources more than once.
+
+\newpage
+\section{What a host labor shock can change}
+\subsection{The recorded source can be a clearing location}
+Annual BSP cash recorded against the Saudi--UAE pair rose from USD
+3.741 billion to 3.980 billion in 2024--25, up USD 239.645 million or
+21.0\% of the national increase. Excluding the largest source, the US
+(39.7\% of 2025 cash), raises measured growth from 3.31\% to 4.93\%.
+
+The BSP warns that correspondent banks and transfer headquarters
+can determine source labels. Let $T_y$ denote national dollars and $G_y$
+the pair's recorded amount. If at most $\delta T_y$ can cross the pair's
+boundary through mislabeling, true origin amounts can range from
+$G_y-\delta T_y$ to $G_y+\delta T_y$, clipped to $[0,T_y]$. Every endpoint
+preserves national cash by reassigning the same dollars to the other side.
+
+\smallskip\noindent\textbf{How little routing uncertainty matters?}
+If errors can change direction each year, growth is assured only for
+$\delta<(G_{25}-G_{24})/(T_{25}+T_{24})=0.342\%$ (rounded).
+At an illustrative 0.5\% of national dollars, the change ranges from
+$-111$ to $+590$ million. No error rate is estimated.
+Annual cash recorded against the UAE rose 7.63\%, while implied survey
+counts fell from 272,000 to 232,000. Windows and populations differ.
+These data cannot narrow the six-month survey bounds.
+
+\subsection{Separate employment, pay and the decision to remit}
+Let $wH$ be paid earnings, $D$ taxes and other living costs and
+$\Delta S$ net saving, negative when drawing assets or borrowing.
+With no other income the transfer budget including charges is
+$wH-D-\Delta S$. Lower saving can offset lost earnings.
+Returning home may shift money into carried cash and change household size.
+
+For a gross payment $G$ in host currency, sender fee $f_s$, effective
+conversion rate $e$ in pesos per host unit, local fee $f_r$ and local price
+index $P_r$, the family's real receipt is $[e(G-f_s)-f_r]_+/P_r$.
+The effective rate embeds the spread. An observed net receipt needs no
+second deduction. Fees and rates can vary with payment size.
+
+\record{Hiring and pay need not move together.}{McKenzie, Theoharides
+and Yang (2014, Table 2, panel A) relate new Philippine overseas contracts and
+contract wages to destination GDP over 1992--2009. The log coefficients
+are 1.522 (country-clustered standard error 0.501) for contracts and
+$-0.041$ (0.137) for mean pay. The evidence concerns new hires and
+business cycles. It cannot identify an AI effect on incumbent workers.}
+\record{Transfers can be smoothed.}{Joseph, Nyarko and Wang (2018)
+link UAE payroll to transfers. Responses depend on the sign and visibility
+of income changes. In the 2020--21 app follow-up, Innovations for Poverty
+Action reports partial transmission of income losses and little response
+to recipient hardship. Both could move together in the pandemic.}
+\record{Exchange rates can change behavior.}{Yang (2006, 2008) exploits
+variation across migrants' locations in the Asian financial crisis.
+Favorable currency changes reduced returns on average and increased
+remittances and educational investment. Fixed-quantity currency conversion
+misses those margins. A lasting occupational change can also have a
+different effect from a currency shock.}
+
+\statement{Residence governs the accounts}{For a Philippine resident working for a Gulf firm, cross-border pay
+already enters Philippine primary income. Moving money home creates no
+second income. A Gulf resident's local pay stays in Gulf income. A current
+transfer raises recipient disposable income. Capital transfers are separate.
+The host records production in both cases.}
+
+\newpage
+\section{From payments to welfare}
+\subsection{What reaches family members?}
+In the UAE study, transaction reports from migrants, households and a
+transfer provider differ. Recalculating two raw twelve-week comparisons
+in De Arcangelis et al.\ (2023, Table 1) gives the following ratios of
+weekly amounts.
+
+\smalltable{Table 6 \quad Reporting checks in the UAE--Philippines corridor}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Comparison & Means in PHP & Ratio & Approx.\ 95\% interval\\
+\midrule
+Recipient over migrant & $2{,}432.93/3{,}159.41$ &0.770&0.723--0.818\\
+Migrant over provider & $2{,}693.40/2{,}858.40$ &0.942&0.829--1.055\\
+\bottomrule
+\end{tabular*}
+\minor{Normal intervals use reported bootstrap standard errors of 0.0242 and
+0.0577. The first comparison has 1,377 matched pairs. The second uses
+different samples of 721 and 1,979. Multiplying the ratios together or
+correcting the national survey by one of them would require more evidence.}
+
+\noindent The experiment randomized access to payment labels. Its regression
+with participant and week fixed effects estimated a weekly effect of PHP $-29.78$ with a standard error
+of 122.03, an approximate 95\% interval from $-269$ to $+209$.
+The authors find no overall increase in spending on migrants' preferred
+uses. Effects on transfers were larger among initially small senders.
+The consumption response to a wage loss remains unknown. Of 8,248 initially recruited, 4,458 were retained
+and 4,451 enter the amount regressions. The study and its follow-ups
+draw from the same project. The two income groups in Table 1 cover 61,854
+and 76,073 person-weeks across both treatment arms. Baseline income
+was observed, so the contrast can also reflect occupation, family size
+or selection into the app.
+
+\subsection{What would identify the AI channel?}
+Record tasks, hours, transfers and recipient resources before adoption.
+Follow the original cohort through renewal, nonrenewal and return, including
+workers whose earnings fall to zero. Randomly phased installation at
+comparable employers could identify changes in net receipts and consumption
+if timing is independent of demand and training. Check pre-trends, hiring
+before rollout, supplier effects, visa rules and currencies. Timing chosen
+in anticipation of layoffs would confound the comparison.
+
+In 2025, 16.1\% of all covered workers were in service and sales. Their
+overlap with the two hosts can be anywhere from zero to the full 16.1\%
+using the two shares alone. Occupational membership also leaves the
+tasks and paid hours displaced unknown. This is why a Philippine service
+export loss and this transfer calculation cannot be added to forecast a
+change in household welfare.
+
+\smallskip\noindent\textbf{Decision.} For emergency support, target the
+change in net resources of households that depended on the affected
+worker. For foreign-exchange planning, monitor actual settlement flows.
+A rising national bank total cannot rule out severe household losses.
+
+\subsection{Sources and reproducibility}
+\begingroup\small
+\noindent PSA, \emph{Survey on Overseas Filipinos}, 2024--25, Technical Notes
+and advisory 26SSSS06-120 (\psaterms{}, \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}).
+BSP data originate from BSP publications and are available free on its website.
+We transcribed and transformed the figures. Neither agency endorses this work.
+IMF, \emph{BPM6}, Appendix 5, Table A5.2. See \datafile{sources.csv} for references,
+\datafile{protocol.md} for design and \datafile{README.md} for replication.\\[4pt]
+\textcolor{slate}{\sffamily\statusline}
+\endgroup
+\end{document}

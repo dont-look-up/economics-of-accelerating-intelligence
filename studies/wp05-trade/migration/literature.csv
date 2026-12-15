@@ -1,0 +1,8 @@
+source,comparison,unit,numerator,denominator,estimate,se
+L3,recipient_over_migrant_12wk,PHP_weekly_ratio,2432.93,3159.41,0.7701,0.0242
+L3,migrant_over_admin_12wk,PHP_weekly_ratio,2693.40,2858.40,0.9423,0.0577
+L4,weekly_labeling_ITT,PHP_weekly_winsorized,,2338.500,-29.784,122.030
+L4,labeling_low_income,PHP_weekly_winsorized,,1821.709,15.825,162.837
+L4,labeling_high_income,PHP_weekly_winsorized,,2767.242,-56.196,177.163
+L5,log_contracts_log_gdp,elasticity,,,1.522,0.501
+L5,log_mean_wage_log_gdp,elasticity,,,-0.041,0.137

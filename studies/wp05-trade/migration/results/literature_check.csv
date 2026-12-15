@@ -1,0 +1,8 @@
+comparison,unit,recalculated_ratio,lower95,upper95
+recipient_over_migrant_12wk,PHP_weekly_ratio,0.770058333676,0.722668,0.817532
+migrant_over_admin_12wk,PHP_weekly_ratio,0.942275398825,0.829208,1.055392
+weekly_labeling_ITT,PHP_weekly_winsorized,,-268.9628,209.3948
+labeling_low_income,PHP_weekly_winsorized,,-303.33552,334.98552
+labeling_high_income,PHP_weekly_winsorized,,-403.43548,291.04348
+log_contracts_log_gdp,elasticity,,0.54004,2.50396
+log_mean_wage_log_gdp,elasticity,,-0.30952,0.22752

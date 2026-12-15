@@ -1,0 +1,4 @@
+year,status,total_thousand_usd,usa_thousand_usd,saudi_thousand_usd,uae_thousand_usd,cumulative_march_m,cumulative_september_m,source
+2024,unflagged,34492616,14013899,2219250,1521332,8219,25226,BSP-11+BSP-OF
+2025,preliminary,35633784,14146470,2342884,1637343,8444,26030,BSP-11+BSP-OF
+2026,preliminary_to_september,,,,,8680,26626,BSP-OF

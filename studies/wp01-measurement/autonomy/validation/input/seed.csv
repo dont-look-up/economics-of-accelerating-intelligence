@@ -1,0 +1,15 @@
+doc,segment,occurrence,flag_H,flag_U,flag_S,N,H,U,S
+1,8,1,nld,both,both,67,83,83,83
+13,6,1,ita,both,both,50,33,33,50
+16,3,1,both,both,both,83,100,100,100
+20,1,1,nld,both,ita,0,33,33,33
+20,7,1,none,both,none,0,58,50,25
+20,7,2,nld,both,ita,0,58,50,25
+22,1,1,both,both,both,50,50,83,67
+23,4,1,nld,both,none,100,100,83,50
+31,2,1,nld,both,none,17,33,17,33
+34,7,1,nld,both,nld,17,50,33,67
+37,4,1,both,both,both,67,83,67,83
+43,5,1,both,both,both,50,83,67,83
+48,5,1,nld,both,nld,67,50,83,83
+total,,,65,100,62,44,63,60,60

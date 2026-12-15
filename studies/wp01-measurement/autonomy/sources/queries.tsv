@@ -1,0 +1,29 @@
+request	terms	returns	queries
+031	2	10	site:openai.com GDPval answer quality time human graders measured human review tasks 2026 || site:arxiv.org GDPval speed cost execution 44 occupations full benchmark human reference hours review AI grading cost
+032	2	10	site:arxiv.org remote labor index 2.0 frontier agent automation 2026 public test paid tasks hours human evaluators || site:scale.com "Remote Labor Index" 2026 AI benchmark economics tasks automated human time review
+033	2	10	site:arxiv.org "APEX-Agents" task cost human experts months usage benchmark || site:arxiv.org 2026 economic AI benchmarks expert work real-world paid labor verification effort autonomous cost task economics standardized automation rate expert
+034	2	10	site:openai.com Upwork AI autonomous work clients benchmark quality cost review time || site:anthropic.com economic index 2026 task success expert time cost review revisions economic benchmarking reported pricing autonomous
+035	2	10	AI agent 中国 企业办公 能力评估 基准 人工 复核 时间 2026 任务 自动化 经济 || 智能体劳动力 测评 远程劳动指数 大模型 自动化 成本 雇佣 专家 人时 实际生产力
+036	2	10	自動翻訳 人手修正 時間 翻訳品質 誤訳 ポストエディット 実験 機械翻訳 手直し 2025 2026 || traducción automática evaluación de calidad lingüística posedición errores productividad tiempo traductores profesionales estudio calidad 2026
+037	2	10	Übersetzungsqualität KI Zeit Postediting Qualität Nachbearbeitung Studie Honorar Zeichen Branchen Bericht BDÜ Übersetzung 2025 2026 || sistema de tradução automática tradutores estudo produtividade avaliação qualidade tempo pós-edição português tradução humana erros
+038	2	10	site:aclanthology.org 2026 postediting commercial AI cost quality LLM post editing enterprise 71262 critical major errors || site:aclanthology.org 2026 quality estimation selective prediction risk translation automated acceptance guarantees no human review critical errors
+039	2	10	"0.003" "翻訳" "検証" ロゼッタ センテンス数 検証数 母数 検証方法 || site:rozetta.jp "0.003" サンプル 何件 マニュアル 翻訳 検証 誤訳 2026
+040	2	10	ロゼッタ 完全自動翻訳 最高精度 0.003% 評価対象 抽出件数 文数 検証 データ 10月 2026 || ロゼッタ 完全自動翻訳 0.003 検証 方法 独立 第三者 評価 文数 何文 サンプル数
+041	2	10	"risk" "machine translation" publishability false positive professional translators selective risk estimation quality review automation WMT 2026 || site:aclanthology.org "publishability" "quality estimation" human "risk" post-editing human annotation 2026 WMT selection
+042	2	10	"19,648" "日立建機" "翻訳"  ロゼッタ 0件 校閲 英語 2026 || site:hitachicm.com ロゼッタ 19648 翻訳 AI マニュアル 点検 2026
+043	2	10	"明確な誤訳" "10万センテンス" 社内検証 完全自動翻訳 2026 ３件 文書数 || "日立建機" "完全自動翻訳" チェック メンバー データ AI 10万 11月 12月 2026
+044	2	10	site:metareal.jp 2026 10 15 決算説明資料 ロゼッタ グループ 2026 Q2 || site:rozetta.jp "センテンス" "0.003" 10万センテンス 精度 11月
+045	2	8	"10万センテンス／3文書" "翻訳" site:rozetta.jp || "10万センテンス" "3文書" ロゼッタ 翻訳結果 自動完成モード
+046	2	9	"MetaRozetta" "3文書" "0.003%" 何文書 評価 10万 || ロゼッタ "三文書" 自動翻訳 "19648" 日立建機 レビュー
+047	2	10	site:aclanthology.org "DivEMT" "translation quality" 2025 2026 published errors evaluation reanalysis independent post-editing concern reference || "DivEMT" 2026 neural machine translation post editing efforts time measured productivity quality independent ratings field multilingual human postediting LLM
+048	2	10	"DivEMT" site:arxiv.org DivEMT quality changes post-editing human translation release || "DivEMT" site:aclanthology.org repeated tests post-edit efficiency errors 2026 quality direct assessment adequacy
+049	3	10	site:aclanthology.org "FLORES" test accuracy errors English human references professional critical mistakes translation languages || site:aclanthology.org post editing alternative translations benchmark correctness inter-annotator variation professional productivity evaluation WMT || site:aclanthology.org quality evaluation English FLORES 101 bias errors calibration
+050	3	10	site:nber.org language machine translation economic productivity quality professional time price AI tasks 2026 || site:ideas.repec.org machine translation wages translators artificial intelligence 2026 productivity employment professional translators machine || site:cepr.org machine translation quality shift exports wages trade hours labour AI
+051	3	10	site:ssrn.com 2026 AI translation post editing market economic wages output human productivity exposure studies professional || site:openalex.org "DivEMT" productivity editing translation errors professional technology || site:crossref.org "DivEMT" translation time post editing
+052	2	10	"Scaling Laws for Economic Productivity" "Merali" replication data 2026 translator LLM human edited machine translations || "Scaling Laws" translation "Merali" 2026 peer-reviewed result revision retraction
+053	2	10	translated "Ai" economics reassessing machine translation employment wages causal evidence Google translate losses in translation 2026 CEPR "translators" 2026 || site:nber.org machine translation impact human language adoption wages employment translators losses
+054	2	10	"DivEMT" postediting productivity translation costs QE evaluation human professional license GitHub FLORES || site:aclanthology.org "QE4PE" human annotation manual errors table 2025
+055	2	10	site:openai.com GDPval tasks human 2026 2025 70.9% experts 44 occupations gpt-5.4 || site:arxiv.org APEX-Agents GDPval 2026 grading robustness test human critique performance economic benchmark evaluation artists AI
+056	2	10	GDPval 2026 "$86" "109" "404" Table 2 speed "1.39" model review retries conditional dependence analysis arxiv || "GDPval" "1.39" replication assumptions repeated tries reviewer cost econometrics "404" time review speed benchmarking
+057	1	4	site:github.com/facebookresearch/flores "Flores-101" "licensed" "Creative Commons Attribution"
+058	1	10	"FLORES-101" "licensed" CC BY SA dataset devtest benchmark previous releases 101 languages

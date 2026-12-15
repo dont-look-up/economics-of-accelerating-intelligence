@@ -1,0 +1,1383 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={Can the publisher remove the reviewer?},
+pdfsubject={Standard hours, review, acceptance and prices in multilingual translation}}
+\captionsetup{hypcap=false}
+\paperhead{WP01-A \enspace / \enspace Task measurement}{Can the publisher remove the reviewer?}
+\newcommand{\ev}[1]{{\sffamily\color{sea}\small[#1]}}
+\newcommand{\fullsection}[1]{\clearpage\section{#1}}
+\newcommand{\fullsub}[1]{\clearpage\subsection{#1}}
+\newcommand{\nmfile}[1]{{\small\texttt{\detokenize{#1}}}}
+\newcommand{\fig}[2]{\par\medskip\noindent\begin{minipage}{\linewidth}\centering%
+  \input{figures/#1.tex}\par\captionof{figure}{#2}\end{minipage}\par\smallskip}
+\newcommand{\src}[3]{\par\smallskip\noindent\hangindent=2.4em\hangafter=1\makebox[2.4em][l]{\textbf{\color{sea}#1}}\href{#2}{#3}\par}
+\setcounter{secnumdepth}{2}
+\setcounter{tocdepth}{2}
+\newcommand{\barow}{\rowcolor{fog}}
+\pdfcompresslevel=9
+\linespread{1.195}
+\renewcommand{\arraystretch}{1.205}
+\begin{document}
+\opening{WP01-A \enspace / \enspace MEASUREMENT}
+{Can the publisher remove the reviewer?}
+{What faster translation buys in hours, quality and price}
+{Research draft 0.2 \enspace / \enspace 15 December 2026}
+
+\noindent A publisher has the same English texts to deliver in six languages. A machine
+can produce a first draft almost immediately. How much paid work remains? Could
+a publisher send some of those drafts directly to readers? How much of a price
+reduction could the time saved finance?
+
+We reconstruct the DivEMT assignment to 18 professionals. On the same texts
+an unaided translation took 95.29 human hours across the six languages.
+Starting from Google Translate took 58.70. Starting from mBART-50 took
+73.07. The first system thus released 38.40\% of measured time. More than three quarters
+of that gain came on sentences the professionals \emph{changed}.
+Even drafts left unchanged took 2.42 hours of work. \ev{A01--04}
+
+\statement{Test on articles set aside}
+{Suppose the publisher wants to bypass review on at least 10\% of unaided
+hours while preserving the assigned editor's wording on 95\% of that
+work. A rule based on agreement between the two drafts declines every case.
+Even allowing exact knowledge of test outcomes within language and agreement
+groups only 1.72\% and 0.53\% of hours qualify, respectively.}
+
+\noindent Another wording may be just as good. Another study placed known
+serious errors in translations. Even when a system highlighted all these
+problems, 31 of 78 review opportunities produced no edit to the problem.
+Conversely, a supplier in Japan reports only three clear mistranslations in
+100,000 sentences on selected manuals. These two checks test different
+ways a conclusion about quality could be wrong. \ev{A05--10}
+
+At specified US wage and service prices, time saved on the Arabic and
+Vietnamese orders finances reductions of at most 5.07\% and 6.34\% before
+additional costs. Prices and work records come from separate sources.
+The evidence supports a large saving on a reviewed product. The cost per
+autonomously delivered hour of adequate quality remains unidentified.
+\ev{A11--14}
+
+\minor{\textbf{Scope.} English into Arabic, Dutch, Italian, Turkish, Ukrainian and
+Vietnamese. Historical controlled work, retrospective evaluation and conditional
+cost accounting. The experiment did not assign unattended delivery. No
+economy-wide adoption or current-model success rate follows.}
+\minor{\statusline\enspace \href{\gitroot/tree/main/studies/wp01-measurement/autonomy}{Data,
+checks and German summary}.}
+
+\fullsection{What counts as an hour of autonomous work?}
+
+\noindent A buyer pays for a delivery. A worker sells time, an output or both.
+A machine provider sells access. To put those accounts on a common scale
+requires a counterfactual human time for each delivered unit and a rule for
+which deliveries count. Giving every sentence one vote would assign a short
+caption as much weight as a difficult paragraph. Giving every second of today's
+post-editing one vote would make a task disappear as soon as it was automated.
+
+For source and target pair \(i\), let \(h_i>0\) be observed unaided hours
+and \(H=\sum_i h_i\). A standard hour here means an hour on \emph{this}
+unaided assignment, including person and task variation. It need not be the
+time of the same person who sees the draft. Fix the article, target, service
+and delivery criterion before comparing systems. Let \(e_i\) be human hours
+with the draft, \(E=\sum_i e_i\), and \(A_i\) indicate a release with no
+case-specific human work through delivery. Let \(Q_i\) mark that product
+meeting the specified quality level. Two relevant fractions are
+\[
+     S=1-E/H,\qquad
+     Z=\frac{\sum_i h_i A_i Q_i}{H}.                       \tag{1}
+\]
+\(S\) measures recorded labor released at fixed volume. Equal quality
+requires separate evidence. \(HZ\) measures standard hours actually delivered
+autonomously at the required quality. A required human sign-off rules out \(A_i=1\)
+even when no correction is made. A separate audit after release can measure
+quality without entering the release decision. Standing oversight still costs
+resources. With a policy allowing human verification, remove that restriction
+from \(A_i\), report the accompanying human hours, and label the output
+\emph{assisted}. The distinction is economically testable.
+
+\subsection{Why a decision on release matters}
+If a machine is twice as fast before review, a reviewer can still consume
+more than the time saved. Alternatively, the machine could do the hard part
+while the professional makes a few indispensable corrections. In that case
+time falls sharply and autonomous delivery remains rare. A third possibility
+is that professional discretion produces changes buyers would never require.
+The following tests separate these mechanisms where the data permit.
+
+\begin{itemize}
+\item Measure matched hours, split them by whether the reviewed wording
+changed, and ask whether two drafts can reproduce the recorded decisions.
+\item Challenge those decisions with independent wordings, known errors,
+fresh professional ratings elsewhere and a recent commercial claim.
+\item Price the time released and calculate the extra costs that exhaust
+the saving. Reconstruct a second work benchmark to test whether repeated
+attempts necessarily improve a reviewed workflow.
+\end{itemize}
+\minor{\textbf{Evidence convention.} A-numbers trace claims to files in the
+replication archive. Other bracketed letters identify sources on the last two pages.
+Separate samples never enter a pooled success probability.}
+
+\fullsection{The same article in three workflows}
+
+\noindent DivEMT commissioned professional translation under controlled
+conditions. Each of 18 translators had at least three years of translation
+experience and one year of post-editing experience. Three per target language
+worked on the same set of short English texts. For a given language and
+document, one translated from scratch (HT), one saw a Google Translate
+draft (PE1) and one an mBART-50 draft (PE2). Assignment varied by document.
+The sequence discouraged the same mode on consecutive documents. Actual
+processing order was not guaranteed. No one repeated the same assigned
+source in all three modes. \ev{D1--D2}
+
+The instruction called for publishable work. It allowed self-review
+and discarding the draft to start afresh. Source article links supplied
+context, and external machine translation was prohibited. Time was to be
+recorded in the active editing unit. A user can still read, search or pause
+outside that unit. The clock excludes much of commissioning, scheduling
+and delivery. The unfamiliar interface and limited context matter. The study
+paid providers their requested rate for all words as new. It did not measure
+the market price a customer would accept for either version.
+
+\subsection{A checkable denominator}
+After a five-document practice assignment the main archive contains 430
+English sentences in 107 documents, each three to five sentences long. Every
+source has 18 corresponding records, or 7,740 rows. A document here means
+that assigned excerpt. We join the original FLORES-101 text, six reference
+translations and FLORES-200 metadata by source line number, requiring exact
+English matches and consistent article links. The shared source makes the
+six directions comparable on content. Genre comes from the metadata.
+\ev{D3, A01}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Basket & Sources & Excerpts & Direction pairs & Words & HT hours\\
+\midrule
+Full assignment &430&107&2,580&55,248&103.32\\
+Printed exclusions &414&107&2,484&52,866&95.47\\
+\barow Main (B) &413&107&2,478&52,752&95.29\\
+Complete only (D) &377&94&2,262&48,264&87.75\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{One direction pair is one sentence and one target language. Words count
+the English text once per direction. HT and both PE modes cover each pair.
+Some excerpts in B are incomplete. Reconstructed from \ev{D1--D3}.}
+
+\noindent The paper's Appendix D refers to 17 exclusions but prints 16
+identifiers. The archived notebook adds 132. An independent rule excluding
+a sentence in every language and mode when \emph{any} event clock reaches
+45 minutes gives exactly the notebook set. D removes every affected excerpt.
+The notebook rule can condition on treatment outcomes. Results for all
+sentences remain essential. B is the replication target. \ev{A01}
+
+\fullsub{What faster work means at fixed volume}
+
+\noindent For excerpt \(d\), divide source words by recorded minutes.
+On B we recover all 18 median word rates in the published Table 4 within
+0.05 word per minute, and all 12 median percentage gains within half a
+point. The printed exclusions alone miss two rates and one gain. For a
+fixed order, using the published median speed improvement \(g\) to infer
+a saving of \(g/(1+g)\) can give a different answer.
+\[
+  \underset{d}{\operatorname{median}}\,(h_d/e_d-1)
+     \quad\text{and}\quad
+  1-\frac{\sum_d e_d}{\sum_d h_d}
+     =\sum_d\frac{h_d}{H}(1-e_d/h_d)
+                                                        \tag{2}
+\]
+answer different questions. The first describes a typical excerpt's
+rate gain. The second weights each excerpt's time saving by unaided time.
+Neither the ratio of median rates nor the median gain supplies these
+weights. \ev{A01--02}
+
+\fig{wage}{Percentage of unaided hours released. Hollow squares transform
+the published median speed gain. Filled circles use total times on the
+identical texts. A line connects the two measures in each direction.
+Source \ev{D1}, Table 4 and \nmfile{tables/timing.csv}.}
+
+\noindent In Arabic the published PE1 rate gain is 84\%. That translates to
+45.65\% on a typical excerpt versus 29.99\% on all recorded work. In Turkish
+the comparable figures are 25.37\% and 40.33\%. Six of twelve discrepancies
+reach the prespecified five-point materiality threshold. The sign varies.
+A single correction factor would give the wrong advice to at least one
+of those two buyers.
+
+\subsubsection{The cost of the slower excerpts}
+Across 642 excerpt--target pairs, PE1 finished later on 156. Gains elsewhere
+sum to 48.15 hours, against 11.56 lost here. The net 36.59 hours imply a
+62.34\% increase in measured throughput at fixed hours, assuming the work
+and its quality could be replicated. For PE2, the corresponding figures
+are 237 slower pairs, 38.75 hours gained, 16.53 lost, 22.22 net and
+30.40\% higher throughput. Selecting only the winners would require
+knowing which assignments will take longer before starting. \ev{A02}
+
+\fullsub{Which gains survive changes of clock and staff?}
+
+\noindent The claim of a material gain in every direction survives the seven
+specifications for PE1. Its smallest gain is 14.38\%. It fails for PE2. On
+all sources without exclusions Arabic takes 15.44\% longer than unaided work.
+Even capping each long clock separately leaves a loss. We cannot classify a
+long session as research, rework or interruption from its duration alone.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & HT hours & PE1 saved & PE2 saved & PE2 Arabic\\
+\midrule
+\barow B, notebook &95.29&38.40&23.32&4.04\\
+Common 45-minute screen &95.29&38.40&23.32&4.04\\
+Printed list &95.47&38.38&22.44&4.04\\
+All timers uncapped &103.32&33.05&13.57&$-15.44$\\
+All capped at 45 minutes &102.06&34.75&19.03&$-4.75$\\
+D, complete excerpts &87.75&40.41&22.80&5.28\\
+B, alternative editing clock &93.84&37.45&22.13&3.49\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Savings are percentages of the corresponding HT time. The final row
+uses \nmfile{edit_time} in seconds on B in place of \nmfile{event_time} in
+milliseconds. A first implementation kept the omitted rows on this
+auxiliary clock. The corrected row and its implications are used throughout.
+\ev{A03, A15}}
+
+\subsubsection{Workers, directions and topics}
+For a different weighting of workers, calculate each translator's seconds
+per word separately by mode, average these ratios equally within a language
+and compare modes. For Arabic this gives 25.58\% on PE1 and 3.12\% on PE2.
+Dropping any one of three professionals before that calculation gives
+11.84 to 39.01\% and \(-16.71\) to 17.48\%, respectively. Each deletion
+also changes the sentences assigned to the mode. An individual's causal
+contribution cannot be recovered from this exercise.
+
+Equal weight on each language's saving yields 39.24\% and 22.18\%.
+Leaving one language out of the pooled order gives 34.97--40.96\% and
+18.27--26.62\%. Dropping one source article everywhere gives
+37.47--39.18\% and 22.44--24.75\%. Within the same six directions, savings
+range from 32.07\% and 17.48\% for Wikivoyage to 42.55\% and 27.20\%
+for Wikinews. Wikibooks lies between them at 39.59\% and 24.35\%.
+
+These are perturbations of a finite assignment. No representative sampling
+probabilities exist for workers, languages or articles. A conventional
+standard error computed from 2,478 independent sentences would miss both
+recurring people and shared documents. Nor is this an estimate of progress
+per year. Both machines face one historical basket. \ev{A03}
+
+\fullsection{The professional who makes no change}
+
+\noindent Let \(U_i=1\) when the input draft and that editor's final text
+agree after Unicode NFC normalization and whitespace consolidation.
+Literal equality yields the same counts. Zero recorded token edits is a
+different criterion. On PE1 it holds for 375 cases versus 369 unchanged
+strings. On PE2 it holds for 104 versus 102. Equal weighting of translators'
+PE1 no-edit rates gives 28.44\% for Dutch, 22.47\% for Italian, 2.44\% for
+Ukrainian and 1.22\% for Vietnamese. These clarify the approximate 25\%
+and 3\% contrasts in the discussion of Figure 4 in \ev{D1}.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+ & Count & Sentences & Words & HT hours & PE hours & PE time used\\
+\midrule
+PE1 &369&14.89\%&13.62\%&11.61\%&4.12\%&2.42 h\\
+PE2 &102&4.12\%&3.44\%&2.67\%&1.68\%&1.23 h\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Shares of B for unchanged strings. The last column gives the observed editing
+time for these cases.
+\ev{A04}}
+
+\noindent Every unchanged string took positive time. The records show keys
+on 166 and 39 of those cases and multiple visits on 18 and 7. An editor
+can check terminology, reconsider an alternative and return to the
+original. Assigning zero time to a lack of final changes would erase real
+work. Conversely, weighting by current editing time understates the original
+volume of tasks that now take little time.
+
+\fig{changed}{Savings by final wording, in percentage points of unaided
+time. Orange is \(\sum_i(h_i-e_i)U_i/H\). Green or blue is the contribution
+on changed drafts. In Dutch PE2 unchanged cases cost an additional 1.34
+points, shown left of zero. \nmfile{tables/acceptance.csv}.}
+
+\noindent Changed cases account for 29.33 of 38.40 points under PE1 and
+21.93 of 23.32 under PE2. Across the 564 complete target excerpts in D,
+only four and three, respectively, had no wording changes anywhere. They
+represent 0.56\% and 0.40\% of their basket's unaided hours. A customer
+buying finished documents faces a different unit of delivery.
+
+\fullsub{Would another professional agree?}
+
+\noindent The personal standard in the experiment was satisfaction with
+publishable quality. There is no trial-wide semantic adjudication of the
+final texts. A decision to intervene can reflect a valid correction,
+a stylistic preference or an error introduced by the editor. We have two
+imperfect checks on how far individual wording decisions can travel.
+
+\subsubsection{A rare observation of repeated choices}
+On the practice documents, three people see the same proposal in a target
+language. We verify identical normalized inputs on 66 such draft--target
+pairs, 18 PE1 and 48 PE2. Of the 66 proposals, 57 were changed by all
+three people, seven were left unchanged by one, one by two and one by all.
+Conditional on a first unchanged decision, the second person changed the
+text in 16 of 24 ordered pairs. By engine this is 14 of 20 and two of four.
+The exercise is a small check on substituting one person's choice for another's.
+It is not a repeated sample of production outcomes.
+
+The Italian replacement note in Appendix B of \ev{D1} describes two
+replacements after practice. The pseudonymous labels in the released
+practice file match those in the main file. The labels alone cannot
+resolve the identities. Removing Italian practice cases leaves 14 of 22.
+Practice assignments provide no unaided time on those same proposals.
+\ev{A05}
+
+\subsubsection{An independently written translation}
+For normalized strings \(x,y\), let \(I\) sum the smaller counts of each
+character trigram across the two strings. Write
+\(D(x,y)=2I/(N_x+N_y)\) for their Dice overlap, where \(N\) counts trigrams.
+Use one for equality, zero for unequal strings with no trigrams. The
+FLORES-101 translation supplies one independent wording. HT supplies another.
+The table uses \(h_i\) weights and a 0--100 scale.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr rrr@{}}
+\toprule
+&\multicolumn{3}{c}{Against FLORES}&\multicolumn{3}{c}{Against HT}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+ & Draft & Final & Change & Draft & Final & Change\\
+\midrule
+PE1 &65.52&63.57&$-1.96$&64.04&63.03&$-1.01$\\
+PE2 &56.27&59.56&3.29&54.70&59.85&5.15\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent HT itself scores 58.37 against FLORES. Retaining only
+case-folded alphanumerics leaves the signs of both changes against
+FLORES intact (\(-2.20\), \(+3.62\)). Only PE2 against HT clears the
+five-point threshold among the four displayed changes. Overlap rewards
+matching surface forms, including copied names. It cannot tell which human
+or machine correctly captured a meaning. Other work reports problems in
+four different FLORES+ languages. It supplies no correction for these six
+directions. \ev{D3--D4, A05}
+
+\fullsection{Can two machine drafts justify skipping review?}
+
+\noindent Consider a concrete contract. Before paying for a human check,
+a publisher would like to send out the first draft on at least 10\% of the
+original hours. On at most 5\% of the bypassed hours may the wording differ
+from the assigned editor's final product. These are chosen decision limits.
+They do not express any legal standard. PE1 is the primary candidate given
+its published speed advantage. We repeat the experiment with PE2.
+
+Before comparing test outcomes, partition the 107 articles by a fixed hash of
+their identifiers. All directions and versions of an article travel together.
+The 57 training articles give 1,314 sentence--target pairs and 49.89
+unaided hours. The 50 test articles give 1,164 pairs and 45.40 hours. This
+separates texts within the study. It cannot separate the professional pool,
+source project or model vintage. This is a retrospective test on existing
+data, with no claim to a future forecast. \ev{A06}
+
+\subsection{What the publisher can see}
+Take Dice overlap of the two machine proposals, multiplied by 100 and
+rounded down, capped at 99 unless the normalized strings agree exactly.
+Use 100 for exact equality. Both proposals must be generated. Neither the
+editor's final wording nor either reference nor a clock enters this score.
+At cutoff \(k\), bypass if the score reaches \(k\). With \(b_i\) the
+indicator and \(f_i=1-U_i\), evaluate
+\[
+ C_k=\frac{\sum_i h_i b_i}{H},\qquad
+ F_k=\frac{\sum_i h_i b_i f_i}{\sum_i h_i b_i},\qquad
+ T_k=\sum_i e_i b_i .                                      \tag{3}
+\]
+Coverage \(C_k\) and discrepancy \(F_k\) weight work by original hours.
+\(T_k\) is the potential reduction in review hours. For zero coverage
+\(F_k\) is undefined. A strategy that declines everything fails the volume
+test. Find the smallest integer \(k\) with positive training coverage and
+\(F_k\leq 0.05\). Use 101 if none qualifies. This gives the highest
+qualifying coverage within the training grid, even if risk is nonmonotone.
+
+\statement{Result with the choices held fixed}
+{Both procedures select 101. The test sample therefore sees no bypass.
+This is a failure to select a qualifying threshold on training articles.
+It is not a finding that the test error rate is zero.}
+
+\noindent What if the publisher must bypass some material? After fixing that
+result on training articles and before using test outcomes, we added a
+rule that takes the most stringent cutoff reaching 10\% of training hours
+regardless of risk. It selects 84. Omitting each training article in turn
+leaves both 101 and 84 unchanged in a separate computation. Neither choice
+was selected on the 50 test articles.
+
+\fullsub{The price of requiring some volume}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Bypassed}&\multicolumn{2}{c}{Disagree (\%)}&
+\multicolumn{2}{c}{Review hours}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Policy & Pairs & HT (\%) & PE1 & PE2 & PE1 & PE2\\
+\midrule
+Primary training rule &0&0&--&--&0&0\\
+Identical proposals &14&0.50&41.01&45.18&0.09&0.14\\
+Training volume &149&9.47&82.43&87.94&2.69&2.88\\
+Volume by language &169&10.59&87.26&91.93&3.03&3.36\\
+All proposals &1,164&100&89.08&96.60&27.10&34.13\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Test articles on B. The last two columns are potential review time
+forgone. Each mode uses the same two proposals for scoring. The two
+assigned editors can make different choices even on identical inputs.
+\ev{A06}}
+
+\fig{gate}{Each plotted mark is a distinct pair of test outcomes under an
+integer cutoff with positive volume. Hollow squares release PE1, circles
+release PE2. Positions can coincide. The contract requires at least 10\%
+coverage and at most 5\% disagreement. \nmfile{tables/curve_pe1.csv} and
+\nmfile{curve_pe2.csv}.}
+
+\noindent At 84, putting back only PE1 cases with incorrect wording under
+this contract would consume 2.51 of the 2.69 hours. Even a free detector
+restoring all those cases at the observed times would save only about
+ten minutes of review. This calculation treats tasks as separable, ignores
+context lost by skipping sentences and omits the cost of the second draft.
+
+Removing any one test article leaves coverage at 9.02--9.93\% and PE1
+disagreement at 80.57--83.69\%. Coverage varies from 2.57\% in Ukrainian
+to 20.14\% in Italian. Every bypassed Ukrainian and Vietnamese case was
+changed. By genre, PE1 discrepancy ranges from 71.59\% to 85.98\%.
+Requiring every sentence to pass on the 282 complete test excerpts sends
+out only two, both changed in each mode.
+
+\fullsub{How much could a better selector recover?}
+
+\noindent Poor performance could be a defect of monotone thresholds. Allow
+the publisher to inspect all final choices \emph{after} the experiment
+and choose any set of score groups. The bound is generous twice over.
+It uses knowledge a decision maker would not have at release and it
+permits a fractional common probability inside each group. In this lottery
+the constraint is on expected masses, not on each realized draw.
+
+For a partition of the test set, group \(j\) contains \(H_j\) original
+hours and \(B_j\) discrepant hours. Write \(0\leq x_j\leq 1\) for its
+selection fraction. At tolerance \(\alpha=0.05\), the largest possible
+mass \(M\) is
+\[
+ \max_x\ \sum_j H_j x_j
+ \quad\text{subject to}\quad
+ \sum_j(B_j-\alpha H_j)x_j\leq0.
+                                                               \tag{4}
+\]
+Order by increasing \(r_j=B_j/H_j\). Move any selected mass from a
+riskier to an unfilled safer group. This preserves mass while weakly
+reducing discrepancy. Thus fill in order until the budget binds, using
+a partial last group if needed. A check independent of the ordering is
+\[
+ M\leq\sum_j\max\{0,H_j-\lambda(B_j-\alpha H_j)\},
+ \qquad\lambda\geq0 .
+\]
+At a fractional last group take \(\lambda=1/(r_j-\alpha)\). The upper
+bound equals the constructed mass. If all groups fit, use zero. If none
+fit, a sufficiently large multiplier gives zero. For a minimum discrepancy
+at fixed coverage the same ordering applies. The separate implementation
+checks the two bounds in rational arithmetic. \ev{A07}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Max. coverage at 5\%}&
+ \multicolumn{2}{c}{Min. discrepancy at 10\%}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Available distinctions & PE1 & PE2 & PE1 & PE2\\
+\midrule
+Score, 74 occupied values &0.118&0.033&63.15&78.61\\
+Score and language, 316 groups &1.717&0.532&35.18&67.80\\
+Individual sentences &11.492&3.575&0&66.03\\
+Individual complete excerpts (D) &0.384&0.589&96.35&94.40\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{The denominators are test HT hours for coverage and selected HT hours
+for discrepancy. One altered sentence makes the whole excerpt in D
+discrepant. Fractional choices in (4) still apply.}
+
+\noindent A selector that knows each final sentence could clear the
+PE1 hurdle. The score and language together cannot. A fresh predictor
+seeing context or independent quality signals is outside these bounds.
+The conclusion for whole excerpts is stronger because even full knowledge
+of this wording outcome fails to produce enough qualifying work.
+
+\fullsub{What if the editor's wording is too strict?}
+
+\noindent Of all integer cutoffs covering at least 10\% of test hours,
+the smallest discrepancy is 82.551\% for PE1 and 90.380\% for PE2. If
+\(\rho\) of those discrepant hours are harmless, meeting the original 5\%
+limit requires \(F(1-\rho)\leq0.05\) even granting every match is safe.
+At least 93.94\% and 94.47\% of the discrepant work would have to be
+acceptable. This calculation holds selection fixed and uses an optimistic
+choice made on the test articles. It does not estimate harmlessness.
+
+\subsubsection{Alternative training targets}
+Freeze the same score and split, but change the discrepancy label.
+Ignoring spaces, case and punctuation, neither exact alphanumeric
+reproduction nor Dice cutoffs of 0.90 and 0.80 yield positive selected
+volume in training at 5\%. Consider instead whether the draft's overlap
+with a reference falls more than five points below the final version's.
+Grant a pass even for low absolute overlap when the edit adds little.
+\ev{A08}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{PE1}&\multicolumn{3}{c}{PE2}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Loss against & \(k\) & Coverage & Disagree & \(k\) & Coverage & Disagree\\
+\midrule
+FLORES alone &89&4.03&9.83&96&1.10&16.80\\
+At least one reference &101&0&--&101&0&--\\
+Both references &0&100&6.27&85&8.30&4.15\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent These are test percentages at training cutoffs. The last row nearly
+reverses the decision. If one could choose the threshold on the test results,
+PE1 at 54 would cover 84.92\% with 4.74\% discrepancy under that label.
+This is a consequential sensitivity. It buys volume by accepting any change
+that fails to improve both overlaps enough. It offers no guarantee against
+a shared mistranslation.
+
+\subsubsection{A narrow content test}
+In 198 cases a source contains an isolated four-digit string from 1000
+through 2099. We compare multisets after converting decimal digits across
+scripts. Both independent texts reproduce the source multiset in 176 cases.
+PE1 misses one, PE2 three, with one common mismatch. The editors changed
+wording in all these cases yet restored none of the mismatching multisets.
+A number check would flag all of them. All fall in training. The 103
+supported test cases contain no such miss to challenge a rule.
+Calendar conventions, writing numbers as words and appropriate conversions
+can explain differences. Even a perfect match could attach the correct year
+to the wrong event. A semantic check needs a different observation.
+
+\fullsection{When an edit targets a known error}
+
+\noindent To see whether leaving the text alone can hide a serious mistake,
+consider a separate experiment with known problems. In QE4PE, Sarti et al.
+(2025) used NLLB-3.3B on English social media and biomedical abstracts
+translated into Italian and Dutch. Two language companies recruited 42
+freelancers. In each direction three produced prior edits for a consensus
+signal, 12 performed the core work and six assessed quality. Within
+earlier speed strata the core editors were assigned randomly to four display
+conditions, three per condition in each language. \ev{Q1}
+
+The conditions were no highlighting (N), marks based on edits by at least
+two earlier professionals (H), unsupervised uncertainty estimates (U) and
+a supervised error model (S). The 51 main documents cover 325 segments.
+A separate set of professionals annotated a random subset of 148 segments
+and their versions. Table 5 reports error counts, averaged across three
+editors for each post-edited arm. These are not probabilities that a
+sentence failed. We cannot determine from these margins whether several
+issues cluster on one difficult output.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Minor / major issues & Original & N & H & U & S\\
+\midrule
+Italian, all &55 / 95&19 / 79&6 / 38&42 / 77&28 / 71\\
+Dutch, all &39 / 95&24 / 77&32 / 88&18 / 66&30 / 104\\
+Italian, accuracy &26 / 31&12 / 17&6 / 12&30 / 22&22 / 24\\
+Dutch, accuracy &32 / 40&20 / 31&26 / 37&14 / 39&20 / 39\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Source \ev{Q1}, Tables 5 and 15. Accuracy is a subset of all
+issues. The experiment deliberately inserted problems into some main texts.
+These totals should not be read as the natural incidence of any error.}
+
+\noindent Price a major error at \(v\geq1\) minor errors. Unmarked
+review lowers both counts versus the draft in both directions. That finding
+survives half-unit rounding of each edited mean. The benefit of a particular
+signal is much less stable. Compared with N, H reduces both counts for
+Italian and raises both for Dutch. Even S after review shows more major
+issues than the original Dutch draft.
+
+For Italian, U beats N overall on the displayed totals exactly when
+\(2v>23\). With half-count rounding on each arm that boundary can range
+from \(22/3\) to 24. In Dutch, U improves on N in total for every \(v\geq1\).
+Restrict attention to accuracy and the difference becomes \(6-8v\) issues
+avoided. It now favors unmarked review throughout. Rounding each mean by
+up to one third on a three-person grid preserves the latter sign.
+These are comparisons of observed assignments. Three editors per arm are
+too few for a confident population ranking. \ev{A09}
+
+\fullsub{Why a correct warning can go unheeded}
+
+\noindent The same team inserted 13 critical problems into 12 segments,
+replicating them in both directions. Among other changes they reversed
+meaning and altered quantities. They then checked whether editors changed
+the planted items. The narrow observable is an edit at the problem. A
+perfect correction or a sound final segment would require more evidence.
+A person can change the rest of a segment and miss the critical point.
+\ev{Q1, Table 12}
+
+\subsubsection{Reconstructing the denominator}
+There are six editing opportunities per problem per condition, three in
+each language. For each printed percentage find the integer count that
+would round to it. On the twice-affected segment, 58\% and 25\% cannot be
+percentages of six. Both entries repeat on its two rows. We therefore also
+check the interpretation in which each repeated percentage pools both
+problems over 12 opportunities. All arm totals then reproduce. This
+assumption is testable against the printed totals but the unseen split
+between the two problems remains unknown.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & N & H & U & S\\
+\midrule
+Problem--language cells marked, of 26 &--&16&26&16\\
+Edits, of 78 &34&49&47&47\\
+\barow Opportunities without an edit &44&29&31&31\\
+Percentage edited &43.59&62.82&60.26&60.26\\
+Difference vs N, points &--&19.23&16.67&16.67\\
+Difference vs N, relative \% &--&44.12&38.24&38.24\\
+Omitting paired segment, points &--&12.12&10.61&15.15\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\noindent The reported improvement of roughly 16--20 is consistent with
+percentage points. The relative increases are much larger. The H flags
+sum to 16 of 26 versus a printed 65\%, implying 17 under nearest-integer
+rounding. We retain the discrepancy. It does not affect the counts for U,
+where all 26 cells were marked and 31 of 78 opportunities still went by
+without editing that problem. \ev{A09}
+
+\statement{What this rules out}
+{A professional's decision to leave a marked location as received does
+not certify it as correct. Equally, the planted problems tell us nothing
+about how often such errors arise in the DivEMT language pairs or in the
+next customer order.}
+
+\noindent The important policy question now concerns repeated review.
+If different professionals miss different issues, another check can rescue
+many outputs. If they tend to miss the same issues, the single-review
+average is a poor guide. The published counts restrict both possibilities.
+
+\fullsub{Can a larger panel overcome common misses?}
+
+\noindent Hold fixed how many professionals \(k_j=0,1,2,3\) to draw
+uniformly without replacement from arm \(j\) in each language. The panel
+is the same across the texts a reviewer handles. Draw independently across
+arms. There are \(4^4-1=255\) nonempty policies. For each issue--language
+cell \(i\), let \(x_{ij}\in\{0,1,2,3\}\) be the unknown number of editors
+in that arm who made an edit. A panel misses it with probability
+\[
+    m_i(k)=\prod_j\left[\frac{\binom{3-x_{ij}}{k_j}}{\binom{3}{k_j}}\right].          \tag{5}
+\]
+Enumerate all feasible splits of each reported arm total between two cells,
+or four on the double problem. Extremize the sum of \(m_i\) in each segment
+and add across segments. These bounds are sharp given only the margins.
+Every cell count can be realized by a subset of the three editors, with no
+restriction on how often an editor intervenes across segments. Linearity
+of expectation allows the same panel to work across all texts. \ev{A09}
+
+\fig{panel}{Expected percentage of planted problem--language cells touched
+by any panel member. Bars give sharp ranges. Squares replace all misses by
+independent draws at the arm average. The vertical rule is 95\%. Prior
+editors supply an extra input to H. \nmfile{validation/output/panels.csv}.}
+
+\noindent Three unmarked reviewers yield 15--18 hits of 26, versus
+82.05\% under independent draws at the pooled rate. That calculation exceeds
+the sharp maximum of 69.23\%. It exceeds the upper bound in 50 of 255
+policies. A 95\% expectation is possible in 215, required in none.
+
+Even all twelve core editors per language permit only 22--26 hits.
+Require at least one version with edits to both problems where applicable.
+The possible number of editors hitting both, given \(t\) edits across the
+paired problem in an arm, runs from \(\max(0,t-6)\) to
+\(\lfloor t/2\rfloor\). Repeating the calculation gives 20--24 intact
+segments of 24 with all twelve. Across panels 214 permit 95\%, none
+require it. These tests grant costless identification of successful edits.
+
+\fullsection{A commercial test in Japan}
+
+\noindent A narrow text workflow could perform well under a different
+acceptance rule. Rozetta reports a September 2026 internal check
+of Japanese manuals translated into English. It describes autonomous
+text-to-text generation followed by expert and machine assessment. Among
+100,000 sentences, three were judged to contain a clear material
+mistranslation under the supplied inputs. The vendor's declared criterion
+for these conditions is strictly below 0.01\%. The reported 0.003\%
+passes. This measure expressly leaves room for subjective changes.
+Layout, release procedures and input preparation remain separate. \ev{J1--J2}
+
+The product page gives the number of documents as three.
+Treat the pages as referring to the same test, as suggested by the shared
+task, count and links, despite different mode labels. If a document must
+be entirely free of detected errors, anywhere from zero to two could pass.
+For one error in each, none does. Put all three in a single document and
+two do. This is uncertainty about allocation, even taking every reported
+classification as correct. \ev{A10}
+
+\subsection{Which work must pass?}
+Instead apply the supplier's sentence-rate threshold to each document.
+A failing document of size \(n_d\) with \(e_d\) detected errors must have
+\(n_d\leq10{,}000e_d\). Thus at most 30,000 sentences can lie on failing
+documents. The remaining 70,000 must lie on passing ones. The bound holds
+with equality for documents of sizes 70,000, 10,000 and 20,000 carrying
+zero, one and two errors. All three documents could also pass. If one
+additional problem escaped inspection, the guaranteed passing volume
+would fall to 60,000 sentences. With six actual errors it falls to 40,000.
+Seven additional ones would overturn the aggregate pass.
+
+What if slow sentences carry the errors? Let the longest human time be at
+most \(\kappa\) times the shortest. A sharp lower bound on the standard
+hours in passing documents, as a share of the total, is
+\[
+   \frac{0.7}{0.7+0.3\kappa}.
+\]
+It is \(7/13\) for \(\kappa=2\), and tends to zero without a time
+restriction. For a different contract using
+the error rate of \emph{sentences weighted directly by human time}, the
+worst share is \(3\kappa/(99{,}997+3\kappa)\). The criterion holds for
+every assignment exactly when \(\kappa<99{,}997/29{,}997\), about 3.33.
+Both extrema put the largest admissible time on the adverse set. Neither
+restriction on time can be checked in this vendor report.
+
+\minor{These implications use the reported counts alone. The two document
+contracts and time weighting are our alternatives. The supplier does not
+claim they are its own standards. We have no independent access to the
+translations or assessments.}
+
+\fullsub{How strong is a claim of almost no errors?}
+
+\noindent A presentation by parent company MetaReal reports a second case,
+a customer evaluation by Hitachi Construction Machinery. It describes
+inspection of 19,648 largely short product-information sentences with
+no clear mistranslations found. The direction is English to Japanese.
+Different material, direction, evaluator and potentially different
+definitions preclude pooling this with the internal test. \ev{J3}
+
+\subsubsection{A favorable reference model}
+Even granting independent, identically distributed sentence trials and
+a perfect inspection, zero detected errors need not establish a stringent
+rate. At \(x\) observed errors out of \(n\), solve
+\[
+   \sum_{j=0}^{x}\binom{n}{j}u^j(1-u)^{n-j}=0.05
+\]
+for the exact one-sided 95\% upper rate \(u\). Use the internal 0.01\%
+benchmark for both exercises purely for comparison.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Reported sample & \(x/n\) & Observed \% & Upper \% & Tail at 0.01\%\\
+\midrule
+Japanese manuals &3 / 100,000&0.003&0.00775&0.01033\\
+Customer product text &0 / 19,648&0&0.01525&0.14017\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{The last column gives the probability of at most that many detected
+errors if the true probability equals 0.01\% in the reference model.
+The customer's own tolerance is unknown. \ev{A10}}
+
+\noindent With zero errors the minimum \(n\) needed to put the upper limit
+strictly below 0.01\% is 29,956. If genuine errors are detected independently
+with constant sensitivity \(s\) and no false positives, the data constrain
+the detected rate \(sp\). The internal upper limit divided by \(s\) clears
+the threshold only for \(s>0.77535\) approximately. No detection study
+identifies that parameter. With shared templates and three documents, even
+a high sensitivity would leave the independence assumption untested.
+
+\subsubsection{What the counterexample changes}
+The observations keep open a consequential possibility. Tightly specified
+technical text with controlled vocabulary may reach a low rate of major
+errors while the wording changes often under discretionary editing. A
+positive result on that criterion can coexist with failure of a wording
+contract. To identify autonomous hours one still needs the paired
+unaided times, evidence on which inputs and approvals took human work,
+the sizes of affected orders and an independently adjudicated release
+standard. An after-the-fact evaluation is compatible with autonomous
+generation but cannot establish unassisted commercial delivery.
+
+\fullsection{How much of the price can actually fall?}
+
+\noindent Return to the fixed six-language order and its recorded review.
+Assume, for this exercise, that reviewed and unaided deliveries satisfy
+the same customer requirement. Let \(w\) be a variable labor cost per hour,
+\(m\) the machine bill and \(\Delta K\) all other cost increases net of
+savings. At the same output, the change in dollar contribution on an order
+of \(L\) source words initially sold at \(p\) dollars per word, after a
+fractional price cut \(d\), is
+\[
+   \Delta\pi=w(H-E)-m-\Delta K-dpL .
+                                                               \tag{6}
+\]
+With unchanged support and proofreading costs, \(b=w(H-E)-m\) is the
+budget for either a discount or extra costs. If \(\Delta K\geq0\), then
+\(b/(pL)\) is an upper bound on the cut preserving dollar contribution.
+Other savings could lift it. A constant profit \emph{rate} would be a
+different objective. \ev{A11}
+
+\subsection{A dated valuation, in US dollars}
+Use the May 2022 US employee median of \$25.79 per hour for interpreters
+and translators. The occupation mixes services and excludes self-employed
+workers. This is a shadow cost before benefits, without an inference about
+worker location or the study's invoice. Price PE1 by the standard text
+tariff analogue of \$20 per million source characters, also reported in
+2022. Count Unicode code points including spaces once per target. There
+are 53,219 per direction. Neither the identity of the billable service nor
+an actual bill in the assignment is observed. \ev{P1--P3}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & Hours saved & Labor value & Meter & Budget per 1,000 words\\
+\midrule
+PE1, six targets &36.59&943.70&6.39&17.77\\
+\quad Arabic &4.19&107.97&1.06&12.16\\
+\quad Vietnamese &5.45&140.43&1.06&15.85\\
+PE2, six targets &22.22&572.99&--&10.86 before machine\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent Across all six directions PE1 leaves \$937.32 before other costs.
+A wholly unused monthly credit covering 500,000 characters would cover the
+entire meter in one month, increasing this budget by just \$6.39. For PE2,
+\$572.99 is the ceiling for the machine \emph{and} other costs together.
+Applying Google's price to a separately run mBART system would give
+unwarranted precision. No correction time already inside \(E\) should be
+charged a second time.
+
+A costed workflow can fail even with a free machine. At an unchanged
+selling price every extra hour outside the clock consumes another \$25.79
+in this valuation. If the original labor is salaried and cannot be redeployed,
+the short-run cash saving from those released hours could be zero.
+
+\fullsub{Testing the price claim against a survey}
+
+\noindent The 2023 Association of Language Companies survey reports
+2022 rates for US-based companies. English into Arabic and Vietnamese
+are the two directions shared by DivEMT and the translation-plus-proofreading
+table. Hold separate proofreading unchanged. Treat the reported prices
+as dollars per source word. Use the two medians, \$0.24 and \$0.25, from
+eight and seven responses. Each order contains 8,792 words. Labor on the
+measured step accounts for only about 17\% and 23\% of the initial selling
+price, respectively. Multiplying a large time saving by a small cost share
+already makes the price effect small. \ev{P4, A12}
+
+\fig{discount}{Distribution of 34 reported price reductions for
+post-edited machine translation versus human-only service, with the two
+PE1 contribution-preserving ceilings in orange. Bins start at 1\% and
+then use five-point intervals. The labels show the calculated cuts. Source
+\ev{P4}, pp. 65, 68 and \nmfile{tables/tariff.csv}.}
+
+\noindent For a closed bin \([d_0,d_1]\), every member is affordable when
+\(d_1\leq b/(pL)\), and one could be affordable when
+\(d_0\leq b/(pL)\). The ceilings are 5.066\% and 6.341\%. Both can fund
+two to three of 34 reported entries. Grant all ten unaccounted responses
+among the 44 machine users any discount in \([0,1]\). The bounds widen
+to two to thirteen of 44. Every revenue-weighted mixture of our two orders
+gives the same counts because both ceilings lie inside the same bin.
+
+The original question asked whether these savings alone could support
+at least half the observed menu. Under the specified prices the answer is
+no. A 20\% cut leaves shortfalls of \$315.11 and \$300.23 per order.
+Required effective labor costs solve \(w=(dpL+m)/(H-E)\). At 20\%
+they are \$101.06 and \$80.93 per hour. At 35\% they are \$176.66
+and \$141.48. The survey does not pair a given discount with one of
+these prices, tasks or languages. It cannot identify any company's margin.
+
+\fullsub{Which contract could reverse the conclusion?}
+
+\subsubsection{A high labor share}
+The five employee wage percentiles range from \$16.13 to \$44.78 per
+hour. Combine all five with all reported minimum, mean, median and maximum
+prices for the two services, also checking Arabic translation, editing and
+proofreading separately. Even at the most favorable inputs on B, Arabic
+reaches a 23.56\% cut and at most 16 of 34 entries. However, on complete
+excerpts alone, at \$44.78 per hour and the \$0.09 price minimum, Arabic
+reaches 29.04\%. Then 16 to 24 entries fit and half becomes \emph{possible}.
+Across all clocks and prices Vietnamese reaches at most 13.58\%, covering
+at most six entries. The favorable Arabic combination is a stress case,
+with no evidence that those buyers face those labor costs. \ev{A12}
+
+\subsubsection{A closer comparison of services}
+One objection is that even unchanged proofreading makes the order unlike
+the translation assignment. A later check uses the survey's p.~67 chart.
+The reported one-step human medians are \$0.20 and \$0.21 per word, versus
+\$0.14 for the post-edited service in both directions. The chart notes
+only two and three responses for those service levels. Its Vietnamese
+two-stage median also differs from p.~65 (\$0.26 versus \$0.25). Keep
+these unpaired chart entries separate. \ev{P4, A12}
+
+Taking the one-step gaps literally requires six and seven cents per word,
+versus the 1.22 and 1.59 cents released on B at the median wage.
+The implied break-even rates are \$126.26 and \$113.22 per hour. Even
+allowing each quoted price half a cent of rounding error, the minimum gaps
+of five and six cents exceed the largest savings over all clock and wage
+variants, 2.62 and 2.99 cents. Unobserved product differences, contracting
+and selection of firms could explain the observed gaps.
+
+\subsubsection{A translator paid by the word}
+Holding a translator's gross earnings per recorded hour fixed is another
+objective. If the client bears the meter, hours are fully sold and all
+other work stays proportional, \(p'(L/E)=p(L/H)\) gives a maximum
+fractional reduction of \(1-E/H\) in the worker's word rate. That is
+29.99\% and 28.28\% under PE1. Here \(p\) denotes the worker's fee per word. With no increase in orders the translator instead
+loses revenue on a fixed volume. Waiting for new jobs, exceptional cases,
+administration and unpaid review can all undo the hourly calculation.
+
+\minor{The survey describes 20--35\% reductions as common. The test uses
+all bins. None of the prices establishes a transaction on this corpus.}
+
+\fullsub{The costs that would close the account}
+
+\noindent The fixed-volume test prices an observed assisted process. A
+full comparison of two feasible delivery policies would track, for each
+order and every attempt, the labor and resources it actually consumes.
+If \(C^0,C^1\) are total cost and \(Y^0,Y^1\) quality-qualified standard
+hours, the relevant unit-cost comparison is \(C^1/Y^1-C^0/Y^0\), with
+positive denominators. The autonomous portion has a different denominator
+\(HZ\). Charging all joint costs to that portion would itself require a
+rule for allocating costs between assisted and autonomous work. \ev{A11}
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{3.07cm}Y@{}}
+\toprule
+Cost in the order & Observation needed beyond the measured clock\\
+\midrule
+Human work & Preparation of terms and context, screening, hand-offs,
+escalations, reconciliation, sign-off and downstream repairs, measured
+as increments outside the recorded editing step.\\[3pt]
+Attempts & Frequency and cost of retries, rejected work and fallback.
+Failed attempts consume resources even if the paid output count is zero.\\[3pt]
+Purchased service & Effective bill after credits and commitments, use
+of any second system for selection, monitoring and other separately
+priced services. The provider's embedded costs already enter its charge.\\[3pt]
+Local operation & Hardware and engineering costs per productive hour,
+measured utilization, service life, financing, residual value, energy
+under load and idle, cooling and support. Use an amortized capital charge
+or an equivalent rental.\\[3pt]
+Integration & Setup, adaptation, validation, audit and maintenance.
+Allocate fixed costs over the actual useful volume before replacement.\\[3pt]
+Loss and liability & Incidence, severity and responsibility for delayed
+or defective delivery, including uncompensated harm. Separate insurance
+premiums, recoveries and retained losses to avoid counting a loss twice.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent For example, a machine bought at \(K_0\) and sold for \(K_T\)
+after \(T\) years with opportunity cost \(r\) incurs an annual equivalent
+charge
+\((K_0-K_T/(1+r)^T)\,r/[1-(1+r)^{-T}]\).
+At zero interest use \((K_0-K_T)/T\). Use actual productive hours as the denominator. For the assisted order, additional net costs exceeding
+\$937.32 would erase PE1's saving even if the buyer paid the same price.
+For the proposed bypass policy no such full-cost point estimate is
+supported. Its two-draft bill and quality losses were never observed.
+
+A provider's gross margin, a buyer's price and the social cost can all
+move differently. A fee paid abroad is a domestic import payment, income
+to its recipient and a poor direct measure of the electricity used. Ownership,
+billing location and the place of human work are absent from these tasks.
+
+\fullsection{An independent benchmark for the cost of retries}
+
+\noindent If another draft can replace a professional repair, the extra
+attempt could be inexpensive. But after a failure the remaining cases may
+be precisely the ones on which the model is weakest. The translation data
+have one proposal per engine. A separate, published economic calculation
+makes the retry assumption testable as an accounting claim. No translation
+rate or wage enters this check. \ev{B1--B2, A13}
+
+\subsection{Recovering GDPval's comparison}
+The original evaluation includes a gold set of 220 tasks. Its Appendix
+reports a human time \(H\) of 404 minutes from checked self-reports and
+a cost of \$361. Mean first review \(R\) takes 109 minutes in the
+grading software and costs \$86 at the study's wage rates. Model time and
+billing use three API completions per model and task. Take the printed
+win fraction \(w\) as success in this exercise. The original paper calls
+a win a deliverable judged better by an expert. This need not equal a
+buyer's acceptance probability.
+
+Work in one resource at a time. If the raw human-to-model ratio is \(s\),
+one reviewed attempt costs \(a=R/H+1/s\) human baselines. Put \(q=1-w\).
+With full human redo on failure, the one-try improvement ratio is
+\(1/(a+q)\). With repeat attempts at a single independent success rate
+the limit is \(w/a\). Ratios exceeding one mean a saving.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+ & &\multicolumn{3}{c}{Time ratios}&\multicolumn{3}{c}{Cost ratios}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+Model & Win \% & Raw & One & Limit & Raw & One & Limit\\
+\midrule
+GPT-4o &12.5&327&0.87&0.46&5,172&0.90&0.53\\
+o4-mini &29.1&186&1.02&1.06&1,265&1.06&1.22\\
+o3 &35.2&161&1.08&1.28&480&1.13&1.47\\
+GPT-5 &39.0&90&1.12&1.39&474&1.18&1.63\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Published values from \ev{B1}, Table 2. These are the historical
+comparators, kept separate from later win-or-tie claims.}
+
+\noindent Twelve of sixteen review-adjusted entries round to the printed
+values at the printed inputs. All sixteen are simultaneously compatible
+with half-unit rounding in each displayed field. To check this, introduce
+two shared \(R/H\) ratios, four shared \(w\)'s and eight reciprocals \(1/s\).
+For each reported interval \([l,u]\) the linear restrictions are
+\(1/u\leq a+1-w\leq1/l\) or \(la\leq w\leq ua\). Rational elimination
+gives a joint interior witness in \nmfile{retry/output/joint.csv}.
+This recovers arithmetic, leaving the economic assumptions open.
+
+\fullsub{A second try can erase a first-try gain}
+
+\noindent Hold the resources per attempt fixed and give two potential
+attempts the same marginal probability of success. Let \(v\) be the
+probability both would fail. Pay for the second only after the first
+failure. After two failures pay for a full redo. Then total expected
+resources, relative to one human completion, are
+\[
+   D_2=(1+q)a+v,\qquad \max(0,2q-1)\leq v\leq q .          \tag{7}
+\]
+The four probabilities \(v,q-v,q-v,1-2q+v\) prove both necessity and
+attainability. If attempts are independent conditional on task success
+probability \(p\), then \(v=q^2+\operatorname{Var}(p)\) for \(\mathbb E p=w\).
+The homogeneous value \(q^2\) is now the \emph{lowest} failure probability.
+A mixture of tasks that always pass and always fail reaches the other end.
+Mixing those worlds spans the entire interval. \ev{A13}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Time ratio & One & Two, best & Two, independent & Two, same outcome\\
+\midrule
+GPT-4o &0.871&0.793&0.783&0.721\\
+o4-mini &1.016&1.126&1.028&0.848\\
+o3 &1.082&1.332&1.143&0.907\\
+\barow GPT-5 &1.122&1.487&1.213&0.941\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Ratios recomputed from displayed inputs. Best permits any feasible
+dependence. Independent uses a common success rate. Same outcome imposes
+perfect concordance on the two attempts.}
+
+\noindent For GPT-5, let \(t\) be success on the second attempt conditional
+on the first failing. Since \(v=q(1-t)\), retry improves on one attempt
+only if \(t>a=28.09\%\). It beats immediate human completion when
+\(t>((1+q)a-w)/q=10.21\%\). The reversal under concordance survives
+rounding for time (0.938--0.945). The dollar ratio there is 1.003.
+Independent rounding of inputs could push it just below one. Joint
+compatibility with the published limit requires \(w/a\geq1.625\),
+above \(2-w\leq1.6105\), so the same reversal is excluded for cost.
+
+Repeated draws at fixed \(p\) need \(1/p\) attempts in expectation.
+For \(p\in[\ell,1]\), \(0<\ell\leq w\), convexity makes the largest
+\(\mathbb E(1/p)\) equal to \(1+q/\ell\), attained on the two endpoints.
+A gain in every such mixture requires \(\ell>aq/(1-a)\), or 23.83\%
+for GPT-5 time. A mass at zero makes unlimited attempts untenable. Adaptive
+repair or cheaper later review could improve this result. Lijo's one-try
+repair sensitivity spans 1.12--3.56. Our restriction instead concerns
+persistence of failure under full redo. \ev{B1, B3}
+
+\fullsection{What newer measures of capability capture}
+
+\noindent The argument is deliberately vulnerable to stronger measures of
+quality and new models. A capability, a grade and a paid delivery are
+different observations. The following alternatives point to the evidence
+that matters for each step. \ev{A14}
+
+\subsection{Better translated output with a human still present}
+Merali's experiment recruited 300 professionals through online platforms
+for 1,800 tasks across Spanish, Hindi and Arabic. Each translator first
+completed a baseline task and then five further tasks. The study compared
+access to 13 models and an unaided condition, with incentives for good grades.
+Pooling models, it reports 413.8 versus 600.7 seconds and scores of 4.71
+versus 4.51 out of seven. The pooled grade difference is imprecise
+(\(p=0.148\)). Across models the paper associates tenfold training
+compute with 12.3\% shorter task time and 0.25 more grade points.
+These are promising measured gains. Compute also varies with model
+design, and platform incentives differ from a fixed commercial order.
+The time gradient across models is not a time series of autonomous
+delivery. \ev{T1}
+
+\subsection{Quality signals that see more than two strings}
+Word-level uncertainty work reuses the mBART portion of DivEMT. QE4PE
+also evaluates predictions of human edits on the Italian and Dutch part
+of DivEMT. These comparisons share records with the present exercise.
+They cannot count as independent confirmation. Yanishevsky and Norris
+instead evaluate a model ensemble on publishability labels over three
+domains and nine language pairs. Their classification target addresses
+major and critical issues. It is much closer to a buyer's decision than
+reproducing a specific wording. The quantity needed here is its conditional
+miss cost at a chosen volume of fixed human hours, after accounting for
+extra model and audit work. A macro-averaged classification score cannot
+supply this joint distribution. \ev{T2--T3, Q1}
+
+\subsection{Automatic editing in production}
+Nunziatini and Speroni evaluate 71,262 segments across ten target languages
+and five domains, with 60 professional assessors on a stratified 6,618.
+Their generic machine translation followed by AI editing has major or
+critical issues accounting for 13.7\% of recorded errors, against 21.7\%
+for production AI editing. These are shares of \emph{errors}. The same paper
+reports 0.22 and 0.33 major or critical errors per segment for medical-device
+content versus 0.06 and 0.09 in marketing. Severity mix and issue density
+answer different questions. Neither identifies the fraction of complete
+orders affected. Production access to style guides and examples is itself
+a relevant input missing from our simple selector. \ev{T4}
+
+\fullsub{What comparisons at global scale require}
+
+\subsubsection{Frontier evaluations have different denominators}
+OpenAI's 2026 release reports that GPT-5.4 won or tied 83.0\% of
+comparisons on GDPval across 44 occupations, against 70.9\% for GPT-5.2.
+That is evidence of stronger judged outputs. Substituting 83\% into the
+earlier \emph{win} calculation would silently change the event and the
+vintage while retaining old review and billing data. \ev{B4}
+
+The Remote Labor Index contains 240 freelance projects in 23 domains,
+including a private evaluation set of 230. At launch the leading reported
+automation rate was 2.5\%, using a client-acceptability judgment by
+majority vote. Its cost-savings convention puts zero savings on failures.
+In an order ledger one must still pay for the unsuccessful attempt.
+APEX-Agents tests 480 tasks in 33 environments across investment banking,
+management consulting and corporate law. Its paper reports 24.0\% for
+Gemini 3 Flash on Pass@1, a task-uniform mean over eight trajectories
+per task. The full-set estimate of human time is 1.82 hours. Section 3.5 reports
+1.70 estimated and 1.37 measured hours on 96 tasks independently executed
+by other professionals. The displayed difference of 0.45 hours uses the
+full-set estimate. Comparing like tasks yields \(1.70-1.37=0.33\) hours.
+The contrast among these results cannot identify a pace of improvement.
+Task scope, selection, acceptance and weighting all move. \ev{B5--B6}
+
+\subsubsection{From the fixed order to a changing economy}
+For recurring work let \(a_{it}\) be a task's rate of qualified autonomous
+delivery and \(\omega_{it}\) its share of reference hours at date \(t\).
+On common support, with bars denoting date midpoints, the change in
+\(\sum_i\omega_{it}a_{it}\) is exactly
+\[
+   \sum_i\bar\omega_i\Delta a_i+\sum_i\bar a_i\Delta\omega_i .
+\]
+For changing support add new contributions at date 1 and subtract exiting
+ones at date 0, using shares with their original denominators throughout.
+A fixed-task improvement and a shift toward easier orders can thus generate
+the same headline. Entry of previously unaffordable work can even lower
+the measured share while increasing standard hours delivered.
+
+Provider and worker selection matter too. A German online survey of 173 respondents
+in literary translation reports 70.5\% had never received a post-editing
+offer. Recruitment through professional bodies and social media limits
+inference. Literary
+work, business translation and technical manuals face different demand.
+Frey and Llanos-Paredes report slower translator employment growth where
+machine translation use rose more across 696 US local markets. Their
+geographic adoption proxy and need to separate local demand shocks address
+another question. Neither study measures where the released hours in this
+trial would be sold next or whether additional work crosses borders.
+\ev{T5--T6}
+
+\fullsection{What the evidence identifies}
+
+\noindent Consider the actual PE1 order again. Removing review would
+require a new decision on each case. For any proposed bypass set \(B^*\),
+let \(q_i\) indicate whether the raw proposal satisfies the buyer's
+unobserved requirement, and grant that no other case-specific work is
+needed. Even then there are two observationally equivalent accounts.
+
+\begin{enumerate}
+\item The buyer regards every post-edit on that set as optional and
+every unchanged draft as sound. All selected hours count toward autonomous
+delivery.
+\item The buyer requires every observed alteration on that set. The
+remaining drafts fail an unobserved requirement, such as a customer-specific
+term or document constraint missed at review. None of those hours counts.
+\end{enumerate}
+
+\noindent Neither changes a clock, string, grade on another corpus or
+price. With no link between quality and wording the identified extremes
+for \(\sum_{i\in B^*}h_iq_i/H\) are zero and \(C\). That statement concerns
+what these records identify, not the plausibility of the extreme stories.
+For the actual workflow the autonomous fraction is zero by assignment.
+For a proposed workflow judged on reproducing observed wording we can do
+better. At cutoff 84, PE1 bypasses 9.47\% of hours. Only 1.66\%
+of total hours correspond to bypassed output matching the editor. Skipping all those reviews could
+save 2.69 human hours.
+Different standards must be measured directly. \ev{A06--A08}
+
+\subsection{A decision that new data could reverse}
+A useful follow-up would have professional buyers set a quality and
+severity schedule before observing the assigned system. Keep common
+source documents and an independent stream of new work. Randomize
+workflows within buyer, language and genre, rotate professionals and
+separate draft generation, verification, repairs and delayed complaints.
+Before exposing any customer, evaluate proposed direct releases in parallel
+with ordinary review. Preserve both potential versions and have independent
+assessors judge complete outputs blind to workflow. Count rejected and
+abandoned orders and all retries. Link the same order to measured unaided
+time, meter, labor charges, billing and residual harms.
+
+For the illustrative 10\%/5\% contract, clear the volume and discrepancy
+thresholds \emph{jointly} on unseen work and demonstrate positive contribution
+after those costs. Even with independent equal-weight bypassed orders,
+zero failures in 59 are needed for a one-sided 95\% upper limit of 5\%
+or less, since \(0.95^{59}<0.05\). Recurring buyers, unequal hours and
+rare severe defects require a design appropriate to those dependencies.
+Passing this test at successive dates on a fixed basket would support
+an estimate of change. The present evidence supports an assisted saving
+and leaves that trajectory open.
+
+\fullsection{Replication record and corrections}
+
+\noindent This is an AI-assisted research draft. Codex selected the
+evidence, coded and ran the numerical work and drafted the text. Separate
+automated implementations within the project check parts of the analysis.
+There is no human peer review, translation adjudication or supplier
+audit by this project. \ev{A15}
+
+\subsection{Order of work on 15 December 2026 UTC}
+The selection record preceded the search. The design followed inspection
+of the published evidence, source structure and the extra filter identifier.
+It preceded the new task comparisons. We fixed training choices before
+specifying the supplementary volume, loss, oracle, number and mixture
+tests. Those choices preceded calculations on the held-out human outcomes.
+No test is a prospective field trial. The QE4PE, Japanese, retry and
+one-step price exercises were selected after the primary results. Separate
+notes record what was already known before each new calculation. Local
+hashes attest to versions, without an external time guarantee.
+
+\subsection{Errors retained in the audit trail}
+The original alternative editing clock mistakenly tested a nonempty
+dictionary and retained time on all 430 sentences while counting only
+413. It should have used the same support as the principal event clock.
+A separate blind calculation exposed this. The corrected alternative
+records 337,813,651 HT milliseconds and 211,312,142 PE1 milliseconds,
+a saving of 37.45\%. The main event figures never used that branch.
+The first files and affected tables are archived under \nmfile{first/}.
+
+The second analyst had in turn used one language's FLORES reference
+across languages. Correcting the join in that implementation affected
+1,344 of its 6,648 rows. Both versions are retained. After both corrections
+the checks agree on 63,222 overlapping entries in 4,665 main result rows.
+The supplementary checks cover 18,115 fields of the review exercise and
+the 24 document ranges and 48 witnesses in the Japan case. The late retry
+and price checks have replay and internal consistency tests only.
+
+\subsection{Reproducing the evidence}
+From \href{\gitroot/tree/main/studies/wp01-measurement/autonomy}{the
+chapter directory} run \nmfile{python3 -B verify.py}. It needs Python
+and the supplied aggregate files. A separate replay can reconstruct the
+aggregates from eleven hash-checked public source files, kept outside this
+distribution. The README explains source terms and both paths. Input
+locators, the claim ledger, review notes and the first-run history distinguish
+printed observations from new calculations. No translation text,
+participant-level records or key logs are redistributed here.
+
+\fullsection{Sources for the task, quality and price tests}
+
+\minor{Each entry links to the source. The archive records versions, page locators,
+field definitions and the date of access, 15 December 2026 UTC.}
+
+\subsection{Professional assignment and references}
+\src{D1}{https://aclanthology.org/2022.emnlp-main.532.pdf}
+{Sarti, G., A. Bisazza, A. Guerberof-Arenas and A. Toral (2022).
+DivEMT: Neural Machine Translation Post-Editing Effort Across Typologically
+Diverse Languages. EMNLP. Sections 3--4, 6--7, Table 4, Figure 4 and
+Appendices A--D.}
+\src{D2}{https://github.com/gsarti/divemt/tree/85a38483333df20812ba3c31f650573d0e7bdd24}
+{Sarti et al. DivEMT archive. Main and practice assignments, utilities for
+time units and analysis notebook. Revision 85a3848.}
+\src{D3}{https://aclanthology.org/2022.tacl-1.30/}
+{Goyal et al. (2022). The Flores-101 Evaluation Benchmark for Low-Resource
+and Multilingual Machine Translation. TACL.}
+\noindent\hspace*{2.4em}\href{https://github.com/Helsinki-NLP/OPUS-MT-testsets/tree/ac0f19c0be3cb4e0d9450fcb2d7a9847c4bdd180}
+{Helsinki-NLP, OPUS-MT-testsets, ac0f19c. Devtest text and metadata.}\par
+\noindent\hspace*{2.4em}\href{https://huggingface.co/datasets/facebook/flores}
+{NLLB Team et al. (2022). No Language Left Behind. FLORES-200.}
+\src{D4}{https://aclanthology.org/2025.emnlp-main.1018/}
+{Taguchi et al. (2025). Languages Still Left Behind: Toward a Better
+Multilingual Machine Translation Benchmark. EMNLP.}
+
+\subsection{Review experiment and Japanese commercial evidence}
+\src{Q1}{https://aclanthology.org/2025.tacl-1.64.pdf}
+{Sarti et al. (2025). QE4PE: Word-level Quality Estimation for Human
+Post-Editing. TACL 13, 1410--1435. Sections 3--4, Tables 2, 5, 12, 15.}
+\src{J1}{https://www.rozetta.jp/metarozetta/level4/}
+{Rozetta. MetaRozetta Level 4, evaluation conditions and questions
+on the September 2026 internal test. Japanese original.}
+\src{J2}{https://www.rozetta.jp/metarozetta/}
+{Rozetta. Product description, sample in the quality section.}
+\href{https://www.rozetta.jp/news/2196/}{Announcement, 30 September 2026.}
+\src{J3}{https://fs2.magicalir.net/tdnet/2026/6182/20261015551499.pdf}
+{MetaReal. FY2027 Q2 presentation, 15 October 2026, pp. 4--5, 44, 49
+and 51. Japanese original, supplier and customer statements.}
+
+\subsection{Prices and valuation}
+\src{P1}{https://www.bls.gov/oes/2022/May/oes273091.htm}
+{US Bureau of Labor Statistics. May 2022 OEWS. 27-3091 Interpreters
+and Translators. National hourly percentiles.}
+\src{P2}{https://cloud.google.com/products/translate/pricing?csw=1}
+{Google Cloud. Translation pricing, NMT text translations, standard USD
+column and charged characters.}
+\src{P3}{https://nbogoychev.com/files/publications/2022.wmt-1.4-prez.pdf}
+{Heafield et al. (2022). Findings of the WMT 2022 Shared Task on
+Efficient Translation. Presentation p. 20, external price comparison.}
+\src{P4}{https://assets.ctfassets.net/e4gjw6cmthxq/6xpcRXXecCwdZ5B7be3aVH/cfae4f7061d0033a8384a252927ac63e/2023_ALC_Industry_Survey__1_.pdf}
+{Slator for the Association of Language Companies (2023). ALC Industry
+Survey. Service prices and reported differences, pp. 62, 65, 67--68.}
+
+\fullsub{Work benchmarks and related evidence}
+\subsubsection{Reviewed output, repeated attempts and agent performance}
+\src{B1}{https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf}
+{Patwardhan et al. (2025). GDPval. Economic calculations for reviewed
+work, Appendix pp. 12--15, equations (1)--(6) and Table 2.}
+\src{B2}{https://openai.com/index/gdpval/}
+{OpenAI (2025). GDPval release, sample of occupations, open gold
+set and grading.}
+\src{B3}{https://borowiecki.dev/pdf/2610.35942}
+{Lijo, S. S. (2026). Counting the Bandages: On Measuring the Time
+That AI Saves. Working paper, October, section 6.2.}
+\src{B4}{https://openai.com/index/introducing-gpt-5-4/}
+{OpenAI (2026). Introducing GPT-5.4. GDPval comparisons, wins
+or ties, and differences in reasoning effort.}
+\src{B5}{https://static.scale.com/uploads/654197dc94d34f66c0f5184e/Remote_Labor_Index\%20\%284\%29.pdf}
+{Mazeika et al. (2025). Remote Labor Index: Measuring AI Automation
+of Remote Work. Launch study and data split.}
+\noindent\hspace*{2.4em}\href{https://labs.scale.com/leaderboard/rli}
+{Scale. Evaluation and cost definitions.}
+\src{B6}{https://arxiv.org/abs/2601.14242}
+{Vidgen et al. (2026). APEX-Agents, version 3. Baseline timing in
+section 3.5 and performance in sections 4--5.}
+
+\subsubsection{Translation, labor and adjudication}
+\src{T1}{https://arxiv.org/abs/2409.02391}
+{Merali, A. (2024). Scaling Laws for Economic Productivity:
+Experimental Evidence in LLM-Assisted Translation. Version 2,
+sections 2--3.}
+\src{T2}{https://aclanthology.org/2025.emnlp-main.924/}
+{Sarti, G., V. Zouhar, M. Nissim and A. Bisazza (2025).
+Unsupervised Word-level Quality Estimation for Machine Translation
+Through the Lens of Annotators (Dis)agreement. EMNLP.}
+\src{T3}{https://aclanthology.org/2026.eamt-1.7/}
+{Yanishevsky, A. and O. Norris (2026). LLM-as-a-Jury for Machine
+Translation Publishability Assessment. EAMT.}
+\src{T4}{https://aclanthology.org/2026.eamt-2.24/}
+{Nunziatini, M. and M. Speroni (2026). AI Post-Editing in Production:
+A 71,262-Segment Evaluation Across Five Domains, Ten Languages and Five
+Systems. EAMT. Tables 4 and 8.}
+\src{T5}{https://www.bdue-fachverlag.de/appends/mdue_direkt/MDUe_direkt_2026-1.pdf}
+{BD\"U (2026). KI in der Literatur\"ubersetzung. MD\"U direkt,
+issue 1. Recruitment p. 1, offers pp. 6--7.}
+\src{T6}{https://cepr.org/voxeu/columns/lost-translation-ais-impact-translators-and-foreign-language-skills}
+{Frey, C. B. and P. Llanos-Paredes (2025). Lost in translation:
+AI's impact on translators and foreign language skills. VoxEU, 22 March.
+Authors' summary, local employment section.}
+
+\minor{Commercial evidence is attributed to the reporting firms. All
+new arithmetic and interpretations are those of this research project.
+The linked sources imply no endorsement.}
+\end{document}

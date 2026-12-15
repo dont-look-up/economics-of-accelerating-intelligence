@@ -1,0 +1,86 @@
+lookup	via	address	match	result
+rbase	A032.7	https://static.scale.com/uploads/654197dc94d34f66c0f5184e/Remote_Labor_Index%20%284%29.pdf#page=1	automation | cost | projects	retrieved
+rli	A032.1	https://labs.scale.com/leaderboard/rli	open	retrieved
+cnbus	A035.3	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf#page=8	时间 | 成本 | 人类	retrieved
+jrate	A036.8	https://www.rozetta.jp/news/1933/	open	retrieved
+gdp	A031.2	https://openai.com/index/gdpval/	open	retrieved
+jauto	A036.2	https://www.rozetta.jp/news/2196/	open	retrieved
+rpub	direct	https://arxiv.org/pdf/2510.26787	240 | cost savings | hours | automation rate | 2.5%	failed
+jury	direct	https://aclanthology.org/2026.eamt-1.7.pdf	publishable | precision | human agreement | manual | experts	retrieved
+econ	A033.4	https://arxiv.org/abs/2607.19375	open	retrieved
+jfile	A039.4	https://www.rozetta.jp/news/2365/	open	retrieved
+jdetail	A039.6	https://fs2.magicalir.net/tdnet/2026/6182/20261015551499.pdf#page=44	0.003 | 検証 | 文書 | 数	retrieved
+wlocal	direct	https://aclanthology.org/2026.eamt-2.24.pdf	major | accuracy | rated | MQM | 71,262	retrieved
+jud0	A038.7	https://aclanthology.org/2026.eamt-1.7/	open	retrieved
+apex	direct	https://arxiv.org/pdf/2601.14242	tasks | cost | hours | industry | real-world	retrieved
+wmt26	A038.6	https://aclanthology.org/2026.wmt-main.49/	open	retrieved
+wlocal0	A038.2	https://aclanthology.org/2026.eamt-2.24/	open	retrieved
+jp52	direct	https://fs2.magicalir.net/tdnet/2026/6182/20261015551499.pdf	line 2270	retrieved
+jp50	A039.6	https://fs2.magicalir.net/tdnet/2026/6182/20261015551499.pdf#page=44	line 2310	retrieved
+jp49	direct	https://fs2.magicalir.net/tdnet/2026/6182/20261015551499.pdf	日立建機 | 全文検証 | 10万センテンス | 0.003%	retrieved
+jpA	direct	https://fs2.magicalir.net/tdnet/2026/6182/20261015551499.pdf	line 855	retrieved
+jpB	direct	https://fs2.magicalir.net/tdnet/2026/6182/20261015551499.pdf	line 24	retrieved
+bizQA	A038.4	https://aclanthology.org/2026.wmt-main.108/	open	retrieved
+jpdis	A043.3	https://kabuyoho-sls-disclose.ifis.co.jp/5f0/140120261014550156.pdf#page=2	10万 | 校閲者	retrieved
+jpcust	A043.4	https://fs2.magicalir.net/tdnet/2026/6182/20261014550156.pdf#page=2	検証 | センテンス	retrieved
+jpfaq	A043.8	https://www.rozetta.jp/metarozetta/level4/	open	retrieved
+jpcomp	A043.5	https://www.rozetta.jp/metarozetta/	open	retrieved
+jpqa	direct	https://www.rozetta.jp/metarozetta/level4/	3件 | 3文書 | 10万センテンス	retrieved
+jpdocs	direct	https://www.rozetta.jp/metarozetta/	3文書 | 10万センテンス | 0.003	retrieved
+de1	A037.2	https://www.bdue-fachverlag.de/appends/mdue_direkt/MDUe_direkt_2026-1.pdf#page=6	open	retrieved
+reference2	A049.5	https://aclanthology.org/2021.humeval-1.13/	open	retrieved
+sg	A048.5	https://aclanthology.org/anthology-files/pdf/emnlp/2025.emnlp-main.924.pdf#page=2	open	retrieved
+de2	A037.3	https://astt.fb06.uni-mainz.de/files/2026/04/ELIS-2026-Report.pdf#page=33	post-edit | machine translation | verified	retrieved
+refs	A049.3	https://aclanthology.org/2025.emnlp-main.1018/	open	retrieved
+elastic	A050.3	https://ideas.repec.org/p/arx/papers/2409.02391.html	open	retrieved
+cepr	A050.2	https://cepr.org/voxeu/columns/lost-translation-ais-impact-translators-and-foreign-language-skills	open	retrieved
+mer0	A052.1	https://arxiv.org/abs/2409.02391	open	retrieved
+div1420	direct	https://aclanthology.org/2022.emnlp-main.532.pdf	line 1420	retrieved
+div230	direct	https://aclanthology.org/2022.emnlp-main.532.pdf	line 230	retrieved
+mer	direct	https://arxiv.org/pdf/2409.02391	language | translator | grading | unassisted | preregistration | standalone	retrieved
+sgref	direct	https://aclanthology.org/anthology-files/pdf/tacl/2022.tacl-1.30.pdf	quality | edited | professional	retrieved
+mclosed	A053.5	https://www.insead.edu/faculty-research/publications/working-papers/ai-driven-labor-substitution-evidence-google-translate	open	retrieved
+d0	A047.1	https://aclanthology.org/2022.emnlp-main.532/	open	retrieved
+gdprec	A055.4	https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf	time | wage | costs | GPT-5 | grades	retrieved
+div920	direct	https://aclanthology.org/2022.emnlp-main.532.pdf	line 920	retrieved
+div710	direct	https://aclanthology.org/2022.emnlp-main.532.pdf	line 710	retrieved
+qep	A054.5	https://aclanthology.org/2025.tacl-1.64/	open	retrieved
+div1185	direct	https://aclanthology.org/2022.emnlp-main.532.pdf	line 1185	retrieved
+div475	direct	https://aclanthology.org/2022.emnlp-main.532.pdf	line 475	retrieved
+oai	A055.2	https://openai.com/index/introducing-gpt-5-4/	GDPval | experts | benchmark	retrieved
+gduc	direct	https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf	109 | try | completion time | cost | $86	failed
+gdt2	A055.4	https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf	line 678	retrieved
+mer3	direct	https://arxiv.org/pdf/2409.02391	line 288	retrieved
+mer2	direct	https://arxiv.org/pdf/2409.02391	line 149	retrieved
+gdpx	A031.6	https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf	line 736	retrieved
+band	A056.1	https://borowiecki.dev/pdf/2610.35942#page=9	open	retrieved
+band2	A056.3	https://montanaresearch.org/blog/gdpval-and-the-100x-faster-100x-cheaper-headline/	open	retrieved
+band3	A056.6	https://warmersun.com/the-reviewer-still-wins/research/04-productivity-math.html	open	retrieved
+gdpt	A031.6	https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf	tie | win rate | Table 2	retrieved
+gofficial	A031.5	https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf	404 | Table 2 | n→ | 109	retrieved
+band4	A056.1	https://borowiecki.dev/pdf/2610.35942#page=9	GDPval | heterogeneity | time cost | resample	retrieved
+gpt0	A031.6	https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf	line 120	retrieved
+band0	A056.1	https://borowiecki.dev/pdf/2610.35942#page=9	line 5	retrieved
+bs22	direct	https://www.bls.gov/oes/2022/May/oes273091.htm	25.79	retrieved
+gcloud	direct	https://cloud.google.com/products/translate/pricing	per million | code point	retrieved
+wmt22	direct	https://nbogoychev.com/files/publications/2022.wmt-1.4-prez.pdf#page=20	20	retrieved
+alc	direct	https://assets.ctfassets.net/e4gjw6cmthxq/6xpcRXXecCwdZ5B7be3aVH/cfae4f7061d0033a8384a252927ac63e/2023_ALC_Industry_Survey__1_.pdf#page=68	Vietnamese | MTPE | Arabic	retrieved
+qeorig	direct	https://aclanthology.org/2025.tacl-1.64.pdf	148 | correction | randomized | prior	retrieved
+alc67	direct	https://assets.ctfassets.net/e4gjw6cmthxq/6xpcRXXecCwdZ5B7be3aVH/cfae4f7061d0033a8384a252927ac63e/2023_ALC_Industry_Survey__1_.pdf#page=68	line 2280	retrieved
+qed2	direct	https://aclanthology.org/2025.tacl-1.64.pdf	line 346	retrieved
+qed3	direct	https://aclanthology.org/2025.tacl-1.64.pdf	line 697	retrieved
+apxt	direct	https://arxiv.org/abs/2601.14242	open	retrieved
+sgname	direct	https://aclanthology.org/2025.emnlp-main.924/	open	retrieved
+wmtname	direct	https://aclanthology.org/2022.wmt-1.4/	open	retrieved
+dgree	direct	https://aclanthology.org/2022.tacl-1.30/	open	retrieved
+apxt2	direct	https://arxiv.org/pdf/2601.14242	line 213	retrieved
+bde1	direct	https://www.bdue-fachverlag.de/appends/mdue_direkt/MDUe_direkt_2026-1.pdf#page=6	line 6	retrieved
+gdptitle	direct	https://cdn.openai.com/pdf/d5eb7428-c4e9-4a33-bd86-86dd4bcf12ce/GDPval.pdf	line 0	failed
+frold	direct	https://github.com/facebookresearch/flores/blob/main/previous_releases/flores101/README.md	license	limited
+frnew	direct	https://huggingface.co/datasets/facebook/flores	license	retrieved
+dvlic	direct	https://huggingface.co/datasets/GroNLP/divemt	license	retrieved
+dvgit	direct	https://github.com/gsarti/divemt	license	retrieved
+fr101	direct	https://raw.githubusercontent.com/facebookresearch/flores/main/previous_releases/flores101/README.md	license	failed
+frpaper	direct	https://aclanthology.org/2022.tacl-1.30.pdf	license	retrieved
+nllb	direct	https://arxiv.org/abs/2207.04672	No Language Left Behind	retrieved
+frsarti	direct	https://huggingface.co/datasets/gsarti/flores_101	licens	retrieved

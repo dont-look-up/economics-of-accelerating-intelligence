@@ -1,0 +1,3 @@
+series,n,observed,detected_pct,reference_pct,tail_at_cutoff,upper95_pct,strictly_below,sensitivity_at_tie,n_zero
+supplier,100000,3,0.003,0.0100,0.010333402489831,0.0077534722385647,1,0.77534722385647,29956
+client,19648,0,0,0.0100,0.14017014868644,0.015245846423962,0,1.5245846423962,29956

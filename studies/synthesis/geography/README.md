@@ -2,7 +2,7 @@
 
 **Exploratory research draft 0.2 · 15 December 2026 UTC.** AI-assisted writing and calculations. Human review and external validation remain open.
 
-[Paper in LaTeX](paper.tex) · [Deutsch](DE.md) · [Local interactive comparison](scenarios.html) · [Methods](methods.md) · [Sources and rights](sources.md) · [Results and claims](claims.csv) · [Objections and responses](review.md)
+[Paper in PDF](paper.pdf) · [LaTeX](paper.tex) · [Deutsch](DE.md) · [Local interactive comparison](scenarios.html) · [Methods](methods.md) · [Sources and rights](sources.md) · [Results and claims](claims.csv) · [Objections and responses](review.md)
 
 A four-way geography of AI use, occupational exposure, production and unemployment-benefit records includes 47 places. Requiring recent records removes 20 of them. The change is consequential in a fixed-displacement experiment. At equal risk and the stated budget, routing support through formal work restores between 1.15 and 4.76 percentage points more lost income in the 47. In the 27, portable support restores between 2.19 and 12.00 points more. The sign comparison is conditional on additional overlapping aggregates. The original, weaker regional evidence allows both signs in each sample. Less than a point of coordinated aggregate-rate error suffices to erase one ranking when all informal totals can move.
 
@@ -50,4 +50,4 @@ python3 -B verify.py
 - [Queries](queries.csv), [ranked hits](hits.csv), [alternative data routes](discovery.csv) and [sources](sources.md) record targeted searches. This is a focused source audit.
 - [Scope limits](review/critique.md) and [certificate checks](review/dual.md) distinguish identification from calculation. See [objections and responses](review.md).
 
-The [manifest](SHA256SUMS) covers sources, inputs, the manuscript, reader, tables, search records and proof files. Build products are excluded. Run `sh build-paper.sh` to typeset the manuscript in `build/paper.pdf`. The reference build with TeX Live 2022 has SHA-256 `6083b3b44fcbf76d8cf5e51350d8e769aa53f865634973ae92edffc56f68cd7c`. Underlying data have separate [terms and attribution](sources.md).
+The [manifest](SHA256SUMS) covers sources, inputs, the manuscript, reader, tables, search records and proof files. The checked reference PDF is included. Temporary build files are excluded. Run `sh build-paper.sh` to typeset the manuscript in `build/paper.pdf`. The reference build with TeX Live 2022 has SHA-256 `6083b3b44fcbf76d8cf5e51350d8e769aa53f865634973ae92edffc56f68cd7c`. Underlying data have separate [terms and attribution](sources.md).

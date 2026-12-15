@@ -1,0 +1,5 @@
+system,win_percent,H_minutes,R_minutes,raw_time,once_time,many_time,H_dollars,R_dollars,raw_cost,once_cost,many_cost
+gpt-4o,12.5,404,109,327,0.87,0.46,361,86,5172,0.90,0.53
+o4-mini,29.1,404,109,186,1.02,1.06,361,86,1265,1.06,1.22
+o3,35.2,404,109,161,1.08,1.28,361,86,480,1.13,1.47
+gpt-5,39.0,404,109,90,1.12,1.39,361,86,474,1.18,1.63

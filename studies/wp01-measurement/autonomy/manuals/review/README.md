@@ -1,0 +1,21 @@
+# Japanese commercial evidence, second pass
+
+A second automated calculation used the same design and reported input table with digest e816f65fc5dd2b38c03156a5c8429a8a370e9bae5811196c4b54830e45a68d69 for a separate source check and numerical implementation. The independent calculation of 15 December 2026 has manifest digest 6c6c966d048fbe6e004deb55ab141c7ea5e65b35390e5c18c01b1f6eb2ddc473. The main calculation has manifest digest 294dcf51fb2ce891db1554d7ea79ecb99421a1a291330a32b162ed71db36cd09. The two calculations were fixed before comparison. This is an internal check within one project. No human reviewer or customer certification is implied.
+
+## Public source review
+
+Read on 15 December 2026. No source material was republished verbatim here.
+
+- The [30 September notification](https://www.rozetta.jp/news/2196/) describes a strict threshold below 0.01 percent under specific conditions. The supplier [product page](https://www.rozetta.jp/metarozetta/) reports 100,000 sentences across three documents, Japanese into English, manuals. The [evaluation FAQ](https://www.rozetta.jp/metarozetta/level4/) states that three sentences in the 100,000 contained the specified class of mistake. The method distinguishes production without routine human checking from retrospective full-text assessment by multiple experts and AI. Mode labels vary. Linking the two presentations is a substantive assumption. The [retail page](https://www2.usaco.co.jp/shop/g/gMetaRozetta/) is consistent and repeats the supplier example.
+- The [15 October issuer slides](https://fs2.magicalir.net/tdnet/2026/6182/20261015551499.pdf) cover and pages 4–5 and 49 support the distinct customer statement. The displayed condition on slide 49 is 19,648 sentences of product information, English into Japanese, many short, full review, zero of the specified errors found. The customer case lacks the internal sample's document count, task and direction. There is no documented basis in these pages for treating it as another draw from the same trial.
+
+## Interpretation and replay
+
+From the review folder run `python3 -B verify.py ..` where the argument points to the folder with reported.csv and output/. The post-disclosure wrapper compares 24 joint ranges, 48 feasible endpoint allocations, four threshold calculations and two binomial exercises. Both local Python interpreters agree.
+
+In each error allocation, document sizes meeting a status form integer intervals. Every integer in the sum of those intervals can be attained by adding remaining sentences in sequence up to each upper limit. Intersecting the interval of accepted sizes with 100,000 minus the interval of rejected sizes proves the reported joint ranges. The implementation merges adjacent intervals only. With three observed errors the strict document rule leaves at least 70,000 sentences on acceptable documents, whereas zero tolerance allows every document to fail. Both conclusions allow extreme size imbalance.
+
+In first/weight.csv the aggregate pass flag and strict_r are always for the supplier's sentence threshold. The gate field changes only the whole-document outcomes and implied passing work. With r the ratio of largest to smallest sentence hours, give every failed-document sentence r units and the rest one to attain the lower accepted-hour share. With 70,000 accepted sentences this is 7/(7+3r), or 7/13 at r=2. For a direct weighted sentence pass the worst case instead concentrates the high weights on the errors alone. The largest admissible r has strict supremum 99997/29997 at three errors. At ten errors even equal weights miss the strict cut.
+
+Decimal arithmetic uses 72-digit precision and sums the exact-form binomial terms before inversion. The optimistic 95 percent upper limits are about 0.007753 and 0.015246 percent. At the internal reference rate the lower-tail probabilities are 0.01033 and 0.14017. Under independent thinning, the supplier comparison needs sensitivity strictly above 0.77535, to displayed precision. The client example could not clear that reference even with perfect detection under this particular inferential rule. With no errors, at least 29,956 independent sentences are needed at this benchmark. These checks do not establish independence, customer coverage, unseen mistakes, costs or the quality of future production.
+

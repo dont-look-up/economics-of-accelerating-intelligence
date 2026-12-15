@@ -2,7 +2,7 @@
 
 **Forschungsentwurf 0.2 vom 15. Dezember 2026.** Die Ergebnisse wurden rechnerisch gegengeprüft. Eine fachliche Begutachtung durch Menschen steht aus.
 
-[Englisches Manuskript](paper.tex) · [Interaktiver Vergleich](scenarios.html) · [Daten und Quellen](sources.md) · [Reproduktion](README.md)
+[Englisches Manuskript](paper.pdf) · [Quelltext](paper.tex) · [Interaktiver Vergleich](scenarios.html) · [Daten und Quellen](sources.md) · [Reproduktion](README.md)
 
 ## Ein einziges Datenkriterium verändert die Antwort
 

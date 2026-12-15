@@ -1,0 +1,5 @@
+errors,sentence_pct,passes,omitted_errors,hour_ratio_at_tie
+3,3/1000,1,0,99997/29997
+4,1/250,1,1,8333/3333
+6,3/500,1,3,49997/29997
+10,1/100,0,7,1

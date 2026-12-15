@@ -1,0 +1,11 @@
+main14.tsv	https://raw.githubusercontent.com/gsarti/divemt/85a38483333df20812ba3c31f650573d0e7bdd24/data/main.tsv
+warmup14.tsv	https://raw.githubusercontent.com/gsarti/divemt/85a38483333df20812ba3c31f650573d0e7bdd24/data/warmup.tsv
+eng.101	https://raw.githubusercontent.com/Helsinki-NLP/OPUS-MT-testsets/ac0f19c0be3cb4e0d9450fcb2d7a9847c4bdd180/datasets/facebook/flores/flores101_dataset/devtest/eng.devtest
+ara.101	https://raw.githubusercontent.com/Helsinki-NLP/OPUS-MT-testsets/ac0f19c0be3cb4e0d9450fcb2d7a9847c4bdd180/datasets/facebook/flores/flores101_dataset/devtest/ara.devtest
+ita.101	https://raw.githubusercontent.com/Helsinki-NLP/OPUS-MT-testsets/ac0f19c0be3cb4e0d9450fcb2d7a9847c4bdd180/datasets/facebook/flores/flores101_dataset/devtest/ita.devtest
+nld.101	https://raw.githubusercontent.com/Helsinki-NLP/OPUS-MT-testsets/ac0f19c0be3cb4e0d9450fcb2d7a9847c4bdd180/datasets/facebook/flores/flores101_dataset/devtest/nld.devtest
+tur.101	https://raw.githubusercontent.com/Helsinki-NLP/OPUS-MT-testsets/ac0f19c0be3cb4e0d9450fcb2d7a9847c4bdd180/datasets/facebook/flores/flores101_dataset/devtest/tur.devtest
+ukr.101	https://raw.githubusercontent.com/Helsinki-NLP/OPUS-MT-testsets/ac0f19c0be3cb4e0d9450fcb2d7a9847c4bdd180/datasets/facebook/flores/flores101_dataset/devtest/ukr.devtest
+vie.101	https://raw.githubusercontent.com/Helsinki-NLP/OPUS-MT-testsets/ac0f19c0be3cb4e0d9450fcb2d7a9847c4bdd180/datasets/facebook/flores/flores101_dataset/devtest/vie.devtest
+eng.200	https://raw.githubusercontent.com/Helsinki-NLP/OPUS-MT-testsets/ac0f19c0be3cb4e0d9450fcb2d7a9847c4bdd180/testsets/flores200_dataset/devtest/eng.devtest
+meta.200	https://raw.githubusercontent.com/Helsinki-NLP/OPUS-MT-testsets/ac0f19c0be3cb4e0d9450fcb2d7a9847c4bdd180/testsets/flores200_dataset/metadata_devtest.tsv

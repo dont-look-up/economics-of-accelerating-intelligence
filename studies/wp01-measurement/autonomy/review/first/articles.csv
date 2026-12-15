@@ -1,0 +1,15 @@
+group,key,mode,docs,unchanged,mass_h
+all,all,pe1,564,4,0.0056041566637701
+language,ara,pe1,94,0,0
+language,ita,pe1,94,0,0
+language,nld,pe1,94,0,0
+language,tur,pe1,94,4,0.055868667027297
+language,ukr,pe1,94,0,0
+language,vie,pe1,94,0,0
+all,all,pe2,564,3,0.0039930493501716
+language,ara,pe2,94,0,0
+language,ita,pe2,94,1,0.012139018054515
+language,nld,pe2,94,1,0.0091404146937543
+language,tur,pe2,94,1,0.0040372197527496
+language,ukr,pe2,94,0,0
+language,vie,pe2,94,0,0

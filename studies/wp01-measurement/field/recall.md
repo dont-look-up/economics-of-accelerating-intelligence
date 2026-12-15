@@ -1,0 +1,5 @@
+# Added capacity diagnostic for Norway
+
+15 December 2026 UTC. After the primary replay I inspected H14 Table 2 alongside its text. The table keeps the screen-reading days fixed across recall scenarios. This check combines a separate change of one read with the source's alternative downstream rates. The 4.5% recall scenario stood out because it could change the sign if one uses 41 instead of 60 seconds. This was selected deliberately.
+
+Take the reported 3.2% recall and 7.2% consensus rates as displayed centers. Include all alternative recall rates in the stable-consensus block and a second scenario with 10% consensus. Apply the authors' labor costs, one hour per recall, five minutes times 2.5 readers per consensus, and the five previous durations per read. Use percentage rates for a common number of examinations. Compare also with the difference in reported workdays in the 4.5% and 3.2% columns. Preserve differences in source denominators. Do not infer the effect of an actual deployment, apply the figures to another country or combine them with observed Swedish outcomes.

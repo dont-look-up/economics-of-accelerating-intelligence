@@ -1,0 +1,61 @@
+field,location,unit,meaning,condition_or_domain
+cell,reported.csv additional.csv,category,Eleven source occupation rows or aggregate all,Same row labels in both files
+saves,reported.csv,per 1000 users,Any recalled saving,Ever-used for work
+top,reported.csv,per 1000 users,Over one hour saved on average day of use,Subset of savers as fraction of ever-users
+time,reported.csv,per 1000 of 480 minutes,Mean coded minutes divided by assumed workday,Ever-users including zero saving
+same,reported.csv,per 1000 savers,Expect more of same tasks,Nonexclusive
+different,reported.csv,per 1000 savers,Expect more time on other tasks,Primary nonexclusive destination
+breaks,reported.csv,per 1000 savers,Expect more breaks,Nonexclusive
+leisure,reported.csv,per 1000 savers,Expect more time off,Nonexclusive
+quality creativity satisfaction,additional.csv,per 1000 users,Reported non-time benefits,Overlap with savings unrestricted
+FREQ,extensions.py,percent of assumed common respondent base,Table E.2 daily at least weekly and ever,Conditional extension
+F01_tables_B1_B5,trials.json,persons,Survey flow and register occupation counts,B5 values used only for addition
+H01_table2,trials.json,persons fractions and seconds,Arm means sample SD and counts in column_key order,One difficult task
+H01.control_seconds,acceptance/inputs.json,seconds,Unadjusted submission mean,Control
+H01.control_correct,acceptance/inputs.json,fraction,Printed unadjusted correct level,Nearest-rounding conflict
+H01.GPT H01.overview,acceptance/inputs.json,seconds and fractions,Seconds saved SE probability correct lost SE in order,Treatment relative to control with signs chosen as savings and loss
+H02,acceptance/inputs.json,counts,Participants reads recalls detections in order,One array per randomized arm
+H02_table2_consensus,reading.json,reported consensus total per arm,Consensus activity for check against aggregate reads,Only control used for gap
+H14_table1,reading.json,examinations positions days hours and position-years,Source denominators and displayed results,One staffing year
+H14_duration_seconds,reading.json,seconds,Assumed duration per read,Gross trimmed median or hypothetical common value
+H14_days,reading.json,days,Effective workdays per position-year,Sensitivity
+H04,acceptance/inputs.json,mean layers,Four sequential half-hours,High-intensity masonry
+H05,acceptance/inputs.json,percent,Self-reported time savings series,US employed adults 2025Q3 and 2026Q3
+F01,survey/inputs.json,persons and fractions,Survey flow saver incidence and four conditional destination responses,other corresponds to different
+F02_table_II_col3,trials.json,resolutions per hour,Estimate and agent-clustered SE,Staggered access
+F05.sites,survey/inputs.json,percent of control mean and persons,W-IV estimate SE design count analysis count,Weekly pull requests by firm
+F05_table4,trials.json,percent of control mean,Estimate and SE,Microsoft approvals and elapsed hours
+F06_table3,trials.json,natural logs rating points and retry fraction,Estimate and SE,Agent-day
+F07,survey/inputs.json,chats,Total eligible ineligible rated treated eligible and escalation counts,Individual counts use stated denominator
+F07.ratings F07.log_duration,survey/inputs.json,points or natural logs,Estimate and SE,Subgroup or overall worker-day contrasts
+F07_table2_retrial F07_table3_eligible_retrial F07_tableA4_eligible_retrial,trials.json,fraction,Seven-day retry estimate and SE,All or eligible only daily and eligible hourly
+F11_table2,trials.json,hours per week and counts,Coefficient SE workers weekly observations,Assignment except explicitly instrumented row
+target,results/destination.csv,category,One of four nonexclusive expected uses,Separate bounds for each
+widening scale,results/destination.csv results/isolated.csv,multiplier,Rounding half-width in units of 0.0005,Zero one or ten
+restriction,results/destination.csv,category,row aggregate alone or single with occupations and one target or all with seven columns,Only different evaluated with single
+minimum_pct maximum_pct,results/destination.csv results/isolated.csv results/employees.csv results/extensions.csv,percent of coded minutes,Exact extrema displayed to nine decimal places,Conditional on margins
+feasible,results/extensions.csv,indicator,One for feasible normalized system,Blank endpoints mean infeasible
+user_mass,results/witness.csv,fraction,Normalized weighted mass of endpoint cell,Sums to one by end
+coded_minute_share,results/witness.csv,fraction,Endpoint cell share of all coded savings,Sums to one by end
+value,results/certificates.csv results/extra-proofs.csv,rational,Nonzero solution or dual coordinate,Index by key kind and index
+fraction,results/weights.csv,rational,Unique exact-center signed weight,Negative values diagnose infeasibility
+gain low high,results/gains.csv,minutes per case,Net saved and fixed-assumption outer interval,Pointwise normal approximation
+simultaneous_low simultaneous_high,results/gains.csv,minutes per case,Bonferroni rectangle projection,Four component estimates
+break_even break_even5,results/levels.csv,minutes per error,Zero of estimated savings with zero or five minutes extra verification,Ratio of point estimates
+fixed_lower_zero joint_lower_zero,results/levels.csv,minutes per error,Zero of pointwise or joint lower envelope,Zero extra review
+ranked random,results/inspection.csv results/detection.csv,minutes per case,Ideal targeting and random inspection,Blank if target infeasible
+required,results/detection.csv,fraction,Minimum sensitivity for target error 0.10,Rational
+normal_low normal_high,results/contrasts.csv,outcome units or percent if exp_pct=1,Normal limits with 1.96 factor,linear_se always pre-transformation
+positive_below negative_above,results/scenarios.csv,fraction of eligible cases,Zero of lower or upper rating line,plugin fixed and joint scenarios
+one_read_pct,results/norway.csv,percent of modeled capacity,Share of center capacity for one read per screen,Other uses held fixed
+unassigned,results/sweden.csv,readings,Reported total less two per control and per consensus,Unallocated counts only
+H0 H1,paper.tex eq 1,human hours,Comparable cases through acceptance,H0 positive
+s,paper.tex eq 1,fraction,One minus assisted hours over comparator hours,Same output basket
+a d r v,paper.tex eq 2,minutes fraction minutes minutes,Initial saving probability loss repair per error extra verification per case,Signed gain in minutes
+tau h c,paper.tex eq 3,fractions and minutes,Residual error fraction inspected share and minutes per checked case,One round of inspection
+k m u,paper.tex eq 4,control reading units,Relative read duration added work per recall and net other overhead per participant,Comparative workload only
+Y D B,paper.tex eq 6,minutes indicator fraction,Coded saving reporting and expecting other work and minute-weighted event share,B does not measure realized transfers
+w,paper.tex eq 8,fraction,Baseline labor hours represented by trial,Needed for transport
+H14_table2,reading.json,rates hours days and counts,Stable-consensus block and added consensus sensitivity using printed labor assumptions,Examination counts differ by four in source text
+capacity_pct,results/recall.csv,percent of modeled capacity,One fewer reading plus changed recall and consensus rates,H14 published rates applied to common denominator
+table_days_pct,results/recall.csv,percent of modeled capacity,Alternative using published recall days,Blank for changed consensus

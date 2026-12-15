@@ -1,0 +1,7 @@
+# Residual error and imperfect checks
+
+15 December 2026 UTC. Added after the primary comparison. I noticed that the 10% residual error threshold might be just unattainable at a 75% detection rate for the overview arm under the reported coefficients, but attainable under admissible integer counts. This is an intentional boundary probe. It does not confirm that any actual detection rate is near the boundary.
+
+Let each inspected error be detected with constant probability h, conditional on the arm and whether selected. All detected errors are fixed. No false positives or introduced errors. Apply the same common target and compare detection probabilities 0.50, 0.75, 0.90, 1 to the minimum feasible values. Work with rational arithmetic for feasibility, varying between printed effects and count sensitivity. Include both signs of the inspection example under ideal targeting and random checks when feasible. Use equal detection probability in the two arms and the earlier 30-minute repair, 15-minute inspection and zero additional verification at a 10% target. Do not use marginal normal intervals to infer discontinuous feasibility.
+
+Also check exact labels for the Taobao retry comparison. After reading F07 Table A4, report eligible worker-hour and day estimates next to each other, holding neither weights nor composition fixed. This is a descriptive stability check motivated by the reported positive hourly coefficient. It is distinct from the primary saturation sensitivity.

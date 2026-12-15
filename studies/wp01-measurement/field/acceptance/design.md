@@ -1,0 +1,11 @@
+# WP01 · Hours bridge · 2026-12-14
+
+Exploratory secondary arithmetic. Written after seeing the input tables and before running the calculations. No external registration, sample selection blinded to results, simulation or model fit. Keep distinct the amount of time people say they saved, the required labor for a fixed accepted output, and realized paid hours.
+
+Primary check. Dell'Acqua et al., Organization Science advance edition, Tables 7 and 8, unadjusted column 1, common outside-frontier task. Convert changes in seconds and in correctness into (a) correct answers per total hour if errors can be discarded, (b) minutes per case if every error is repaired and every case delivered correctly. Use common repair cost, incremental review duration, and break-even thresholds. Compare repair times of 0, 30 and 60 minutes and zero versus five extra review minutes as synthetic stresses. Report worst-case linear standard errors given unknown covariance. Check whether 30 minutes is a defensible robust gain. Do not mix columns 2–3 as unconditional group means.
+
+Selection check. Bound aggregate fixed-output relief for mandatory rollout versus voluntary use when covered and uncovered labor have different release intervals. State what observable inputs actually anchor each term. Do not transfer parameter values between populations.
+
+Independent applications. Reconstruct the reading-count result from Swedish MASAI trial arms before and after standardizing by screens. Check reported reduction to 0.05 percentage points and reported relative detection to 0.005. Include recall labor and review overhead in a break-even calculation. Use 0 and 1 extra control-reading unit per participant and equal versus double duration per retained read as hypothetical stresses, never as trial measurements. Check the physical assembly example using high-intensity masonry layers in Oh et al., Table 1, complete two-hour window versus first half-hour. Frame hardware as a comparator. Compare RPS vintage, quality, timing, employment, entry and durability restrictions against field evidence. Report instability and failed checks explicitly.
+
+Use Python standard library. Test identities, unit changes and degenerate cases. No causal inference outside the original studies and no treatment recommendation.

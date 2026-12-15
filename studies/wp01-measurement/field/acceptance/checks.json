@@ -1,0 +1,156 @@
+{
+  "H01": {
+    "GPT": {
+      "raw_gain_pct": 18.02340708,
+      "correct_per_hour": 1.36991403,
+      "control_correct_per_hour": 1.34442478,
+      "discard_time_release_pct": 1.86064621,
+      "break_even_min": 48.84040767,
+      "break_even_after_5min": 12.86918465,
+      "rounding_minutes": [
+        48.66529271,
+        49.016787
+      ],
+      "repair0_review0": {
+        "net_min": 6.78881667,
+        "outer95": [
+          2.80893867,
+          10.76869467
+        ],
+        "release_pct": 18.02340708
+      },
+      "repair0_review5": {
+        "net_min": 1.78881667,
+        "outer95": [
+          -2.19106133,
+          5.76869467
+        ],
+        "release_pct": 4.7490708
+      },
+      "repair30_review0": {
+        "net_min": 2.61881667,
+        "outer95": [
+          -4.47746133,
+          9.71509467
+        ],
+        "release_pct": 6.18423331
+      },
+      "repair30_review5": {
+        "net_min": -2.38118333,
+        "outer95": [
+          -9.47746133,
+          4.71509467
+        ],
+        "release_pct": -5.62307147
+      },
+      "repair60_review0": {
+        "net_min": -1.55118333,
+        "outer95": [
+          -11.76386133,
+          8.66149467
+        ],
+        "release_pct": -3.29851857
+      },
+      "repair60_review5": {
+        "net_min": -6.55118333,
+        "outer95": [
+          -16.76386133,
+          3.66149467
+        ],
+        "release_pct": -13.93078395
+      },
+      "robust_radius_min": 11.56512956
+    },
+    "overview": {
+      "raw_gain_pct": 30.49517699,
+      "correct_per_hour": 1.3727958,
+      "control_correct_per_hour": 1.34442478,
+      "discard_time_release_pct": 2.06666007,
+      "break_even_min": 46.8837415,
+      "break_even_after_5min": 26.47557823,
+      "rounding_minutes": [
+        46.78822132,
+        46.97965235
+      ],
+      "repair0_review0": {
+        "net_min": 11.48651667,
+        "outer95": [
+          7.72116067,
+          15.25187267
+        ],
+        "release_pct": 30.49517699
+      },
+      "repair0_review5": {
+        "net_min": 6.48651667,
+        "outer95": [
+          2.72116067,
+          10.25187267
+        ],
+        "release_pct": 17.22084071
+      },
+      "repair30_review0": {
+        "net_min": 4.13651667,
+        "outer95": [
+          -2.80403933,
+          11.07707267
+        ],
+        "release_pct": 9.76822261
+      },
+      "repair30_review5": {
+        "net_min": -0.86348333,
+        "outer95": [
+          -7.80403933,
+          6.07707267
+        ],
+        "release_pct": -2.03908218
+      },
+      "repair60_review0": {
+        "net_min": -3.21348333,
+        "outer95": [
+          -13.32923933,
+          6.90227267
+        ],
+        "release_pct": -6.83332152
+      },
+      "repair60_review5": {
+        "net_min": -8.21348333,
+        "outer95": [
+          -18.32923933,
+          1.90227267
+        ],
+        "release_pct": -17.4655869
+      },
+      "robust_radius_min": 22.00764071
+    }
+  },
+  "H02": {
+    "raw_reduction_pct": 44.16365824,
+    "standardized_pct": 44.34366342,
+    "AI_reads": 1.15468582,
+    "control_reads": 2.0746709,
+    "recalls_excess_per_1000": 1.50214825,
+    "detection_ratio": 1.28591739,
+    "recall_ratio": 1.07733358,
+    "ppv_ratio": 1.19361117,
+    "duration_break_even": 1.79674061,
+    "recall_break_even_read_units": 612.44626146,
+    "stress_read_units": {
+      "duration1_extra0": 0.91998508,
+      "duration1_extra1": -0.08001492,
+      "duration2_extra0": -0.23470074,
+      "duration2_extra1": -1.23470074
+    }
+  },
+  "H04": {
+    "layers_with": 25.5,
+    "layers_without": 17.6,
+    "first_interval_output_pct": 32.69230769,
+    "full_output_pct": 44.88636364,
+    "implied_time_release_pct": 30.98039216
+  },
+  "H05_delta_points": 0.3285677,
+  "synthetic_half_coverage_pct": [
+    -16.96539198,
+    19.01170354
+  ]
+}

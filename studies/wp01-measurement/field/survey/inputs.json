@@ -1,0 +1,5 @@
+{
+  "F01": {"source":"E.3 All, columns 1 and 7-10. B.1 rows 1 and 5","invited":115000,"linked":24796,"any":0.756,"same":0.294,"other":0.847,"breaks":0.072,"leisure":0.058},
+  "F05": {"source":"Table 3 pull requests, W-IV percent and SE. Table 1, MIT 2025 Appendix B","sites":{"Microsoft":[27.38,12.88,1746,1521],"Accenture":[17.94,18.72,320,316],"Anonymous":[54.03,42.63,3054,3030]}},
+  "F07": {"source":"Sections 3.4, 4.1 and 5 escalation discussion pp. 13–14. Tables 1 through 4","total":680676,"eligible":39432,"ineligible":641244,"rated":115243,"treated_eligible":11069,"technical":4879,"emotional":954,"human":1362,"no_escalation":3874,"ratings":{"eligible":[-0.412,0.114],"ineligible":[0.091,0.033],"overall":[0.055,0.033]},"log_duration":{"eligible":[-0.168,0.032],"overall":[-0.032,0.007]}}
+}

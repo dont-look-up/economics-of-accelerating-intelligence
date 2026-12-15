@@ -1,0 +1,10 @@
+{
+ "H02_table2_consensus": {"AI":2023,"control":1958},
+ "H14_table1": {"exams":247122,"positions":70.7,"reads_per_exam":2,"days_per_position":180,"hours_per_day":7,"published_days":1177,"published_years":6.5},
+ "H14_duration_seconds":{"paper":60,"trimmed":41,"gross_mean":48,"median":25,"other":30},
+ "H14_days":[180,200,226],
+ "H14_table2": {"consensus_pct":[7.2,10],"minutes_per_consensus":5,"reviewers":2.5,
+    "recall_pct":[3.2,2.8,2.0,3.6,4.5,5.5],"minutes_per_recall":60,
+    "stable_consensus_recall_days":[1130,988,706,1271,1589,1942],
+    "other_parts_of_text_exams":247118}
+}

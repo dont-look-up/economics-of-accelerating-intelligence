@@ -1,0 +1,28 @@
+{
+  "strict_nearest": [],
+  "relax_control_level": [
+    109,
+    84,
+    75
+  ],
+  "compatible_probability": [
+    0.84496124,
+    0.705882353,
+    0.6
+  ],
+  "binary_sample_SD": [
+    0.363352713,
+    0.457571726,
+    0.491869377
+  ],
+  "HC1_compatible": [
+    0.052749782,
+    0.054399622
+  ],
+  "B5_sum": 26925,
+  "B1_in_target": 26925,
+  "B1_complete": 25241,
+  "B1_linked": 24796,
+  "z_two": 2.241402728,
+  "z_four": 2.497705474
+}

@@ -1,0 +1,3 @@
+# Occupation-specific majority check
+
+15 December 2026 UTC. Added after the center-only diagnostic showed lower endpoints above half for three groups. Compute lower and upper conditional shares for each E.3 row separately at both rounding widths in the original plan and at centers. Treat the eleven rows as a census of printed cells, without selecting on sign. Report whether the majority test survives a widening of display bands. No significance tests by occupation. Provide the amount of non-reporting capacity that would have to be assigned to other-task reporters to reach a majority, holding the aggregate mean and reported incidences fixed. No assumption about use of the time in practice.

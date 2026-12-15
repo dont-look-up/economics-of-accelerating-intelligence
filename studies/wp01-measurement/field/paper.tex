@@ -1,0 +1,430 @@
+\documentclass[11pt,a4paper]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}
+  {\input{preamble.tex}}
+\renewcommand{\draftdate}{15 December 2026}
+\hypersetup{pdftitle={Where do the saved hours go?},pdfsubject={WP01-F. Field evidence on quality, rework and paid time},pdfauthor={The Economics of Accelerating Intelligence}}
+\captionsetup{hypcap=false}
+\setlength{\parskip}{3pt plus .3pt}
+\renewcommand{\arraystretch}{1.2}
+\linespread{1.066}
+\newcommand{\linkroot}{\gitroot/tree/main/studies/wp01-measurement/field}
+\newcommand{\tagged}[1]{\textcolor{sea}{\sffamily\small\bfseries #1}\enspace}
+\newcommand{\newsection}[1]{\clearpage\section{#1}}
+\newcommand{\fieldsource}[3]{\record{#1}{\href{#2}{#3}}}
+\input{figures.tex}
+\begin{document}
+\paperhead{WP01-F \enspace / \enspace Field evidence}{Measurement \enspace / \enspace Research draft 0.2}
+\opening{WP01-F \enspace / \enspace Measurement}{Where do the saved hours go?}{Quality, rework and paid time in workplaces using AI}{Draft 0.2 \enspace / \enspace \draftdate}
+
+\noindent A business can submit advice faster, need more staff time to make it reliable and keep the same number of people on payroll. Each claim calls for a different comparison. This paper asks how far published field evidence takes us from the first to the third.
+
+\subsection*{Abstract}
+We reconstruct experimental contrasts and derive bounds from published survey margins. Two results concern what can be learned even without the underlying individual records. In a randomized consulting exercise, the simpler assisted workflow saved 6.79 minutes per submission but increased incorrect recommendations by 13.9 percentage points. If each case must be corrected, an extra five minutes of verification reduces the break-even repair time from 48.84 to 12.87 minutes per error. With a common residual error target, changing which cases get inspected can reverse the sign again. The study measured neither repair nor inspection cost.
+
+The Danish survey question on reallocating time asks what workers expect to do. Among people who had used a chatbot for work, about 64\% both reported a time saving and expected more time for other tasks. Given seven columns of the published occupation table and ordinary rounding, this group could account for 32.38--99.91\% of coded saved minutes. All ten columns narrow the range to 36.03--99.91\%. The data imply a majority in three of eleven occupations under the survey coding. They leave actual transfers of time open.
+
+Experiments in service, software, office work and screening distinguish faster completion from fewer readings, additional output and shorter application sessions. Linked Danish payroll records constrain short-run differential changes. Another Danish study finds slower recruitment in adopting firms. The disagreement matters because both examine employers, with different adoption definitions and follow-up. We identify the matched comparison needed to separate those explanations.
+
+\subsection*{How to read the results}
+Sections 1--5 compare the production contracts a workplace might impose. Sections 6--8 use Danish survey coding to isolate what missing cross-tabulations cost. Sections 9--13 compare service, software, office and administrative evidence. Sections 14--15 give the additional conditions for transferring results and a design that could change the conclusion.
+
+\statement{Scope}{The cases test a common inference in different labor markets. The purposive sample has no world sampling weights. Numerical extensions to new policies or populations are conditional exercises.}
+\minor{\statusline\quad Search, data and code are in the \href{\linkroot}{replication package}. F and H identifiers point to the source key on the last page and the two dated registers.}
+
+\newsection{What would it mean to save an hour?}
+\tagged{F-A}Consider a fixed basket of required cases, including difficult ones. Let $H_z$ denote expected human hours through acceptance under workflow $z$, with $0$ for the comparator and $1$ for the alternative. Acceptance includes the same deadline and a predeclared quality standard. Count supervision, training attributable to the basket, correction, appeals and supplier labor once each. When $H_0>0$ the reduction in required human hours is
+\begin{equation}
+  s=1-H_1/H_0 .
+\end{equation}
+For a case crossing two teams, the unit is the case. A handoff can shorten one person's timer while leaving the sum unchanged. For concurrent chats, assign each human minute once even if several conversations remain open. Summing their elapsed durations would multiply time.
+
+\subsection*{Three comparisons with different boundaries}
+\noindent\begin{tabularx}{\linewidth}{@{}L{3.05cm}YY@{}}
+\toprule
+Question & Counterfactual to hold fixed & What can still change\\
+\midrule
+Faster submission & Same assigned task and start rule & Review, errors, abandoned tasks, effort outside the timer\\
+Less work to deliver & Same case mix and accepted quality & Output demand, pricing, slack, staffing and work elsewhere\\
+Fewer hours paid & Same target population of jobs or firms, observed over time & Work intensity, unpaid overtime, wage rates and outsourcing\\
+\bottomrule
+\end{tabularx}
+
+\subsection*{Why even perfect measurement of the first two can leave the third open}
+With proportional staffing and no other changes, output growth $b$ gives an hours ratio $(1+b)(1-s)$. A 10\% saving alongside 20\% more orders means 8\% more hours required. The break-even expansion is $s/(1-s)$ when $s<1$. With fixed shifts, workers can instead take on other tasks. Hours paid to incumbents can remain constant in either case.
+
+\subsection*{The order of decisions}
+Before an offer, likely demand, manager attention, worker skill and anticipated adoption can influence both who enters and when access arrives. Access can change training as well as use. Use changes routing, exposure to hard cases and the chance of a customer rating. A co-worker can inherit a review queue. Later outcomes feed back into the next adoption decision, with departures changing the observed sample.
+
+Random assignment addresses initial selection into an offer for a specified population. It does little for selection into the observed subset of escalated or rated cases. An instrument for use also requires a relevant first stage, exclusion and a monotonic response for a local interpretation. Uncontrolled spillovers can change both comparisons. We therefore keep assignment, use, completion, acceptance and payroll effects separate throughout.
+
+\minor{The companion WP01 studies examine country exposure, measured use and physical deployment. This paper conditions on particular workflows. It imports no population weights from them.}
+
+\newsection{The cost of a wrong recommendation}
+\tagged{F-B}Dell'Acqua and colleagues [H01] randomized consultants to no access, GPT-4, or GPT-4 with an overview. In one exercise participants combined interview evidence with financial data to recommend a brand to a chief executive. On this exercise, the model could lead them toward a plausible wrong answer. Timing ended at submission. Correctness refers to the strategic choice. Clarity of the accompanying argument was judged separately.
+
+\begingroup\captionof{table}{One exercise with 373 observations. Means in the first two numeric columns are from Table 2. Effects are unadjusted differences from control with signs set to report savings and losses. Parentheses give the published robust standard errors [H01, Tables 7--8, column 1].}
+\noindent\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+Workflow & $n$ & Seconds & Correct & Seconds saved & Loss in points\\
+\midrule
+Control &129&2,260&.84& &\\
+GPT only &119&1,853&.71&407.329 (121.833)&13.9 (5.3)\\
+GPT plus overview &125&1,571&.60&689.191 (115.266)&24.5 (5.4)\\
+\bottomrule
+\end{tabularx}\endgroup
+
+\subsection*{An inconsistency small enough to diagnose}
+Table 7 prints the control mean as .844. No integer count out of 129 rounds to .844 at the nearest thousandth. Multiplying the interval $[.8435,.8445]$ by 129 gives $[108.8115,108.9405]$. Retain the two-decimal means in Table 2 and both three-decimal differences but drop that single level restriction. The unique compatible counts are 109, 84 and 75. They imply .844961, .705882 and .600000, consistent with the paper's prose and the rounded binary standard deviations. The first number would yield .844 under truncation. The authors' formatting rule is unknown.
+
+We retain the printed coefficients and control level for continuity. The compatible counts provide a sensitivity, with the same reported times. As a cross-check, a regression of binary success on the two arm indicators would give HC1 standard errors of .05275 and .05440 from these counts. Both match the printed values to three decimals. The exact variance correction used by the authors is unverified.
+
+\subsection*{First contract. Only the number of good answers matters}
+Suppose that many attempts yield interchangeable outputs, failures can be identified at no cost and failed cases may be abandoned. With success probability $p_z$ and mean elapsed minutes $t_z$, correct answers per hour converge to $60p_z/t_z$ under stable sampling and equal elapsed and staff time. All failed attempts consume time in the denominator. No independence of time and success within an attempt is needed.
+
+Raw reductions in time of 18.02\% and 30.50\% become reductions of just 1.86\% and 2.07\% per correct answer. The count sensitivity gives 1.87\% and 2.12\%. These are ratios of estimates without joint inference. When clients require their own cases back, replacing one solution with a different client's correct answer violates the contract.
+
+\minor{The trial also found advantages on other tasks. This difficult case tests the cost of failure. Its prevalence in real client work is unknown.}
+
+\newsection{When every case must be delivered}
+\tagged{F-C}Assume every incorrect recommendation is located and successfully repaired. Let $r$ be minutes per error, common across arms, and $v$ extra verification minutes per assisted case. Review shared by both arms cancels in the difference. With $a=t_0-t_1$ and $d=p_0-p_1$, expected staff minutes saved per case are
+\begin{equation}
+ G=a-v-dr .
+\end{equation}
+For $d>0$ and $a>v$, the break-even repair time is $(a-v)/d$. Varying $r$ and $v$ independently over intervals puts the minimum at both upper limits and the maximum at both lower limits. Real review policies can constrain their combination.
+
+\noindent\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Break-even $r$}&\multicolumn{2}{c}{$G$ at $r=30$}\\
+& $v=0$ & $v=5$ & $v=0$ & $v=5$\\
+\midrule
+GPT only&48.84&12.87&2.62&$-2.38$\\
+GPT plus overview&46.88&26.48&4.14&$-0.86$\\
+\bottomrule
+\end{tabularx}
+\repairfigure
+
+\subsection*{How far can the positive sign be defended?}
+The covariance between time and correctness effects is missing. At fixed $r,v$, Cauchy--Schwarz places the standard error between $|s_a-rs_d|$ and $s_a+rs_d$, using the reported marginal standard errors. At 30 minutes of repair and $v=0$, $1.96$ times the upper limit gives approximate 95\% intervals $[-4.48,9.72]$ and $[-2.80,11.08]$. Charging extra verification shifts both intervals downward.
+
+For simultaneous protection over both workflows and the entire cost grid use the four marginal normal intervals with critical value $z=\Phi^{-1}(1-.05/8)=2.498$. The union bound permits shared controls. Projecting the rectangle through (2) gives lower edge $\hat a-v-zs_a-r(\hat d+zs_d)$. With $v=0$ this stays positive below 6.33 and 17.61 minutes respectively, versus 11.57 and 22.01 in the fixed-scenario calculation. All are approximate sensitivity limits. None estimates rework time.
+
+\newsection{Finding the errors can reverse the sign}
+\tagged{F-D}If a firm tolerates some mistakes, can it save time by checking suspicious cases?
+
+Let $e_z=1-p_z$ be the initial error rate and $\tau$ the common final error rate, $0\leq\tau\leq\min(e_0,e_1)$. For this exercise each inspected error is found and fixed, no correct case is damaged, and each inspected case costs $c$ minutes to check. The verification term $v$ covers additional assisted-workflow setup per case, separate from checks. Write $h_z$ for the fraction inspected.
+
+\begin{prop}
+With $0<e_z<1$, the feasible inspection fraction lies in $[e_z-\tau,1-\tau]$. If errors are at least as likely to be inspected as correct submissions, the upper limit falls to $1-\tau/e_z$. Random inspection attains that upper limit. For given inspection fractions, the gain is
+\begin{equation}
+ G=a-v-(e_1-e_0)r-c(h_1-h_0).
+\end{equation}
+\end{prop}
+\begin{proof}
+The four masses of inspected errors, inspected successes, missed errors and uninspected successes are $e_z-\tau$, $h_z-e_z+\tau$, $\tau$ and $1-h_z-\tau$. Their nonnegativity gives the first interval and constructs every feasible table. The targeting restriction requires $(e_z-\tau)/e_z\geq(h_z-e_z+\tau)/(1-e_z)$. Equality describes random inspection. Both workflows repair $e_z-\tau$ errors per case, so the common residual cancels.
+\end{proof}
+
+\begingroup\captionof{table}{Minutes saved at $\tau=.10$, $r=30$, $c=15$ and $v=0$. The final column allows any non-adverse targeting separately by arm. H01 means and illustrative restrictions only.}
+\noindent\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Workflow & Only errors inspected & Random inspection & Feasible range\\
+\midrule
+GPT only & $+0.53$ & $-1.91$ & $[-6.46,5.08]$\\
+GPT plus overview & $+0.46$ & $-1.74$ & $[-6.28,5.01]$\\
+\bottomrule
+\end{tabularx}\endgroup
+
+Under random inspection the extra share checked equals $\tau(e_1-e_0)/(e_0e_1)$. At $\tau=0$ both workflows check everything. The first column assumes perfect information. Obtaining it may itself take substantial labor.
+
+The last column takes the difference in inspection rates from its smallest feasible value, $e_1-\tau-(1-\tau/e_0)$, to its largest, $1-\tau/e_1-(e_0-\tau)$. Each extreme requires a different targeting rule by arm. If a shared technology links the rules, these are outer bounds.
+
+Unequal repair costs replace the repair term with $(e_1-\tau)r_1-(e_0-\tau)r_0$. Equal final incidence can still hide unequal harm. A study must score unresolved damage separately.
+
+\subsection*{When even full inspection can fail}
+Suppose each checked error is detected with probability $\rho$ and only detected errors can be fixed. Checking a mass $(e_z-\tau)/\rho$ of errors is then necessary. It is possible only if $\rho\geq 1-\tau/e_z$ for each arm. At $\rho=.90$, the ideal-targeting gain in Table 2 falls to $+.30$ and $+.05$ minutes. Under random inspection the corresponding gains fall to $-2.42$ and $-2.39$.
+
+At $\rho=.75$ the overview arm would miss the target by .025 percentage points using the printed inputs, and just attain it using compatible counts. We chose this boundary after seeing the discrepancy. Neither version measures detection.
+
+\newsection{A count reduction and its staffing denominator}
+\tagged{F-E}Sweden's randomized MASAI study [H02, H03] changed the number of human readers as well as the assistance available. The 2025 report records 61,248 readings for 53,043 participants under AI support and 109,692 for 52,872 controls. The raw reduction is 44.164\%, reproducing 44.2\% to one decimal. Per participant it is 44.344\%. The difference matters because the authors' methods mention group size, yet the raw comparison recovers the headline.
+
+The earlier safety analysis [H02a] includes consensus rereadings. Counting two per control plus two per consensus explains $2(52{,}872+1{,}958)=109{,}660$ readings. The remaining 32 are unallocated here. Use the reported totals, avoiding any second charge for work already counted. In control reading units, let $k$ be mean duration per aided read, $m$ additional work per recall and $u$ other net overhead per participant. Then savings are
+\begin{equation}
+ G_R=2.07467-1.15469k-0.00150215m-u .
+\end{equation}
+The recall coefficient uses 1,110 versus 1,027 recalls. At $m=u=0$ break-even is $k=1.797$. Equal durations release 0.920 reading units. One extra unit of overhead per participant changes this to $-0.080$. Both examples are synthetic. At double duration and no other overhead, the reduction becomes a loss of 0.235 reading units. The trial counts alone cannot distinguish these cases.
+
+Detection counts of 338 and 262 give a rate ratio of 1.286, matching 1.29 [95\% interval 1.09--1.51]. The same trial's follow-up reports an interval-cancer ratio of 0.88 [0.65--1.18], within its 20\% noninferiority margin. That margin concerns one outcome and allows a worsening. The two reports do not independently validate the entire pathway.
+
+\subsection*{Which time measurement could change the result?}
+Germany's PRAIM [H13] lacks control timing. Lee and colleagues [H16] observed 65.0 versus 64.3 seconds ($p=.723$) with AI shown or hidden in alternating months, across 4,577 examinations and four radiologists. This pooled screening and diagnostic work. Month effects, protocols and case mix preclude importing the ratio into (4). Sorin and Klang [H15] independently propose recording all active interpretation minutes per 1,000 women and tracking work moved elsewhere.
+
+Norway [H14] reports 247,122 examinations. Two one-minute reads and seven-hour days imply 1,176.77 workdays against 12,726 available across 16 centers. Removing one read releases 4.62\% of modeled capacity at one minute, 3.16\% at the mean of 41 seconds after excluding logs over ten minutes and 3.70\% at the raw mean of 48 seconds.
+
+Now combine one fewer read with a rise in recalls from 3.2\% to 4.5\%, holding consensus fixed. At the source's assumed hour per recall this adds 46.8 seconds per screen. Net capacity released falls to $+1.02\%$ at 60 seconds and $-0.45\%$ at 41. This is our combination of scenarios. Table 2 varies recall holding reading days fixed. Neither exercise measures payroll effects.
+
+\newsection{What the Danish survey actually asked}
+\tagged{F-F}The most informative source here for connecting reported use with payroll is Humlum and Vestergaard [F01]. In 2024 the survey invited 115,000 people in eleven occupations. Of 26,925 respondents in target occupations, 25,241 completed the survey and 24,796 linked to registers. The last number is 21.56\% of invitations. Screening, nonresponse and linkage each change the population. The savings table uses completed responses subject to additional restrictions on use.
+
+\subsection*{A denominator and a verb}
+Columns 1--6 of Appendix Table E.3 concern people who had ever used a chatbot for work. Among those users 75.6\% reported some saving. Columns 7--10 condition on that group. Of these savers, 84.7\% selected more time on other tasks. Both the Danish and English questionnaires, item 15, ask what respondents \emph{expect} if a task takes less time. That prospective wording is more restrictive than the surrounding narrative.
+
+Under common weights and complete item response, the fraction among ever-users reporting savings and anticipating other work is
+\begin{equation}
+ k=.756\times.847=.640332 .
+\end{equation}
+Rounding each proportion to the nearest .001 puts the product between 63.95\% and 64.11\%. This is display uncertainty alone. At the printed centers the four responses sum to 127.1\%. At least $29.4+84.7-100=14.1\%$ of savers, about 10.66\% of users at these values, must select both more of the same tasks and more time on different tasks.
+
+\subsection*{Whose minutes?}
+Write $Y$ for reported saved minutes after the paper's frequency adjustment and $D$ for the joint event in (5). The mean reported saving is 3.0\% of an assumed eight-hour day, or 14.4 coded minutes per user per workday. Our target is
+\begin{equation}
+ B=\frac{\mathbb E[YD]}{\mathbb E[Y]} .
+\end{equation}
+It asks how much of the coded total comes from members of that group. It uses the entire coded saving of a person who expects several changes. Actual minutes spent on other work require a further observation, the fraction each person actually transfers.
+
+Multiplying average savings by the proportion of savers selecting a response assumes equal average savings across the two saver groups. Multiplying by (5) would additionally include zeroes in one group. The missing dependence matters even when every response is truthful.
+
+\statement{Three quantities}{84.7\% is an expectation among savers. About 64.0\% is the joint incidence among users. Neither number measures the share of saved minutes spent on other work.}
+
+\newsection{What can be learned from margins alone?}
+\tagged{F-G}The paper codes three positive duration brackets at 7.5, 37.5 and 90 minutes on a day of use. Frequency divides them by $1,5,65/3$ or $65$ [F01, note 29]. Assume positive savings receive one of those codes, non-savers receive zero, and item 13's over-an-hour response identifies the top bracket. Use the same respondent weights in all active margins. We allow arbitrary dependence among responses consistent with them.
+
+\subsection*{A sharp bound for one row}
+Let $x$ be the mass of savers, $t$ the mass in the top bracket, $\mu$ the mean coded minutes and $k$ the target mass among all users. For any $z\leq x$ the smallest and largest sums obtainable for a subset of savers of mass $z$ are
+\begin{align*}
+ L(z)&=(7.5/65)\min(z,x-t)+(90/65)(z-x+t)_+,\\
+ U(z)&=90\min(z,t)+37.5(z-t)_+ .
+\end{align*}
+Use $b_+=\max(b,0)$. If $L(x)\leq\mu\leq U(x)$, the sharp interval for $B$ is
+\begin{equation}
+ \frac{\max\{L(k),\,\mu-U(x-k)\}}{\mu}
+ \ \leq\ B\ \leq\
+ \frac{\min\{U(k),\,\mu-L(x-k)\}}{\mu}.
+\end{equation}
+For the lower end, assign the fewest possible long durations to the target group. That minimizes its smallest attainable sum while maximizing the complement's largest. It remains to check that both groups together can still match the reported mean.
+
+For any feasible split, bracket-specific means may move continuously by mixing endpoints. Write $q$ for the long mass assigned to the group. When $q$ is at its feasible minimum, the lower limit for its sum is the numerator on the left of (7). Feasibility follows because the two groups' minimum sums always add to $L(x)$ and their maxima to $U(x)$, independently of $q$. Assigning the largest feasible $q$ proves the upper result. This allows real population weights. A finite file with integer counts may narrow the interval.
+
+\subsection*{Why the lower bound can be informative}
+At the aggregate centers, other savers occupy only $.756-.640332=.115668$ of user mass. Even if they all save 90 minutes daily, they can account for at most 10.41012 of 14.4 minutes per user. The rest must belong to the group expecting different tasks. Thus the aggregate row alone gives $27.71$--$99.91\%$. To force a majority by this route, the complement's mean would have to be capped below $7.2/.115668=62.25$ minutes at that same overall mean. Changing the survey code can change the mean as well.
+
+For a different question, let $u_i$ be the fraction of each saver's minutes actually spent on other work. With no restriction linking intention to action, the realized share $\mathbb E[Y_i u_i]/\mathbb E[Y_i]$ can range from zero to one. For example, if the group indicating other work spends at least a fraction $\alpha$ of its minutes there and all others at most $\beta$, the corresponding bounds become $\alpha B_{\min}$ and $B_{\max}+\beta(1-B_{\max})$. A diary sample could discipline $\alpha$ and $\beta$.
+
+\newsection{Joint restrictions change the answer}
+\tagged{F-H}Some occupations have high average savings relative to the maximum the remaining savers can report. In those rows, even allowing for rounding, a majority of coded savings belongs to people expecting more time on other tasks. In other occupations, nearly all the coded savings could belong to a small minority.
+
+\peoplefigure
+
+\subsection*{Pooling with unknown weights}
+The occupation counts in Table B.5 total 26,925, matching the earlier eligibility gate in B.1. They also refer to register occupations. They cannot supply weights for ever-users with complete responses. Instead we permit all nonnegative occupation weights that reproduce the selected aggregate margins. Including occupation savings, top-bracket incidence, coded means and the target response raises the rounded lower bound from 26.19\% to 26.94\%. Adding the other three response columns restricts those weights further and raises it to 32.38\%.
+
+Including quality, creativity and job satisfaction as additional common-weight margins raises it to 36.03\%. Taking all ten columns as exact centers is infeasible. The implied software weight alone is $-1.96\%$. Ordinary display rounding resolves that conflict. All ten columns plus an additional assumption that each occupation represents at least 1\% of users give 36.46\% with the frequency checks in the supplement.
+
+At ten times the rounding width only marketing still forces a majority on its own. The seven-column joint lower limit falls to 9.82\%. These are restrictions on a published table. They do not cover participation bias, selective recall, changes since 2024, or sampling error.
+
+
+\newsection{From advice to supervised completion}
+\tagged{F-I}In a support operation serving US businesses, 89\% of agents were based outside the United States, mainly in the Philippines. Brynjolfsson, Li and Raymond [F02] study a staggered 2020--21 rollout among 5,172 agents. The journal's preferred throughput regression uses 12,295 agent-months. The gain associated with access is 0.301 resolutions per hour (agent-clustered SE 0.0329), giving an approximate 95\% interval of $[.237,.365]$.
+
+Managers scheduled onboarding. The paper reports similar results with several estimators allowing for staggered timing and presents cohort checks. Its alternative instrument based on local initial adoption yields a larger resolution effect of about 0.55 per hour. Team learning could affect outcomes before individual access. A first adoption date may therefore operate through colleagues as well as the worker's own tool. Lower attrition among newer workers is also sensitive to who stays long enough to receive access.
+
+The recommendation adherence measure, about 38\%, records copying or close similarity when a suggestion exists. A worker can learn without copying. Dividing the resolution gain by .38 would require an unsupported exclusion and a compatible denominator. Compensation is unobserved.
+
+\subsection*{Two distinct experiments on one Chinese platform}
+Ni and colleagues [F06] randomized access to suggestions among 5,940 relatively new Taobao agents in early 2024. In the usage sample agents adopted suggestions in 21.5\% of chats. Giving every agent-day equal weight raises the average to 28.7\%. The treatment lasted four weeks. In August 2024 Wang and colleagues [F07] randomized 647 workers, 302 to supervised routing, with a 14-day baseline and 17 treatment days. Comparable effects of the two interventions on a common population would require a head-to-head trial.
+
+\begingroup
+\captionof{table}{Assignment contrasts, with worker-clustered standard errors in parentheses. Duration is on the log scale, ratings in points, retries in fractions. F06 Table 3 and F07 Tables 2--3.}
+\noindent\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Design and sample & Duration & Rating & Retry\\
+\midrule
+Suggestions, all & $-.011$ (.005) & $+.042$ (.019) & $.000$ (.002)\\
+Routing, all & $-.032$ (.007) & $+.055$ (.033) & $+.003$ (.004)\\
+Routing, eligible & $-.168$ (.032) & $-.412$ (.114) & $+.023$ (.015)\\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+The retry windows differ, three days and seven days. A zero at three decimals permits a nonzero effect. For overall routing, the approximate normal interval spans $-0.48$ to $+1.08$ percentage points. For eligible chats the retry coefficient is $+.023$ (.015) by worker-day versus $+.025$ (.012) by worker-hour [F07, Table A4]. Only the latter approximate interval excludes zero. Changing aggregation changes weights. The estimates are close and come from the same trial.
+
+The routing regressions control for lagged workload, including concurrency. Yesterday's workload can itself be affected by assignment. The contrast need not capture every pathway of the offer.
+
+The log coefficients imply about 1.09\% shorter duration for suggestions, 3.15\% for all routed-trial chats and 15.46\% for eligible chats, on a multiplicative scale. The last contrast has approximate interval $[-20.60,-9.99]\%$ after transformation. They are changes in logged outcomes aggregated by worker-day. Converting them into mean staff minutes would require the duration distribution and time spent supervising concurrent chats.
+
+\newsection{How much autonomy did the routing trial test?}
+\tagged{F-J}Of 11,069 eligible chats handled by the system, 4,879 escalated for technical reasons, 954 for emotional reasons, and 1,362 at the supervisor's initiative. The remaining 3,874, or 35.0\%, required no takeover. Each had a responsible human supervisor. Across both arms and periods, 39,432 of 680,676 chats were eligible. Multiplying that mix by the conditional completion rate gives 2.03 chats in a hundred \emph{if} both rates persist under full rollout. The product is neither an observed treated-arm share nor a staff-hours estimate.
+
+Let $f=.350$ denote the rounded completion fraction. Suppose, solely to isolate the accounting, that a completed case avoids one unit of direct human handling while an escalated case avoids none. Monitoring every eligible case costs $m$ units and each escalation costs $l$ additional units for handover. Staff time falls only if $m+(1-f)l<f$. At $l=.2$, monitoring must cost less than .22 of a case. Concurrent handling and selective escalation prevent a conversion from logged duration into either burden.
+
+\subsection*{A change of mix can also change the quality comparison}
+The eligible rating contrast is $-.412$ (.114), while the ineligible one is $+.091$ (.033). Form the hypothetical weighted contrast $R(q)=.091-.503q$ using eligible share $q$. Projecting two marginal normal intervals with critical value $2.241$ yields the approximate joint envelope $R(q)\pm2.241[.033(1-q)+.114q]$. A positive sign survives below 2.49\% eligibility and a negative one above 51.32\% under these fixed-slope assumptions.
+
+\ratingfigure
+
+Only 115,243 chats have ratings. The overall estimate $+.055$ has approximate interval $[-.010,.120]$. Applying the raw 5.79\% eligibility share to $R$ gives $+.062$. The regressions use different worker-day samples and controls, so equality is unwarranted. Similar response rates across arms leave possible differences among silent customers. Expansion could change the slopes themselves.
+
+The distinction between fixed and simultaneous inference matters at $q=.50$. The fixed-weight contrast is $-.1605$ with a conservative pointwise interval $[-.305,-.016]$. The joint envelope still permits zero. Testing saturation would require assigning different routing intensities to comparable teams while holding preclassified case strata fixed.
+
+\newsection{Software output and the time per issue}
+\tagged{F-K}Weekly pull requests and elapsed time for a specified issue can move in opposite directions. A developer may split changes into smaller submissions, undertake more demanding work, or deploy several agents concurrently. Reviewers can absorb part of the cost. Two groups of studies expose different parts of this process.
+
+\subsection*{Offers at three firms}
+Cui and colleagues [F05] ran three experiments in 2022--23. The published weighted instrumental-variable estimates give extra weight to periods with larger adoption differences. Accenture's offer in Southeast Asia included encouragement and training. Those may operate directly. A causal adoption interpretation therefore needs stronger assumptions than an offer comparison.
+
+\begingroup
+\captionof{table}{Weekly pull requests in percent of the control mean. Table 3 weighted IV. Weights use inverse squared published standard errors. Samples follow the journal and earlier draft appendix.}
+\noindent\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+Site & Design & Analysis & Estimate & SE & Weight\\
+\midrule
+Microsoft &1,746&1,521&27.38&12.88&63.9\%\\
+Accenture &320&316&17.94&18.72&30.3\%\\
+Anonymous company &3,054&3,030&54.03&42.63&5.8\%\\
+\midrule
+Pool &5,120&4,867&26.08&10.30&100.0\%\\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+Treating site estimates as independent gives $26.079\%$ with SE 10.297 and a normal interval of $[5.90,46.26]\%$. Omitting Microsoft gives $23.77\%$ $[-9.82,57.37]$. Omitting Accenture gives $29.61\%$ $[5.44,53.78]$ and omitting the anonymous firm gives $24.35\%$ $[3.55,45.14]$. The largest workforce carries the least precision weight.
+
+The earlier appendix reconciles the sample gap using role and mover restrictions, early users and leavers. Excluding leavers is particularly problematic for employment questions. A separate interrupted Accenture experiment affected by layoffs lies outside the pool. At Microsoft alone, reviewer approval rises 9.88\% (SE 3.28), while time from posting to completion changes $-7.02\%$ (SE 25.27). Weeks with no submissions do not identify these outcomes.
+
+\subsection*{Permission for a specified issue}
+In mature open-source projects [F03], 16 experienced developers worked on 246 issues. Random permission at issue level raised implementation time by 19\% [reported interval $+2,+39$\%]. They perceived a 20\% saving afterward. The follow-up [F04] estimates $-18\%$ $[-38,+9]$ for returnees and $-4\%$ $[-15,+9]$ for new entrants. Pay fell from USD 150 to 50 per hour, and some developers avoided submitting tasks for which they valued AI. These changes prevent a technology trend estimate. A later model comparison [H08] retained 14 of 17 participants and has no unaided arm.
+
+A different randomized trial [H12] found about 21\% shorter time on an enterprise task among 96 Google engineers, with substantial uncertainty. A stable measure of progress would require a fixed task panel \emph{and} a changing sample reflecting the mix of new tasks. Either alone can confound technical change and the work selected for it.
+
+\newsection{Where could the time have gone?}
+\tagged{F-L}A task can contract while paid hours stay fixed. Evidence from application logs, workplace interviews and business owners offers three distinct tests of what workers and firms might do with that capacity.
+
+\subsection*{Separating the workday from the application}
+Dillon and colleagues [F11] randomized licenses among 7,137 workers in 66 firms. In months four to six, 80\% of the assigned group used the tool. Outlook sessions are constructed from timestamped activity, with a 15-minute gap rule. Time composing messages is inferred. The intervention changed recorded sessions by the following amounts.
+
+\begingroup
+\captionof{table}{Weekly hours, provision effects and approximate marginal 95\% intervals using individual-clustered standard errors. Selected Table 2 rows agree in the NBER and AEA manuscripts.}
+\noindent\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Outcome & Workers & Estimate & SE & Interval\\
+\midrule
+Outlook, all hours &6,441&$-1.37$&.130&$[-1.625,-1.115]$\\
+Outlook, outside usual hours &6,441&$-.33$&.038&$[-.404,-.256]$\\
+Across apps, outside usual hours &6,304&$-.25$&.050&$[-.348,-.152]$\\
+\bottomrule
+\end{tabularx}
+\endgroup
+
+The first two rows report the same worker count and 250,145 weekly rows each. \emph{If} rows, regression weights and specifications coincide and times partition additively, their difference gives $-1.04$ hours within usual hours. Even using the sum of the standard errors gives $[-1.369,-.711]$. Equal counts alone cannot verify the assumptions. Subtracting the third row from the first has no such interpretation. The often quoted two hours is an instrumented estimate of $-2.03$ (SE .19) for Outlook. Neither specification captures all paid work.
+
+\subsection*{New work and the returns to choosing advice}
+Japan's JILPT interviews [F10] describe faster fault diagnosis at an ICT company where an interviewee suggested that other duties might fill the time. Representatives discussed new tasks in both that company and a manufacturer. Wage and employment changes were unconfirmed at the ICT firm and unavailable at the manufacturer. The interviews identify activities to record in diaries.
+
+In Kenya [F09], 640 entrepreneurs were assigned to a WhatsApp business assistant or static guides. Among 634 with follow-up, the revenue and profit index changed by $+.05$ standard deviations $[-.05,.14]$. The lower baseline group lost $.08$ $[-.13,-.03]$, while the higher group gained $.16$ $[-.01,.34]$. The pooled interaction was $.23$ (SE .09). Multiple heterogeneity tests and owner-reported outcomes warrant caution. The weaker group's loss challenges universal benefits to novices. Choosing advice in one's own business differs from following support suggestions. The mechanism remains untested.
+
+
+\newsection{What payroll can rule out, and where it disagrees}
+\tagged{F-M}A cut in users' paid hours should leave a gap against otherwise similar nonusers. Shared changes or a fall in unpaid work can leave that comparison close to zero.
+
+\subsection*{Workers and workplaces through December 2024}
+In Denmark [F01, Figures 5--8], users with employer encouragement earned about 9\% more than nonusers without encouragement. The corresponding premium for other users was about 4\%. Both gaps predated the launch of ChatGPT. The paper compares changes relative to November 2022, using subsequent survey classifications. Its dynamic worker earnings intervals exclude changes larger than 3\%, and its pooled estimates allowing for preexisting adopter trends exclude changes larger than 2\%. The authors also report a 2\% bound on average effects on recorded hours.
+
+These limits depend on the authors' design. The first-use date is missing. Workers can switch jobs or leave before the survey. Indeed, by December 2024 users showed an increase relative to nonusers of around 4\% of a full-time equivalent in their most recent occupation [F01, \S3.3]. Transitions may prompt adoption or benefit from it. This measure of where hours are worked differs from total hours.
+
+For encouraged workplaces the authors exclude changes above 2\% in what \S3.4 calls total hours. Figure 8(a) labels it log employment. Neither label establishes a headcount. They also exclude gaps above a third of a percentage point in the employment share of 22--25-year-olds and above 0.5\% of employment in monthly churn. Figure 8 separately examines hours of incumbents and rates of hiring and separation.
+
+Section 2.3 places new duties around 8\% among users without initiatives and 18\% with active measures. The introduction gives about 17\% for the latter. Firms choose when to encourage use, supply tools or train staff.
+
+\subsection*{Another employer comparison into 2025}
+Bonin, Darougheh and Kuchler [F08] compare firms newly reporting broader AI use between early 2023 and early 2024 with continued nonusers. Their June presentation describes 4,468 matched firms and 746,802 workers. After firm-specific detrending, the authors report a relative gap in full-time-equivalent employment of about 8\% over two years, around 14\% with entropy balancing. Fitting trends can mechanically flatten pre-period slopes. A held-out pre-period would offer a stronger test.
+
+September's companion analysis reports about 8\% on average and 11\% at the end. Chart 12 gives mid-2025 as an example of the latter. The working paper summary gives late 2025 and links slower growth to lower recruitment, particularly at smaller firms. Chart 11 shows growth in both groups over the broader recovery. The gap is relative to trend. It does not imply that one in nine jobs disappeared.
+
+\href{https://sites.google.com/view/simone-maria-bonin/research}{Bonin's summary} gives 6\% at two years and 11\% by late 2025. The first number differs from June's headline. The September paper's sample, timing convention and numerical interval limits remain unverified. A technology definition, trend model and horizon change together across studies. An account based solely on incumbents versus hires falls short because F01 also examines workplace flows.
+
+\newsection{What carries over to other workplaces?}
+\tagged{F-N}Let $w$ be the fraction of baseline labor hours in cases covered by a trial. Under mandatory adoption, margins $[\ell,h]$ in covered work and $[L,U]$ elsewhere imply
+\begin{equation}
+ s_{\rm total}\in[w\ell+(1-w)L,\;wh+(1-w)U] .
+\end{equation}
+This interval is sharp if the restrictions are separable, both endpoints can be taken together and spillovers are absent. A rollout may instead change queues, task assignment or supplier effort. Under voluntary adoption, partition cases into strata $j$ with baseline weights $w_j$ and participation fractions $f_j$ of their hours. Unchanged nonparticipants give $\sum_j w_j f_j s_j$, where $s_j$ must describe adopters within each stratum. A trial mean for everyone in a stratum requires an additional selection assumption.
+
+If adopters are selected by expected gains, the average for a universal rollout can be lower than the effect among volunteers even at unchanged technology. Conversely, a supplier might first test the hardest cases. A credible coverage weight needs the eligible case list, baseline hours by case and the order in which work moved to the new workflow.
+
+\subsection*{How fragile is the sign?}
+In the first consulting arm, assume no common review cost, $0\le r\le60$ and $0\le v\le5$. Dividing (2) by $t_0+(1-p_0)r$ gives a range from $-13.93$ to $+18.02\%$. The ratio decreases in both costs since $a-v>0$ throughout. With hypothetical half coverage and effects elsewhere between $-20$ and $+20\%$, the combined range widens to $[-16.97,19.01]\%$. This exercise changes the production contract and population coverage. It carries no sampling weights or forecast probabilities.
+
+The US Real-Time Population Survey [H05] cannot supply $w$. Its time-saving series rises from 1.75592\% in 2025 Q3 to 2.08449\% in 2026 Q3, up 0.32857 percentage points in the October 2026 vintage. Respondents estimate extra time without AI and nonusers receive zero. The earlier questionnaire lacks an explicit negative category for slowdowns. We have not established unchanged coding in every wave. If identical output would require an extra $a$ hours per current hour, counterfactual relief equals $a/(1+a)$. Applying that nonlinear formula to a mean of individual ratios generally fails.
+
+\subsection*{Physical assistance exposes an additional boundary}
+Oh, Cho and Kim [H04] compare construction tasks among 20 workers using a wearable support device. In high-intensity masonry, the first half-hour averages are 6.9 versus 5.2 layers, a 32.69\% gain. Summing four half-hours gives 25.5 versus 17.6 layers, a 44.89\% gain. Inverting the average rates yields 30.98\% less time per unit. With fatigue, that inversion need not predict when a fixed target is reached. Neither durability across shifts nor crew replacement is observed. This is a comparator for measuring assisted work. It adds no observation of generative AI adoption.
+
+\newsection{A test capable of changing the conclusion}
+\tagged{F-O}The field evidence leaves three mechanisms in contention. Firms may use the same staff to serve more customers, they may cut recruitment, or supervisors may spend the apparent saving on unfinished cases. One design can expose all three only if it follows the same work beyond first submission.
+
+\subsection*{The narrowest test of the Danish disagreement}
+Cross-classify employers by chatbot encouragement and newly reported broad AI use. First restrict both comparisons to common employers, size bands, occupation definitions and calendar months through 2024. Match legal enterprises to establishments explicitly. Distinguish employment levels, full-time equivalents, gross hires, transfers, departures and hours for incumbents. Reproduce each source's pre-trend rule on that common sample and test pseudo-adoption dates in earlier years. Apply a common trend rule before extending unchanged through 2025.
+
+A difference visible only in the extended period would favor delayed adjustment. A difference confined to the broader technology measure would raise questions about the intervention or selection. A difference disappearing under common weights would favor a composition explanation. This comparison requires linked files beyond the available tables.
+
+\subsection*{A field design through the next hiring cycle}
+Fix tasks and deadlines before workers choose tools. Randomize access intensity across teams and individual offers within teams where feasible. Keep truly unexposed teams to estimate spillovers. Track refusals, abandoned jobs, queues, takeovers and all attempts. Independent graders blind to assignment should record acceptance, severity and downstream harm, including unrated cases. Link each reviewer's time, later fixes and returns to the original case. Reconcile diaries with payroll, absences, overtime, contractors and invoices.
+
+Choose a quality margin and a material change in minutes before collecting outcomes. Power for both using team dependence and attrition from a pilot. Estimate offer effects for all assigned cases, preserving failed cases in the denominator. Report thresholds for failures with censored rework. Measure payroll and hiring separately through a hiring and wage-setting cycle. Repeat across institutions with distinct wage rules, including settings with informal work and owners' unpaid effort.
+
+\statement{The decision rule}{For $n$ cases at common avoidable cost $w_c$ per minute, deployment pays when $n(w_cG-k_c-d_c)>F$. Include energy and capital services in per-case machine cost $k_c$, residual harm and liability in $d_c$, and integration once in fixed cost $F$. With fixed staff, value freed capacity at its alternative use. Unequal specialist wages require separate prices per activity.}
+
+A verified reduction in human time at common quality would establish a production gain. Evidence on demand, schedules and hiring is still needed to translate that gain into lost paid hours. The strongest conclusion here concerns which missing observations decide the sign.
+
+
+\clearpage
+\section*{Technical supplement \enspace / \enspace Checking the Danish bounds}
+\tagged{F-P}For each occupation construct one cell for non-savers and eight positive-saving cells. Split people indicating the target response from those who did not. Within each branch use the two extreme coded minutes for the lower brackets and the two for the top bracket. The other support points can be replaced by endpoint mixtures without changing the selected means or events. Every endpoint is itself allowed by the coding rule. This reduction is exact for the specified margins.
+
+Let $x_j$ denote nonnegative mass in cell $j$, $y_j$ its minutes and $D_j$ the target indicator. For a row or for all occupations, impose
+\[
+  L\sum_j b_j x_j \ \leq\ \sum_j a_j x_j\ \leq\ U\sum_j b_jx_j.
+\]
+For savings and top-bracket incidence, use an indicator $a_j$ and $b_j=1$. For time, use $a_j=y_j$ and $b_j=480$. For an allocation, $a_j=D_j$ and $b_j$ indicates a saver. Intervals around displayed fractions extend .0005 each way. These are .05 percentage points on the time scale. A zero occupational mass represents the closure of the allowed mixtures.
+
+The other response margins are unrestricted in their overlap. For each, the interval obtained by summing occupation-specific lower and upper counts must intersect the interval from the aggregate row. This suffices because weights can be split continuously within groups. The separate responses can coexist. Even requiring every saver to select something is feasible because the lower marginal probabilities sum to at least one within each row. One construction places the events end to end on a unit circle, keeping the target interval fixed.
+
+All constraints are homogeneous. Normalize $\sum_j y_j x_j\leq1$ and maximize $\sum_j y_jD_jx_j$. For the lower bound, maximize the complement and subtract its optimum from one. Positive objective values require equality at optimum by rescaling. Both groups have positive minimum mass and minutes whenever the table is feasible. An optimum of zero therefore diagnoses infeasibility. For each maximization $\max c^\top x$ subject to $Ax\leq b$, archived nonnegative primal and dual vectors satisfy
+\[
+ Ax\leq b,\qquad A^\top u\geq c,\qquad c^\top x=b^\top u .
+\]
+These identities certify optimality in exact arithmetic. A separate one-row formula agrees on 48 occupation-response pairs, including the aggregate.
+
+\subsection*{Post-result diagnostics}
+Table E.2 labels its aggregate row as all workers but mentions adopters in the note. If daily, at least weekly and ever-use rates of .16, .35 and .64 all refer to the same respondents, adding their two-decimal rounding bands leaves both rounded endpoints unchanged. Reweighting the top code to 60 or 120 minutes in the objective \emph{and denominator}, retaining the original seven measurement constraints at 90 minutes, gives lower bounds of 33.49\% or 26.54\%. The original population can satisfy the printed table while the analyst changes how much a reported saving counts.
+
+\clearpage
+\section*{Sources, editions and scope}
+\begingroup\linespread{1.01}\small\setlength{\parskip}{1.6pt}
+\noindent Source IDs retain the two original evidence registers. IDs can overlap across registers. The \href{\linkroot}{accompanying files} document retrieval, selection, conflicting interests, data access, source versions and numerical checks. Dates refer to the editions used. Material was checked selectively through 15 December 2026 UTC.
+
+\subsection*{Tasks, employment and business outcomes}
+\fieldsource{F01 / H11}{https://doi.org/10.3386/w33777}{Humlum \& Vestergaard, Still Waters, Rapid Currents, NBER 33777, March 2026.} Figures 5--8, Tables B.1, B.5, E.2--3, note 29 and survey items 12--15, appendix pp.\ 75--76 and 80--81.
+\fieldsource{F02 / H09}{https://doi.org/10.1093/qje/qjae044}{Brynjolfsson, Li \& Raymond, Generative AI at Work, QJE (2025).} Sections III--V and Table II, column 3. Supersedes the working paper.
+\fieldsource{F03--04 / H06--07}{https://arxiv.org/abs/2507.09089}{Becker et al., experienced open-source developers, July 2025,} Appendix C and \href{https://metr.org/blog/2026-02-24-uplift-update/}{February 2026 follow-up}, results and selection discussion.
+\fieldsource{F05}{https://doi.org/10.1287/mnsc.2025.00535}{Cui et al., The Effects of Generative AI on High-Skilled Work, Management Science (2026).} Tables 1, 3--4 and \href{https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf}{earlier Appendix B} for exclusions.
+\fieldsource{F06}{https://arxiv.org/abs/2603.29888}{Ni et al., Generative AI in Action, November 2026 text.} Sections 5.2--3 and Table 3.
+\fieldsource{F07}{https://arxiv.org/abs/2605.14830}{Wang et al., Agentic AI and Human-in-the-Loop Interventions, May 2026 text.} Sections 3--5, Tables 1--4, A4 and Figure A3. A separate Taobao experiment.
+\fieldsource{F08}{https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/working-paper/2026/ai-adoption-and-firm-size-employment-effects-in-monthly-administrative-data}{Bonin, Darougheh \& Kuchler, Danmarks Nationalbank WP 223 (2026), summary.} Related \href{https://www.nationalbanken.dk/media/zvyhig12/artificial-intelligence-and-the-labour-market-the-transition-has-begun.pdf}{Analysis 16}, Box 1, Charts 11--13, note 8. Earlier \href{https://www.bankofengland.co.uk/-/media/boe/files/events/2026/s-darougheh-slides}{24 June slides} 5, 9--11 and appendix 3--6.
+\fieldsource{F09}{https://doi.org/10.1287/mnsc.2024.06909}{Otis et al., AI and entrepreneurial performance, Management Science (2026).} Table 1 and Figure 2.
+\fieldsource{F10}{https://www.jil.go.jp/institute/siryo/2026/299.html}{Iwatsuki, Japanese workplace interviews, JILPT 299 (2026).} Cases J and K, especially the passage accompanying note 33.
+\fieldsource{F11 / H10}{https://doi.org/10.3386/w33795}{Dillon et al., Shifting Work Patterns with Generative AI, NBER 33795, November 2025.} Compare selected Table 2 rows with the \href{https://benny.aeaweb.org/content/file?id=24562}{AEA manuscript}.
+
+\subsection*{Quality, workload and time}
+\fieldsource{H01}{https://doi.org/10.1287/orsc.2025.21838}{Dell'Acqua et al., Navigating the Jagged Technological Frontier, Organization Science (2026).} Tables 2, 7 and 8, Figure 5 discussion, notes 20--22.
+\fieldsource{H02a / H02 / H03}{https://pubmed.ncbi.nlm.nih.gov/37541274/}{L\aa ng et al., MASAI safety analysis (2023),} Outcomes. \href{https://pubmed.ncbi.nlm.nih.gov/39904652/}{Hernstr\"om et al. (2025)}, Table 2. \href{https://pubmed.ncbi.nlm.nih.gov/41620232/}{Gommers et al. (2026)}, follow-up abstract. Same trial.
+\fieldsource{H04}{https://doi.org/10.3390/app15073808}{Oh, Cho \& Kim, wearable support, Applied Sciences (2025).} Table 1, high-intensity masonry.
+\fieldsource{H05}{https://fred.stlouisfed.org/data/RPSGENAITSALL}{Bick, Blandin \& Deming, RPSGENAITSALL, 20 October 2026 vintage.} See \href{https://fraser.stlouisfed.org/files/docs/publications/frbsl_wp/2024-027.pdf}{earlier instrument}, \S5.2.
+\fieldsource{H08 / H12}{https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/}{METR research pilot, 30 November 2026.} Separate enterprise trial by \href{https://arxiv.org/abs/2410.12944}{Paradis et al. (2024)}, abstract.
+\fieldsource{H13}{https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/}{PRAIM, Nature Medicine (2025),} discussion of Extended Data Figure 4.
+\fieldsource{H14}{https://doi.org/10.1007/s00330-025-12273-x}{Hovda, Holen \& Hofvind, BreastScreen Norway, European Radiology (2026).} Methods and Tables 1--2.
+\fieldsource{H15}{https://doi.org/10.1016/j.acra.2026.08.100}{Sorin \& Klang, measuring workload after triage, Academic Radiology (2026).} Perspective, abstract.
+\fieldsource{H16}{https://pubmed.ncbi.nlm.nih.gov/42593499/}{Lee et al., alternating-month study, European Radiology (2026).} Methods and results, abstract.
+\endgroup
+\minor{Exploratory analysis of published summaries. No independent registration, reconstruction of individual records or external peer review. This manuscript offers no clinical recommendation.}
+\end{document}

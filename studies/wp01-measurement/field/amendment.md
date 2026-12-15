@@ -1,0 +1,10 @@
+# Added diagnostics after computing the E.3 endpoints
+
+15 December 2026 UTC, before the amended runs. These exploratory sensitivities were motivated by the wide E.3 range and the gap between the aggregate and occupational lower endpoints. The frozen design remains primary.
+
+1. Keep all E.3 restrictions and ±0.0005 bands, changing only the weight assigned to minutes in the top category from the 90-minute code to a 60- or 120-minute code. This is a change of target among the same feasible populations. As a separate check require each group to have at least one per cent of the user mass. If infeasible, report that result.
+2. If a compatible reading is possible, use the aggregate E.2 shares as additional restrictions on the latent frequency of use, with and without rounding. Read daily, weekly (or more) and ever as fractions of all respondents, all in a common weighted population. Give the result conditional on that interpretation and test any more detailed margins only when their population is clear. Distinguish feasible from observed. These checks have no sampling-error claim.
+3. The Outlook and out-of-hours Outlook rows in F11 Table 2 have the same displayed sample sizes. Compare the provision contrasts for those two outcomes, with unknown covariance, conditional on common rows, additive session units and regressors. Retain the distinction from total out-of-hours telemetry.
+4. Further inspect F07 for (a) a simultaneous sensitivity for the two rating slopes with unknown covariance and (b) a break-even fee for supervision conditional on named units. Neither requires re-estimation. Report assumptions or drop the illustration if source units do not support them.
+
+5. Exploit E.3 columns 3–5 as occupational weight restrictions, conditional on the same treatment of respondents reporting quality, creativity and job satisfaction as those reporting savings. Check rounded and center values. These restrictions use occupation and population incidences only, with no assumptions about their overlap with saving time. Keep the primary output labeled as conditioning on seven columns.

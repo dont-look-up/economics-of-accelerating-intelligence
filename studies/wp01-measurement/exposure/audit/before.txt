@@ -1,0 +1,241 @@
+input counts 147 141 147 107 103 106
+no match BHS BLZ BRB BRN BTN COK CPV CYP EST FJI FSM KIR LUX LVA MDV MHL MKD MNE MSR MUS NIU PLW PSE SLB STP SWZ TKL TLS TON TUV VUT WLF WSM XKX
+no core exposure ARM AZE CAF CAN CHN CMR COG DZA ERI GAB GUF HTI KAZ KOR KWT LBR LBY MAR MDA MRT MYS NAM NGA NIC NZL OMN PRY QAT SAU SEN SSD SVK SYR TCD TKM TWN UKR UZB VEN ZAF
+flags 36 AFG AGO BDI BEN BFA COD ETH GHA GIN GNB GUY MDG MLI MOZ MWI NER SDN SLE SOM SUR TGO TJK TZA UGA
+core n 107 D C Xonly Yonly both 1045 4540 3 83 0 share 0.18710833 rho tau 0.80457832 0.62101782 joint/q 21 26
+broad n 110 D C Xonly Yonly both 1125 4763 3 104 0 share 0.19106658 rho tau 0.79522793 0.61232541 joint/q 22 27
+no_flags n 83 D C Xonly Yonly both 657 2734 3 9 0 share 0.19374816 rho tau 0.80407756 0.61142208 joint/q 17 20
+economic n 106 D C Xonly Yonly both 983 4496 3 83 0 share 0.17941230 rho tau 0.82147049 0.63619923 joint/q 21 26
+strict n 103 D C Xonly Yonly both 936 4238 3 76 0 share 0.18090452 rho tau 0.81681352 0.63337123 joint/q 20 25
+high n 105 D C Xonly Yonly both 1018 4358 3 81 0 share 0.18936012 rho tau 0.79961166 0.61647961 joint/q 21 26
+early n 33 D C Xonly Yonly both 154 324 1 49 0 share 0.32217573 rho tau 0.45334798 0.33835754 joint/q 4 8
+late n 86 D C Xonly Yonly both 639 2986 2 28 0 share 0.17627586 rho tau 0.83481959 0.64478433 joint/q 17 21
+h1_25 n 107 D C Xonly Yonly both 1100 4500 3 68 0 share 0.19642857 rho tau 0.78952160 0.60332828 joint/q 20 26
+h2_25 n 107 D C Xonly Yonly both 1078 4521 3 69 0 share 0.19253438 rho tau 0.79541185 0.61101314 joint/q 21 26
+q1_26 n 107 D C Xonly Yonly both 1051 4549 3 68 0 share 0.18767857 rho tau 0.80354696 0.62071833 joint/q 21 26
+prior_q1_26 n 107 D C Xonly Yonly both 1051 4549 3 68 0 share 0.18767857 rho tau 0.80354696 0.62071833 joint/q 21 26
+East Asia & Pacific n 12 D C Xonly Yonly both 12 54 0 0 0 share 0.18181818 rho tau 0.74825175 0.63636364 joint/q 2 3
+Europe & Central Asia n 33 D C Xonly Yonly both 110 417 0 1 0 share 0.20872865 rho tau 0.78616195 0.58199078 joint/q 5 8
+Latin America & Caribbean n 19 D C Xonly Yonly both 66 103 0 2 0 share 0.39053254 rho tau 0.34328371 0.21765082 joint/q 1 4
+Middle East & North Africa n 10 D C Xonly Yonly both 5 40 0 0 0 share 0.11111111 rho tau 0.92727273 0.77777778 joint/q 2 2
+Sub-Saharan Africa n 28 D C Xonly Yonly both 114 206 0 58 0 share 0.35625000 rho tau 0.33220960 0.26452513 joint/q 3 7
+within income n 107 D C Xonly Yonly both 499 930 2 38 0 share 0.34919524 
+across income n 107 D C Xonly Yonly both 546 3610 1 45 0 share 0.13137632 
+High income n 36 D C Xonly Yonly both 169 460 0 1 0 share 0.26868045 rho tau 0.62912671 0.46227179 joint/q 4 9
+Low income n 17 D C Xonly Yonly both 50 63 0 23 0 share 0.44247788 rho tau 0.14111211 0.10486599 joint/q 2 4
+Lower middle income n 26 D C Xonly Yonly both 104 207 1 13 0 share 0.33440514 rho tau 0.46927901 0.32395704 joint/q 2 6
+Upper middle income n 28 D C Xonly Yonly both 176 200 1 1 0 share 0.46808511 rho tau 0.10073912 0.06366048 joint/q 3 7
+conditional x 106 0.82147049 0.90705273 0.85378626 0.21461300
+conditional wc 106 0.80196725 0.90142328 0.85378626 0.14349904
+common wage x n 91 D C Xonly Yonly both 629 3405 2 59 0 share 0.15592464 rho tau 0.86089780 0.68300363 joint/q 17 22
+common wage enriched n 91 D C Xonly Yonly both 639 3395 2 59 0 share 0.15840357 rho tau 0.85125219 0.67808285 joint/q 17 22
+common wage mechanism n 91 D C Xonly Yonly both 637 3396 3 59 0 share 0.15794694 rho tau 0.84973363 0.67890391 joint/q 17 22
+common wage m_x n 91 D C Xonly Yonly both 619 3413 4 59 0 share 0.15352183 rho tau 0.86438285 0.68760034 joint/q 17 22
+agree x n 73 D C Xonly Yonly both 423 2155 2 48 0 share 0.16408068 rho tau 0.84394966 0.66541207 joint/q 13 18
+agree enriched n 73 D C Xonly Yonly both 443 2136 1 48 0 share 0.17177200 rho tau 0.82671069 0.65030496 joint/q 14 18
+agree mechanism n 73 D C Xonly Yonly both 443 2136 1 48 0 share 0.17177200 rho tau 0.82671069 0.65030496 joint/q 14 18
+agree m_x n 73 D C Xonly Yonly both 423 2155 2 48 0 share 0.16408068 rho tau 0.84394966 0.66541207 joint/q 13 18
+recent wage x n 71 D C Xonly Yonly both 361 2094 1 29 0 share 0.14704684 rho tau 0.88180931 0.70163070 joint/q 14 17
+recent wage enriched n 71 D C Xonly Yonly both 368 2087 1 29 0 share 0.14989817 rho tau 0.87384045 0.69596260 joint/q 14 17
+recent wage mechanism n 71 D C Xonly Yonly both 369 2086 1 29 0 share 0.15030550 rho tau 0.87118975 0.69515287 joint/q 14 17
+recent wage m_x n 71 D C Xonly Yonly both 356 2097 3 29 0 share 0.14512841 rho tau 0.88450000 0.70515356 joint/q 14 17
+weights core population 107 coverage 0.70137816 pair_share 0.25433663
+weights core age 107 coverage 0.69443107 pair_share 0.26355599
+weights core employment 104 coverage 0.67102726 pair_share 0.24812504
+weights core gdp 106 coverage 0.73183807 pair_share 0.24201389
+weights strict population 103 coverage 0.68788060 pair_share 0.25879412
+weights strict age 103 coverage 0.68256181 pair_share 0.26772980
+weights strict employment 103 coverage 0.66968436 pair_share 0.24625180
+weights strict gdp 103 coverage 0.73100147 pair_share 0.24252778
+weights economic population 106 coverage 0.70002944 pair_share 0.25240321
+weights economic age 106 coverage 0.69301884 pair_share 0.26154346
+weights economic employment 103 coverage 0.66968436 pair_share 0.24625180
+weights economic gdp 106 coverage 0.73183807 pair_share 0.24201389
+EU available persons n 25 D C Xonly Yonly both 93 206 0 1 0 share 0.31103679 rho tau 0.53394885 0.37729602 joint/q 3 6
+EU common persons n 21 D C Xonly Yonly both 62 147 0 1 0 share 0.29665072 rho tau 0.55862296 0.40572908 joint/q 3 5
+EU ex NL persons n 20 D C Xonly Yonly both 59 130 0 1 0 share 0.31216931 rho tau 0.51899214 0.37467149 joint/q 3 5
+EU available firms n 25 D C Xonly Yonly both 96 204 0 0 0 share 0.32000000 rho tau 0.51846154 0.36000000 joint/q 4 6
+EU common firms n 21 D C Xonly Yonly both 65 145 0 0 0 share 0.30952381 rho tau 0.54155844 0.38095238 joint/q 3 5
+EU ex NL firms n 20 D C Xonly Yonly both 61 129 0 0 0 share 0.32105263 rho tau 0.50375940 0.35789474 joint/q 3 5
+EU common h1_25 n 21 D C Xonly Yonly both 64 146 0 0 0 share 0.30476190 rho tau 0.54545455 0.39047619 joint/q 2 5
+EU ex NL h1_25 n 20 D C Xonly Yonly both 61 129 0 0 0 share 0.32105263 rho tau 0.51578947 0.35789474 joint/q 3 5
+lac automation n 17 D C Xonly Yonly both 36 75 23 1 1 share 0.32432432 rho tau 0.34965551 0.31834878 joint/q 3 4
+lac automation n 16 D C Xonly Yonly both 34 61 23 1 1 share 0.35789474 rho tau 0.28804484 0.25368053 joint/q 3 4
+lac augmentation n 17 D C Xonly Yonly both 40 78 16 2 0 share 0.33898305 rho tau 0.43244316 0.29966814 joint/q 3 4
+lac augmentation n 16 D C Xonly Yonly both 36 66 16 2 0 share 0.35294118 rho tau 0.39165620 0.27080930 joint/q 3 4
+lac uncertain n 17 D C Xonly Yonly both 38 86 10 2 0 share 0.30645161 rho tau 0.48826643 0.36940568 joint/q 1 4
+lac uncertain n 16 D C Xonly Yonly both 33 75 10 2 0 share 0.30555556 rho tau 0.47103826 0.36864805 joint/q 1 4
+lac total n 17 D C Xonly Yonly both 28 100 6 2 0 share 0.21875000 rho tau 0.69624483 0.54551717 joint/q 3 4
+lac total n 16 D C Xonly Yonly both 24 88 6 2 0 share 0.21428571 rho tau 0.69578567 0.55180616 joint/q 3 4
+wp121 display_total n 15 D C Xonly Yonly both 40 63 1 1 0 share 0.38834951 rho tau 0.32379249 0.22115385 joint/q 1 3
+wp121 display_total n 14 D C Xonly Yonly both 39 50 1 1 0 share 0.43820225 rho tau 0.19823789 0.12222222 joint/q 1 3
+loo extrema (0.17941230151487497, 'CUB', 983, 5479) (0.19054572002190182, 'SGP', 1044, 5479)
+drop USA [(0.18908559956196386, 'USA', 1036, 5479)]
+drop CHN []
+drop IND [(0.1841576930096733, 'IND', 1009, 5479)]
+drop DEU [(0.1885036496350365, 'DEU', 1033, 5480)]
+drop jointly n 104 D C Xonly Yonly both 989 4282 3 82 0 share 0.18763043 rho tau 0.80127327 0.61975929 joint/q 20 26
+trim x n 87 D C Xonly Yonly both 817 2875 3 46 0 share 0.22128927 rho tau 0.73451945 0.55375607 joint/q 15 21
+trim y n 87 D C Xonly Yonly both 694 2981 2 64 0 share 0.18884354 rho tau 0.78989714 0.61679610 joint/q 16 21
+trim both n 75 D C Xonly Yonly both 598 2133 2 42 0 share 0.21896741 rho tau 0.72971866 0.55758827 joint/q 11 18
+largest rank gaps [(62.0, 'CUB'), (60.5, 'RUS'), (54.0, 'BLR'), (52.0, 'VNM'), (48.0, 'SOM'), (38.0, 'LKA')]
+max incident reversals [(62, 'CUB'), (60, 'RUS'), (56, 'BLR'), (52, 'VNM'), (47, 'SOM'), (39, 'SUR')]
+80 permutation checks passed
+boxes 0 0 False forced delete retained radius gap 1045 74 33 31.7 (Decimal('63.4'), 'ARE', 'RUS')
+optimal ordering BDI TZA ETH UGA ZWE COD BFA MLI SLE GHA GIN BEN MMR TGO NER BOL IDN PER SLV PHL BIH COL LBN CRI SVN FIN ITA POL DEU SWE CHE NLD SGP
+boxes .00005 .05 False forced delete retained radius gap 1018 72 35 31.7 (Decimal('63.4'), 'ARE', 'RUS')
+optimal ordering BDI TZA ETH UGA ZWE COD BFA MLI SLE GHA BEN GIN MMR TGO NER BOL IDN PER SLV PHL BIH COL DOM LBN CRI SVN FIN ITA POL DNK DEU SWE CHE NLD SGP
+boxes .005 1 False forced delete retained radius gap 490 43 64 31.7 (Decimal('63.4'), 'ARE', 'RUS')
+optimal ordering BDI ETH TZA AFG RWA UGA BFA COD KEN MLI ZWE LAO AGO SLE BEN GHA GIN MMR MWI GMB PAK KGZ NER TGO BOL CIV HND IDN NPL IRQ TUN IRN THA EGY MNG ROU TUR BIH MEX COL DOM JAM CHL SRB URY JPN LTU HRV PRT FIN HUN ITA DNK POL USA AUT AUS BEL CHE ISR GBR NLD IRL SGP
+boxes .01 2 False forced delete retained radius gap 191 21 86 25.9 (Decimal('51.8'), 'ARE', 'GRC')
+optimal ordering BDI ETH GNB LSO MDG MOZ RWA TZA BFA COD KEN MLI UGA AGO LAO SLE ZWE BEN BGD GHA GIN MMR MWI SDN GMB KGZ LKA NER PNG BOL CIV IRQ PAK GUY TGO BWA GTM HND IDN NPL PER THA TUN ALB EGY GEO MEX MNG PHL SLV BRA ROU TUR BIH CHL COL DOM JAM ARG SRB URY HRV JPN LTU CZE FIN ITA PRT DNK HUN POL SVN AUT DEU USA AUS BEL CHE ISR SWE GBR NLD FRA IRL NOR SGP
+boxes .01 2 True forced delete retained radius gap 149 16 91 25.9 (Decimal('51.8'), 'ARE', 'GRC')
+optimal ordering BDI ETH GNB LSO MDG MOZ AFG RWA TZA BFA COD KEN MLI UGA AGO LAO SLE ZWE BEN BGD GHA GIN KHM MMR MWI SDN GMB KGZ LKA NER PNG BOL BWA CIV HND NPL PAK TGO TJK GUY IDN IRQ GTM PER THA TUN ALB EGY GEO MEX MNG PHL SLV BRA ROU SOM SUR TUR BIH CHL COL DOM JAM ARG SRB URY HRV JPN LTU CZE FIN ITA PRT DNK HUN POL SVN AUT DEU USA AUS BEL CHE ISR SWE GBR NLD FRA IRL NOR SGP
+conflict or missing ARG AUS CHE CHN CZE DEU DNK EST GBR IDN IND IRL ISR KOR LTU NLD NOR NZL SVN SWE
+work by block x G20_nonOECD 4 2 6
+work by block x OECD 32 136 496
+work by block x Other 16 29 120
+work all x 1 [('both', 622), ('discord', 167), ('n', 52), ('robust', 28)]
+work all x -1 [('both', 622), ('discord', 455), ('n', 52), ('robust', 209)]
+work by block y G20_nonOECD 4 1 6
+work by block y OECD 30 154 434
+work by block y Other 16 25 117
+work all y 1 [('both', 557), ('discord', 180), ('n', 50)]
+work all y -1 [('both', 557), ('discord', 377), ('n', 50)]
+work by block y alone G20_nonOECD 7 5 21
+work by block y alone OECD 34 202 560
+work by block y alone Other 19 37 165
+work all y alone 1 [('both', 746), ('discord', 244), ('n', 60)]
+work all y alone -1 [('both', 746), ('discord', 502), ('n', 60)]
+work ex flags x 1 [('both', 433), ('discord', 115), ('n', 40), ('robust', 9)]
+work ex flags x -1 [('both', 433), ('discord', 318), ('n', 40), ('robust', 111)]
+work ex flags y 1 [('both', 378), ('discord', 139), ('n', 38)]
+work ex flags y -1 [('both', 378), ('discord', 239), ('n', 38)]
+work ex flags y alone 1 [('both', 494), ('discord', 184), ('n', 45)]
+work ex flags y alone -1 [('both', 494), ('discord', 310), ('n', 45)]
+work ex conflicts x 1 [('both', 273), ('discord', 96), ('n', 35), ('robust', 26)]
+work ex conflicts x -1 [('both', 273), ('discord', 177), ('n', 35), ('robust', 79)]
+work ex conflicts y 1 [('both', 253), ('discord', 90), ('n', 34)]
+work ex conflicts y -1 [('both', 253), ('discord', 163), ('n', 34)]
+work ex conflicts y alone 1 [('both', 339), ('discord', 126), ('n', 41)]
+work ex conflicts y alone -1 [('both', 339), ('discord', 213), ('n', 41)]
+recovery 0 141 0 0.00004825
+n 107 D C Xonly Yonly both 1046 4542 0 83 0 share 0.18718683 rho tau 0.80479541 0.62103117 joint/q 21 26
+recovery 1 141 121 0.00217598
+n 107 D C Xonly Yonly both 1044 4544 0 83 0 share 0.18682892 rho tau 0.80514829 0.62174174 joint/q 21 26
+recovery 2 141 137 0.00428721
+n 107 D C Xonly Yonly both 1051 4537 0 83 0 share 0.18808160 rho tau 0.80315843 0.61925477 joint/q 21 26
+tail 1 0 0 0
+tail 2 1 1 1
+tail 3 1 1 1
+tail 4 1 1 1
+tail 5 1 1 1
+tail 6 1 1 1
+tail 7 2 2 2
+tail 8 4 4 4
+tail 9 4 4 4
+tail 10 5 5 5
+tail 11 6 6 6
+tail 12 8 8 8
+tail 13 9 9 9
+tail 14 11 11 11
+tail 15 12 12 12
+tail 16 13 13 13
+tail 17 14 14 14
+tail 18 15 15 15
+tail 19 16 16 16
+tail 20 17 17 17
+tail 21 17 17 17
+tail 22 17 17 17
+tail 23 17 17 17
+tail 24 19 19 19
+tail 25 20 20 20
+tail 26 21 21 21
+tail 27 22 22 22
+tail 28 22 22 22
+tail 29 23 23 23
+tail 30 25 25 25
+tail 31 25 25 25
+tail 32 25 25 25
+tail 33 26 26 26
+tail 34 28 28 28
+tail 35 29 29 29
+tail 36 29 29 29
+tail 37 31 31 31
+tail 38 31 31 31
+tail 39 32 32 32
+tail 40 34 34 34
+tail 41 34 34 34
+tail 42 34 34 34
+tail 43 36 36 36
+tail 44 37 37 37
+tail 45 38 38 38
+tail 46 38 38 38
+tail 47 40 40 40
+tail 48 41 41 41
+tail 49 41 41 41
+tail 50 43 43 43
+tail 51 43 43 43
+tail 52 44 44 44
+tail 53 46 46 46
+tail 54 47 47 47
+tail 55 47 47 47
+tail 56 48 48 48
+tail 57 49 49 49
+tail 58 49 49 49
+tail 59 50 50 50
+tail 60 50 50 50
+tail 61 50 50 50
+tail 62 50 50 50
+tail 63 52 52 52
+tail 64 53 52 53
+tail 65 54 54 54
+tail 66 55 55 56
+tail 67 57 57 57
+tail 68 57 57 57
+tail 69 58 58 58
+tail 70 59 59 59
+tail 71 60 60 60
+tail 72 61 61 61
+tail 73 62 62 62
+tail 74 64 64 64
+tail 75 65 65 65
+tail 76 66 66 67
+tail 77 67 66 68
+tail 78 67 66 69
+tail 79 69 67 71
+tail 80 70 68 73
+tail 81 71 70 74
+tail 82 73 72 75
+tail 83 74 73 75
+tail 84 74 74 75
+tail 85 76 76 76
+tail 86 77 77 77
+tail 87 79 79 79
+tail 88 79 79 80
+tail 89 81 81 81
+tail 90 81 81 81
+tail 91 82 82 82
+tail 92 83 83 83
+tail 93 85 85 85
+tail 94 86 86 87
+tail 95 88 87 89
+tail 96 89 88 91
+tail 97 90 88 91
+tail 98 92 90 92
+tail 99 92 91 92
+tail 100 93 93 93
+tail 101 95 95 95
+tail 102 97 97 97
+tail 103 99 99 99
+tail 104 101 101 101
+tail 105 103 103 103
+tail 106 105 105 105
+tail 107 107 107 107
+inside top n 26 D C Xonly Yonly both 88 236 0 1 0 share 0.27160494 rho tau 0.68353566 0.45608683 joint/q 2 6
+inside middle n 55 D C Xonly Yonly both 512 957 3 13 0 share 0.34853642 rho tau 0.40827230 0.30128812 joint/q 6 13
+inside bottom n 26 D C Xonly Yonly both 146 149 0 30 0 share 0.49491525 rho tau 0.01140157 0.00968877 joint/q 2 6
+between top middle n 107 D C Xonly Yonly both 96 1333 0 1 0 share 0.06717985 
+between top bottom n 107 D C Xonly Yonly both 0 676 0 0 0 share 0.00000000 
+between middle bottom n 107 D C Xonly Yonly both 203 1189 0 38 0 share 0.14583333 
+drop five gaps n 102 D C Xonly Yonly both 774 4298 3 76 0 share 0.15260252 rho tau 0.87667425 0.68944338 joint/q 20 25

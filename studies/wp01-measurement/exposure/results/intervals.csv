@@ -1,0 +1,7 @@
+case,n,x_radius,y_radius,unrestricted,forced,removed,kept,share_deleted,min_y_radius,lower_x,higher_x,gap
+point,107,0,0,0,1045,74,33,0.691588785047,31.7,ARE,RUS,63.4
+rounding,107,5e-05,0.05,0,1018,72,35,0.672897196262,31.7,ARE,RUS,63.4
+moderate,107,0.005,1,0,490,43,64,0.401869158879,31.7,ARE,RUS,63.4
+stress,107,0.01,2,0,191,21,86,0.196261682243,25.9,ARE,GRC,51.8
+stress_free,107,0.01,2,24,149,16,91,0.14953271028,25.9,ARE,GRC,51.8
+free_only,107,0,0,24,657,60,47,0.560747663551,31.7,ARE,RUS,63.4

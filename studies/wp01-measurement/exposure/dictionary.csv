@@ -1,0 +1,388 @@
+file,field,unit,definition
+data/exposure.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+data/exposure.csv,year,calendar year,Underlying observation year. Unprefixed year refers to occupation counts. e and m refer to enriched and mechanism wage inputs respectively. SEDLAC years apply only to the earlier source.
+data/exposure.csv,cells,groups,Number of measured two-digit occupation categories.
+data/exposure.csv,quality,label,Published reliability of the measured employment composition.
+data/exposure.csv,coverage,fraction,Source employment coverage in the occupational files.
+data/exposure.csv,nec,fraction,Employment share in residual not-elsewhere-classified category as supplied.
+data/exposure.csv,x,unitless score,Published employment-weighted exposure rounded by the source.
+data/exposure.csv,wc,fraction,Employment in ISCO major groups 1 through 4 divided by covered employment.
+data/exposure.csv,enriched,unitless score,Wage-weighted exposure from the named release file.
+data/exposure.csv,e_year,calendar year,Underlying observation year. Unprefixed year refers to occupation counts. e and m refer to enriched and mechanism wage inputs respectively. SEDLAC years apply only to the earlier source.
+data/exposure.csv,mechanism,unitless score,Wage-weighted exposure from the named release file.
+data/exposure.csv,m_year,calendar year,Underlying observation year. Unprefixed year refers to occupation counts. e and m refer to enriched and mechanism wage inputs respectively. SEDLAC years apply only to the earlier source.
+data/exposure.csv,m_coverage,fraction,Released mechanism wage coverage field. No reweighting by this field.
+data/exposure.csv,m_x,unitless score,Employment score as printed in the wage mechanism release.
+data/lac.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+data/lac.csv,automation,percent of employment,Earlier regional technical categories and printed total. Sourced from World Bank April 2025 Figure B1.1.1.
+data/lac.csv,augmentation,percent of employment,Earlier regional technical categories and printed total. Sourced from World Bank April 2025 Figure B1.1.1.
+data/lac.csv,uncertain,percent of employment,Earlier regional technical categories and printed total. Sourced from World Bank April 2025 Figure B1.1.1.
+data/lac.csv,total,percent of employment,Earlier regional technical categories and printed total. Sourced from World Bank April 2025 Figure B1.1.1.
+data/occupation.csv,isco4,ISCO-08,Detailed four-digit occupation or two-digit group.
+data/occupation.csv,tasks,count,"Task rows or, for n4, scored four-digit occupations."
+data/occupation.csv,task_sum,score sum,Sum of 2025 task scores within the four-digit occupation.
+data/occupation.csv,published_mean,unitless score,Occupation mean or standard deviation as printed in the workbook.
+data/occupation.csv,published_sd,unitless score,Occupation mean or standard deviation as printed in the workbook.
+data/occupation.csv,gradient4,binary,"Original highest-gradient classification, recorded as one if present."
+data/weights.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+data/weights.csv,11,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,12,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,13,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,14,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,21,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,22,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,23,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,24,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,25,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,26,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,31,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,32,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,33,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,34,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,35,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,41,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,42,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,43,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,44,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,51,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,52,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,53,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,54,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,61,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,62,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,63,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,71,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,72,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,73,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,74,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,75,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,81,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,82,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,83,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,91,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,92,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,93,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,94,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,95,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/weights.csv,96,fraction,Employment share in the indicated two-digit ISCO-08 cell. Missing cells carry no observed weight. A recorded zero is retained.
+data/work.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+data/work.csv,group,category,OECD survey display block. No cross-block comparisons.
+data/work.csv,b15,ascending slot,Chart label position in the original OECD group. Position means B.15. B.14 text extraction is for stress only.
+data/work.csv,b14,ascending slot,Chart label position in the original OECD group. Position means B.15. B.14 text extraction is for stress only.
+data/work.csv,c1_flag,count,Sampling caution asterisks in OECD Table C.1.
+data/wp121.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+data/wp121.csv,sedlac_year,calendar year,Underlying observation year. Unprefixed year refers to occupation counts. e and m refer to enriched and mechanism wage inputs respectively. SEDLAC years apply only to the earlier source.
+data/wp121.csv,display_total,percent of employment,Earlier printed total in ILO Working Paper 121 Figure 7. Sensitive to publication discrepancies.
+results/certificates.csv,case,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/certificates.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/certificates.csv,xmin,millionths,Exposure interval endpoint or chosen exposure in the simultaneous feasibility witness.
+results/certificates.csv,xmax,millionths,Exposure interval endpoint or chosen exposure in the simultaneous feasibility witness.
+results/certificates.csv,ymin,hundredths of a percentage point,Use interval endpoint or chosen use rate in the simultaneous feasibility witness.
+results/certificates.csv,ymax,hundredths of a percentage point,Use interval endpoint or chosen use rate in the simultaneous feasibility witness.
+results/certificates.csv,chain_successor,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/certificates.csv,order,integer,One-based position in a compatible sequence. Blank if omitted.
+results/certificates.csv,xstar,millionths,Exposure interval endpoint or chosen exposure in the simultaneous feasibility witness.
+results/certificates.csv,ystar,hundredths of a percentage point,Use interval endpoint or chosen use rate in the simultaneous feasibility witness.
+results/comparisons.csv,case,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/comparisons.csv,x,field name,First or second compared series. See analysis and source definitions.
+results/comparisons.csv,y,field name,First or second compared series. See analysis and source definitions.
+results/comparisons.csv,n,economies,Number of retained economy labels.
+results/comparisons.csv,pairs,pairs,All eligible pairs for pairs. Both measures strictly ordered for strict and raw_pairs.
+results/comparisons.csv,concordant,pairs,Strict pairs. Concordant have the same order. The other fields count reversed pairs.
+results/comparisons.csv,discordant,pairs,Strict pairs. Concordant have the same order. The other fields count reversed pairs.
+results/comparisons.csv,x_only_tie,pairs,Exclusive tie count on the indicated axes.
+results/comparisons.csv,y_only_tie,pairs,Exclusive tie count on the indicated axes.
+results/comparisons.csv,both_tie,pairs,Exclusive tie count on the indicated axes.
+results/comparisons.csv,strict,pairs,All eligible pairs for pairs. Both measures strictly ordered for strict and raw_pairs.
+results/comparisons.csv,reversal,fraction,"Discordant divided by strictly comparable pairs. For economic weights, sums use products of weights. Survey positions compare displayed order only."
+results/comparisons.csv,tau,coefficient,"Kendall tau-b, using the same pair weights as the reversal fraction."
+results/comparisons.csv,rho,coefficient,Spearman average-rank correlation. No pooled OECD correlation across groups.
+results/comparisons.csv,top_n,economies,Top-quarter size or intersection count. Quarter is floored and cutoff ties sorted by code.
+results/comparisons.csv,top_common,economies,Top-quarter size or intersection count. Quarter is floored and cutoff ties sorted by code.
+results/comparisons.csv,top_x,space-separated codes,"Ordered top set, included members, or named exclusions for the relevant row."
+results/comparisons.csv,top_y,space-separated codes,"Ordered top set, included members, or named exclusions for the relevant row."
+results/composition.csv,lambda_fraction,fraction,"Within each group, portion of covered employment free to change its distribution over scored occupations."
+results/composition.csv,forced,pairs,Forced reversals under stated allowances. Suffix free also frees historical use markers.
+results/composition.csv,removed,economies,Minimum deletions or maximum retained labels. Suffix free also frees historical use markers.
+results/composition.csv,kept,economies,Minimum deletions or maximum retained labels. Suffix free also frees historical use markers.
+results/composition.csv,forced_free,pairs,Forced reversals under stated allowances. Suffix free also frees historical use markers.
+results/composition.csv,removed_free,economies,Minimum deletions or maximum retained labels. Suffix free also frees historical use markers.
+results/composition.csv,max_lower,score,Largest exposure lower endpoint or smallest upper endpoint across matched labels.
+results/composition.csv,min_upper,score,Largest exposure lower endpoint or smallest upper endpoint across matched labels.
+results/groups.csv,isco2,ISCO-08,Detailed four-digit occupation or two-digit group.
+results/groups.csv,n4,count,"Task rows or, for n4, scored four-digit occupations."
+results/groups.csv,ntasks,count,"Task rows or, for n4, scored four-digit occupations."
+results/groups.csv,published,unitless score,"From published occupation means, recomputed task means, or all task rows pooled in each two-digit cell respectively."
+results/groups.csv,reraw,unitless score,"From published occupation means, recomputed task means, or all task rows pooled in each two-digit cell respectively."
+results/groups.csv,pooled,unitless score,"From published occupation means, recomputed task means, or all task rows pooled in each two-digit cell respectively."
+results/groups.csv,lo,unitless score,Lower or upper bound when composition within observed occupation cells is unrestricted.
+results/groups.csv,hi,unitless score,Lower or upper bound when composition within observed occupation cells is unrestricted.
+results/groups.csv,gmin,fraction,"Lowest, highest or equal-occupation allocation of covered employment to gradient 4."
+results/groups.csv,gmax,fraction,"Lowest, highest or equal-occupation allocation of covered employment to gradient 4."
+results/groups.csv,g_equal,fraction,"Lowest, highest or equal-occupation allocation of covered employment to gradient 4."
+results/intervals.csv,case,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/intervals.csv,n,economies,Number of retained economy labels.
+results/intervals.csv,x_radius,score,Symmetric exposure movement around the raw printed score.
+results/intervals.csv,y_radius,percentage points,"Symmetric use movement in the scenario, or minimum common replacement radius given the same exposure boxes and free set."
+results/intervals.csv,unrestricted,economies,Use intervals freely spanning 0 through 100.
+results/intervals.csv,forced,pairs,Forced reversals under stated allowances. Suffix free also frees historical use markers.
+results/intervals.csv,removed,economies,Minimum deletions or maximum retained labels. Suffix free also frees historical use markers.
+results/intervals.csv,kept,economies,Minimum deletions or maximum retained labels. Suffix free also frees historical use markers.
+results/intervals.csv,share_deleted,fraction,Minimum deletions divided by all labels in the scenario.
+results/intervals.csv,min_y_radius,percentage points,"Symmetric use movement in the scenario, or minimum common replacement radius given the same exposure boxes and free set."
+results/intervals.csv,lower_x,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/intervals.csv,higher_x,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/intervals.csv,gap,percentage points,Largest adverse use gap across strictly separated exposure intervals outside the free set.
+results/join.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/join.csv,source_code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/join.csv,exposure,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,ms,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,extended,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,main,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,unflagged,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,allweights,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,wage_common,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,eu,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,eu_survey,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,eu_common,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,regional17,binary,"Membership in the 141, Microsoft, broader overlap, primary overlap, unmarked primary, common economic, common wage, EU, EU exposure, EU three-way or regional-table sample respectively."
+results/join.csv,marker,binary,Historical regional imputation indicator from Misra et al. Table 2.
+results/join.csv,status,category,"WP01-G eligibility, WDI region or WDI income classification."
+results/join.csv,region,category,"WP01-G eligibility, WDI region or WDI income classification."
+results/join.csv,income,category,"WP01-G eligibility, WDI region or WDI income classification."
+results/join.csv,quality,label,Published reliability of the measured employment composition.
+results/join.csv,year,calendar year,Underlying observation year. Unprefixed year refers to occupation counts. e and m refer to enriched and mechanism wage inputs respectively. SEDLAC years apply only to the earlier source.
+results/join.csv,coverage,fraction,Source employment coverage in the occupational files.
+results/join.csv,cells,groups,Number of measured two-digit occupation categories.
+results/join.csv,x,unitless score,Published employment-weighted exposure rounded by the source.
+results/join.csv,q2_26,percent,"Microsoft Q2 2026 AI User Share, expressed in percentage points."
+results/leave_one.csv,case,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/leave_one.csv,omitted,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/leave_one.csv,n,economies,Number of retained economy labels.
+results/leave_one.csv,strict,pairs,All eligible pairs for pairs. Both measures strictly ordered for strict and raw_pairs.
+results/leave_one.csv,discordant,pairs,Strict pairs. Concordant have the same order. The other fields count reversed pairs.
+results/leave_one.csv,reversal,fraction,"Discordant divided by strictly comparable pairs. For economic weights, sums use products of weights. Survey positions compare displayed order only."
+results/leave_one.csv,tau,coefficient,"Kendall tau-b, using the same pair weights as the reversal fraction."
+results/leave_one.csv,rho,coefficient,Spearman average-rank correlation. No pooled OECD correlation across groups.
+results/leave_one.csv,top_common,economies,Top-quarter size or intersection count. Quarter is floored and cutoff ties sorted by code.
+results/members.csv,case,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/members.csv,codes,space-separated codes,"Ordered top set, included members, or named exclusions for the relevant row."
+results/omit_intervals.csv,case,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/omit_intervals.csv,omitted,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/omit_intervals.csv,n,economies,Number of retained economy labels.
+results/omit_intervals.csv,forced,pairs,Forced reversals under stated allowances. Suffix free also frees historical use markers.
+results/omit_intervals.csv,removed,economies,Minimum deletions or maximum retained labels. Suffix free also frees historical use markers.
+results/omit_intervals.csv,kept,economies,Minimum deletions or maximum retained labels. Suffix free also frees historical use markers.
+results/omit_intervals.csv,min_y_radius,percentage points,"Symmetric use movement in the scenario, or minimum common replacement radius given the same exposure boxes and free set."
+results/omit_intervals.csv,lower_x,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/omit_intervals.csv,higher_x,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/pairs.csv,left,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/pairs.csv,right,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/pairs.csv,dx,unitless score,Exposure of right code less exposure of left code.
+results/pairs.csv,dy,percentage points,Use of right code less use of left code.
+results/pairs.csv,order,sign,"One for concordance, minus one for reversal, zero for either tie."
+results/pairs.csv,same_income,binary,One if both economy labels belong to the same listed group.
+results/pairs.csv,same_region,binary,One if both economy labels belong to the same listed group.
+results/pairs.csv,point,binary,One for a forced reversal in the named main interval case.
+results/pairs.csv,rounding,binary,One for a forced reversal in the named main interval case.
+results/pairs.csv,moderate,binary,One for a forced reversal in the named main interval case.
+results/pairs.csv,stress,binary,One for a forced reversal in the named main interval case.
+results/pairs.csv,stress_free,binary,One for a forced reversal in the named main interval case.
+results/pairs.csv,free_only,binary,One for a forced reversal in the named main interval case.
+results/partial.csv,sample,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/partial.csv,n,economies,Number of retained economy labels.
+results/partial.csv,x,field name,First or second compared series. See analysis and source definitions.
+results/partial.csv,raw,coefficient,Unadjusted Spearman correlation.
+results/partial.csv,partial,coefficient,Correlation of residuals from separate linear projections of the two ranks on intercept and GDP-per-resident rank.
+results/partial.csv,x_gdp,coefficient,Rank correlations of the indicated variables. GDP here denotes current-USD GDP per person.
+results/partial.csv,y_gdp,coefficient,Rank correlations of the indicated variables. GDP here denotes current-USD GDP per person.
+results/partial.csv,x_wc,coefficient,Rank correlations of the indicated variables. GDP here denotes current-USD GDP per person.
+results/partial.csv,without,space-separated codes,"Ordered top set, included members, or named exclusions for the relevant row."
+results/partition.csv,sample,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/partition.csv,partition,category,Classification and within or between subset of economy pairs.
+results/partition.csv,scope,category,Classification and within or between subset of economy pairs.
+results/partition.csv,pairs,pairs,All eligible pairs for pairs. Both measures strictly ordered for strict and raw_pairs.
+results/partition.csv,concordant,pairs,Strict pairs. Concordant have the same order. The other fields count reversed pairs.
+results/partition.csv,discordant,pairs,Strict pairs. Concordant have the same order. The other fields count reversed pairs.
+results/partition.csv,x_only_tie,pairs,Exclusive tie count on the indicated axes.
+results/partition.csv,y_only_tie,pairs,Exclusive tie count on the indicated axes.
+results/partition.csv,both_tie,pairs,Exclusive tie count on the indicated axes.
+results/partition.csv,strict,pairs,All eligible pairs for pairs. Both measures strictly ordered for strict and raw_pairs.
+results/partition.csv,reversal,fraction,"Discordant divided by strictly comparable pairs. For economic weights, sums use products of weights. Survey positions compare displayed order only."
+results/partition.csv,tau,coefficient,"Kendall tau-b, using the same pair weights as the reversal fraction."
+results/plot.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/plot.csv,x,unitless score,Published employment-weighted exposure rounded by the source.
+results/plot.csv,use,percent,"Microsoft Q2 2026 AI User Share, expressed in percentage points."
+results/plot.csv,marker,binary,Historical regional imputation indicator from Misra et al. Table 2.
+results/plot.csv,forced_out,pairs,Outgoing and incoming forced reversal edges in the broad free-marker case.
+results/plot.csv,forced_in,pairs,Outgoing and incoming forced reversal edges in the broad free-marker case.
+results/ranks.csv,sample,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/ranks.csv,variable,label,Outcome or exposure field named in the corresponding source or comparison table.
+results/ranks.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/ranks.csv,value,source unit,"Value being ranked. Use and regional employment shares are percentages, X is a score."
+results/ranks.csv,highest_first,rank,Midrank descending. The highest value has rank one unless tied.
+results/rebuild.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/rebuild.csv,matched,binary,"Matched to Q2 use and, for common, present in both wage files."
+results/rebuild.csv,x,unitless score,Published employment-weighted exposure rounded by the source.
+results/rebuild.csv,published,unitless score,"From published occupation means, recomputed task means, or all task rows pooled in each two-digit cell respectively."
+results/rebuild.csv,gap,unitless score,Rebuilt national score less printed national score.
+results/rebuild.csv,flag,binary,Absolute national discrepancy larger than half the four-decimal display unit plus numerical tolerance.
+results/rebuild.csv,reraw,unitless score,"From published occupation means, recomputed task means, or all task rows pooled in each two-digit cell respectively."
+results/rebuild.csv,pooled,unitless score,"From published occupation means, recomputed task means, or all task rows pooled in each two-digit cell respectively."
+results/rebuild.csv,lo,unitless score,Lower or upper bound when composition within observed occupation cells is unrestricted.
+results/rebuild.csv,hi,unitless score,Lower or upper bound when composition within observed occupation cells is unrestricted.
+results/rebuild.csv,gmin,fraction,"Lowest, highest or equal-occupation allocation of covered employment to gradient 4."
+results/rebuild.csv,gmax,fraction,"Lowest, highest or equal-occupation allocation of covered employment to gradient 4."
+results/rebuild.csv,g_equal,fraction,"Lowest, highest or equal-occupation allocation of covered employment to gradient 4."
+results/regional_intervals.csv,variable,label,Outcome or exposure field named in the corresponding source or comparison table.
+results/regional_intervals.csv,case,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/regional_intervals.csv,n,economies,Number of retained economy labels.
+results/regional_intervals.csv,forced,pairs,Forced reversals under stated allowances. Suffix free also frees historical use markers.
+results/regional_intervals.csv,removed,economies,Minimum deletions or maximum retained labels. Suffix free also frees historical use markers.
+results/regional_intervals.csv,kept,economies,Minimum deletions or maximum retained labels. Suffix free also frees historical use markers.
+results/task_audit.csv,isco4,ISCO-08,Detailed four-digit occupation or two-digit group.
+results/task_audit.csv,published,unitless score,"From published occupation means, recomputed task means, or all task rows pooled in each two-digit cell respectively."
+results/task_audit.csv,raw,unitless score,Mean of task scores directly within the occupation.
+results/task_audit.csv,gap,unitless score,Published occupation mean less direct task mean.
+results/task_audit.csv,outside_half_unit,binary,Task-mean discrepancy greater than .005 plus numerical tolerance.
+results/wages.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/wages.csv,matched,binary,"Matched to Q2 use and, for common, present in both wage files."
+results/wages.csv,common,binary,"Matched to Q2 use and, for common, present in both wage files."
+results/wages.csv,x,unitless score,Published employment-weighted exposure rounded by the source.
+results/wages.csv,m_x,unitless score,Employment score as printed in the wage mechanism release.
+results/wages.csv,enriched,unitless score,Wage-weighted exposure from the named release file.
+results/wages.csv,mechanism,unitless score,Wage-weighted exposure from the named release file.
+results/wages.csv,e_year,calendar year,Underlying observation year. Unprefixed year refers to occupation counts. e and m refer to enriched and mechanism wage inputs respectively. SEDLAC years apply only to the earlier source.
+results/wages.csv,m_year,calendar year,Underlying observation year. Unprefixed year refers to occupation counts. e and m refer to enriched and mechanism wage inputs respectively. SEDLAC years apply only to the earlier source.
+results/wages.csv,m_coverage,fraction,Released mechanism wage coverage field. No reweighting by this field.
+results/wages.csv,diff_x,binary,"Unequal employment scores, wage scores or wage data years between released wage tables."
+results/wages.csv,diff_w,binary,"Unequal employment scores, wage scores or wage data years between released wage tables."
+results/wages.csv,diff_year,binary,"Unequal employment scores, wage scores or wage data years between released wage tables."
+results/weights.csv,panel,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/weights.csv,weight,label,"Population, working-age population, employment or GDP, in 2024."
+results/weights.csv,n,economies,Number of retained economy labels.
+results/weights.csv,missing,space-separated codes,"Ordered top set, included members, or named exclusions for the relevant row."
+results/weights.csv,numerator,persons or current USD,Sum of eligible weights or corresponding 2024 world aggregate.
+results/weights.csv,world,persons or current USD,Sum of eligible weights or corresponding 2024 world aggregate.
+results/weights.csv,coverage,fraction,Covered 2024 weight divided by corresponding world aggregate.
+results/weights.csv,raw_pairs,pairs,All eligible pairs for pairs. Both measures strictly ordered for strict and raw_pairs.
+results/weights.csv,raw_reversed,pairs,Strict pairs. Concordant have the same order. The other fields count reversed pairs.
+results/weights.csv,raw,fraction,Reversal fraction without weighting on the same codes.
+results/weights.csv,weighted_pairs,persons squared or current USD squared,Total pair weight among strict pairs or among reversed pairs.
+results/weights.csv,weighted_reversed,persons squared or current USD squared,Total pair weight among strict pairs or among reversed pairs.
+results/weights.csv,reversal,fraction,"Discordant divided by strictly comparable pairs. For economic weights, sums use products of weights. Survey positions compare displayed order only."
+results/weights.csv,tau,coefficient,"Kendall tau-b, using the same pair weights as the reversal fraction."
+results/work.csv,sample,label,"Analysis restriction or scenario. See designs, README and results/members.csv."
+results/work.csv,group,category,OECD survey display block. No cross-block comparisons.
+results/work.csv,n,economies,Number of retained economy labels.
+results/work.csv,strict,pairs,All eligible pairs for pairs. Both measures strictly ordered for strict and raw_pairs.
+results/work.csv,reversed,pairs,Strict pairs. Concordant have the same order. The other fields count reversed pairs.
+results/work.csv,fraction,fraction,"Discordant divided by strictly comparable pairs. For economic weights, sums use products of weights. Survey positions compare displayed order only."
+results/work.csv,rho,coefficient,Spearman average-rank correlation. No pooled OECD correlation across groups.
+results/work.csv,forced,pairs,Forced reversals under stated allowances. Suffix free also frees historical use markers.
+results/work.csv,removed,economies,Minimum deletions or maximum retained labels. Suffix free also frees historical use markers.
+results/work.csv,codes,space-separated codes,"Ordered top set, included members, or named exclusions for the relevant row."
+results/work_members.csv,code,economy code,"Economy label. Source code retains the KOS alias for XKX. Left and right are sorted by exposure, with code breaking ties. A chain successor has strictly higher exposure and lower use."
+results/work_members.csv,group,category,OECD survey display block. No cross-block comparisons.
+results/work_members.csv,position,ascending slot,Chart label position in the original OECD group. Position means B.15. B.14 text extraction is for stress only.
+results/work_members.csv,unstable,binary,"Conflicting chart transcription, included in survey-exposure match, or also observed in Microsoft, respectively."
+results/work_members.csv,flag,count,Sampling caution asterisks in OECD Table C.1.
+results/work_members.csv,eligible,binary,"Conflicting chart transcription, included in survey-exposure match, or also observed in Microsoft, respectively."
+results/work_members.csv,joint,binary,"Conflicting chart transcription, included in survey-exposure match, or also observed in Microsoft, respectively."
+results/work_members.csv,x,unitless score,Published employment-weighted exposure rounded by the source.
+data/layout.csv,code,economy code,Short economy identifier. GUF denotes French Guiana.
+data/layout.csv,group,category,Within-survey display block. No comparisons across blocks.
+data/layout.csv,unique_within_roster_position,layout position,"Single matching Figure 1 text label in the correct Table C.1 block. Missing, duplicated or unrecognised codes withheld."
+extension/affordable.csv,mode,category,"Hypothetical block policy. free, equal, age_observed and age_complete are defined in pooling.md."
+extension/affordable.csv,k,labels,Number of slots in each selection.
+extension/affordable.csv,unmarked,labels,Number of unmarked labels selected by use.
+extension/affordable.csv,threshold_pct,percent,Next unmarked use rate at candidate or minimum feasible unmarked count.
+extension/affordable.csv,required,labels,Marked slots required to complete this list.
+extension/affordable.csv,affordable,labels,"Total marked labels affordable at this threshold, before the list-size limit."
+extension/affordable.csv,feasible,indicator,Total affordable at least as large as required.
+extension/affordable.csv,C1,labels,Maximum affordable marked count at this threshold in block C1.
+extension/affordable.csv,C2,labels,Maximum affordable marked count at this threshold in block C2.
+extension/affordable.csv,C3,labels,Maximum affordable marked count at this threshold in block C3.
+extension/affordable.csv,C4,labels,Maximum affordable marked count at this threshold in block C4.
+extension/affordable.csv,C5,labels,Maximum affordable marked count at this threshold in block C5.
+extension/affordable.csv,C6,labels,Maximum affordable marked count at this threshold in block C6.
+extension/allocations.csv,mode,category,"Hypothetical block policy. free, equal, age_observed and age_complete are defined in pooling.md."
+extension/allocations.csv,k,labels,Number of slots in each selection.
+extension/allocations.csv,goal,category,"Lower or upper overlap witness, denoted min or max."
+extension/allocations.csv,block,category,Historical repeated path from WP01-G.
+extension/allocations.csv,code,economy code,Short economy identifier. GUF denotes French Guiana.
+extension/allocations.csv,member,indicator,A marked label belongs to the matched core.
+extension/allocations.csv,selected,indicator,Marked label chosen for the use ranking in this witness.
+extension/allocations.csv,weight,units,"One for equal weights, age 15–64 count for demographic weights. Blank if unrestricted. GUF has computational weight zero when deliberately omitted."
+extension/allocations.csv,reference_pct,percent,Reported rate shared by the historical group.
+extension/allocations.csv,num,integer,Numerator of a synthetic rate in percentage units. Divide by den.
+extension/allocations.csv,den,integer,Denominator of the synthetic rate. Not a measured population count.
+extension/attaining.csv,panel,category,"Independent error scenario from Table 7, free_only or union."
+extension/attaining.csv,k,labels,Number of slots in each selection.
+extension/attaining.csv,goal,category,"Lower or upper overlap witness, denoted min or max."
+extension/attaining.csv,n_common,labels,Number of labels in both attaining selections.
+extension/attaining.csv,x_threshold,millionth of score,Threshold separating included and excluded exposure labels.
+extension/attaining.csv,y_threshold,0.01 percentage point,Threshold separating included and excluded Q2 use labels.
+extension/attaining.csv,x_set,economy codes,"Feasible selected exposure set, ordered alphabetically for storage."
+extension/attaining.csv,y_set,economy codes,"Feasible selected use set, ordered alphabetically for storage."
+extension/bands.csv,first,category,First broad band in descending exposure order.
+extension/bands.csv,second,category,Second broad band. Matching bands imply within-band comparisons.
+extension/bands.csv,pairs,pairs,"All candidate comparisons, including ties."
+extension/bands.csv,strict,pairs,Comparisons strictly ordered on all required numerical axes.
+extension/bands.csv,reversed,pairs,Strict comparisons on which the two displayed directions differ.
+extension/bands.csv,share,fraction,Reversals divided by comparable pairs.
+extension/head_to_head.csv,selector,category,"Alternative benchmark, GDP per resident or covered ISCO major groups 1–4 share."
+extension/head_to_head.csv,unflagged,indicator,"Exclude earlier Microsoft markers for benchmarks, OECD Table C.1 flags for survey comparisons."
+extension/head_to_head.csv,within_income,indicator,Restrict comparisons to identical World Bank income classes.
+extension/head_to_head.csv,n,labels,Number of economies in the relevant comparison or block.
+extension/head_to_head.csv,strict,pairs,Comparisons strictly ordered on all required numerical axes.
+extension/head_to_head.csv,ties,pairs,"Pairs tied on at least one axis, excluded from strict comparisons."
+extension/head_to_head.csv,both,pairs,Both selectors align with Q2.
+extension/head_to_head.csv,neither,pairs,Neither selector aligns with Q2.
+extension/head_to_head.csv,x_only,pairs,Only the exposure score aligns with Q2.
+extension/head_to_head.csv,alternative_only,pairs,Only the competing selector aligns with Q2.
+extension/order_bounds.csv,case,category,"For orders, base uses B.15, two adds B.14, three adds Figure 1. For selectors, x is exposure, gdppc GDP per resident and wc the ISCO groups 1–4 share."
+extension/order_bounds.csv,group,category,Within-survey display block. No comparisons across blocks.
+extension/order_bounds.csv,n,labels,Number of economies in the relevant comparison or block.
+extension/order_bounds.csv,strict,pairs,Comparisons strictly ordered on all required numerical axes.
+extension/order_bounds.csv,accepted,pairs,Strict pairs constrained by unanimous identified order across required renditions.
+extension/order_bounds.csv,discordant,pairs,Accepted pairs that reverse against exposure.
+extension/order_bounds.csv,minimum,count,Least common membership for lists or least inversions for survey completions.
+extension/order_bounds.csv,maximum,count,Largest common membership for lists or largest inversions for survey completions.
+extension/order_bounds.csv,order_min,economy codes,Example ascending survey order achieving the lower limit.
+extension/order_bounds.csv,order_max,economy codes,Example ascending survey order achieving the upper limit.
+extension/pooled.csv,mode,category,"Hypothetical block policy. free, equal, age_observed and age_complete are defined in pooling.md."
+extension/pooled.csv,k,labels,Number of slots in each selection.
+extension/pooled.csv,minimum,count,Least common membership for lists or least inversions for survey completions.
+extension/pooled.csv,maximum,count,Largest common membership for lists or largest inversions for survey completions.
+extension/pooled.csv,max_marked,labels,Largest feasible number of marked use labels at this k.
+extension/pooled.csv,threshold_pct,percent,Next unmarked use rate at candidate or minimum feasible unmarked count.
+extension/selection.csv,panel,category,"Independent error scenario from Table 7, free_only or union."
+extension/selection.csv,n,labels,Number of economies in the relevant comparison or block.
+extension/selection.csv,k,labels,Number of slots in each selection.
+extension/selection.csv,lower,labels,Minimum attainable overlap.
+extension/selection.csv,upper,labels,Maximum attainable overlap.
+extension/selectors.csv,case,category,"For orders, base uses B.15, two adds B.14, three adds Figure 1. For selectors, x is exposure, gdppc GDP per resident and wc the ISCO groups 1–4 share."
+extension/selectors.csv,n,labels,Number of economies in the relevant comparison or block.
+extension/selectors.csv,comparable,pairs,Strictly ordered on the two displayed measures.
+extension/selectors.csv,reversed,pairs,Strict comparisons on which the two displayed directions differ.
+extension/selectors.csv,share,fraction,Reversals divided by comparable pairs.
+extension/selectors.csv,rho,correlation,Spearman correlation with average ranks.
+extension/selectors.csv,common_5,labels,Common membership among the first 5 selector and Q2 labels.
+extension/selectors.csv,common_10,labels,Common membership among the first 10 selector and Q2 labels.
+extension/selectors.csv,common_26,labels,Common membership among the first 26 selector and Q2 labels.
+extension/tail.csv,k,labels,Number of slots in each selection.
+extension/tail.csv,overlap,labels,"Observed number common to the two top lists, code order resolves ties."
+extension/tail.csv,minimum,count,Least common membership for lists or least inversions for survey completions.
+extension/tail.csv,maximum,count,Largest common membership for lists or largest inversions for survey completions.
+extension/tail.csv,capture_pct,percent,100 times overlap divided by k.
+extension/tail.csv,random_pct,percent,"Expected coverage from a uniformly random list, 100 k / 107."
+extension/triangles.csv,unflagged,indicator,"Exclude earlier Microsoft markers for benchmarks, OECD Table C.1 flags for survey comparisons."
+extension/triangles.csv,group,category,Within-survey display block. No comparisons across blocks.
+extension/triangles.csv,n,labels,Number of economies in the relevant comparison or block.
+extension/triangles.csv,pairs,pairs,"All candidate comparisons, including ties."
+extension/triangles.csv,tie,pairs,Numerically tied on X or on Q2 use.
+extension/triangles.csv,agree,pairs,All three orderings coincide.
+extension/triangles.csv,oecd,pairs,Only the provisional OECD display disagrees with the other two measures.
+extension/triangles.csv,ms,pairs,Only Microsoft Q2 disagrees with the other two measures.
+extension/triangles.csv,exposure,pairs,Only the exposure score disagrees with the other two measures.

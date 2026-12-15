@@ -1,0 +1,127 @@
+{
+  "date_utc": "2026-12-15",
+  "scope": "Supplementary public web index search. Literal strings grouped by retrieval batch. No date filter. Site restrictions are embedded in the strings. Counts are returned cards in each joint query and are not estimated total hits. The screen uses URL-based routing and deduplicates without fragments or query fields, retaining Eurostat article titles. Direct source checks are in review.md. Source-family links include alternative versions, without a full-reading claim for each.",
+  "batches": [
+    {
+      "batch": "xMuru",
+      "queries": [
+        "site:arxiv.org \"The Jagged Global Economy\" cross-country Murugan 2607.05404 AI diffusion validation",
+        "site:jagged-global-economy.github.io replication dataset jagged global economy source license 2026"
+      ],
+      "cards": 2
+    },
+    {
+      "batch": "xOECD",
+      "queries": [
+        "site:oecd.org \"AI Adoption Is Widespread but Still Shallow\" OECD Figure B.15 Use of GenAI work rank Table 2026 adults",
+        "OECD survey \"work\" current 2026 AI Filippucci Use deliberate country data December OECD Global AI survey GSAI table directly order"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xMS",
+      "queries": [
+        "site:microsoft.com AI Diffusion 2026 Q3 update AI user share 2026 quarter October November December country imputed Microsoft",
+        "site:github.com/microsoft/ai-diffusion-report 2026 Q3 release input October November diffusion data telemetry country 2026 coverage"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xILO",
+      "queries": [
+        "site:ilo.org Generative AI and Jobs 2025 Refined Index exposure Table 5 gradient Gmyrek task list",
+        "site:ilo.org Rights and Permissions data databases CC BY aggregate statistics use 2026 databases license ILOSTAT"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xOECDsc",
+      "queries": [
+        "site:oecd.org \"Figure 2.5\" \"AI for work\" December 2026 use Global Economic Survey on AI country Statlink",
+        "site:oecd.org \"global economic survey on AI\" data download OECD AI tasks work xlsx csv countries 2026",
+        "\"Global Economic Survey on AI\" work shares national rank OECD countries OECD 2026 Ipsos data chart Israel Luxembourg Estonia"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xGit",
+      "queries": [
+        "jagged global economy code 2026 \"weighted\" \"ISCO\" disaggregated general-purpose cross-country work generative AI use Filippucci validation country rank measurement exposure biases",
+        "cross-country global \"AI exposure\" actual usage generative AI observed 2026 gap ranking task-level Anthropic Economic Index Microsoft adoption working paper country"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xIMF2",
+      "queries": [
+        "site:imf.org \"Aggregate Gains from AI and Their Distribution\" 2026 147 pdf use Anthropic authors evidence usage data"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xEurostat",
+      "queries": [
+        "site:ec.europa.eu/eurostat use generative AI 2025 individuals month survey 16 74 accounts private work Denmark Sweden 2026 update",
+        "site:ec.europa.eu/eurostat enterprises 2025 Artificial intelligence EU 10 employees 2026 update methodological break Netherlands 2025"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xWB",
+      "queries": [
+        "site:worldbank.org 2025 Organized crime \"Generative artificial intelligence\" augmentation Latin America Figure B1.1.1 Maloney Costa Rica",
+        "site:ilo.org \"Buffer or Bottleneck\" Figure 7 Uruguay \"Costa Rica\" 2024 Generative AI Exposure"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xSurvey",
+      "queries": [
+        "\"cross-country\" measures AI adoption workers World Bank 2026 surveys working paper labor markets enterprise generative AI country exposure direct evidence job exposure use survey country rank actual"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xMsecond",
+      "queries": [
+        "site:microsoft.com 2026 Q2 AI diffusion reports 147 AI User Share residents AI telemetry previous methodology working age smartphone",
+        "site:arxiv.org 2511.02781 AI diffusion imputation table 2 \"imputed\" demographic unemployment 36 countries Microsoft"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xWDI",
+      "queries": [
+        "site:datahelpdesk.worldbank.org \"data\" \"CC BY\" BY 4.0 World Bank Data attribution world development indicators 2026 dataset terms",
+        "site:worldbank.org data \"Terms of Use for Datasets\" Attribution 4.0 world development indicators licence"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xNew",
+      "queries": [
+        "December 2026 global exposure occupational AI diffusion country generative AI tasks use actual countries ILO World Bank \"exposure\" barriers labour",
+        "site:ilo.org 2026 international comparable indexes \"Exposure\" adoption generative AI task occupational observed data scores developing countries Latin America AI index",
+        "site:cepr.org 2026 country generative AI use work exposure adoption survey evidence labour income comparison internet global"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "xMSArc",
+      "queries": [
+        "site:arxiv.org/pdf/2511.02781 \"Afghanistan\" \"AI User Share\" Regional imputation dagger 2025 Misra"
+      ],
+      "cards": 0
+    },
+    {
+      "batch": "xMLatin",
+      "queries": [
+        "site:ilo.org Brasil 2024 pobreza trabalho acesso digital 8,5% 40% IA generativa latino-america incl Brasil World Bank"
+      ],
+      "cards": 10
+    }
+  ],
+  "strings": 28,
+  "cards": 132,
+  "normalised_urls": 98
+}

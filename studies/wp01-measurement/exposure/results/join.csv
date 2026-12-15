@@ -1,0 +1,186 @@
+code,source_code,exposure,ms,extended,main,unflagged,allweights,wage_common,eu,eu_survey,eu_common,regional17,marker,status,region,income,quality,year,coverage,cells,x,q2_26
+AFG,AFG,1,1,1,1,0,0,1,0,0,0,0,1,in frame,Middle East & North Africa,Low income,medium,2021,0.939,29,0.1893,6.3
+AGO,AGO,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Lower middle income,high,2025,0.973,40,0.2062,11.4
+ALB,ALB,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,high,2024,0.992,40,0.2302,19.2
+ARE,ARE,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Middle East & North Africa,High income,high,2022,0.982,40,0.2806,73.3
+ARG,ARG,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Latin America & Caribbean,Upper middle income,high,2024,0.912,38,0.2937,23.4
+ARM,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,,,,,,7.7
+AUS,AUS,1,1,1,1,1,1,0,0,0,0,0,0,in frame,East Asia & Pacific,High income,high,2024,0.997,38,0.3217,40.7
+AUT,AUT,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2025,0.997,38,0.3211,35.4
+AZE,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,,,,,,18.7
+BDI,BDI,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2020,0.999,38,0.144,8
+BEL,BEL,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.996,38,0.3231,40.3
+BEN,BEN,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Lower middle income,high,2022,0.998,40,0.2272,10.4
+BFA,BFA,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2024,0.997,38,0.1977,10.4
+BGD,BGD,1,1,1,1,1,1,1,0,0,0,0,0,in frame,South Asia,Lower middle income,high,2024,0.982,40,0.218,8
+BGR,BGR,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.992,39,0.2924,30.7
+BHS,BHS,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Latin America & Caribbean,High income,high,2019,0.984,37,0.2824,
+BIH,BIH,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,high,2024,0.994,39,0.2628,23.2
+BLR,BLR,1,1,1,1,1,1,0,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,high,2024,1,38,0.2821,10.3
+BLZ,BLZ,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Latin America & Caribbean,Upper middle income,high,2016,0.988,39,0.2425,
+BOL,BOL,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,Lower middle income,high,2024,0.999,38,0.2413,13.3
+BRA,BRA,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,Upper middle income,high,2025,0.989,39,0.2783,20.2
+BRB,BRB,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Latin America & Caribbean,High income,high,2023,0.914,38,0.2864,
+BRN,BRN,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,High income,high,2024,0.97,39,0.3071,
+BTN,BTN,1,0,0,0,0,0,0,0,0,0,0,0,no use series,South Asia,Lower middle income,high,2024,0.983,39,0.2422,
+BWA,BWA,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Sub-Saharan Africa,Upper middle income,high,2024,0.995,38,0.2282,15
+CAF,,0,1,0,0,0,0,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,,,,,,9.1
+CAN,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,North America,High income,,,,,,38.5
+CHE,CHE,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Europe & Central Asia,High income,high,2024,0.976,38,0.3349,39.1
+CHL,CHL,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,High income,high,2022,0.989,40,0.2786,24
+CHN,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,East Asia & Pacific,Upper middle income,,,,,,17.5
+CIV,CIV,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Sub-Saharan Africa,Lower middle income,high,2019,0.942,35,0.2397,13.7
+CMR,,0,1,0,0,0,0,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Lower middle income,,,,,,9.1
+COD,COD,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2020,0.984,37,0.1969,9.1
+COG,,0,1,0,0,0,0,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Lower middle income,,,,,,9.1
+COK,COK,1,0,0,0,0,0,0,0,0,0,0,0,,,,high,2023,0.981,33,0.29,
+COL,COL,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,Upper middle income,high,2025,0.999,39,0.2628,25.9
+CPV,CPV,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Sub-Saharan Africa,Upper middle income,high,2009,0.925,40,0.2201,
+CRI,CRI,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,High income,high,2025,0.98,39,0.274,29.7
+CUB,CUB,1,1,1,1,1,0,0,0,0,0,0,0,no 2024 GDP,Latin America & Caribbean,Upper middle income,high,2012,0.947,39,0.2645,6.8
+CYP,CYP,1,0,0,0,0,0,0,1,1,0,0,0,no use series,Europe & Central Asia,High income,high,2024,0.986,37,0.3219,
+CZE,CZE,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.999,39,0.3016,31.2
+DEU,DEU,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.987,39,0.333,32.3
+DNK,DNK,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.969,38,0.3239,32.4
+DOM,DOM,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,Upper middle income,high,2025,0.992,39,0.264,25.8
+DZA,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Middle East & North Africa,Upper middle income,,,,,,13.8
+ECU,ECU,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,Upper middle income,high,2025,0.996,40,0.2222,20.3
+EGY,EGY,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Middle East & North Africa,Lower middle income,high,2024,0.916,40,0.2543,15.5
+ERI,,0,1,0,0,0,0,0,0,0,0,0,1,no 2024 GDP,Sub-Saharan Africa,Low income,,,,,,8
+ESP,ESP,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.996,39,0.3011,45.1
+EST,EST,1,0,0,0,0,0,0,1,1,0,0,0,no use series,Europe & Central Asia,High income,high,2024,0.997,38,0.3115,
+ETH,ETH,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2021,0.985,40,0.1767,8
+FIN,FIN,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.983,39,0.3089,30.6
+FJI,FJI,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,Upper middle income,high,2024,1,31,0.2585,
+FRA,FRA,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.984,38,0.3193,49.6
+FSM,FSM,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,Upper middle income,medium,2014,0.847,35,0.2188,
+GAB,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Sub-Saharan Africa,Upper middle income,,,,,,15.7
+GBR,GBR,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Europe & Central Asia,High income,high,2025,0.998,39,0.3294,43.7
+GEO,GEO,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,high,2024,0.994,40,0.237,21.6
+GHA,GHA,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Lower middle income,high,2017,0.993,40,0.22,10.4
+GIN,GIN,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Lower middle income,high,2019,0.99,40,0.2271,10.4
+GMB,GMB,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Sub-Saharan Africa,Low income,high,2023,0.996,40,0.2337,11.5
+GNB,GNB,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2022,0.99,40,0.1788,10.4
+GRC,GRC,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2025,0.985,39,0.3154,21.5
+GRD,GRD,0,0,0,0,0,0,0,0,0,0,0,0,no use series,Latin America & Caribbean,Upper middle income,low,2023,0.634,36,0.2529,
+GTM,GTM,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,Upper middle income,high,2024,0.999,40,0.2337,17.3
+GUF,,0,1,0,0,0,0,0,0,0,0,0,1,no WDI population,,,,,,,,11.3
+GUY,GUY,1,1,1,1,0,1,1,0,0,0,1,1,in frame,Latin America & Caribbean,High income,high,2019,0.97,40,0.247,11.3
+HND,HND,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,Lower middle income,high,2025,0.992,39,0.2314,14.5
+HRV,HRV,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.986,39,0.3107,27.2
+HTI,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Latin America & Caribbean,Lower middle income,,,,,,8.9
+HUN,HUN,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.995,39,0.3086,33.3
+IDN,IDN,1,1,1,1,1,1,1,0,0,0,0,0,in frame,East Asia & Pacific,Upper middle income,high,2023,0.996,40,0.2419,14.8
+IND,IND,1,1,1,1,1,1,1,0,0,0,0,0,in frame,South Asia,Lower middle income,high,2024,1,40,0.2166,18.5
+IRL,IRL,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.991,38,0.3307,49.9
+IRN,IRN,1,1,1,1,1,1,0,0,0,0,0,0,in frame,Middle East & North Africa,Upper middle income,high,2024,0.98,40,0.2538,12.8
+IRQ,IRQ,1,1,1,1,1,1,0,0,0,0,0,0,in frame,Middle East & North Africa,Upper middle income,high,2021,0.924,40,0.2428,13
+ISR,ISR,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Middle East & North Africa,High income,high,2024,0.923,39,0.3333,38.7
+ITA,ITA,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.99,39,0.313,31.4
+JAM,JAM,1,1,1,1,1,1,0,0,0,0,0,0,in frame,Latin America & Caribbean,Upper middle income,high,2014,0.997,26,0.2662,25
+JOR,JOR,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Middle East & North Africa,Upper middle income,high,2023,1,36,0.2547,31.2
+JPN,JPN,1,1,1,1,1,1,0,0,0,0,0,0,in frame,East Asia & Pacific,High income,high,2023,0.984,22,0.3161,24.7
+KAZ,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,,,,,,16.9
+KEN,KEN,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Sub-Saharan Africa,Lower middle income,medium,2022,0.851,34,0.1988,8.9
+KGZ,KGZ,1,1,1,1,1,1,0,0,0,0,0,0,in frame,Europe & Central Asia,Lower middle income,high,2023,1,40,0.2401,10
+KHM,KHM,1,1,1,1,1,1,1,0,0,0,0,0,in frame,East Asia & Pacific,Lower middle income,high,2023,0.994,40,0.2208,6.1
+KIR,KIR,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,Lower middle income,high,2023,0.996,36,0.2273,
+KOR,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,East Asia & Pacific,High income,,,,,,40.6
+KWT,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Middle East & North Africa,High income,,,,,,22.6
+LAO,LAO,1,1,1,1,1,1,1,0,0,0,0,0,in frame,East Asia & Pacific,Lower middle income,high,2022,0.981,24,0.2054,8.4
+LBN,LBN,1,1,1,1,1,0,1,0,0,0,0,0,in frame,Middle East & North Africa,Lower middle income,high,2019,0.949,39,0.2639,27.7
+LBR,LBR,0,1,1,0,0,0,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,low,2017,0.624,39,0.2445,10.4
+LBY,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Middle East & North Africa,Upper middle income,,,,,,15.5
+LKA,LKA,1,1,1,1,1,1,1,0,0,0,0,0,in frame,South Asia,Upper middle income,high,2024,0.979,40,0.2373,7.6
+LSO,LSO,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Sub-Saharan Africa,Lower middle income,high,2024,0.996,38,0.1748,9.9
+LTU,LTU,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.996,40,0.3088,25.1
+LUX,LUX,1,0,0,0,0,0,0,1,1,0,0,0,no use series,Europe & Central Asia,High income,high,2024,0.973,36,0.3715,
+LVA,LVA,1,0,0,0,0,0,0,1,1,0,0,0,no use series,Europe & Central Asia,High income,high,2024,0.987,39,0.3042,
+MAR,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Middle East & North Africa,Lower middle income,,,,,,12
+MDA,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,,,,,,19.1
+MDG,MDG,1,1,1,1,0,1,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2022,0.996,28,0.1662,11.4
+MDV,MDV,1,0,0,0,0,0,0,0,0,0,0,0,no use series,South Asia,Upper middle income,high,2019,0.981,38,0.2797,
+MEX,MEX,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,Upper middle income,high,2025,0.975,40,0.2638,21.4
+MHL,MHL,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,Upper middle income,high,2021,0.99,40,0.2682,
+MKD,MKD,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Europe & Central Asia,Upper middle income,high,2025,0.99,39,0.2862,
+MLI,MLI,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2022,0.998,40,0.2001,10.4
+MLT,,0,0,0,0,0,0,0,1,0,0,0,0,no use series,Middle East & North Africa,High income,,,,,,
+MMR,MMR,1,1,1,1,1,1,1,0,0,0,0,0,in frame,East Asia & Pacific,Lower middle income,high,2020,0.999,39,0.2293,10.4
+MNE,MNE,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Europe & Central Asia,Upper middle income,high,2024,0.993,37,0.3181,
+MNG,MNG,1,1,1,1,1,1,1,0,0,0,0,0,in frame,East Asia & Pacific,Upper middle income,high,2024,0.995,38,0.263,17.9
+MOZ,MOZ,1,1,1,1,0,1,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2022,0.999,39,0.1618,11.4
+MRT,,0,1,0,0,0,0,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Lower middle income,,,,,,10.4
+MSR,MSR,1,0,0,0,0,0,0,0,0,0,0,0,,,,medium,2020,0.985,32,0.2904,
+MUS,MUS,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Sub-Saharan Africa,Upper middle income,high,2024,0.999,39,0.2894,
+MWI,MWI,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2024,0.996,40,0.2225,11.4
+MYS,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,East Asia & Pacific,Upper middle income,,,,,,22.6
+NAM,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Sub-Saharan Africa,Lower middle income,,,,,,15.4
+NER,NER,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2017,0.978,38,0.2412,10.4
+NGA,NGA,0,1,1,0,0,0,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Lower middle income,low,2024,0.767,40,0.234,10.4
+NIC,,0,1,0,0,0,0,0,0,0,0,1,0,in frame,Latin America & Caribbean,Lower middle income,,,,,,12.5
+NIU,NIU,1,0,0,0,0,0,0,0,0,0,0,0,,,,medium,2022,0.971,31,0.3137,
+NLD,NLD,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.988,38,0.3391,43.5
+NOR,NOR,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Europe & Central Asia,High income,high,2024,0.98,38,0.3196,49.4
+NPL,NPL,1,1,1,1,1,1,1,0,0,0,0,0,in frame,South Asia,Lower middle income,high,2017,0.997,39,0.2326,14.6
+NRU,NRU,0,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,High income,low,2021,0.397,34,0.2454,
+NZL,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,East Asia & Pacific,High income,,,,,,44.1
+OMN,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Middle East & North Africa,High income,,,,,,27.6
+PAK,PAK,1,1,1,1,1,1,0,0,0,0,0,0,in frame,Middle East & North Africa,Lower middle income,high,2025,1,40,0.225,11.9
+PAN,PAN,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,High income,high,2024,0.999,40,0.2318,24.2
+PER,PER,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,Upper middle income,high,2025,0.993,39,0.2432,17.3
+PHL,PHL,1,1,1,1,1,1,1,0,0,0,0,0,in frame,East Asia & Pacific,Upper middle income,high,2023,0.998,40,0.2523,20.7
+PLW,PLW,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,High income,high,2020,0.999,39,0.2949,
+PNG,PNG,1,1,1,1,1,1,0,0,0,0,0,0,in frame,East Asia & Pacific,Lower middle income,high,2022,0.997,38,0.2364,7.6
+POL,POL,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.983,39,0.3165,32.3
+PRT,PRT,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2025,0.992,39,0.3139,27.4
+PRY,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Latin America & Caribbean,Upper middle income,,,,,,12.6
+PSE,PSE,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Middle East & North Africa,Lower middle income,high,2025,0.954,39,0.2534,
+QAT,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Middle East & North Africa,High income,,,,,,43.5
+ROU,ROU,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.994,39,0.2717,18
+RUS,RUS,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Europe & Central Asia,High income,high,2025,1,40,0.2982,9.9
+RWA,RWA,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Sub-Saharan Africa,Low income,high,2024,1,39,0.1862,7.6
+SAU,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Middle East & North Africa,High income,,,,,,31.4
+SDN,SDN,1,1,1,1,0,0,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2022,0.879,37,0.2128,8
+SEN,SEN,0,1,1,0,0,0,0,0,0,0,0,0,in frame,Sub-Saharan Africa,Lower middle income,low,2024,0.325,39,0.2173,14.4
+SGP,SGP,1,1,1,1,1,1,1,0,0,0,0,0,in frame,East Asia & Pacific,High income,high,2024,0.955,37,0.3676,64.3
+SLB,SLB,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,Lower middle income,medium,2013,0.882,39,0.1992,
+SLE,SLE,1,1,1,1,0,1,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2018,0.984,39,0.2047,10.4
+SLV,SLV,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,Upper middle income,high,2024,0.994,39,0.2511,20.1
+SOM,SOM,1,1,1,1,0,1,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2019,0.975,39,0.2586,8
+SRB,SRB,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,high,2025,0.993,39,0.2847,25.3
+SSD,,0,1,0,0,0,0,0,0,0,0,0,1,no 2024 GDP,Sub-Saharan Africa,Low income,,,,,,8
+STP,STP,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Sub-Saharan Africa,Lower middle income,medium,2017,0.954,35,0.23,
+SUR,SUR,1,1,1,1,0,1,1,0,0,0,1,1,in frame,Latin America & Caribbean,Upper middle income,high,2016,0.978,40,0.2703,11.3
+SVK,,0,1,0,0,0,0,0,1,0,0,0,0,in frame,Europe & Central Asia,High income,,,,,,27.1
+SVN,SVN,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.986,38,0.3041,30.1
+SWE,SWE,1,1,1,1,1,1,1,1,1,1,0,0,in frame,Europe & Central Asia,High income,high,2024,0.995,38,0.334,37.3
+SWZ,SWZ,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Sub-Saharan Africa,Lower middle income,high,2023,0.967,34,0.2438,
+SYC,SYC,0,0,0,0,0,0,0,0,0,0,0,0,no use series,Sub-Saharan Africa,High income,low,2024,0.477,38,0.2853,
+SYR,,0,1,0,0,0,0,0,0,0,0,0,0,no 2024 GDP,Middle East & North Africa,Low income,,,,,,7.4
+TCD,,0,1,0,0,0,0,0,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,,,,,,9.1
+TGO,TGO,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Lower middle income,high,2022,0.995,36,0.2353,10.4
+THA,THA,1,1,1,1,1,1,1,0,0,0,0,0,in frame,East Asia & Pacific,Upper middle income,high,2024,0.997,40,0.25,13.4
+TJK,TJK,1,1,1,1,0,1,0,0,0,0,0,1,in frame,Europe & Central Asia,Lower middle income,high,2016,0.995,38,0.2216,6.3
+TKL,TKL,1,0,0,0,0,0,0,0,0,0,0,0,,,,medium,2022,0.927,21,0.2727,
+TKM,,0,1,0,0,0,0,0,0,0,0,0,1,in frame,Europe & Central Asia,Upper middle income,,,,,,6.3
+TLS,TLS,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,Lower middle income,medium,2022,0.881,39,0.2076,
+TON,TON,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,Upper middle income,high,2023,0.991,38,0.259,
+TUN,TUN,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Middle East & North Africa,Lower middle income,high,2021,1,39,0.2364,13.9
+TUR,TUR,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,high,2024,1,39,0.2652,18.9
+TUV,TUV,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,Upper middle income,high,2022,0.998,39,0.3055,
+TWN,,0,1,0,0,0,0,0,0,0,0,0,0,no WDI population,,,,,,,,33.8
+TZA,TZA,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Lower middle income,high,2024,0.998,29,0.1733,8
+UGA,UGA,1,1,1,1,0,1,1,0,0,0,0,1,in frame,Sub-Saharan Africa,Low income,high,2021,0.997,39,0.182,8
+UKR,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Europe & Central Asia,Upper middle income,,,,,,9.5
+URY,URY,1,1,1,1,1,1,1,0,0,0,1,0,in frame,Latin America & Caribbean,High income,high,2024,0.994,40,0.2807,25.7
+USA,USA,1,1,1,1,1,1,1,0,0,0,0,0,in frame,North America,High income,high,2025,1,40,0.3225,33
+UZB,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Europe & Central Asia,Lower middle income,,,,,,7.6
+VEN,,0,1,0,0,0,0,0,0,0,0,0,1,in frame,Latin America & Caribbean,Lower middle income,,,,,,11.3
+VNM,VNM,1,1,1,1,1,1,1,0,0,0,0,0,in frame,East Asia & Pacific,Upper middle income,high,2024,0.967,40,0.2253,27.9
+VUT,VUT,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,Lower middle income,high,2020,0.919,40,0.2182,
+WLF,WLF,1,0,0,0,0,0,0,0,0,0,0,0,,,,medium,2019,0.787,33,0.2907,
+WSM,WSM,1,0,0,0,0,0,0,0,0,0,0,0,no use series,East Asia & Pacific,Upper middle income,high,2022,0.987,38,0.2394,
+XKX,KOS,1,0,0,0,0,0,0,0,0,0,0,0,no use series,Europe & Central Asia,Upper middle income,high,2024,1,40,0.2879,
+ZAF,,0,1,0,0,0,0,0,0,0,0,0,0,in frame,Sub-Saharan Africa,Upper middle income,,,,,,23.9
+ZMB,ZMB,1,1,1,1,1,1,1,0,0,0,0,0,in frame,Sub-Saharan Africa,Lower middle income,high,2024,0.996,38,0.1872,13.3
+ZWE,ZWE,1,1,1,1,1,1,0,0,0,0,0,0,in frame,Sub-Saharan Africa,Lower middle income,high,2024,0.988,38,0.1918,8.9

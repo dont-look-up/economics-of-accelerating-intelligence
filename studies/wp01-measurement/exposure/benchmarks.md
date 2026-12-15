@@ -1,0 +1,3 @@
+# Benchmark comparisons on identical pairs
+
+15 December 2026 UTC. The follow-up found fewer reversals against use for GDP per resident than for exposure on the same 106 economies. The number of strictly ordered pairs differs by three. Check direct head-to-head comparisons. Retain pairs strictly ordered by X, Y and the respective alternative selector. Count pairs on which both predict the displayed use order, neither does, or one alone does. Repeat within income categories and after omitting historical flags. Compare each of GDP per resident and the ISCO major groups 1–4 share to X. Keep every case. A known ranking comparison has no out-of-sample interpretation.

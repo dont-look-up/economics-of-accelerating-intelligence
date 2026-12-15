@@ -1,0 +1,13 @@
+variable,case,n,forced,removed,kept
+automation,point,17,36,7,10
+automation,rounding,17,17,4,13
+automation,rounding_free,17,3,2,15
+augmentation,point,17,40,9,8
+augmentation,rounding,17,22,7,10
+augmentation,rounding_free,17,12,5,12
+uncertain,point,17,38,9,8
+uncertain,rounding,17,28,7,10
+uncertain,rounding_free,17,28,7,10
+total,point,17,28,7,10
+total,rounding,17,19,6,11
+total,rounding_free,17,10,4,13

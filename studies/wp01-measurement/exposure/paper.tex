@@ -1,0 +1,603 @@
+\documentclass[11pt,a4paper]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\renewcommand{\draftdate}{15 December 2026}
+\ifdefined\pdfcompresslevel\pdfcompresslevel=9\pdfobjcompresslevel=3\fi
+\hypersetup{pdftitle={How closely do AI exposure and use rankings agree?},pdfsubject={International occupational exposure and use rankings}}
+\paperhead{WP01\enspace / \enspace X}{Technical exposure and reported use \enspace / \enspace Research draft 0.2}
+\captionsetup{hypcap=false}
+\newcommand{\rev}{\mathcal D}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\newcommand{\tabstart}{\par\medskip\noindent\begin{minipage}{\linewidth}\sffamily\small\renewcommand{\arraystretch}{1.20}}
+\newcommand{\tabend}{\end{minipage}\par\medskip}
+\begin{document}
+\opening{WP01-X \quad / \quad MEASUREMENT}{How closely do AI exposure\\and use rankings agree?}{What 107 economies tell us about short lists and national rankings}{Research draft 0.2 \quad / \quad \draftdate}
+
+\noindent Technical exposure puts Greece ahead of the United Arab Emirates. In Microsoft's Q2 2026 release the order reverses, by 51.8 percentage points. This is the largest use gap among reversals that survive our broadest stress in the initial design. It illustrates why a strong correlation may still mislead someone choosing where to investigate automation.
+
+\subsection*{Abstract}
+Across 107 matched economies the rank correlation is 0.805. The top 26 lists share 21 names. The top five share one. Yet 1,045 of 5,585 strictly comparable pairs reverse, rising from 13.1\% across income groups to 34.9\% within them. We construct the largest subset whose two rankings can agree, allowing ties and bounded errors. It contains only 33 economies at displayed values. Even generous independent adjustments, including arbitrary use rates for 24 historically marked labels, allow at most 91. This result concerns the recorded index. Allowing unrestricted employment composition inside broad occupations removes that last contradiction.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.982\linewidth,height=6.45cm,
+ xmin=.131,xmax=.383,ymin=0,ymax=82,ytick={0,20,40,60,80},
+ xtick={.15,.20,.25,.30,.35},xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2,/pgf/number format/fixed zerofill},
+ xlabel={Employment-weighted exposure score},ylabel={AI User Share (\%)},
+ scatter/classes={0={mark=*,mark size=1.8pt,sea},1={mark=o,mark size=2.25pt,coral,thick}}]
+\addplot[scatter,only marks,scatter src=explicit symbolic]
+ table[x=x,y=use,meta=marker,col sep=comma]{results/plot.csv};
+\draw[coral,dashed,line width=.7pt] (axis cs:.2806,73.3)--(axis cs:.3154,21.5);
+\node[font=\sffamily\footnotesize,anchor=east,ink] at (axis cs:.279,73.3) {United Arab Emirates};
+\node[font=\sffamily\footnotesize,anchor=east,ink] at (axis cs:.366,64.3) {Singapore};
+\draw[ink,thin] (axis cs:.3154,21.5)--(axis cs:.342,14);
+\node[font=\sffamily\footnotesize,anchor=west,ink] at (axis cs:.341,14) {Greece};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-8pt}
+\noindent\begin{minipage}{\linewidth}\captionof{figure}{Each mark is an economy. \textcolor{coral}{Open circles} identify historical imputation markers. Several points overlap. The dashed line joins the example pair. Sources are Murugan et al., Microsoft and the series' WP01-G data.}\end{minipage}\par\smallskip
+\statement{Decision}{A broad screen can recover many high-use economies. For a particular comparison, obtain a use measure for the relevant people, firms and tasks. None of these rankings identifies autonomous hours.}
+\minor{\statusline}
+
+
+\clearpage
+
+\section{What is being ranked?}
+
+\noindent A country's technical score varies with the work its residents do. Even if occupations have identical names, their actual tasks, digital access and incentives may differ across countries. Our first question is narrower. If an analyst used the released exposure index to order economies, how often would the displayed use measures disagree?
+
+\subsection{From tasks to economies}
+Let $m_j$ be the 2025 ILO mean for four-digit ISCO-08 occupation $j$. In two-digit group $g$, the published construction gives equal weight to each of its $n_g$ scored occupations. Let $p_{ig}$ denote group $g$'s share of economy $i$'s covered employment. The score is
+\[
+ s_g=\frac{1}{n_g}\sum_{j\in g}m_j,\qquad
+ X_i=\sum_{g=1}^{40}p_{ig}s_g,\qquad \sum_g p_{ig}=1.
+\]
+Gmyrek et al.\ (2025) combine worker and expert assessments with model predictions. Their development work includes a much larger Polish task inventory. Their international workbook lists 3,265 task rows in 427 occupations. Its occupation means reproduce all 40 scores in Murugan et al.\ (2026) to $10^{-12}$. Their recorded shares reproduce all 141 enriched national scores within half the last displayed unit, $0.00005$. We retain the published four-decimal scores, including ties. This independently checks aggregation from released inputs. It leaves upstream survey construction and model judgments unverified.
+
+Armed forces and residual employment rows are excluded. Six residual detailed occupations also lack scores. Shares are conditional on covered cells. National employment by detailed occupation, task frequency and hours within cells are unknown. The use of equal weights within a cell matters materially in Section~\ref{sec:mix}.
+
+\subsection{Four distinct outcomes}
+\tabstart
+\begin{tabularx}{\linewidth}{@{}L{3.25cm}Y@{}}
+\toprule
+Source & What is measured and who is counted\\
+\midrule
+Microsoft, Q2 2026 & AI User Share, a telemetry-based estimate scaled to the population aged 15--64. Work and private use can enter. Device access and mobile scaling are modelled. The release label need not denote a quarterly average.\\[4pt]
+OECD, 2026 & Current deliberate use of generative AI for work at any frequency among resident adults aged 18 or older. Only displayed within-group positions enter here.\\[4pt]
+Eurostat, 2025 & Individuals aged 16--74 who used generative AI in the previous three months, for any purpose.\\[4pt]
+Eurostat, 2025 & Enterprises with ten or more persons employed in covered activities using at least one of a broader set of AI technologies. Each observation is an enterprise.\\
+\bottomrule
+\end{tabularx}
+\tabend
+
+\noindent The primary outcome $Y_i$ is Microsoft's displayed percentage. The survey comparisons deliberately change the reporting unit or purpose. Agreement across such comparisons cannot establish that any source measures an unobserved true rate of workplace substitution.
+
+\subsection{Where this comparison sits}
+The first link in WP01 is technical capability. The next links are reliable execution at an economically viable cost, adoption by an organization, and autonomous completion at comparable quality. This exercise connects a standardized occupational proxy to indicators of use. It can reveal a failure of rank preservation even though it cannot isolate which intervening link failed. Occupation years differ. The comparison is descriptive, with no treatment date or forecast horizon.
+
+
+\clearpage
+
+\section{Agreement depends on which pairs matter}
+
+\noindent Among 141 exposure and 147 Microsoft labels, exact codes match 107. The 40 use-only labels include China, Canada and Saudi Arabia. The 34 exposure-only labels include Luxembourg. No observations are set to zero. Cuba has use and exposure but lacks 2024 GDP. Occupation years in the primary sample run from 2012 to 2025, with median 2024. Reported employment coverage ranges from 85.1\% to 100\%, with median 99.3\%.
+
+For $i<j$ define $z_{ij}=(X_i-X_j)(Y_i-Y_j)$. The primary statistic is
+\[
+ \rev=\frac{\sum_{i<j}\mathbf 1\{z_{ij}<0\}}
+                 {\sum_{i<j}\mathbf 1\{z_{ij}\ne0\}} .
+\]
+Of 5,671 pairs, three tie only on exposure and 83 only on use. The remainder split into 4,540 concordant and 1,045 discordant pairs. Kendall's $\tau_b$ is 0.621. Spearman's $\rho$ uses average ranks. A top quarter takes $\lfloor n/4\rfloor$ observations, breaking cutoff ties by ascending code.
+
+\tabstart
+\captionof{table}{Changes in period and coverage. Columns count economies and strict pairs.}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Comparison & $n$ & Reversed / strict & $\rev$ & $\rho$\\
+\midrule
+\rowcolor{fog} Q2 2026, enriched exposure &107&1,045 / 5,585&18.71\%&.805\\
+Q1 2026, previous publication &107&1,051 / 5,600&18.77\%&.804\\
+H1 2025, Q2 publication &107&1,100 / 5,600&19.64\%&.790\\
+H2 2025, Q2 publication &107&1,078 / 5,599&19.25\%&.795\\
+Include lower-reliability totals &110&1,125 / 5,888&19.11\%&.795\\
+High reliability only &105&1,018 / 5,376&18.94\%&.800\\
+Occupation year 2022 or later &86&639 / 3,625&17.63\%&.835\\
+Occupation year through 2022 &33&154 / 478&32.22\%&.453\\
+Exclude historical markers &83&657 / 3,391&19.37\%&.804\\
+\bottomrule
+\end{tabularx}
+\tabend
+\minor{The year restrictions overlap in 2022. Composition changes with the sample. Lower-reliability additions are Liberia, Nigeria and Senegal. Across single omissions in the primary sample, $\rev$ ranges from 17.94\% to 19.05\%.}
+
+\subsection{Shared economic structure}
+Murugan et al.\ already report the Q1 Microsoft comparison. We recover their $\rho=0.8035469552$ independently. Their analysis also considers occupation mix and income. Our focus is the reliability of individual comparisons. Between World Bank income groups, 546 of 4,156 pairs reverse. Within groups, 499 of 1,429 reverse.
+
+On the 106 GDP matches, the raw correlation of exposure and use ranks is .821. Removing each rank's linear projection on an intercept and 2024 current-dollar GDP-per-resident rank leaves .215. Replacing exposure by the employment share in ISCO major groups 1--4 gives .802 and .143. This descriptive adjustment cannot distinguish confounding from mediation or selective measurement.
+
+\tabstart
+\captionof{table}{Ranking economies with similar income classifications.}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Income group & $n$ & Reversed / strict & $\rev$ & $\rho$\\
+\midrule
+Low &17&50 / 113&44.25\%&.141\\
+Lower middle &26&104 / 311&33.44\%&.469\\
+Upper middle &28&176 / 376&46.81\%&.101\\
+High &36&169 / 629&26.87\%&.629\\
+\bottomrule
+\end{tabularx}
+\tabend
+\minor{Excluding historical markers leaves 381 of 1,112 within-income-group comparisons reversed.}
+
+
+\clearpage
+\linespread{1.065}\selectfont\setlength{\parskip}{3.2pt plus .5pt}
+
+
+\section{What a short list would miss}\label{sec:select}
+\noindent Suppose a survey can visit five economies and is trying to reach the five highest reported use rates in this frame. Selecting by exposure would send the team to Singapore, the Netherlands, Switzerland, Sweden and Israel. Selecting by Microsoft use would send it to the Emirates, Singapore, Ireland, France and Norway. Singapore is the only common destination. At ten places the overlap is five. At 26 places it is 21. All three counts survive half-unit rounding. These are decisions of different sizes on the same data.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.99\linewidth,height=7.35cm,xmin=.3,xmax=107.7,
+ymin=-3,ymax=103,xtick={1,10,26,50,75,100},ytick={0,20,40,60,80,100},
+xlabel={Number of places selected on each list},ylabel={Share common to both (\%)},
+legend pos=south east,legend style={font=\sffamily\footnotesize,fill=white,draw=none}]
+\addplot[blue,line width=1.1pt,no marks] table[x=k,y=capture_pct,col sep=comma]{extension/tail.csv};
+\addlegendentry{Exposure selection}
+\addplot[slate,densely dashed,line width=.8pt,no marks] table[x=k,y=random_pct,col sep=comma]{extension/tail.csv};
+\addlegendentry{Random selection in expectation}
+\addplot[only marks,mark=*,mark size=2pt,coral,forget plot] coordinates {(5,20) (10,50) (26,80.7692)};
+\node[font=\sffamily\footnotesize,ink,anchor=west] at (axis cs:6,20) {1 of 5};
+\node[font=\sffamily\footnotesize,ink,anchor=west] at (axis cs:11,48) {5 of 10};
+\node[font=\sffamily\footnotesize,ink,anchor=north west] at (axis cs:26,78) {21 of 26};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-8pt}
+\captionof{figure}{Each point compares the highest $k$ exposure and use labels. A uniform draw of $k$ labels without replacement includes each target with probability $k/107$. The line is a reference expectation, with no sampling inference. Calculations use the same data as Figure 1.}
+
+\subsection{The ordering near the cut matters}
+Divide the exposure ranking into the highest 26, the middle 55 and the lowest 26. Out of 676 comparisons between the extremes, none reverses. Of the strict comparisons \emph{within} the three bands, 88/324, 512/1,469 and 146/295 reverse respectively. Pooling the bands makes distant pairs relatively prominent. It gives less guidance to someone choosing among similar candidates.
+
+\noindent Narrow ranges alone can weaken a correlation. The bottom band also contains 30 pairs tied on use. Its reversal rate of 49.5\% does not establish random adoption. A joint trim of both axes, dropping the highest and lowest ten on either, leaves 598 reversals in 2,731 pairs among 75 economies. The resulting rate, 21.9\%, exceeds the full-sample value.
+
+\subsection{Do a few labels account for most of the disagreement?}
+Cuba has the largest absolute gap between the two midranks, 62 places. Leaving it out reduces reversals to 983/5,479. Removing Singapore gives the largest single-omission share, 1,044/5,479. Even after deliberately dropping the five largest gaps, Cuba, Russia, Belarus, Viet Nam and Somalia, 774 of 5,072 strict pairs still reverse. This selects on the outcome and cannot estimate performance on fresh observations.
+
+\minor{The original design fixed the quarter. Shorter lists, bands and trimming are follow-up diagnostics. The supplementary file \texttt{extension/tail.csv} reports all 107 list sizes and sensitivity to cutoff ties.}
+
+\clearpage
+
+\section{Does the occupation score beat a simple benchmark?}
+\noindent A correlation of .805 leaves a practical question. If income already tracks use, does a more elaborate score improve a choice between two economies? Take the 106 labels with measured current-dollar GDP per resident in 2024. Cuba drops out. Compare exposure with two inexpensive substitutes, income per resident and the share of covered employment in ISCO major groups 1--4. Here income is shorthand for GDP per resident. It differs from gross national income in Murugan et al.
+
+\tabstart
+\captionof{table}{Comparison with the same Q2 use ranking among 106 economies. The last three columns count common labels among the highest $k$.}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+Selection measure & $\rho$ & Reversals / strict & $k=5$ & $10$ & $26$\\
+\midrule
+Occupational exposure &.821&983 / 5,479&1&5&21\\
+GDP per resident &.854&901 / 5,482&3&5&22\\
+ISCO groups 1--4 share &.802&1,016 / 5,482&1&5&22\\
+\bottomrule
+\end{tabularx}
+\tabend
+
+\subsection{Where the selectors disagree}
+Keep only the pairs ordered strictly by all three quantities involved in each comparison. Each selector picks the economy with the higher value of its own index. Count a success if that economy also has higher measured use. Of 5,479 common exposure--GDP pairs, both selectors succeed on 4,204 and both fail on 608. In the remaining 667 comparisons exposure wins 292 times and GDP wins 375.
+
+\tabstart
+\captionof{table}{Pairs where only one selector gets the use order right. Unmarked samples omit all historical imputation markers.}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Against GDP}&\multicolumn{2}{c}{Against groups 1--4}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Sample & Exposure & GDP & Exposure & Share\\
+\midrule
+All pairs &292&375&234&202\\
+Within income groups &187&195&126&105\\
+Unmarked &160&240&109&138\\
+Unmarked, within groups &116&141&76&80\\
+\bottomrule
+\end{tabularx}
+\tabend
+
+\noindent Of the 83 net extra successes for GDP, 75 come from pairs crossing income groups. In the comparison against a broad occupation share, which selector wins more often changes when historical markers are omitted. The variation across samples matters more than a small advantage on any one of them. A higher rate here cannot establish a causal channel from GDP to use.
+
+\subsection{What this comparison can establish}
+An analyst who already observes GDP per resident could ask whether exposure helps within a narrow income range. The four large categories here leave substantial income variation within each. A fair prediction exercise would fix the benchmark, the geography, the list size and the loss from a missed destination, then wait for a new release. Repeated columns in a single vintage do not provide that test.
+
+\minor{The benchmark comparison was developed after the primary estimates. Sources are World Development Indicators, Murugan et al. and Microsoft. The 5,479 pairs share 106 underlying observations. We assign neither trial probabilities nor a validation sample to these counts.}
+
+\clearpage
+\linespread{1}\selectfont\setlength{\parskip}{1.8pt plus .5pt}
+
+
+\section{How many economies fit one order?}
+
+\noindent A single outlier can generate many reversed pairs. A separate question is how many country labels must be discarded before all remaining comparisons can agree. Allow the analyst to choose $(x_i,y_i)$ in a closed rectangle $B_i=[l_i,u_i]\times[a_i,b_i]$. Call a set compatible if one sequence of its labels has nondecreasing values on both axes. This allows ties on either axis and favors compatibility. It is weaker than requiring identical rank vectors.
+
+\begin{prop}
+For independently selectable rectangles, define $i\prec j$ if $u_i<l_j$ and $a_i>b_j$. A set is compatible exactly when it contains no such pair. The minimum number of deletions is the maximum matching size in the bipartite graph with one left and one right copy of each label and edges $i_Lj_R$ for $i\prec j$.
+\end{prop}
+\begin{proof}
+A forced reversal makes compatibility impossible. Conversely, among the remaining labels choose $h$ minimizing $u_i$ and $k$ minimizing $b_i$. At least one label $t$ has both $l_t\le u_h$ and $a_t\le b_k$. Otherwise $h$ must fail the second inequality and $k$ the first, so $h\prec k$. Put such a $t$ first, remove it and repeat. In the resulting order choose each coordinate as the running maximum of its lower endpoints. Every previous lower endpoint was at most every then-remaining upper endpoint on that axis. Both coordinates therefore fit every selected rectangle.
+
+The relation $\prec$ is a strict partial order. Compatible sets are precisely its antichains. A matching of size $m$ produces $n-m$ vertex-disjoint chains because each label has at most one predecessor and successor and there are no cycles. At least $m$ labels must go. Conversely, consecutive links of any partition into $k$ chains give a matching of size $n-k$. Dilworth's theorem equates the minimum chain count with maximum antichain size. The bounds coincide.
+\end{proof}
+
+\subsection{A second test keeps every label}
+Hold exposure intervals fixed. Permit each measured use value to move by the same maximum radius $s$ in percentage points, truncated to $[0,100]$. For a set $F$ of labels, allow the full support. The smallest feasible radius for everyone else is
+\[
+ s^\star=\tfrac12\max\Big(\{0\}\cup
+ \{Y_i-Y_j:\ i,j\notin F,\ u_i<l_j\}\Big).
+\]
+For an adverse pair, the use intervals first touch at its midpoint, which is inside the support. At the largest required half-gap there is no forced reversal, so the constructive argument applies. Equality suffices. Coupled measurement errors or retained regional totals would require extra restrictions.
+
+\subsection{An example with three economies}
+With independent exposure errors of .01 and use errors of two points, the intervals are
+\tabstart
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+Economy & Exposure interval & Use interval (\%)\\
+\midrule
+United Arab Emirates & $[.2706,.2906]$ & $[71.3,75.3]$\\
+Russia & $[.2882,.3082]$ & $[7.9,11.9]$\\
+Greece & $[.3054,.3254]$ & $[19.5,23.5]$\\
+\bottomrule
+\end{tabularx}
+\tabend
+\noindent Russia and the Emirates can tie at .289 on exposure. The Emirates remain strictly below Greece on exposure and strictly above it on use. These three therefore require at least one deletion. Keeping Russia and Greece attains the bound.
+
+\statement{Checkable result}{For each main scenario, the supplement gives both a partition into incompatible chains and coordinates for a compatible subset of matching size. A reader can verify optimality by checking inequalities alone.}
+
+
+\clearpage
+
+\section{Measurement stress and economic weight}
+
+\noindent Misra et al.\ (2025, Table 2) marked 36 country labels as regionally imputed. All 36 still belong to repeated four-period trajectories in WP01-G. Of these, 24 enter our 107. The earlier marker does not establish continued pooling. As a demanding sensitivity, we let every marked use value move independently from zero to 100, even if the implied regional average changes.
+
+\tabstart
+\captionof{table}{Compatibility under independent errors. Rates and $s^\star$ are in percentage points.}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}
+\toprule
+Allowance & $X$ radius & $Y$ radius & Forced pairs & Delete & Keep & $s^\star$\\
+\midrule
+Published points &0&0&1,045&74&33&31.70\\
+Half display unit &.00005&.05&1,018&72&35&31.70\\
+Moderate &.005&1&490&43&64&31.70\\
+Broad &.010&2&191&21&86&25.90\\
+Only markers free &0&0&657&60&47&31.70\\
+\rowcolor{fog} Broad, markers free &.010&2&149&16&91&25.90\\
+\bottomrule
+\end{tabularx}
+\tabend
+\minor{All rows use 107 labels. $s^\star$ replaces the indicated $Y$ radius while keeping the same $X$ allowance and free labels. Stress radii are assumptions, with no probabilistic coverage claim.}
+
+\noindent The point maximum pairs the United Arab Emirates ($.2806$, 73.3\%) with Russia ($.2982$, 9.9\%). A radius of .01 on exposure lets their intervals overlap. Greece ($.3154$, 21.5\%) remains strictly above the Emirates on exposure. Without the Emirates, the broad free-marker case still needs 15 deletions, but $s^\star$ falls to 10.65 points. The change in rates needed to keep every label is more sensitive to this observation than the number of compatible labels.
+
+\subsection{Weighting pairs changes the target}
+Replacing both sums in $\rev$ by sums weighted by $w_iw_j$ asks about two independently size-weighted draws, conditional on distinct and strictly comparable economies. It never compares two workers' tasks. On the 103 codes with all four weights, equal weighting yields 936 reversals among 5,174 pairs, or 18.09\%.
+
+\tabstart
+\captionof{table}{2024 weights. World coverage is the share of the corresponding world aggregate.}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Available cases}&\multicolumn{2}{c}{Common 103}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Weight & $n$ & Weighted $\rev$ & Coverage & Weighted $\rev$\\
+\midrule
+Population &107&25.43\%&68.79\%&25.88\%\\
+Ages 15--64 &107&26.36\%&68.26\%&26.77\%\\
+Employment &104&24.81\%&66.97\%&24.63\%\\
+GDP, current US dollars &106&24.20\%&73.10\%&24.25\%\\
+\bottomrule
+\end{tabularx}
+\tabend
+\minor{Afghanistan, Lebanon and Sudan lack employment weights. Cuba lacks GDP. Excluding India, Germany and the United States from the 103 lowers population-weighted reversals to 18.28\% and GDP-weighted reversals to 21.38\%. China is already absent. The denominators cover only a selected part of the world.}
+
+\noindent On the common 103, the gap between product and equal weighting therefore reflects the size of the pairs that reverse. Across available cases, it also reflects changing coverage. For example, the 104 employment matches have an unweighted rate of 18.87\%. Dropping historical markers from the strict common panel leaves 81 economies and an employment-weighted reversal rate of 28.11\%. Merely omitting imputation candidates need not make the published rankings closer.
+
+
+\clearpage
+\linespread{1.12}\selectfont\setlength{\parskip}{3.2pt plus .5pt}
+
+
+\section{How much of a short list survives uncertainty?}\label{sec:shortproof}
+\noindent Imagine knowing the score only within a range. Each possible selection of $k$ labels has a threshold $t$ separating selected and unselected values. An interval lying entirely above the threshold forces inclusion. An interval touching it permits a tie. We allow either resolution at that tie.
+
+\begin{prop}
+For independent closed score intervals $[l_i,u_i]$ and two lists of length $k$, exact overlap extrema can be found by comparing pairs of upper endpoints, one from each axis.
+\end{prop}
+\begin{proof}
+For one axis let $A(t)=\{i:l_i>t\}$ and $B(t)=\{i:u_i\ge t\}$. A set $P$ of size $k$ is possible at $t$ precisely when $A(t)\subseteq P\subseteq B(t)$. Put selected labels at their upper ends and the rest at their lower ends. Every attainable set thus admits the smallest selected upper endpoint as its threshold.
+
+For fixed thresholds write $A,B$ for the first list and $C,D$ for the second. Discard infeasible thresholds. After taking $A$, fill the first list from $B\setminus A$ in priority order $C$, $D\setminus C$, then the rest. For maximum overlap, these priorities lose nothing. Substituting a mandatory second-list member for any optional member cannot reduce the overlap with a fixed feasible second list. Any feasible optional member weakly dominates an impossible one. Within categories labels are interchangeable for this objective. Complete the second set from $D\setminus C$ by taking common labels first. Reverse both priorities for the minimum. The search exhausts all feasible thresholds, and each reported endpoint has a witness.
+\end{proof}
+
+\tabstart
+\captionof{table}{Attainable common labels. The first five rows vary measurements on the same 107 economies. Allowances are per economy.}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Scenario&$k=5$&$k=10$&$k=26$\\
+\midrule
+Displayed or half-unit rounding &1&5&21\\
+Exposure $\pm.005$, use $\pm1$ point&1--2&3--8&20--22\\
+Exposure $\pm.010$, use $\pm2$ points&1--4&2--8&17--24\\
+Same, historical markers free&0--4&0--8&1--24\\
+Only historical markers free&0--1&0--5&1--21\\
+\midrule
+Observed values fixed, missing axes free, $n=181$&0--2&0--6&0--23\\
+\bottomrule
+\end{tabularx}
+\tabend
+
+\subsection{Why the size of the list matters}
+Under moderate errors the five highest use rates can coincide with just one or two of the five highest exposure scores. One two-label solution selects Switzerland, Germany, Ireland, Israel and Singapore on exposure. Ireland and Singapore also enter the use list. Those assignments illustrate feasibility. No claim about an individual country's true score follows.
+
+\subsection{The separate problem of missing coverage}
+The union includes 34 core exposure labels without usage and 40 use labels without core exposure. Allow each missing coordinate its full support. Selection by a fixed \emph{fraction} is also sensitive. At $k=\lfloor181/4\rfloor=45$, overlap can be 3 to 39. This range describes mathematical completions, without assigning a value to a missing country or assuming the union covers the world.
+
+\clearpage
+\linespread{1.075}\selectfont\setlength{\parskip}{3.2pt plus .5pt}
+
+
+\section{What if a reported regional total must hold?}\label{sec:pool}
+\noindent Letting historically imputed labels take any value discards any information in a shared level. Consider a stronger assumption. Each of the six groups with an identical four-period path has a fixed Q2 weighted mean $\mu_b$. We keep all exposure scores and unmarked rates fixed. The groups contain 36 labels. Twelve have no matched core score. They can absorb part of a total even though they cannot enter the 107-economy list.
+
+\subsection{A budget for high-use labels}
+Choose $m$ unmarked labels among the top $k$ use values. These must be the highest $m$ unmarked observations up to ties. Write $t$ for the next unmarked value. To enter, a marked label must reach at least $t$. The sum of its group's non-negative rates weighted by $w_i$ is, by assumption, $\mu_b\sum_{i\in b}w_i$. The selected marked labels $J_b$ therefore satisfy
+\[
+      t\sum_{i\in J_b} w_i \ \le\ \mu_b\sum_{i\in b} w_i .
+\]
+Here $t$ exceeds every $\mu_b$ for all three list sizes and all feasible $m$. The condition suffices. Give each selected label $t$ and all others zero, then raise the group towards a common level $t$ until its total holds. Only ties can arise at the cutoff. Selecting the lightest eligible labels first maximises the affordable number. Search all $m$ and check that at least $k-m$ marked labels fit. None lies in any of the three exposure lists, so the smallest feasible $m$ minimises overlap after adverse tie breaking.
+
+\tabstart
+\captionof{table}{Minimum and maximum overlap with a fixed exposure list. Each row imposes a different hypothetical restriction on Q2 user shares.}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Treatment of historical groups&5 places&10 places&26 places\\
+\midrule
+Independent rates in $[0,100]$&0--1&0--5&1--21\\
+Preserve equal-label means&1&2--5&17--21\\
+Preserve working-age means on observed weights&0--1&0--5&12--21\\
+Release the one incomplete age-weight group&0--1&0--5&12--21\\
+\bottomrule
+\end{tabularx}
+\tabend
+
+\noindent The equal-weight case can admit seven marked labels to the top 26. Weighting by population aged 15--64 admits twelve. The latter makes it less costly in aggregate to assign high rates to small economies. French Guiana lacks an age weight. The third row preserves the average over measured weights in its block. The fourth releases that block entirely. Neither assumption recovers an undocumented vendor procedure.
+
+\noindent Consider 26 places under equal weights. Putting 18 unmarked labels on the list leaves eight slots. The next unmarked rate is 32.3\%. Only seven marked labels can reach it. At 19 unmarked labels the cutoff falls to 31.4\%, and the group budgets can support eight, more than the seven required. The sharp maximum is therefore seven.
+
+\statement{What would narrow the range}{The most useful disclosure is the actual pooling rule, membership and denominator by period. A common path alone cannot tell us whether a weighted total was preserved. The allocations in the supplement are feasibility certificates.}
+
+\clearpage
+\linespread{1}\selectfont\setlength{\parskip}{1.8pt plus .5pt}
+
+
+\section{What the occupational weights conceal}\label{sec:mix}
+
+\subsection{Tasks and wages}
+The ILO workbook lists a mean of .18 for ISCO 7126, plumbers and pipe fitters. The five task values average .1515. This is the only discrepancy larger than half a two-decimal unit across 427 occupations. The published column remains the benchmark. Replacing each occupational mean with its listed task average yields 18.68\% reversals. Giving every task row equal weight within its two-digit cell yields 18.81\%. Longer documentation then gives an occupation more weight.
+
+Murugan et al.\ also release wage-weighted indices. Their enriched file covers 116 economies and their mechanism file 113. Among the 113, wage scores differ for 18 codes and even employment scores for 13. The available release does not fully resolve the vintage or wage construction. We treat the two wage columns as distinct supplied indices. Neither is a measure of wages saved.
+
+\tabstart
+\captionof{table}{Changing the index on a fixed set. Each entry is a strict reversal rate.}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Restriction & $n$ & Employment & Wage, enriched & Wage, mechanism\\
+\midrule
+All three indices and use &91&15.59\%&15.84\%&15.79\%\\
+Both wage years since 2022 &71&14.70\%&14.99\%&15.03\%\\
+Wage indices agree &73&16.41\%&17.18\%&17.18\%\\
+\bottomrule
+\end{tabularx}
+\tabend
+
+\subsection{Unknown occupations within groups}
+For any occupation quantity $b_j$ and otherwise unrestricted employment weights on the scored occupations in each observed cell, its national average lies in the sharp interval
+\[
+ \left[\sum_g p_{ig}\min_{j\in g} b_j,\quad
+       \sum_g p_{ig}\max_{j\in g} b_j\right].
+\]
+Each endpoint concentrates cell employment on an extremizer. Mixtures fill the interval. This conditions on covered employment and excludes unscored occupations. For $b_j$ equal to the ILO highest-gradient indicator, 13 occupations occur in seven mixed groups. No group is entirely in that gradient. Each lower bound is zero. Upper bounds range from 1.69\% to 35.80\% of covered employment. A national share in that gradient remains unidentified from these cells. The ILO definition combines high mean task exposure and low within-occupation variation (Table 5). Giving each scored occupation equal employment within its group would yield 20.53\% reversals against use. This is an allocation assumption.
+
+For $b_j=m_j$, allow a fraction $\lambda$ of each cell to follow any such mix and split the rest equally. With historical use markers free and other rates fixed, $\lambda=.10$ still requires 32 deletions, $.50$ requires four and $1$ permits all 107. Even with all use rates fixed at $\lambda=1$, the only forced pairs are Burundi against Cuba and Papua New Guinea. The result about the recorded ranking does not extend to every possible exposure ranking.
+
+\tabstart
+\captionof{table}{Exploratory occupational mixtures. Only historical use markers can move.}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}
+\toprule
+Flexible fraction $\lambda$ &0&.05&.10&.25&.50&1\\
+\midrule
+Forced pairs &658&458&313&107&8&0\\
+Minimum deletions &61&46&32&17&4&0\\
+\bottomrule
+\end{tabularx}
+\tabend
+\minor{At zero, using unrounded reconstructed scores adds one reversal relative to the published index.}
+
+
+\clearpage
+
+\section{Does the result depend on the use measure?}
+
+\subsection{An explicit question about work}
+Filippucci et al.\ (OECD, 2026) report deliberate use of generative AI for work among all adults aged 18 or older, including people outside employment. Fieldwork ran from February to July 2026, with mixed survey modes and country-specific adjustments. Their Figure B.15 orders estimates within three blocks. We use a provisional transcription of the label positions, in ascending order within each block. It does not read approximate heights off a chart. Only within-block comparisons have a known display order.
+
+\tabstart
+\captionof{table}{Exposure against the OECD work-use display. The last column permits errors of two original positions in each direction and .01 on exposure.}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Survey block & Matched / listed & Reversed / ordered & $\rho$ & Forced\\
+\midrule
+OECD members &32 / 36&136 / 496&.621&25\\
+Other G20 economies &4 / 7&2 / 6&.600&0\\
+Remaining economies &16 / 19&29 / 120&.715&3\\
+\rowcolor{fog} Within blocks combined &52 / 62&167 / 622& &28\\
+\bottomrule
+\end{tabularx}
+\tabend
+
+\noindent Positions can differ even if rounded rates tie or the population difference is negligible. The position allowances are hypothetical. They allow ties and do not enforce a permutation. No sampling significance is assigned to any reversal. On the 50 common economies, work-use positions reverse in 147 of 561 pairs, compared with 134 of 557 strict pairs for Microsoft in the same blocks.
+
+This check is provisional. Our text extractions of Figures B.14 and B.15 disagree on some labels, despite referring to the same ordering. We use B.15, whose roster matches Table C.1. Dropping every absent or conflicting label leaves 96 reversals in 273 comparisons among 35 economies. Separately dropping Table C.1's sampling flags leaves 115 of 433 among 40. In both displays Costa Rica follows Spain in ascending work use despite a lower exposure score, .2740 versus .3011. A check against the original numerical estimates remains open.
+
+\subsection{Individuals and enterprises in the European Union}
+\tabstart
+\captionof{table}{Same exposure, different 2025 use measures.}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Common 21 EU members & Reversed / strict & $\rho$ & $\rho$ without Netherlands\\
+\midrule
+Microsoft, H1 2025 &64 / 210&.545&.516\\
+Individual GenAI use &62 / 209&.559&.519\\
+Enterprise AI use &65 / 210&.542&.504\\
+\bottomrule
+\end{tabularx}
+\tabend
+\noindent Finland scores below Germany on exposure (.3089 versus .3330) and on H1 telemetry (25.6\% versus 26.5\%). Finland leads on individual use (46.27\% versus 32.25\%) and enterprise use (37.82\% versus 25.97\%). With all 25 EU exposure matches, individual and enterprise reversals are 93/299 and 96/300. Removing the Netherlands addresses an enterprise series break. H1 approximates individual survey timing only.
+
+\noindent Survey wording also matters. \src{https://arxiv.org/abs/2604.18849}{Henseke (2026, \S3.2)} notes that the European Working Conditions Survey names generative tools in an item that also covers recommendations and decision support. The \src{https://www.bde.es/wbe/es/publicaciones/analisis-economico-investigacion/boletin-economico/2025t2-articulo-06-la-adopcion-de-la-inteligencia-artificial-en-las-empresas-espanolas-un-primer-analisis-basado-en-la-ebae.html}{Banco de España's 2025 EBAE study} distinguishes experimental systems and process optimization from task automation. These are plausible reasons for differences between worker and enterprise reports. We do not combine these surveys numerically.
+
+
+\clearpage
+\linespread{1.09}\selectfont\setlength{\parskip}{3.2pt plus .5pt}
+
+
+\section{Three measures on exactly the same pairs}
+\noindent The work-use comparison above asks whether exposure and each use measure agree separately. It leaves open whether the two indicators of use agree with \emph{each other}. Restrict to the 50 economies with all three labels. Four of the 561 pairs within the three survey blocks tie on Microsoft use. In each remaining pair, either the three orders agree or precisely one differs from both others.
+
+\tabstart
+\captionof{table}{Comparison of exposure, Microsoft Q2 and the provisional OECD B.15 ordering. Each pair enters one column.}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+&All agree&Exposure differs&Microsoft differs&OECD differs\\
+\midrule
+All 557 pairs&328&49&85&95\\
+No survey flags, 378 pairs&202&37&79&60\\
+\bottomrule
+\end{tabularx}
+\tabend
+
+\noindent Microsoft and the work-use order differ on $85+95=180$ of 557 pairs. Exposure and Microsoft differ on 134. Exposure and the survey differ on 144 once the four Microsoft ties are removed. The closest agreement here is between a measure of technical potential and a measure allowing private use. This arithmetic provides no independent evidence about which indicator best captures workplace use. A survey and a device-based estimate can differ in coverage, period and purpose simultaneously.
+
+\subsection{How much depends on the extracted labels?}
+The available text rendition of B.15 lists 36 OECD labels but calls them 37. The B.14 rendition omits Estonia, includes Luxembourg despite its absence from the survey roster, and moves Israel. The extracted labels of the OECD study's Figure 1 also contain repetitions and codes outside the relevant block. We cannot locate the source of these discrepancies from the renderings alone.
+
+Retain a pair direction only if both labels occur unambiguously within the relevant block and all required renditions agree. Complete the remaining order in all ways consistent with these directions. Across Figures B.14 and B.15, 578 of 622 pair directions remain. The minimum and maximum numbers of reversals against exposure in complete rankings are 162 and 180. Requiring the OECD study's Figure 1 as well leaves 436 directions, with bounds of 129 and 227 reversals. These intervals assume the accepted comparisons are correct.
+
+\subsection{Checking the endpoints}
+For a prefix already ordered, append any remaining label whose accepted predecessors are in the prefix. Its added reversals count unplaced labels with lower exposure. The remaining cost depends only on the set already placed. Recursing over these sets, minimising or maximising at each step, gives exact endpoints because every admissible permutation follows one such path. The supplement records achieving orders. We never use approximate bar heights or infer a population difference from a display position.
+
+\noindent Discarding countries and discarding uncertain pair directions answer different questions. The 35-label comparison on the previous page drops any country touched by a conflict. The bounds here retain all 52 matches. The additional uncertainty about a few labels can affect many comparisons when they belong to a large block.
+
+\minor{All three survey renditions derive from one OECD study. The counts remain provisional pending an authoritative numerical table.}
+
+\clearpage
+\linespread{1}\selectfont\setlength{\parskip}{1.8pt plus .5pt}
+
+
+\section{Latin America and the Caribbean}
+
+\noindent Of 19 matched economies in the World Bank region, 66 of 169 strict pairs reverse. The rank correlation is .343 and only one name appears in both top fours. Removing Guyana and Suriname, which have earlier Microsoft markers, leaves 48 of 135 reversals. Dropping Cuba instead removes the oldest occupational observation in this region. The rank correlation then rises to .416.
+
+\tabstart
+\captionof{table}{Regions with at least five matches. Region and income comparisons use different partitions of the same economies.}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Region & $n$ & Reversed / strict & $\rho$ & Top overlap\\
+\midrule
+East Asia and Pacific &12&12 / 66&.748&2 / 3\\
+Europe and Central Asia &33&110 / 527&.786&5 / 8\\
+\rowcolor{fog} Latin America and Caribbean &19&66 / 169&.343&1 / 4\\
+Middle East and North Africa &10&5 / 45&.927&2 / 2\\
+Sub-Saharan Africa &28&114 / 320&.332&3 / 7\\
+\bottomrule
+\end{tabularx}
+\tabend
+
+\noindent Even recently measured occupations disagree with use. Brazil's exposure is .2783 versus Colombia's .2628, both from 2025 employment. Q2 use is 20.2\% versus 25.9\%. These are country aggregates. Selection into formal jobs and access to connected devices may differ within each country and occupation.
+
+\subsection{Exposure categories answer different questions}
+A separate regional exercise uses the World Bank's April 2025 review, Figure B1.1.1. The figure cites Gmyrek, Winkler and Garganta (2024), whose framework distinguishes potential automation, augmentation and an uncertain group. These are employment shares under an earlier task classification. The 2025 ILO highest gradient uses a different classification.
+
+\tabstart
+\captionof{table}{Reversals against Q2 use. The 15 exclude historical markers. The 14 also require the main occupational index, removing Nicaragua.}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Regional measure & All 17 & Unmarked 15 & Common 14\\
+\midrule
+Potential automation &36 / 111&15 / 85&15 / 71\\
+Potential augmentation &40 / 118&24 / 93&22 / 79\\
+Total including uncertain &28 / 128&17 / 99&15 / 85\\
+Main exposure index & & &27 / 90\\
+\bottomrule
+\end{tabularx}
+\tabend
+
+\noindent Granting half a point on the displayed regional shares, .05 point on use and full freedom for historical markers still forces three, twelve and ten reversals respectively. Source choice also matters. On the 15, the earlier ILO Figure 7 totals yield 40/103 versus 17/99 in the later table. The provisional Figure 7 reading for Uruguay is 28.8\%, against roughly 37--38\% in its surrounding discussion and 37\% in the review. We keep the releases separate. Their difference cannot be read as a change over time.
+
+\subsection{A local constraint on potential benefits}
+The ILO's Portuguese discussion of Brazil illustrates a denominator problem. Its model places 8.5\% of workers living in poverty in potentially benefiting occupations. Only about 40\% of that subset have the relevant digital access at work. The implied intersection is about 3.4\% of workers in poverty. This is an opportunity conditional on a measured prerequisite. It is neither a surveyed user share nor an observed productivity gain.
+
+
+\clearpage
+
+\section{Where the evidence stops}
+
+\noindent Consider the series' fixed basket of baseline task-hour shares $w_{ik0}$ in economy $i$. If $a_{ikt}$ is the fraction of comparable tasks completed autonomously, the relevant level and annualised change for a horizon $h$ in years are
+\[
+ A_{it}=\sum_kw_{ik0}a_{ikt},\qquad
+ v_{it;h}=100(A_{it}-A_{i,t-h})/h.
+\]
+Here $k$ indexes tasks and $\sum_k w_{ik0}=1$. The unit of $v$ is percentage points per year. Even if every observed use rank agreed, a workflow in which every task still needs a human and one with unattended execution could have the same user count. A recorded exposure score imposes no quantitative ceiling on $a_{ikt}$ without an additional, validated mapping. The support $[0,1]$ for $A$ therefore remains available.
+
+\subsection{Competing explanations and a measurement priority}
+Earlier income, education and infrastructure can shape both occupational mix and later use. Anticipated automation may already change hiring. Platform availability and survey inclusion select which use is visible. Workplace integration, access, skills and trust can mediate adoption. Use can in turn change task content, and imported services can separate where work is commissioned from where software is used. This cross-section cannot distinguish these paths. A high national correlation can coexist with entirely different behavior within each occupation.
+
+\noindent A practical decision follows from the asymmetry in the results. A survey designer using the top exposure quarter alone would miss the Emirates, Spain, Jordan, Bulgaria and Costa Rica among the 26 highest use labels. Sampling across income, occupational mix and access, while deliberately including such discordant cases, would test mechanisms that a top-quarter design cannot see. Any population estimate would still require known inclusion probabilities.
+
+The next measurement should link a representative task inventory to worker and employer use, with within-occupation hours and separate records for human review, errors, rework and quality. Costs of integration, capital, energy and liability enter an economic comparison. Those records would also distinguish assisted production from autonomous software and physical robotics. Net employment then depends on output demand, hiring and reallocation.
+
+
+\subsection{How related evidence changes the question}
+Murugan et al.\ compare exposure with measures from Microsoft, Anthropic and OpenAI. Adding exposure to white-collar share and log gross national income changes their reported fit little. We recover their earlier Microsoft rank coefficient. The short lists address a different use of the index. They tell a survey planner which economies would be left out.
+
+Gmyrek, Viollaz and Winkler (2026) use worker surveys to examine how tasks and digital access vary within common occupational codes. Access constraints can fall especially heavily on occupations that could benefit from AI assistance. Their evidence motivates the occupational mixtures in Section~\ref{sec:mix} but does not calibrate the flexible fraction.
+
+Fan and Nguyen (2026) study occupational concentration through five releases of Anthropic data. A few professional groups can account for much of the activity. A high country rank can therefore accompany limited reach within a workforce. Davies et al.\ (2026), surveying 4,205 firms in seven economies including India, Jordan and Kenya, distinguish the spread of adoption from the slower spread of sophisticated uses. Neither indicator measures autonomous hours.
+
+\clearpage
+\linespread{1.11}\selectfont\setlength{\parskip}{3.2pt plus .5pt}
+
+
+
+\section*{Sources and replication}
+{\small
+\record{Murugan, Aguirre, Nagaraj and Bommasani (2026).}{\src{https://arxiv.org/abs/2607.05404}{The Jagged Global Economy}, §§2--4 and Appendix A, with \src{https://github.com/jagged-global-economy/jagged-global-economy.github.io/tree/260fe56ab61a0d445345890c2695360e52584e1b}{release 260fe56}.}
+\record{Gmyrek et al.\ (2025).}{\src{https://doi.org/10.54394/HETP0387}{Generative AI and Jobs}, ILO Working Paper 140, Table 5, p.~38 and \src{https://github.com/pgmyrek/2025_GenAI_scores_ISCO08/tree/ce5fc25c2a0db2757c5bfa797c4cfc8b408431ea}{task workbook}.}
+\record{Misra et al.\ (2025).}{\src{https://arxiv.org/abs/2511.02781}{Measuring AI Diffusion}, §§2.1--2.4 and Table 2. \src{https://github.com/microsoft/ai-diffusion-report/tree/507c31611c2af77abf44de43036f3ea1d599c248}{Microsoft Q2 2026 release}. WP01-G supplies WDI, ILOSTAT and European Commission, Eurostat extracts.}
+\record{Dilworth (1950).}{\src{https://doi.org/10.2307/1969503}{A Decomposition Theorem for Partially Ordered Sets}, \emph{Annals of Mathematics} 51, 161--166.}
+\record{Filippucci et al.\ (2026).}{\src{https://doi.org/10.1787/ab2795bf-en}{AI Adoption Is Widespread but Still Shallow}, OECD AI Papers 71, pp.~51--54. Google co-funded the survey, implemented by Ipsos.}
+\record{Gmyrek, Winkler and Garganta (2024).}{\src{https://doi.org/10.54394/TFZY7681}{Buffer or Bottleneck?}, ILO and World Bank, pp.~15--18, 22--23, 40--41. Maloney, Melendez and Morales (2025), \src{https://doi.org/10.1596/978-1-4648-2235-3}{Latin America and the Caribbean Economic Review}, p.~38.}
+\record{Gmyrek, Viollaz and Winkler (2026).}{\src{https://www.ilo.org/sites/default/files/2026-03/wp166_web.pdf}{Disruption without Dividend?} ILO Working Paper 166, introduction and discussion of PIAAC and STEP task content.}
+\record{Fan and Nguyen (2026).}{\src{https://www.imf.org/en/publications/wp/issues/2026/07/10/aggregate-gains-from-ai-and-their-distribution-global-evidence-from-usage-data-577586}{Aggregate Gains from AI and Their Distribution}. IMF Working Paper 26/147, publisher's summary.}
+\record{Davies et al.\ (2026).}{\src{https://thedocs.worldbank.org/en/doc/ec0b4de6941eb645d2ef5d99a6e43799-0050062026/original/Adopting-Fast-and-Slow.pdf}{Adopting Fast and Slow}, World Development Report 2026 background paper, abstract and introduction.}
+}
+\subsection*{What has been reproduced}
+\noindent The \src{\gitroot/tree/main/studies/wp01-measurement/exposure}{research directory} contains the source registers, versioned decisions, code and machine-readable claim map. The earlier analysis has 21 output tables. A second calculation using the same underlying inputs, completed before opening those tables, independently recovered the main ranks, reversals, stress bounds and deletion results. The later selection, pooling and survey checks add eleven tables. The calculations check the released indices and displayed levels. No underlying person, establishment, survey or vendor event records have been re-estimated.
+
+\subsection*{Limits of the checks}
+\noindent The internal checks used the same published inputs. They do not independently verify the survey weights, occupation scoring model, telemetry coverage or source microdata. The search was targeted. The claim register distinguishes numerical reanalysis, source-reported outcomes and scenarios chosen after seeing the primary contrasts.
+
+\noindent Historical imputation markers come from the 2025 appendix. Carrying them forward as an uncertainty set is a sensitivity. The exact source of the survey transcription differences and the vintage of every wage entry remain unresolved.
+
+\minor{Adaptations of published data are identified in the source register, including the relevant ILO, OECD, World Bank, Eurostat and Microsoft terms. No endorsement is implied. \statusline}
+\end{document}

@@ -1,0 +1,245 @@
+item	normalized_key	returns	batches_repeated_if_duplicated	status	family	note
+R001	metr.org/time-horizons	6	S01 S01 S25 S25 S32 S32	kept	22	
+R002	github.com/tokenbender/agent-guides/blob/main/claude-skills/capability-horizon-estimator/references/horizon-data.md	3	S01 S03 S04	pointer		
+R003	metr.org/blog/2026-11-20-q4-2026-capability-update	2	S01 S14	kept	16	
+R004	metr.org/frontier-risk-report	3	S01 S31 S31	pointer		
+R005	metr.org/blog/2026-01-29-time-horizon-1-1	5	S01 S01 S25 S25 S32	kept	22	
+R006	metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks	5	S01 S25 S25 S32 S32	family	18	
+R007	metr.org/risk-report-feb-mar-2026.pdf	6	S01 S13 S13 S14 S25 S31	pointer		
+R008	github.com/IAPS-AI/METR-Time-Horizons	2	S01 S04	pointer		
+R009	arxiv.org/2603.03992	2	S02 S23	kept	13	
+R010	metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf	11	S02 S05 S05 S05 S05 S09 S09 S09 S14 S14 S38	kept	14	
+R011	metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task	2	S02 S37	kept	9	
+R012	metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment	3	S02 S05 S09	family	14	
+R013	metr.org/ai-rd-acceleration-assessment-proposal-oct-2026.pdf	2	S02 S05	family	14	
+R014	metr.org/notes/2026-08-14-llm-contribution-to-discoveries	1	S02	adjacent		Cross-domain public discoveries, exploratory and outside ML development
+R015	arxiv.org/2609.36054	1	S02	adjacent		Scenario study
+R016	metr.org/blog/2026-10-14-ai-rd-acceleration-assessment-proposal	3	S02 S02 S05	family	14	
+R017	arxiv.org/2607.27191	3	S02 S15 S17	kept	5	
+R018	github.com/peterhurford/agi_timelines/blob/main/model_data.py	2	S03 S04	pointer		
+R019	github.com/kamaleshanantha/-metr-time-horizon-feb-2026/blob/main/benchmark_results_1_1.yaml	2	S03 S04	pointer		
+R020	github.com/kamaleshanantha/-metr-time-horizon-feb-2026	2	S03 S04	pointer		
+R021	github.com/METR	3	S03 S03 S03	locator	M J L	
+R022	futurepage.net/f/0001	1	S03	pointer		
+R023	stockter.info/en/the-scientific-evaluation-of-ai-models/chapter-7.html	1	S03	pointer		
+R024	clickjoy.app/gemini-leaderboards	1	S03	pointer		
+R025	github.com/parkerwhitfill/metr-forecast-data	1	S04	pointer		
+R026	github.com/METR/eval-analysis-public	1	S04	locator	M J L	
+R027	ourworldindata.org/data-insights/the-length-of-software-tasks-ai-systems-can-do-on-their-own-has-been-increasing-quickly	1	S04	pointer		
+R028	github.com/prakratt/metr_th_script	1	S04	pointer		
+R029	github.com/turbobeest/modelspec/blob/main/models/openai/gpt-5-1-codex-max.md	1	S04	pointer		
+R030	economics.mit.edu/news/assuring-accurate-research-record	1	S07	kept	8	
+R031	nber.org/papers/w34953	1	S07	adjacent		Broader science output
+R032	nber.org/papers/w34851	1	S07	adjacent	S33	Education-specific treatment effects
+R033	nber.org/system/files/chapters/c15337/c15337.pdf	1	S07	adjacent		Broader science output
+R034	cepr.org/publications/dp21082	2	S07 S33	scope		
+R035	nber.org/system/files/working_papers/w34851/revisions/w34851.rev1.pdf	1	S07	family	S33	
+R036	nber.org/papers/w34312	1	S07	adjacent		Broader R&D
+R037	cepr.org/publications/dp21944	2	S07 S33	family	SW	
+R038	nber.org/conferences/si-2026-science-science-funding	1	S07	pointer		
+R039	nber.org/papers/w35793	1	S07	family	SW	
+R040	anthropic.com/research/working-papers/2026-04	1	S05	family	17	
+R041	anthropic.com/research/acceleration-in-ai-capabilities	1	S05	adjacent		Alternative internal trend source
+R042	anthropic.com/institute/measuring-pace-of-ai-development	5	S05 S37 S37 S38 S38	kept	12	
+R043	arxiv.org/2512.21316	1	S06	scope		
+R044	arxiv.org/2609.28504	1	S06	scope		
+R045	arxiv.org/2507.09089	1	S06	kept	10	
+R046	arxiv.org/2608.04198	1	S06	family	S33	
+R047	arxiv.org/2601.13187	2	S06 S06	scope		
+R048	arxiv.org/2509.06503	3	S06 S06 S23	scope		
+R049	arxiv.org/2608.19390	1	S06	scope		
+R050	arxiv.org/2511.08314	1	S06	scope		
+R051	anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf	5	S09 S09 S11 S38 S39	kept	17	
+R052	anthropic.com/research/measuring-capabilities-pacing-frontier	2	S09 S09	adjacent		Alternative index method
+R053	anthropic.com/system-cards	1	S09	pointer		
+R054	www-cdn.anthropic.com/files/4zrzovbb/website/037f06850df7fbe871e206dad004c3db5fd50340.pdf	1	S09	pointer		
+R055	epoch.ai/benchmarks/use-this-data	1	S08	locator	24	
+R056	epoch.ai/eci	12	S08 S08 S10 S10 S10 S10 S10 S10 S11 S11 S11 S11	kept	24	
+R057	epoch.ai/data-insights/interpreting-eci	1	S08	adjacent		Alternative index presentation
+R058	epoch.ai/data/eci-documentation	2	S08 S10	adjacent		Alternative index presentation
+R059	epoch.ai/benchmarks	4	S08 S08 S10 S10	pointer		
+R060	epoch.ai/data-insights/gpt-4-longest-eci-lead	2	S08 S12	scope		
+R061	epoch.ai/data-insights/eci-frontier-trend	2	S08 S10	scope		
+R062	github.com/epoch-research/eci-public/blob/main/README.md	1	S08	locator	24	
+R063	web.stanford.edu/~chadj/rsi.pdf	2	S11 S11	family	17	
+R064	jacobbrooke95.github.io/anthropic-audio/episodes/research-2026-12-10-recursive-self-improvement-and-the-pace-of-ai-progress	1	S11	family	17	
+R065	fourweekmba.com/ai-gpt-6-2-astra-ties-claude-fable-5-2-at-174-for-the-same-8	1	S11	pointer		
+R066	sociolens.eu/corrections	1	S11	pointer		
+R067	epoch.ai/data-insights/open-closed-eci-gap	2	S12 S12	scope		
+R068	epoch.ai/data-insights/us-vs-china-eci	3	S12 S12 S12	kept	24	
+R069	epoch.ai/data-insights/open-weights-vs-closed-weights-models	3	S12 S12 S12	scope		
+R070	epoch.ai/gradient-updates/quantifying-the-algorithmic-improvement-from-reasoning-models	1	S12	scope		
+R071	openai.com/index/research-acceleration-jagged-frontier	7	S13 S13 S16 S16 S17 S37 S37	kept	11	
+R072	aisi.gov.uk/blog/ai-and-the-future-of-work-measuring-ai-driven-productivity-gains-for-workplace-tasks	1	S13	scope		
+R073	aisi.gov.uk/blog/how-are-ai-agents-used-evidence-from-177000-ai-agent-tools	1	S13	scope		
+R074	aisi.gov.uk/research/transect-retaining-observability-for-long-horizon-llm-agent-evaluations	1	S13	scope		
+R075	codex.eu.com/index/research-acceleration-jagged-frontier	1	S13	family	11	
+R076	aisi.gov.uk/research/how-are-ai-agents-used-evidence-from-177-000-mcp-tools	1	S13	scope		
+R077	reuters.com/technology/anthropics-models-improving-nearly-twice-fast-with-help-ai-study-finds-2026-11-05	1	S13	pointer		
+R078	metr.org/blog/2026-02-24-uplift-update	2	S14 S14	kept	10	
+R079	metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf	2	S14 S14	family	10	
+R080	metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study	2	S14 S14	family	10	
+R081	pmc.ncbi.nlm.nih.gov/articles/PMC13663820	1	S15	scope		
+R082	nature.com/articles/d41586-026-00934-w.pdf	1	S15	pointer		
+R083	link.springer.com/article/10.1007/s10994-025-06955-2	1	S15	scope		
+R084	mdpi.com/3043-0097/1/2/8	2	S15 S17	scope		
+R085	pmc.ncbi.nlm.nih.gov/articles/PMC13017497/pdf	4	S15 S17 S21 S21	family	4	
+R086	doi.org/10.1145/3770855.3819003	1	S15	scope		
+R087	pmc.ncbi.nlm.nih.gov/articles/PMC13017497	2	S15 S21	kept	4	
+R088	nature.com/articles/s41586-026-10265-5	4	S15 S19 S19 S21	kept	4	
+R089	pmc.ncbi.nlm.nih.gov/articles/PMC13345091	1	S15	scope		
+R090	openai.com/index/research-acceleration-view-inside-openai	2	S16 S37	adjacent		Earlier delegation series
+R091	deploymentsafety.openai.com/gpt-6-3-astra/internal-research-debugging	1	S16	scope		
+R092	epoch.ai/publications/innovationeval	1	S16	kept	6	
+R093	deploymentsafety.openai.com/gpt-6-3-astra/model-safety-and-behavior	1	S16	scope		
+R094	deploymentsafety.openai.com/gpt-6-2-astra-sol/evaluations-used-to-assess-high-ai-self-improvement-capabilities	1	S16	scope		
+R095	deploymentsafety.openai.com/gpt-6-2-astra-sol/respecting-auto-review	1	S16	scope		
+R096	openai.com/signals/enterprise-data	1	S16	scope		
+R097	deploymentsafety.openai.com/gpt-6-3-astra/agentreplay	1	S16	scope		
+R098	reuters.com/business/retail-consumer/chinas-ai-agents-can-lie-scheme-just-like-their-us-rivals-2026-09-29	1	S17	scope		
+R099	cruxevals.com/crux/can-ai-agents-automate-research	1	S17	family	5	
+R100	proceedings.mlr.press/v306/wang26d.html	1	S17	adjacent		Rediscovery task, different estimand
+R101	cruxevals.com/crux/can-ai-agents-conduct-research	1	S17	family	5	
+R102	arxiv.org/2411.15114	3	S17 S19 S23	kept	7	
+R103	samaritan-research.org/publications/innovationeval	1	S17	family	6	
+R104	deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms	1	S18	kept	2	
+R105	arxiv.org/2609.26457	2	S18 S20	kept	3	
+R106	deepmind.google/blog/alphaevolve-impact	1	S18	family	2	
+R107	arxiv.org/2604.05854	1	S18	scope		
+R108	arxiv.org/2611.00384	1	S18	scope		
+R109	arxiv.org/2606.07489	1	S18	scope		
+R110	arxiv.org/2608.07949	1	S18	scope		
+R111	arxiv.org/2605.20608	1	S18	scope		
+R112	deepmind.google/blog/decoupled-diloco	1	S18	scope		
+R113	arxiv.org/2609.24137	1	S18	scope		
+R114	arxiv.org/2602.15112	2	S19 S23	kept	26	
+R115	arxiv.org/2608.17271	1	S19	adjacent		Alternative capability benchmark
+R116	preview-www.nature.com/nature-index/article/10.1038/s41586-026-10265-5	2	S19 S21	family	4	
+R117	nature.com/articles/s41746-026-03151-x	1	S19	scope		
+R118	nature.com/nature/research-articles/nature-index	1	S19	pointer		
+R119	nature.com/nature/volumes/651/issues/8107	1	S19	pointer		
+R120	nature.com/subjects/computer-science/nature	1	S19	pointer		
+R121	rsi.watch/claims/weco-aide2	1	S20	family	3	
+R122	owd-ai.github.io/awesome-open-world-discovery/papers/f330de6f12df20ba	1	S20	family	3	
+R123	waytor.si/en/research/arxiv-2609-26457	1	S20	family	3	
+R124	academy.dair.ai/papers/recursive-self-improvement-of-ai-research-agents-2609.26457	1	S20	family	3	
+R125	rsiprogress.com/research/aide2	1	S20	family	3	
+R126	alphaxiv.org/abs/2609.26457v1	1	S20	family	3	
+R127	insomniaatthefrontier.ai/weak-signals	1	S20	pointer		
+R128	aitoolsreview.co.uk/insights/weco-aide-2-recursive-self-improvement	1	S20	family	3	
+R129	secsig.org/research-library/ideas/aide	1	S20	family	3	
+R130	pubmed.ncbi.nlm.nih.gov/41882133	1	S21	family	4	
+R131	talk-about.ai/myth-ai-scientist-nature-paper	1	S21	family	4	
+R132	unverified redirect or proxy 133	1	S21	pointer		
+R133	unverified redirect or proxy 134	1	S21	pointer		
+R134	ideas.repec.org/a/nat/nature/v651y2026i8107d10.1038_s41586-026-10265-5.html	1	S21	family	4	
+R135	caict.ac.cn/kxyj/qwfb/ztbg/202601/P020260114592597416601.pdf	1	S22	adjacent		Broad AI in science report
+R136	zai.ac.cn/job.html	1	S22	pointer		
+R137	ia.ac.cn/xwzx/ttxw/202607/t20260718_8251674.html	1	S22	scope		
+R138	ia.ac.cn/xwzx/mtsm/202604/t20260429_8194359.html	1	S22	scope		
+R139	ict.ac.cn/xwgg/jssxw/202607/t20260724_8254931.html	1	S22	scope		
+R140	ia.ac.cn/xwzx/ttxw/202507/t20250726_7897084.html	1	S22	scope		
+R141	ia.ac.cn/xwzx/ttxw/202604/t20260429_8194266.html	1	S22	scope		
+R142	cpi.ac.cn/zx/xyzl/202605/t20260509_429843.html	1	S22	scope		
+R143	ia.ac.cn/xwzx/ttxw/202611/t20261127_8317333.html	1	S22	scope		
+R144	ict.ac.cn/rczp/202611/t20261127_8317218.html	1	S22	pointer		
+R145	arxiv.org/2608.11891	1	S23	adjacent		Country benchmark coverage, no translated research outcome
+R146	arxiv.org/2506.14508	1	S23	scope		
+R147	arxiv.org/2206.05418	1	S23	scope		
+R148	arxiv.org/2510.23883	1	S23	scope		
+R149	arxiv.org/2510.04141	1	S23	scope		
+R150	arxiv.org/2506.22562	1	S23	scope		
+R151	nber.org/papers/w35155	1	S24	adjacent		Growth theory
+R152	nber.org/conferences/si-2026-economic-growth-and-long-run-macroeconomic-development	1	S24	pointer		
+R153	nber.org/system/files/working_papers/w35684/w35684.pdf	2	S24 S24	scope		
+R154	nber.org/papers/w29247	1	S24	scope		
+R155	nber.org/people/anton_korinek	1	S24	pointer		
+R156	nber.org/programs-projects/programs-working-groups%23Groups/innovation-policy	1	S24	pointer		
+R157	nber.org/people/basil_halperin	1	S24	pointer		
+R158	nber.org/topics/growth-and-productivity	1	S24	pointer		
+R159	nber.org/system/files/working_papers/w31767/w31767.pdf	1	S24	scope		
+R160	metr.org/horizon-chart-embed	2	S25 S32	family	22	
+R161	metr.org/notes/2026-01-22-time-horizon-limitations	2	S25 S32	adjacent		Additional benchmark limitations
+R162	metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results	2	S25 S32	kept	20	
+R163	arxiv.org/2606.21972	3	S26 S26 S26	adjacent		Mathematical tasks
+R164	arxiv.org/2610.12466	7	S26 S26 S26 S26 S26 S27 S28	kept	21	
+R165	arxiv.org/2503.14499	2	S26 S26	kept	18 19	
+R166	evals.alignment.org/time-horizons	1	S27	family	22	
+R167	evals.alignment.org/blog/2026-11-20-q4-2026-capability-update	1	S27	family	16	
+R168	apcp.assembly.ca.gov/system/files/2026-10/rif-a-saurous-metr-surfacing-public-information-about-loss-of-control-risks.pdf	1	S27	pointer		
+R169	epoch.ai/benchmarks/metr-time-horizons	1	S27	family	22	
+R170	arxiv.org/2608.14903	2	S27 S28	kept	23	
+R171	unverified redirect or proxy 179	1	S27	pointer		
+R172	unverified redirect or proxy 180	1	S27	family	22	
+R173	metr.substack.com/p/2026-11-20-q4-2026-capability-update	1	S27	family	16	
+R174	unverified redirect or proxy 183	1	S27	family	20	
+R175	arxivlens.com/paperview/details/on-the-estimation-and-validity-of-ai-time-horizons-a-statistical-look-at-the-metr-plot-7719-3d3da129	1	S28	family	21	
+R176	researchia.net/publications/797a2fc6-6f4b-47c1-b14f-e0aa6d6c654a	1	S28	family	21	
+R177	thelatestinai.com/papers/2608.14903	1	S28	family	23	
+R178	turingwire.com/research/on-the-estimation-and-validity-of-ai-time-horizons-a-statistical-look-at-the	1	S28	family	21	
+R179	omanscience.com/en/articles/on-the-estimation-and-validity-of-ai-time-horizons-a-statistical-look-at-the-metr-plot	1	S28	family	21	
+R180	onthewire.ai/article/berkeley-statisticians-refit-metr-s-ai-time-horizon-chart-and-say-not-every-10x-	1	S28	family	21	
+R181	borowiecki.dev/abs/2610.12466	1	S28	family	21	
+R182	catalyzex.com/author/Fabricio%20F%20Costa	1	S28	pointer		
+R183	github.com/EnjunDu/awesome-working-agent	1	S29	pointer		
+R184	github.com/gisbi-kim/rss2026_explorer/blob/main/data/rss2026_papers_1_210_abstracts.txt	1	S29	pointer		
+R185	gist.github.com/Dim25/e3cb1702001e916eb2c18f00de817f88	1	S29	pointer		
+R186	github.com/onishimura/awesome-ai-agent-evals	1	S29	pointer		
+R187	github.com/EnjunDu/awesome-working-agent/blob/main/README.md	1	S29	pointer		
+R188	github.com/wolfbane/cents	1	S29	pointer		
+R189	github.com/drthienlongfacs-hub/tphcm-100-nam-gis	1	S29	pointer		
+R190	github.com/liyupi/ai-model-world/blob/main/docs/HANDOFF.md	1	S29	pointer		
+R191	github.com/microsoft/dataverse-business-skills/blob/main/test-scenarios/01-log-call-transcripts-tests.md	1	S29	pointer		
+R192	github.com/hongha5192-bit/AlphaAgent/blob/main/3446_AlphaAgentEvo_Evolution_O.txt	1	S29	pointer		
+R193	proceedings.neurips.cc/paper_files/paper/2025/hash/85069585133c4c168c865e65d72e9775-Abstract-Conference.html	1	S30	family	19	
+R194	proceedings.neurips.cc/paper_files/paper/2025/file/85069585133c4c168c865e65d72e9775-Paper-Conference.pdf	6	S30 S30 S30 S30 S30 S30	kept	19	
+R195	proceedings.neurips.cc/paper_files/paper/2025/vol38-main-conference	1	S30	pointer		
+R196	proceedings.neurips.cc/papers/search	1	S30	pointer		
+R197	metr.org/blog/2026-05-19-frontier-risk-report	3	S31 S31 S31	scope		
+R198	hawk.metr.org/user-guide/running-evaluations	1	S31	pointer		
+R199	github.com/google-research/ple/blob/main/eval/README.md	1	S31	pointer		
+R200	github.com/IsaacCavallaro/agent-evals-workbench	1	S31	pointer		
+R201	github.com/malusamayo/slm-harness-adaptation/blob/main/README.md	1	S31	pointer		
+R202	metr.org/notes/2026-02-13-measuring-time-horizon-using-claude-code-and-codex	1	S32	adjacent		Alternative elicitation
+R203	metr.org/2025_pilot_risk_report_metr_review.pdf	1	S32	scope		
+R204	cepr.org/multimedia/will-ai-transform-economic-growth	1	S33	scope		
+R205	cepr.org/voxeu/columns/ai-feedback-loops-and-conditions-explosive-growth	1	S33	adjacent		Growth theory
+R206	papers.ssrn.com/abstract=7644798	2	S33 S36	family	25	
+R207	cepr.org/voxeu/columns/letting-ai-agents-write-econometric-code	1	S33	scope		
+R208	cepr.org/publications/dp21555	1	S33	scope		
+R209	cepr.org/publications/dp21313	1	S33	scope		
+R210	cepr.org/publications/dp21299	1	S33	family	S33	
+R211	papers.ssrn.com/sol3/Delivery.cfm/7570818.pdf	1	S33	adjacent		Task valuation, SSRN delivery unavailable
+R212	pubs.aeaweb.org/doi/10.1257/jep.20261505	1	S34	scope	JEP	
+R213	pubs.aeaweb.org/doi/pdfplus/10.1257/jep.20261505	1	S34	family	JEP	
+R214	aeaweb.org/content/file?id=23290	2	S34 S34	scope		
+R215	benny.aeaweb.org/articles?id=10.1257/jel.20261775	1	S34	scope		
+R216	aeaweb.org/content/file?id=21904	2	S34 S34	scope		
+R217	swlb1.aeaweb.org/articles?id=10.1257/aer.20241592	1	S34	scope		
+R218	pubs.aeaweb.org/doi/10.1257/pandp.20261036	1	S34	adjacent		Economic theory
+R219	pubs.aeaweb.org/doi/10.1257/jel.20181508	1	S34	scope		
+R220	oecd.org/content/dam/oecd/en/publications/reports/2026/01/oecd-digital-education-outlook-2026_940e0dd8/062a7394-en.pdf	1	S35	scope		
+R221	elibrary.imf.org/view/journals/068/2026/002/article-A001-en.pdf	1	S35	scope		
+R222	oecd.org/content/dam/oecd/en/publications/reports/2025/06/implications-of-software-development-for-r-d-measurement_945cdb66/fba501fc-en.pdf	1	S35	kept	1	
+R223	oecd.org/content/dam/oecd/en/publications/reports/2025/06/the-effects-of-generative-ai-on-productivity-innovation-and-entrepreneurship_da1d085d/b21df222-en.pdf	1	S35	adjacent		Broad productivity review
+R224	oecd.org/en/publications/the-effects-of-generative-ai-on-productivity-innovation-and-entrepreneurship_b21df222-en.html	1	S35	adjacent		Broad productivity review
+R225	oecd.org/en/publications/oecd-science-technology-and-innovation-outlook-2025_5fe57b90-en/full-report/how-science-systems-need-to-adapt-to-support-transformative-change_5e31f189.html	1	S35	scope		
+R226	oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en/full-report/productivity-growth-in-a-challenging-global-environment_d888e417.html	1	S35	scope		
+R227	oecd.org/en/publications/artificial-intelligence-in-science_a8d820bd-en/full-report/ai-and-scientific-productivity-considering-policy-and-governance-challenges_da5bf9a6.html	1	S35	scope		
+R228	oecd.org/content/dam/oecd/en/publications/reports/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/7d1b78b8-en.pdf	2	S35 S35	scope		
+R229	zenodo.org/records/23510553	1	S36	kept	25	
+R230	openreview.net/pdf/9f22b49a5cd482ec2d2930154d8582b54f67db27.pdf	4	S36 S36 S36 S36	adjacent		Distinct article on computer-use agents sharing a shortened title
+R231	ouci.dntb.gov.ua/en/works/lDdOzjLY	1	S36	scope		
+R232	zga-arxiv.unionpdf.com/pdf/2611.32415	1	S36	family	27	
+R233	openreview.net/pdf?id=ezVIHPgaiG	1	S36	adjacent		Unverified duplicate of the computer-use item, access limited
+R234	sciencedirect.com/science/article/abs/pii/S0025326X26001852	1	S36	scope		
+R235	openai.com/index/science-at-the-frontier	1	S37	scope		
+R236	openai.com/index/managing-frontier-ai-risk	1	S37	scope		
+R237	openai.com/research/index/publication	1	S37	pointer		
+R238	cdn.openai.com/pdf/f4b4a5da-b2de-418d-9fcd-6b293e9dc157/oai_ai-as-a-scientific-collaborator_jan-2026.pdf	1	S37	adjacent		Other scientific fields
+R239	assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf	2	S38 S38	kept	15	
+R240	unverified redirect or proxy 248	1	S38	family	15	
+R241	anthropic.com/research/estimating-productivity-gains	1	S38	scope		
+R242	assets.claude.com/6e7c6446c0d8405dba73b91dabd36aac069dea2e.pdf	1	S38	scope		
+R243	systemcards.org/docs/metr-claude-mythos-preview-independent-eval	1	S38	pointer		
+R244	arxiv.org/2611.32415	1	S40	kept	27	

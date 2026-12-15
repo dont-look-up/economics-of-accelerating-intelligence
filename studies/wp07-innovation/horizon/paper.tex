@@ -1,0 +1,1215 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={Is AI speeding up its own research?},
+ pdfsubject={WP07-H. Research productivity, software horizons and the limits of extrapolation}}
+\captionsetup{hypcap=false}
+\paperhead{WP07-H \enspace / \enspace Evidence}{Research productivity and the limits of benchmark extrapolation}
+\input{tables/drawing.tex}
+\newcommand{\hs}[1]{{\sffamily\color{sea}\small[#1]}}
+\newcommand{\Hth}{\ensuremath{H_{80}}}
+\newcommand{\Hfi}{\ensuremath{H_{50}}}
+\newcommand{\hint}[1]{\par\smallskip\noindent{\sffamily\small\color{slate}#1}\par}
+\newcommand{\hplot}[2]{\edef\toadd{\noexpand\addplot[#1] coordinates {#2};}\toadd}
+\newcommand{\docref}[3]{\par\noindent\hangindent=2.8em\hangafter=1\makebox[2.8em][l]{\textbf{\color{sea}#1}}\href{#2}{#3}\par}
+\linespread{1.07}
+\renewcommand{\arraystretch}{1.15}
+\begin{document}
+\opening{WP07-H \enspace / \enspace Empirical supplement}{Is AI speeding up its own research?}
+{What we learn from six later releases and two versions of the same benchmark}
+{Research draft 0.2 \enspace / \enspace 15 December 2026}
+
+\noindent AI has helped improve a production training process. A research agent has also
+produced successive changes to its own software that transferred to fresh tests.
+These are two ways feedback can start. How quickly either changes the pace
+of discovery depends on which work holds up the next advance.
+
+The widely quoted seven-month doubling of software task horizons offers a
+rare chance to check part of the argument against later outcomes. The historical
+line falls below all six later systems in the headline comparison.
+At 80\% success it misses by 1.10 doublings on average. Of that gap,
+\textbf{0.95 doublings were visible before the test began}. Applying the
+reported rate to the last observed level gives a much closer fit.
+Changing which systems count changes the verdict again.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=\linewidth,height=6.9cm,xmin=-33,xmax=261,ymin=0,ymax=44,
+ xtick={-23,13,74,135,196,250},
+ xticklabels={24 Feb,1 Apr,1 Jun,1 Aug,1 Oct,24 Nov},
+ ytick={0,10,20,30,40},ylabel={Reference minutes},legend columns=3,
+ legend style={at={(.5,1.02)},anchor=south,font=\sffamily\footnotesize,
+ draw=none,fill=none,cells={anchor=west},column sep=6pt}]
+ \hplot{b,very thick}{\HTrend}\addlegendentry{Historical fit}
+ \hplot{a,very thick}{\HAnchor}\addlegendentry{Rate from last level}
+ \hplot{c,very thick}{\HFlat}\addlegendentry{Last level}
+ \hplot{only marks,mark=*,color=ink,mark size=2.3pt}{\HSelected}\addlegendentry{Headline systems}
+ \hplot{only marks,mark=o,color=slate,mark size=2.1pt}{\HOther}\addlegendentry{Other releases}
+ \hplot{only marks,mark=diamond*,color=sea,mark size=3.1pt}{\HLast}\addlegendentry{Last training point}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{The old trend starts below the last known release. Each point gives
+the reference duration where the fitted probability of success on one attempt is 80\%.
+Dates are in 2025. Later points use the revised estimator on the original suite.
+The March 2025 line uses the estimator available then. Section~\ref{sec:stress} compares
+like with like. Source \hs{M,L}.}
+\end{center}
+
+\statement{H1 \quad Interpretation}{Faster progress on evaluated work is credible.
+A persistent increase in the rate of independently validated discoveries
+attributable to AI remains unidentified. Even short extrapolations depend on
+the starting level, reliability requirement and benchmark version.}
+
+\minor{\statusline\enspace All estimates here are archival. No evaluation was run.
+Numbered sources and the audit records are listed at the end.}
+\clearpage
+
+\section{Which event counts as an advance?}
+
+\noindent Suppose a team improves the speed of one operation by a quarter.
+If that operation occupied one twentieth of a training run, the run takes
+about one percent less time. If researchers are waiting for a second site
+or for a validation decision, even that saving can leave the next release date
+unchanged. The same improvement may still be valuable. It can free scarce
+capacity for another experiment.
+
+Software development is a particularly difficult boundary. The OECD's guidance
+distinguishes routine implementation from work aimed at resolving scientific
+or technical uncertainty \hs{1}. Code can be essential to either. This supplement
+uses four different outcomes.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{.22\linewidth}YY@{}}
+\toprule
+Outcome & Observable event & What the next claim needs\\
+\midrule
+Assistance & A person reaches a fixed quality threshold with less active work. &
+Comparable tasks, supervision and the opportunity cost of extra compute.\\[3pt]
+Autonomy & An attempt passes a prespecified check without intervention. &
+A denominator including abandoned work, plus verification against true requirements.\\[3pt]
+Research productivity & More independently validated advances arrive per unit of labour,
+capital and time. & A quality rule fixed before seeing results, and all failed attempts
+and review costs.\\[3pt]
+Feedback & A validated result changes a later research input. & Evidence of actual use,
+the lag to use, and how later progress would have differed without the change.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\subsection{A counterfactual for the rate}
+
+Let $N_g(T)$ count quality-adjusted advances validated by date $T$ under
+research regime $g$. A useful first comparison is
+\[
+ \Delta(T)=\frac{\mathbb E[N_1(T)-N_0(T)]}{T}.
+\]
+Regime 1 gives a research team access to the improved system, regime 0 to
+the previous one. Both start with the same budget, hours, computing capacity
+and independent acceptance rule. The alternative is feasible even where
+denying all AI access is implausible. To measure feedback, one must also
+verify subsequent use of those advances, then estimate the effect on the
+next cohort of work. A stronger tool may instead induce more difficult
+projects. A count can then fall while social value rises. Retain effects on
+both fixed tasks and the endogenous project mix.
+
+\subsection{Where the comparison can go wrong}
+A minimal causal sequence is
+\[
+ \text{access}_t\to\text{use}_t\to\text{validated gain}_t
+ \to\text{reuse}_{t+1}\to\text{validated gain}_{t+1}.
+\]
+Equipment access and staff quality affect use and both gains. Past gains
+can buy better equipment. Project difficulty affects both delegation and
+validation. Looking only at delegated work can therefore distort the
+relationship between capability and the chance of success.
+
+\statement{H2 \quad Scope}{The benchmark below records attempts on a selected
+suite. Its clock measures the work required by human reference participants.
+It contains neither a census of research labour nor a register of validated
+discoveries. It supplies no direct observation of $\Delta(T)$.}
+\clearpage
+
+\section{The strongest evidence for feedback}
+
+\subsection{A change used in production}
+
+\noindent Google DeepMind reports that an AI-assisted improvement to a
+computation in Gemini raised its speed by 23\% and shortened training by
+1\% \hs{2}. The distinction between the two magnitudes matters. If a share
+$s$ of an otherwise unchanged serial operation runs $r$ times as fast, the
+proportional reduction in elapsed time is $s(1-1/r)$. Reading those rounded
+figures literally, $0.01/(1-1/1.23)\simeq 0.053$. A modest initial share
+would reconcile the two figures. This is illustrative arithmetic. The firm
+does not report that share in the cited passage, and overlap between
+operations would invalidate the calculation.
+
+A realised improvement on a training path is stronger evidence of
+productive use than a benchmark win. Its effect on the supply of new
+algorithms per year remains open. A counterfactual engineering team
+might have found the same improvement, and the report does not price
+the unsuccessful search or count the experiments made possible by
+the time saved.
+
+\subsection{A sequence that changed the research agent itself}
+
+Srikanth and coauthors report seven accepted changes over an eight-day
+trial of a research agent \hs{3}. The object that changed was the software
+around a model. An incumbent was updated repeatedly. Selection on the
+same assessment would make progress on that assessment weak evidence.
+Four held-out evaluations make the case substantially stronger.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Held-out outcome & Initial & Variant 85 & Engineer-built comparator\\
+\midrule
+ML engineering, mean private percentile & .678 & .722 & .708\\
+FML, normalized improvement (\%) & 15.0 & 19.9 & 19.6\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Two ML-related checks from \hs{3}, Tables 1--2. The second row has
+reported standard errors of 0.9, 1.1 and 1.0 percentage points. The comparator
+is itself an agent. The other tests concern algorithm engineering and weather
+forecasting. Variant 47 scores .730 on the first row, above variant 85.}
+\end{center}
+
+Both rows average three repetitions per task, on 22 and 18 tasks
+respectively. Five attempts by the initial agent in the second row ended
+early. The best candidate available at termination was scored. The gain
+relative to the initial agent on this row is 4.9 points. The margin over
+the engineered comparator is only 0.3. It cannot be assessed from the
+two reported standard errors alone. With unknown covariance the
+standard error of their difference could lie anywhere from
+$|1.1-1.0|=0.1$ to $1.1+1.0=2.1$, taking the reported errors as given.
+
+The decisive comparison for continuing acceleration is whether the
+improved agent becomes better at \emph{producing further improvements}.
+The authors report that it continued to make accepted changes in that role.
+That comparison used variant 47. Noise and the cost of repeating the entire process
+prevent a decisive comparison with the strong reference arm. Numerous
+attempts within one trajectory do not constitute independent histories.
+
+\statement{H3 \quad What survives}{A blanket claim that researchers have never
+observed a useful feedback step is untenable on these reports. The rate of
+recurring improvements net of selection, evaluation and operating costs
+remains a separate question.}
+\clearpage
+
+\section{Where research success becomes harder to verify}
+
+\noindent The most instructive negative results change the criterion of success.
+Task implementation, a convincing paper and a finding that other researchers
+can reuse require different kinds of evidence.
+
+\subsection{Three ways to grade an investigation}
+
+\textbf{A workshop decision.} Lu and colleagues, working across Sakana AI
+in Tokyo and academic partners, submitted three AI-generated manuscripts
+to an ICLR 2025 workshop with organiser consent. Humans filtered candidates
+at successive stages. One selected paper, reporting a negative result,
+scored above the workshop's average acceptance threshold. It was withdrawn
+as planned. The team judged none of the three ready for the main conference
+\hs{4}. The observed denominator of three applies after filtering. It gives
+no success rate for the pool of original ideas.
+
+\textbf{An unpublished comparison.} Kirgis and colleagues used two
+unpublished conference submissions. The original authors assessed
+attempts to answer their research questions. The systems carried out
+the engineering, yet the authors rejected both resulting papers. A second
+system also struggled \hs{5}. This reduces concern about memorisation of
+the target and gives technically informed scrutiny. Original authors
+may prefer their own research strategy. Two judgements cannot estimate
+a population failure rate.
+
+\textbf{A performance gain at comparable cost.} Owen's InnovationEval
+tests whether systems can match the gain from one recent human
+innovation. A generous reading of one submission gives 35\% of the
+reference improvement. Adjustment for time spent and admissible changes
+leaves 15\%. The other submission yielded no credible improvement.
+The evaluation used one run per model. A December update warns that
+later systems had memorised details, precluding a like-for-like repeat
+\hs{6}. Here verification and contamination alter the outcome itself.
+
+These results coexist with useful research assistance. Even on a fixed
+subset of ML work, RE-Bench found a change in the human--agent ranking
+with the allowed time budget \hs{7}. A ranking over short attempts can
+mislead when applied to sustained project work.
+
+In ResearchGym, a TCS Research and Yale team evaluated a GPT-5 system
+three times on each of five problems derived from published ML research.
+It exceeded the supplied baselines in one of 15 attempts, and in that
+case surpassed a published solution \hs{26}. A single impressive result
+and a low rate of reliable success can describe the same experiment.
+Repeats on five problems do not give 15 independent research questions.
+
+\subsection{What carries into economics}
+
+A separate materials-discovery preprint once offered a tempting estimate
+of research productivity. MIT requested its withdrawal on 16 May 2025,
+and arXiv marks the record withdrawn \hs{8}. We exclude all its results.
+The planned withdrawal of the workshop submission above was part of
+the experiment. These events have very different implications.
+
+\statement{H4 \quad Evidence boundary}{Neither publication nor a private
+benchmark score is required for a useful innovation. A reproducible internal
+improvement can suffice. Conversely, passing a review establishes neither
+deployment nor the value of displaced work.}
+\clearpage
+
+\section{What researchers and their employers observe}
+
+\subsection{A comparison with random assignment}
+
+\noindent In a November 2026 METR pilot, 17 developers were randomly
+assigned access to one of two models for an ML engineering task.
+Three were excluded after assignment, leaving seven per arm. The group
+with the newer tool reached the older group's eight-hour score after
+about 4.4 hours of active human work. The estimated speed ratio was
+1.8, with a 95\% interval of 0.98--3.7 \hs{9}. This is compatible with
+little change and with a large benefit. A tiny sample, selective exclusions
+and a target derived from one arm constrain interpretation.
+
+Both arms used AI. The participants were developers rather than a sample
+of frontier ML researchers. They had five to nine calendar days in which
+to spend the eight active hours, with substantial computing resources.
+The estimate does not describe time from proposal to validation.
+
+An earlier randomised study of 16 experienced maintainers working on 246
+tasks found that allowing the tools then available increased completion
+time by 19\% (95\% interval 2--39\%). Developers believed they had saved
+time. A subsequent study found shorter central estimates among returning
+and new participants, respectively $-18\%$ and $-4\%$, with intervals of
+$[-38,9]$ and $[-15,9]$ percent \hs{10}. Willingness to work without AI,
+task submission, pay and concurrent use had changed. These comparisons
+warn against reading a survey as a clock or the difference between studies
+as the rate of technical progress.
+
+\subsection{Why two internal percentages cannot be pooled}
+
+OpenAI reports that estimated success without human intervention on
+\emph{delegated} research tasks rated at two to four human hours rose
+from 23\% in March 2026 to 46\% in October. For four to eight hours the
+figures were 13\% and 35\% \hs{11}. Delegation responds to expected
+success, and the available tasks change. Either easier selection or
+a shift towards more ambitious work could obscure the true improvement.
+
+Anthropic used a different denominator. It sampled 20\% of staff in each
+relevant department each week in July 2026 and derived a fixed taxonomy
+from roughly 15,000 descriptions. Its August assessment placed 26\% of
+work at a level where AI leads under supervision. No measured subset
+reached full autonomy. Exact agreement between the judge model and
+humans was 59\%, compared with 35\% between human raters. Allowing one
+level of disagreement lifts model--human agreement to 97\% \hs{12}.
+Each sampled worker-week receives one unit of weight split equally across
+the listed tasks. This approximates time use. Ordinal supervision levels
+do not measure hours saved.
+
+\subsection{How much could selection explain?}
+For the two-to-four-hour group, suppose the delegation fraction is $d$
+in both months. Even granting perfect measurement within delegated
+tasks, the success rate if \emph{all} work in the group were delegated
+lies between $dp$ and $dp+1-d$, where $p$ is the reported rate.
+For the October lower bound to exceed the March upper bound we
+need $.46d>.23d+1-d$, or $d>81.3\%$. This is a worst-case threshold
+under a common task population and no changes from scaling up.
+It does not estimate delegation. Changes in the work further weaken
+the comparison.
+
+\hint{Both reports come from employers with unusually early access and large
+budgets. Neither samples the global scientific workforce. Chan et al. \hs{13}
+outline complementary measures of capital input, time use and oversight.}
+\clearpage
+
+\section{Has the rate of progress already changed?}
+
+\noindent The most direct public comparison of internal development and
+public releases uses several different capability indices. Each attempts
+to place scores from heterogeneous tests on a common scale. A change
+in index points per year measures a feature of that scale. It need not
+equal a change in advances per researcher.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}YrrL{.34\linewidth}@{}}
+\toprule
+Series and source & Ratio & Reported 95\% range & Data and timing\\
+\midrule
+Anthropic AECI, external assessment \hs{14} & 1.90 & 1.50--2.80 & Internal use dates,
+October assessment\\[3pt]
+Anthropic AECI, lab update \hs{15} & 2.17 & 1.74--2.67 & Includes internal systems,
+December release\\[3pt]
+Public MCI, frontier \hs{16} & 1.10 & 0.59--1.91 & All developers in the
+tested public set\\[3pt]
+Public MCI, Anthropic & 1.26 & 0.66--2.16 & Joint index calibration\\
+Public MCI, OpenAI & 0.94 & 0.53--1.90 & Joint index calibration\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Ratio of fitted capability slopes after and before a break around
+October 2025. AECI denotes Anthropic's adaptation of the Epoch Capabilities
+Index. MCI denotes the METR Capability Index. Differences in the calibration set,
+timing and interval construction rule out interpreting row differences as
+effects of early internal access.}
+\end{center}
+
+\subsection{The case for a real increase}
+
+The internal evidence is unusually informative because it includes
+unreleased systems actually available to researchers. The external
+assessor had access to the firm, used its equipment and free tokens, and
+reports receiving no payment. Its report documents conflicts and
+mitigations \hs{14}. It fitted a single change in slope, locating it at
+7 October 2025. The interval conditions on the selected snapshots.
+The assessor rules out faster growth in training compute as the
+explanation. Drawing also on interviews, it judges that AI probably
+accounts for most of the acceleration by October 2026. This is an
+informed assessment. The fitted slope alone cannot establish that share.
+
+The lab's update attributes the onset mainly to other factors, because
+research precedes the release of the models being scored. It considers
+the case for an AI contribution much stronger by late 2026 \hs{15}.
+It reports some autonomous contributions to production, still a small
+share of progress. The lab itself gives very little weight to the
+twelvefold speedup suggested by an informal survey.
+
+\subsection{The strongest alternative explanation}
+
+How benchmark difficulty is distributed near the limits of the scale
+matters. In the external assessment, complementary log--log, logistic
+and log--log links yield slope ratios of 1.1, 1.9 and 2.9 while their out-of-sample $R^2$ values are respectively
+87.1\%, 87.2\% and 86.9\%. In the public study, calibrating on Anthropic
+alone changes 1.26 to 1.46 [0.59--3.19]. The broad public result is
+imprecise. It cannot exclude substantial acceleration. The narrower
+internal result cannot distinguish AI assistance from extra resources,
+a change in research direction or progress on tasks close to the tests.
+These records overlap. Counting them as independent studies of the
+same effect would exaggerate the evidence.
+
+\hint{For an index $K$ transformed to $f(K)$, the instantaneous slope ratio
+at two dates is multiplied by $f'(K_2)/f'(K_1)$. A positive affine rescaling
+preserves that ratio. A monotone transformation need preserve only the
+rankings. The choice of scale is part of the empirical claim.}
+\clearpage
+
+\section{An archival test with later releases}
+
+\noindent A short historical test is possible where the original estimates,
+data and settings can be dated. Kwa and colleagues' March 2025 paper
+reports a doubling about every seven months \hs{18}. It also considers
+a recent speedup. We ask how far an extrapolation of the long trend
+travels. The extrapolation here is ours. It is neither a validation of their
+longer forecast nor a claim that they committed to this scoring rule.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{.22\linewidth}rrrY@{}}
+\toprule
+Archive & Systems & Machine rows & Human rows & Role\\
+\midrule
+M, 19 Mar 2025 & 14 & 18,171 & 793 & 11 in original Figure 1\\
+L0, 6 Mar 2026 & 33 & 40,836 & 793 & Version 1.0, 15 later systems\\
+L1, 6 Mar 2026 & 20 & 23,235 & 773 & Version 1.1, 10 later systems\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Counts of archived rows before system selection. Human rows are
+excluded. Machine records can recur across vintages. These 82,242 machine
+rows measure processing volume. A further 40,836 rows in a January snapshot
+are used only for a provenance check in Section~\ref{sec:cross}.}
+\end{center}
+
+The duration variable usually comes from the geometric mean time of
+successful human attempts \hs{18,22}. It excludes failed attempts from
+that average. It approximates neither a researcher's full time commitment
+nor the delay until someone else validates a result. It places AI attempts
+of different lengths on a common measure of human work.
+
+\subsection{Who enters the comparison}
+
+The training set contains 14,049 machine rows from the 11 systems in
+Figure~1 of the original study, released from February 2019 to February
+2025. The original series uses proxies for certain early systems. Their
+calendar dates index a generation of models and can precede the actual
+system tested. The final observation is Claude 3.7 Sonnet, dated
+24 February 2025.
+
+The primary test uses all six new L0 systems surviving the two exclusion
+lists in that archive after 19 March 2025. Together they supply 6,505 rows
+from three developers. The first and last are 28 and 250 days after cutoff.
+The nine other releases add 10,979 rows and three more developers.
+They include Chinese systems from DeepSeek and Moonshot. The exclusion
+lists are retrospective. A frontier shaped by an evaluator's choices
+cannot stand for the distribution of systems actually used in research.
+
+The two later suites overlap on 16 releases, six of them after cutoff.
+Four post-cutoff L1 systems have no L0 counterpart. We keep them
+separate. We match dates exactly and remove only the evaluator's
+trailing protocol label. We do not join a newer leaderboard to this
+historical panel.
+
+\statement{H5 \quad Information boundary}{The training file predates the
+test releases. Study design took place later, with knowledge of published
+trends and some release names. We fixed the plan before fitting the
+holdout outcomes. This is a retrospective out-of-time test with an internal
+record, without an external registration or an independent sample of labs.}
+\clearpage
+
+\section{Can the historical estimates be reproduced?}
+
+\noindent For alias $i$ and trial $j$, let $x_{ij}=\log_2 h_{ij}$, where $h$ is
+reference human time in minutes. The binary score is $y_{ij}$.
+Write $z_{ij}=a_i+b_i x_{ij}$. We minimise
+\begin{equation}
+ \sum_j w_{ij}\{\log(1+e^{z_{ij}})-y_{ij}z_{ij}\}
+    +\tfrac{1}{2}\lambda b_i^2 .
+ \label{eq:fit}
+\end{equation}
+Within a system, a task in a family of size $n$ receives mass proportional
+to $1/\sqrt n$, split equally across attempts. Archived weights add to
+one up to rounding. The intercept is free. For $b_i<0$, the log horizon
+at success probability $p$ is
+\begin{equation}
+ \ell_{ip}=\log_2 H_{ip}=\frac{\log[p/(1-p)]-a_i}{b_i},
+ \qquad \ell_{i,.5}-\ell_{i,.8}=\frac{\log 4}{|b_i|}.
+ \label{eq:threshold}
+\end{equation}
+We regress $\ell_{ip}$ on release day with a constant, giving each
+system equal weight. The reciprocal of a positive slope is days per
+doubling. The two slopes can differ only through the time pattern in
+reciprocal steepness, by linearity of least squares in its outcome.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Panel and vintage & Penalty & \Hth, days & \Hfi, days\\
+\midrule
+March paper, stated \hs{18} & & 213 & 212\\
+March archive, independent fit & 0.1 & 212.07 & 212.30\\
+March rows, later penalty & 0.00001 & 226.23 & 216.20\\
+L0 rows, original penalty & 0.1 & 211.89 & 212.17\\
+L0 rows, later penalty & 0.00001 & 226.15 & 216.17\\
+\midrule
+Conference paper and July v4, 12 systems \hs{19} & & 204 & 207\\
+L0 with o3, original penalty & 0.1 & 206.00 & 207.48\\
+L0 with o3, later penalty & 0.00001 & 219.34 & 211.66\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{The upper panel fixes the eleven original aliases. The lower panel
+uses the later Figure 1 roster. Every free fit passed a separate likelihood check.
+The GPT-2 80\% estimate lies below its shortest observed duration. We retain it.}
+\end{center}
+
+\textbf{Both v1 estimates pass the one-day tolerance.} With the same
+11 aliases, L0 misses the later targets by 22.15 and 9.17 days. But
+the later paper includes o3. Adding it back in a post hoc check gives
+a match at 50\% only, and only with the earlier penalty. Even there
+we find 94 minutes for o3 against the paper's 110. The exact input
+revision remains unknown. This cannot establish a paper error.
+We keep o3 outside training in all forecast tests.
+
+Barry documents a correction on 3 March 2026 to unintended shrinkage
+of the slope \hs{20}. Applying the later penalty to the original observations
+accounts for almost all the change from M to L0 in this reconstruction.
+The March fit recovers the information available then. It carries forward
+a known limitation.
+
+For the archived fit the in-sample $R^2$ values reach .983 and .980 at
+80\% and 50\%. Restricting the fit to the eight releases from 2023
+onwards gives .846 and .879, with doubling times of 197.90 and 208.90
+days. Early systems exert leverage even when the slopes look similar.
+
+\hint{The v1 text later uses 218 days for a long extrapolation on p.~18.
+We use its explicit comparison on p.~12. We did not select whichever
+number came closer to our reconstruction.}
+\clearpage
+
+\section{The starting level explains much of the miss}
+
+\noindent For the historical line $m_p(t)=\widehat{\alpha}_p+\widehat{\beta}_p t$,
+take day zero to be 19 March 2025. Let $t_*$ be the final training date.
+In addition to this line, we project the last observed log horizon unchanged,
+and project from that same level using the published rates, 213 and 212
+days per doubling. All forecasts use the information available by day zero.
+
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+& & \multicolumn{3}{c}{80\% success} & \multicolumn{3}{c}{50\% success}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+System & Date & Minutes & Fit & Anchor & Minutes & Fit & Anchor\\
+\midrule
+\HRows
+\bottomrule
+\end{tabular*}
+\captionof{table}{Each fitted L0 horizon is reported in minutes. The errors
+are log base two of the observed horizon divided by its projection. Positive
+values mean the system did better. Dates give month and day in 2025.}
+\end{center}
+
+\subsection{What was knowable at the time}
+
+At 80\% success the last system had reached 15.03 minutes. The historical
+line fitted just 7.76 minutes at its date. For each later outcome
+\begin{align}
+ \ell_p(t)-m_p(t)
+ &=\underbrace{\ell_p(t_*)-m_p(t_*)}_{\text{known level residual}} \nonumber\\
+ &\quad+\underbrace{\ell_p(t)-\ell_p(t_*)-\widehat{\beta}_p(t-t_*)}
+                 _{\text{departure since the last observation}} .
+ \label{eq:decompose}
+\end{align}
+Across the six systems, the mean signed error of 1.099 doublings at
+80\% splits into 0.953 already known and 0.146 subsequently realised.
+At 50\%, 0.883 splits into 0.539 and 0.344. Using the rounded published
+slopes changes the second terms by less than 0.004. When all 15 later
+releases count, the second terms turn negative, at $-0.361$ and $-0.262$.
+
+A high final observation can signal a permanent step, a steeper trend,
+a change in task mix, a noisy high draw or a selectively released model.
+A projection anchored at that observation uses the entire residual
+without deciding which mechanism produced it. Its short-run usefulness
+cannot identify the mechanism.
+
+\statement{H6 \quad Signed versus absolute error}{The decomposition applies
+to signed error. It also adds up to the historical line's mean absolute error
+on the six systems only because all six errors are positive. Averaging over
+the broader set breaks that coincidence.}
+\clearpage
+
+\section{A forecast must name its population and loss}
+\label{sec:stress}
+
+\noindent Our primary loss is mean absolute error in doublings at 80\%
+success. A one-unit error is a factor of two, independent of direction.
+We treated half a doubling, a factor of $\sqrt 2$, as material before fitting.
+A robust win over persistence requires a gain of at least half a doubling on
+both primary-cohort standards, plus no reversal when including all releases
+or omitting releases. We also examine developer omissions.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{6 selected} & \multicolumn{2}{c}{All 15}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Method & 80\% & 50\% & 80\% & 50\%\\
+\midrule
+Last level & .973 & 1.171 & .817 & .820\\
+Historical line & 1.099 & .883 & .895 & .731\\
+Line fitted from 2023 & .942 & .782 & .825 & .697\\
+Reported rate from last level & .265 & .343 & .625 & .568\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Using the later penalty throughout}}\\
+Last level & .605 & 1.184 & .696 & .824\\
+Historical line & .806 & .859 & .767 & .722\\
+Reported rate from last level & .324 & .356 & .791 & .569\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Mean absolute error. The bottom panel reprocesses original
+observations with the corrected estimator. Its final row remains anchored to the
+published doubling rates to isolate the change in the starting level.}
+\end{center}
+
+The historical line fails the primary criterion at both thresholds.
+Its error relative to persistence is 1.129 at 80\% and 0.755 at 50\%.
+Leaving out one test system at a time changes the 80\% advantage of
+the line from $-0.217$ to $-0.008$ doublings. Leaving out a training system
+gives a much wider range, $-0.157$ to $+0.988$. Removing the latest
+observation also moves the persistence baseline.
+
+The anchored alternative clears the half-doubling threshold in the
+six-system historical comparison. It keeps a positive gain for all
+15 and after individual release omissions. Its advantage is fragile.
+Omitting Anthropic from the 15 changes its 80\% gain to $-0.051$.
+With the later estimator throughout, the gain on six falls to 0.281.
+With the early estimator throughout it is 0.418. Equal weight per task
+and the later estimator reduce it to 0.097. The original rule passes for
+the anchored method under the historical calculation, then fails when
+we measure past and future outcomes in the same way.
+
+
+At least one claim is therefore firmer than the exact ordering of methods.
+\textbf{Extrapolating a rate without specifying which level to project
+can move the result by more than the materiality threshold.}
+
+\hint{Each release has equal weight. In an exploratory reweighting, giving
+each of the six developers equal mass among all 15 systems yields anchored
+errors of .777 and .746 versus flat errors of .619 and .704. Neither weighting
+represents market share, employment or world research expenditure.}
+\clearpage
+
+\section{What if the fitted success curve is wrong?}
+
+\noindent A measured horizon inverts a curve fitted to heterogeneous tasks.
+Inversion amplifies small probability errors where the curve is shallow.
+Nguyen and Fithian report that on their sample the estimated mapping
+from log human time to AI difficulty is nearly flat from two to thirty
+minutes \hs{21}. Many of our 80\% horizons lie there. An observed gain
+of two doublings need not represent the same underlying improvement
+in different parts of the curve.
+
+\subsection{A restriction that changes the conclusion}
+
+Barry finds that sharing a slope across systems can improve prediction
+of answers on held-out work \hs{20}. We therefore conducted a further,
+exploratory check. We estimated one slope from the 11 original systems,
+retaining a separate intercept for each. We kept that slope fixed at
+$-0.704$ and estimated only a level for each later system. No later
+attempt entered the common slope.
+
+Equation~\eqref{eq:threshold} now forces every pair of log horizons to differ
+by the same constant. Both historical trends must have the same slope.
+Because the regressions include an intercept, each system's forecast error
+must also coincide at 50\% and 80\% for the historical line and for
+persistence. Their six-system errors become .764 and 1.112 respectively.
+The historical line now wins on both thresholds, though by less than
+half a doubling. Under this restriction, agreement between thresholds
+is a model implication and cannot validate the restriction.
+
+\subsection{Where the ranking changes}
+
+A second AI reviewer checked the entire 50--80\% range. By
+equation~\eqref{eq:threshold}, log horizons and both the historical and
+flat projections are affine in log odds. Mean absolute errors bend only
+at individual error zeros. On six systems, both methods underpredict
+throughout. Actual outcomes therefore cancel in the difference. The
+historical advantage falls from .287 to $-.125$ doublings, reaching
+zero at 72.42\% where the forecasts agree at the mean release date.
+For all 15, one error changes sign and the ranking reverses at 71.03\%.
+Neither advantage reaches half a doubling in this exploratory check.
+
+\subsection{Score the attempts directly}
+
+Each projected pair of log horizons $(u_{50},u_{80})$ implies a
+success curve. At $x=\log_2 h$, its log odds are
+$\log(4)(x-u_{50})/(u_{80}-u_{50})$. We used those probabilities $q$ to
+score later binary outcomes with the weighted mean of $(y-q)^2$ and
+the negative Bernoulli log likelihood. Lower scores are better.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Six-system mean & Last level & Historical line & Anchored rate\\
+\midrule
+Brier loss & .1336 & .1268 & .1203\\
+Log loss, nats & .4103 & .3899 & .3740\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Post-analysis check on the same outcomes. We normalise the
+original L0 weights within each system and then average over systems.}
+\end{center}
+
+The line beats persistence for five of six systems on each score, despite
+its larger 80\% horizon error. Correctly predicting success across the
+suite and locating one point on a fitted curve answer different questions.
+With all 15 systems, the same three Brier losses are .1245, .1221 and
+.1205. The last two log losses differ by less than .0002 nats. Repeating
+this analysis on the same data cannot select and validate a new rule.
+\clearpage
+
+\section{Five extra successes can shorten a horizon}
+\label{sec:cross}
+
+\noindent A further check uncovered a reversal in the historical data.
+The 21 January and 6 March 2026 snapshots of version 1.0
+\hs{J,L} contain the same 40,836 machine rows by position, alias,
+task, human duration and weight. A total of 40,440 run identifiers
+also match. The remaining 396 positions all belong to Claude Opus 4.5
+and have a clone flag in March. We cannot establish why they changed.
+
+Five of those positions record successes where January recorded failures.
+All other binary scores agree. The five changes affect two short tasks. No individual task has
+fewer successes. The weighted share for this system rises from 74.97\%
+to 75.31\%. At a common penalty of $10^{-5}$, the fitted 80\% horizon
+rises from 31.33 to 36.04 minutes. The 50\% horizon \textbf{falls}
+from 256.71 to 246.81 minutes.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.98\linewidth,height=6.35cm,xmin=40,xmax=95,ymin=-12,ymax=44,
+ xtick={40,50,60,70,80,90,95},ytick={-10,0,10,20,30,40},
+ xlabel={Required probability of success on one attempt (\%)},
+ ylabel={Change in fitted minutes (\%)},
+ legend style={at={(0.02,0.98)},anchor=north west,draw=none,fill=white,
+ font=\sffamily\small,cells={anchor=west},row sep=2pt}]
+\addplot[thin,slate,no marks,forget plot] coordinates {(40,0) (95,0)};
+\hplot{a}{\HChange}
+\addlegendentry{Refitted slope}
+\hplot{b}{\HRestricted}
+\addlegendentry{Common slope from March 2025 data}
+\hplot{only marks,mark=*,color=ink,mark size=2pt,forget plot}{\HChangeMarks}
+\node[font=\sffamily\small,text=ink,anchor=south east] at (axis cs:80,15.5) {$+15.0\%$};
+\node[font=\sffamily\small,text=ink,anchor=north west] at (axis cs:50,-4.3) {$-3.9\%$};
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Relative change from January to March for one system, holding
+the task mix fixed. Dots mark the two headline standards and the crossing.
+The horizontal line imposes a common slope across systems. Source
+\hs{J,L,M}, \texttt{crossing.csv}.}
+\end{center}
+
+At a given log duration $x$ the change in fitted log odds is
+$.313-.0426x$. The new curve is steeper. Using unrounded coefficients
+the curves cross at 161.85 minutes and a success probability of 57.54\%.
+Beyond that duration the fitted chance falls even though the empirical
+success rate on every long task is unchanged.
+
+If we fix the slope, the intercept solves
+$\sum_j w_j\Pr(y_j=1)=\sum_j w_jy_j$. Its left side increases strictly
+in the intercept. Higher observed success then raises every log horizon
+by the same amount. Under our shared slope, every horizon grows 3.11\%.
+This restriction restores monotonicity at the price of forbidding
+changes in curve shape.
+
+\statement{Interpretation}{This is an effect of fitting and inverting a curve.
+It does not show that the system deteriorated or improved. For the six-system
+historical projection, replacing March with January at the same penalty changes
+the mean absolute 80\% error from 1.099 to 1.065 doublings.}
+\clearpage
+
+\section{Can the same scale survive a change in tests?}
+
+\noindent In January 2026 the evaluator described a move from 170 to
+228 tasks. It added 73, removed 15 and revised 53, including 26 changes
+to time estimates. It also changed the evaluation software \hs{22}. We can
+compare the same 16 dated systems across the two suites, then repeat the
+comparison using only the 128 or 129 tasks per pair with unchanged
+identifiers, family labels and human durations.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.3cm},
+ journal,width=.485\linewidth,height=6.55cm,xlabel={Version 1.0, log$_2$ minutes},
+ ytick distance=2,xtick distance=2]
+ \nextgroupplot[title={50\% success},xmin=1.5,xmax=8.5,ymin=1.5,ymax=8.5,
+ ylabel={Version 1.1, log$_2$ minutes}]
+ \addplot[thin,slate,densely dashed,no marks] coordinates {(1.5,1.5) (8.5,8.5)};
+ \hplot{only marks,color=coral,mark=o,mark size=2.2pt}{\HHalfFull}
+ \hplot{only marks,color=sea,mark=*,mark size=1.65pt}{\HHalfMatched}
+ \nextgroupplot[title={80\% success},xmin=-1,xmax=6,ymin=-1,ymax=6]
+ \addplot[thin,slate,densely dashed,no marks] coordinates {(-1,-1) (6,6)};
+ \hplot{only marks,color=coral,mark=o,mark size=2.2pt}{\HHighFull}
+ \hplot{only marks,color=sea,mark=*,mark size=1.65pt}{\HHighMatched}
+\end{groupplot}
+\end{tikzpicture}
+\captionof{figure}{Open circles represent each version's full coverage. Filled
+circles restrict both versions separately for each system. Points on the diagonal
+have the same horizon under both protocols. A unit is one doubling. Source
+\hs{L}, derived estimates in \texttt{transfer.csv}.}
+\end{center}
+
+Across all 16 systems, eight shifts at 50\% and nine shifts at 80\% reach
+half a doubling. With the restriction they fall to one and seven respectively.
+Mean absolute shifts fall from .511 to .282 at 50\%, and from .706 to .518
+at 80\%. A common duration entry need not mean the environment, task
+definition or scoring rule is unchanged. Some records recur. These
+comparisons do not isolate the causal effect of changing software.
+
+Costa estimates a slope of 1.206 when linking log horizons across a
+different seven-system panel \hs{23}. In an exploratory extension, our
+slope at 50\% is 1.286, falling to 1.035 after matching. At 80\% it falls
+from 1.295 to 1.097. Near-unit slope can coexist with large individual
+discrepancies. Both axes are measured with error.
+
+Of the six matched \emph{later} releases, five are in our primary list.
+On all six matched releases the old line's mean error at 80\% moves
+from 1.225 to 1.313 between versions. At 50\% it moves from .867 to
+1.179. Among the four unpaired later releases in L1 the corresponding
+absolute errors are 1.497 at 80\% and 1.738 at 50\%. These releases add
+a change of population to a change of protocol.
+\clearpage
+
+\section{What does a twenty-point gain buy?}
+
+\noindent Epoch's public Capabilities Index (ECI) fixes two reference
+systems at 130 and 150. Its documentation notes an approximate
+association at launch of five points with a doubling of the measured
+time horizon \hs{24}. Taken literally for those two anchors, a twenty-point
+difference would correspond to four doublings, or sixteen times the
+human duration. This is a check on the portability of a unit conversion.
+Epoch does not promise that every pair of systems obeys this rule.
+
+We use Claude 3.5 Sonnet of June 2024 and GPT-5 of August 2025.
+The October 2024 Sonnet update is a different model. Epoch assigns 150 to the GPT-5 aggregate. Its table lists both high
+and medium effort at that value. A name and date match does not establish
+identical inference budgets, prompting or tool access across evaluators.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Comparison & Earlier, min & Later, min & Doublings\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{At 50\% success}}\\
+1.0, full & 19.77 & 130.81 & 2.726\\
+1.1, full & 11.39 & 203.00 & 4.155\\
+1.0, matched & 17.96 & 122.72 & 2.773\\
+1.1, matched & 12.86 & 143.23 & 3.477\\
+\midrule
+\multicolumn{4}{@{}l}{\textit{At 80\% success}}\\
+1.0, full & 4.19 & 32.98 & 2.976\\
+1.1, full & 1.67 & 38.31 & 4.518\\
+1.0, matched & 3.63 & 28.55 & 2.976\\
+1.1, matched & 1.90 & 36.19 & 4.251\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Four-way match on 129 task records in 36 families, with family
+weights recomputed. The denominator of each ratio is re-estimated on the same
+support. Source \hs{L,24}.}
+\end{center}
+
+The 1.1 full comparison at 50\% comes close to the analogy. The 1.0
+comparison gives 6.62 times the duration instead of sixteen. Removing
+one common family at a time gives ranges of 2.58--2.89 and 3.22--3.69
+doublings across the two matched 50\% estimates. At 80\% the ranges
+are 2.64--3.73 and 3.86--4.44. These are influence diagnostics, without
+probabilistic coverage. Equal task weights leave the ordering intact.
+
+By our half-doubling criterion, full 1.1 narrowly misses the literal
+conversion at 80\% and matched 1.1 narrowly misses it at 50\%. Small
+measurement changes could reverse such classifications. The larger
+discrepancies under 1.0 survive the family omissions at 50\%.
+
+\statement{H7 \quad Conversion limits}{A single pair cannot estimate an index-wide
+slope. The same pair can show that changing the measuring procedure is enough
+to move a literal conversion materially. These are public ECI anchors. They
+cannot calibrate Anthropic's internal AECI.}
+\clearpage
+
+\section{From a success probability to economic value}
+
+\subsection{The value of a verified attempt}
+
+\noindent Let $C_H$ be the cost of completing an item to an agreed standard
+using the fallback process. Suppose an assisted attempt costs $C_A$,
+including the opportunity cost of compute. Verification costs $V$ and
+perfectly detects failure. A failed attempt additionally requires rework $D$
+before the fallback can start. All costs must be expressed in the same
+units. With true success probability $p$, the expected cost difference is
+\begin{equation}
+ C_{\rm assisted}-C_H = C_A+V+(1-p)D-pC_H .
+ \label{eq:cost}
+\end{equation}
+A short benchmark duration and high $p$ can coexist with either sign.
+If a failed attempt instead goes undetected with conditional probability
+$u$, and costs $L$ to remedy later instead of $D+C_H$ now, the difference
+changes by $(1-p)u(L-D-C_H)$. The change is positive if $L>D+C_H$
+and some failures go undetected. It can dominate if an early mistake
+invalidates later experiments. None of these costs is identified by a
+time horizon.
+
+The relevant cost of electricity, equipment, labour and foregone alternatives
+can vary sharply across sites. An API list price need not equal the
+resource cost inside a lab. An hour of active attention may be saved
+even when little elapsed time is saved, because an evaluation queue
+blocks the next stage. Parallel attempts can reduce waiting and still
+increase demand for scarce computing capacity.
+
+\subsection{Repeatability is a second dimension}
+
+Consider ten necessary checks whose individual marginal probability
+of success is .8. Without dependence assumptions, the probability that
+all ten pass is bounded by
+\[
+ \max\{0,1-10(1-.8)\} \;\leq\; \Pr(\text{all pass})\;\leq\;.8 .
+\]
+Independence would give $.8^{10}\simeq .107$. With perfectly shared
+outcomes it could be .8. A random task at a fitted threshold is weaker
+information still. Repeated attempts at the same task can have different
+probabilities from attempts at fresh tasks. Merlet's repeated-trial
+analysis targets that distinction directly \hs{25}. Our 80\% standard
+is a \emph{single}-attempt criterion. Related work by Zhao \hs{27}
+also cautions that a curve across tasks cannot, by itself, reveal how
+the risk of failure evolves during any one task.
+
+\statement{H8 \quad A feasible reversal}{For any fixed benchmark profile with
+$0<p<1$, a low-cost, perfectly verifiable use can satisfy
+$C_A+V+(1-p)D<pC_H$. A use with greater review costs can fail the same
+test. A system can therefore have an identical horizon and opposite
+effects on net input costs, even before considering demand or innovation.}
+\clearpage
+
+\section{Why the feedback rate remains unidentified}
+
+\noindent Suppose a capability index $K_t$ really did rise more rapidly.
+Write a deliberately sparse accounting equation for the gain between
+adjacent periods,
+\begin{equation}
+ G_t=K_{t+1}-K_t = B_t + \theta U_{t-d}, \qquad d>0 .
+ \label{eq:nonid}
+\end{equation}
+Here $U$ measures actual use of validated AI-derived improvements
+in subsequent research. $B_t$ includes human research, equipment,
+external knowledge and changes in measurement. Even granting perfectly
+measured $G$ and $U$, for every candidate $\theta$ the residual
+$B_t=G_t-\theta U_{t-d}$ reproduces the observed sequence. If both
+components must be nonnegative and gains positive, every $\theta$
+from zero through $\min_{U_{t-d}>0} G_t/U_{t-d}$ still works when there
+is some positive use. With no use, there is no finite upper bound.
+Additional restrictions on $B$ or independent variation in use are needed.
+
+Observational equivalence does not imply that all values are equally
+plausible. Repeated deployments raise the plausibility
+of some feedback. A measured acceleration can still arise from input
+growth alone. A flat trend can conceal feedback when finding further
+improvements becomes harder. The companion theory study treats
+returns, validation lags and constraints explicitly. No horizon estimate
+here supplies its feedback elasticity or its energy coefficients.
+If a new method halves electricity per experiment at a power-constrained
+site, it can expand the local experiment budget before any new capacity
+arrives. At a site waiting for independent review the same saving can
+leave the validation rate unchanged.
+
+\subsection{A contemporary forecast illustrates the stakes}
+
+Jones and coauthors use Anthropic data in an economic model of increasing
+research inputs, diminishing returns and AI assistance \hs{17}.
+They report fitted rates of 15.3 and 32.3 AECI points per year around
+the 2025 break. In their first two sets of scenarios, 69\% of cases
+rise above 300 by the end of 2028, starting near 186. Alternative
+calibrations of the recent speed increase move that share to 39\% or
+96\%. These are fractions of selected parameter grids. None estimates
+the probability of that outcome. The paper and the earlier lab reports
+partly share the underlying evidence.
+
+The authors illustrate the threshold with a five-point doubling analogy
+while explicitly questioning its meaning so far from the data. The
+arithmetic alone explains the sensitivity. Dividing a 114-point gap by
+five gives 22.8 doublings. A one-point change in the divisor, from five
+to six, gives 19. The implied duration multipliers differ by
+$2^{3.8}\simeq 14$. This calculation does not challenge the internal
+logic of their model. It shows why an economic interpretation of its
+terminal index requires independent evidence.
+
+\hint{The historical release test cannot adjudicate a 2028 scenario. It shows
+where even short extrapolations can break before the additional assumptions
+linking benchmark gains to research input, autonomy and the economy.}
+\clearpage
+
+\section{What would change the conclusion?}
+
+\subsection{A test of use and reuse}
+
+\noindent Before assignment, collect a register of pending research questions,
+including deferred and unsuccessful projects. Record whether the answer
+is already known to the evaluator. Stratify by research area, expected
+duration, review capacity and site. Agree on acceptance rules that credit
+valid null findings. Hold back an independent collection of comparable
+questions. A schedule of relevant events is essential.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{.21\linewidth}YY@{}}
+\toprule
+When & Comparison & Bias to address\\
+\midrule
+Before access & Record prior outcomes, computing queues, planned hires and
+expected access. & Teams may postpone hard work in anticipation of new tools.\\[3pt]
+First cohort & Randomise access timing across sufficiently separate teams
+within a lab at a common resource budget. & Shared code and staff can
+expose comparison teams. Retain assignment and measure diffusion.\\[3pt]
+Independent review & Count validated advances, time to validation and
+costs under blinded review. & Selective submission and differing review
+capacity can move accepted counts. Keep every assigned project.\\[3pt]
+Next cohort & Where feasible, randomise early access to validated improvements
+among fresh teams with a common starting tool. & Extra compute,
+trained staff and new data can travel with the improvements.
+Record them separately.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Assign recipient teams to source teams before either assignment.
+When no advance arrives, retain the assigned recipient with its starting
+tool. Let $Y_{zw}$ denote its validated output by a common date when
+the source has access $z$ and the recipient has early transfer status
+$w$. Under independent randomisation the interaction
+\[
+ (\overline Y_{11}-\overline Y_{10})-
+ (\overline Y_{01}-\overline Y_{00})
+\]
+estimates how much more valuable early transfer becomes when the
+source has improved access. This interpretation requires that spillovers
+across pairs are controlled and that transfer status moves only the
+availability of the source's outputs.
+
+ Both comparisons should retain non-use, failures and projects unfinished at cutoff. Estimate
+cumulative validated output at fixed follow-up and record restricted
+time to validation, including censored work. Conditioning on adoption
+or the subset of successful first-round teams can induce selection.
+If validated output is scarce, the second comparison may have too few
+independent recipient teams. Power must be evaluated at that level.
+
+A credible result for acceleration would show a growing rate advantage
+across several generations at a fixed real budget, surviving assessment on
+new questions, independent replication and an audit of the incremental
+validation load. Recurrent direct savings accompanied by a precisely
+estimated near-zero effect on subsequent teams would instead support
+the narrower interpretation of assistance. Neither result alone would
+identify how quickly capacity can grow across economies.
+
+\statement{H9 \quad Global scope}{Track site of use, equipment ownership,
+researcher location and destination of the validated output separately.
+Public systems cross borders. Release aliases cannot identify where gains
+accrue or which workers bear adjustment costs. No population, employment
+or GDP share can be estimated from this panel.}
+\clearpage
+
+\section{Audit record and remaining uncertainty}
+
+\subsection{Replication unit}
+
+\noindent \texttt{inputs.csv} identifies all eleven public files from three
+Git snapshots, with byte counts, Git blob IDs and SHA-256 digests.
+\texttt{extract.py} independently estimates the curves in
+equation~\eqref{eq:fit}. Numerical checks use bisection for the intercept
+and bracket the profile derivative on both sides of the estimated slope.
+The release-date calculations are reconstructed separately from the
+serialized coefficients. \texttt{verify.py} regenerates every second-stage
+table and all three figures' coordinates without access to the trial files.
+The full check additionally requires the upstream public inputs.
+
+\subsection{Records that warrant caution}
+
+\begin{itemize}
+\item Human durations and scores can change across snapshots. Among the
+original 11 retained aliases, the count of common task identifiers with
+a different human duration is three or four per alias. Of 8,081 run IDs
+matched within those aliases between M and L0, 23 differ in score
+and 355 differ in task metadata including duration. Adjacent vintages
+cannot serve as independent replications.
+\item Of 798 L0 records for Claude Opus 4.5, 396 carry a clone flag.
+They cover 66 short tasks absent from its unflagged subset. Removing
+them and recomputing weights changes the primary 80\% mean absolute
+error from 1.099 to 1.103 doublings. This changes support as well as
+the rows. The origin of the flags remains unresolved.
+\item The published March interval of 171--249 days for the 50\% doubling
+time characterises the source's resampling exercise. It is not predictive
+coverage for future systems. Here the main estimates describe a finite
+set of dated releases. Shared developers, common questions and a short
+test period preclude treating systems or repeated trials as independent
+draws from a world population.
+\end{itemize}
+
+\subsection{Sequence and scope}
+
+\texttt{design.md} fixes the main analyses. \texttt{amendment.md} adds
+the anchor comparison and matched support before outcome fitting.
+The analysis of probability loss, the decomposition, equal-developer
+weighting, the comparison to Costa, the clone check and common-slope
+fits followed inspection of the main results. The later Figure 1 and
+January comparisons, including the crossing, are also exploratory.
+No forecast is promoted
+to a new primary method after seeing those results. The checksums
+record document content without supplying an external timestamp.
+
+\hint{The evidence search was targeted. Queries, exclusions, version notes,
+source dependence, limitations and unresolved objections accompany this
+chapter. A second AI reviewer reconstructed the forecast and crossing
+from aggregate coefficients before reading the results. A subsequent
+check of all 100 archival fits used independent score equations and
+the raw records. Human review, a panel identifying the causal effect
+and a prospective test remain open.}
+\clearpage
+
+\section*{Source guide \enspace / \enspace Research outcomes}
+
+\noindent Each title or description below links to its source. The accompanying
+\texttt{evidence.md} separates reports by the original developers from
+external evaluations, tracks revisions and identifies which estimates share
+inputs. All sources accessed 15 December 2026 UTC.
+
+\subsection*{Boundaries and direct tests}
+\begingroup\small\setlength{\parskip}{5pt}
+\docref{1}{https://doi.org/10.1787/fba501fc-en}{OECD (2025).
+\emph{Implications of Software Development for R\&D Measurement}.
+Technical paper, June. See Table 2 on Frascati criteria and the examples of
+uncertainty in software development.}
+\docref{2}{https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/}{Google DeepMind (2025).
+\emph{AlphaEvolve}. Corporate research report, section on Gemini training.}
+\docref{3}{https://arxiv.org/abs/2609.26457}{Srikanth, D., Zhao, B., Xu, D., Wu, Y.,
+and Jiang, Z. (2026). \emph{Recursive self-improvement of AI research agents}.
+Weco AI preprint. See pp.~2, 5, 13 and 24, Tables 1--2.}
+\docref{4}{https://doi.org/10.1038/s41586-026-10265-5}{Lu, C., et al. (2026).
+\emph{Towards end-to-end automation of AI research}. Nature 651,
+914--919. See the discussion preceding Figure 2 and the competing interests.}
+\docref{5}{https://arxiv.org/abs/2607.27191v2}{Kirgis, P., et al. (2026). \emph{Can
+AI agents conduct open-ended AI research?} Two case studies. Preprint v2,
+7 August, manuscript dated 10 August. See summary, author evaluations and funding on p.~20.}
+\docref{6}{https://epoch.ai/publications/innovationeval}{Owen, D. (2026).
+\emph{Can AI automate AI R\&D yet?} Epoch AI, InnovationEval,
+7 October, updated 10 December. See results and assessment of scope.}
+\docref{7}{https://arxiv.org/abs/2411.15114v2}{Wijk, H., et al. (2025). \emph{RE-Bench}.
+Preprint v2, summary comparison of agents and expert baselines across budgets.}
+\docref{8}{https://arxiv.org/abs/2412.17866}{Toner-Rodgers, A.
+\emph{Artificial Intelligence, Scientific Discovery, and Product Innovation}.
+Withdrawn record, May 2025.}
+\noindent\hspace*{2.8em}\href{https://economics.mit.edu/news/assuring-accurate-research-record}{MIT Economics, 16 May 2025. Withdrawal request and institutional statement.}
+
+\subsection*{Assistance and work inside firms}
+\docref{9}{https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/}{Bravansky, M., and Mahamud, K. (2026). \emph{Measuring AI
+Uplift on a Fixed Research Task}. METR note, 30 November, summary
+and recruitment.}
+\docref{10}{https://arxiv.org/abs/2507.09089v2}{Becker, J., et al. (2025).
+\emph{Measuring the Impact of Early-2025 AI on Experienced Open-Source
+Developer Productivity}. Preprint v2.}
+\noindent\hspace*{2.8em}\href{https://metr.org/blog/2026-02-24-uplift-update/}{METR (2026). Follow-up estimates and selection concerns, 24 February.}
+\docref{11}{https://openai.com/index/research-acceleration-jagged-frontier/}{OpenAI
+(2026). \emph{Research acceleration}. November 18 update on delegation
+and success without intervention.}
+\docref{12}{https://www.anthropic.com/institute/measuring-pace-of-ai-development}{Favaro, M., and Wright, P. (2026).
+\emph{Measurements for understanding the pace of AI development inside
+frontier labs}. Anthropic. Measure 1 and methods.}
+\docref{13}{https://arxiv.org/abs/2603.03992}{Chan, A., et al. (2026).
+\emph{Measuring AI R\&D Automation}. GovAI and Oxford. Measurement proposal.}
+\endgroup
+\clearpage
+
+\section*{Source guide \enspace / \enspace Rates and measurement}
+
+\begingroup\linespread{1.00}\small\setlength{\parskip}{3pt}
+\subsection*{Internal and public capability trends}
+\docref{14}{https://metr.org/anthropic-ai-rd-acceleration-assessment-oct-2026.pdf}{METR (2026). \emph{Independent Assessment of AI R\&D Acceleration
+at Anthropic in October 2026}. Executive summary, AECI methodology,
+global link comparison on p.~24, process and conflict disclosures.}
+\docref{15}{https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf}{Anthropic (2026). \emph{December 2026 AI R\&D Risk Update}.
+Figure 2.1.1.A, footnote 4, Section 2.2.2 and Tables 2.3.A--B.}
+\docref{16}{https://metr.org/blog/2026-11-20-q4-2026-capability-update/}{METR (2026). Public model capability update, 20 November. See
+Appendix H, Figures 54--55, breakpoint and calibration comparisons.}
+\docref{17}{https://www.anthropic.com/research/working-papers/2026-04/recursive-self-improvement-and-the-pace-of-ai-progress.pdf}{Jones,
+C. I., Hermle, J., Jones, B. F., Korinek, A., Tonetti, C., and McCrory, P.
+(2026). \emph{Recursive Self-Improvement and the Pace of AI Progress}.
+Anthropic Institute Working Paper 2026-04, 10 December. Figures 1--2,
+pp.~5--6, including footnotes.}
+
+\subsection*{Horizon estimates and independent critiques}
+\docref{18}{https://arxiv.org/pdf/2503.14499v1}{Kwa, T., et al. (2025).
+\emph{Measuring AI Ability to Complete Long Tasks}. Preprint v1, 18 March.
+Figure 1, Sections 4.2 and 4.2.1.}
+\docref{19}{https://arxiv.org/pdf/2503.14499v4}{Kwa, T., et al.
+\emph{Measuring AI Ability to Complete Long Software Tasks}. Preprint
+v4, 10 July 2026, pp.~6--7.}
+\noindent\hspace*{2.8em}\href{https://proceedings.neurips.cc/paper_files/paper/2025/file/85069585133c4c168c865e65d72e9775-Paper-Conference.pdf}{NeurIPS 2025 version. See also Appendix J for the public code location.}
+\docref{20}{https://metr.org/notes/2026-03-20-impact-of-modelling-assumptions-on-time-horizon-results/}{Barry, A. (2026). \emph{Impact of modeling
+assumptions on time horizon results}. METR note, 20 March, correction
+and fixed-slope comparisons.}
+\docref{21}{https://arxiv.org/html/2610.12466v1}{Nguyen, D. T., and Fithian, W.
+(2026). \emph{On the estimation and validity of AI time horizons}.
+Preprint, 8 October. Spline comparisons and proper scoring rules.}
+\docref{22}{https://metr.org/blog/2026-01-29-time-horizon-1-1/}{METR (2026).
+\emph{Time Horizon 1.1}. 29 January. Changes in coverage and protocol.}
+\noindent\hspace*{2.8em}\href{https://metr.org/time-horizons/}{Measurement definitions and limitations in the evaluator's FAQ.}
+\docref{23}{https://arxiv.org/abs/2608.14903}{Costa, F. F. (2026).
+\emph{Frontier AI Forecasting Has a Measurement Problem}. Section 6,
+Figure 4. Preprint, 14 August.}
+\docref{24}{https://epoch.ai/eci}{Epoch AI. \emph{Epoch Capabilities Index}.
+FAQ on scaling and the launch comparison. Exact calibration and
+system dates are linked in the evidence record.}
+\docref{25}{https://zenodo.org/records/23510553}{Merlet Echavarria, A. A. (2026).
+\emph{The Reliability Gap}. Version 1 replication package metadata,
+20 October. The repeated-trial estimand is used for comparison only.}
+\docref{26}{https://arxiv.org/abs/2602.15112v2}{Garikaparthi, A.,
+Patwardhan, M., and Cohan, A. (2026). \emph{ResearchGym}. Workshop
+paper, v2, pp.~1--2 and Table 3.}
+\docref{27}{https://arxiv.org/abs/2611.32415}{Zhao, R. (2026).
+\emph{Within-task hazards of AI agents}. Preprint, 24 November.
+Abstract only.}
+\subsection*{Pinned inputs}
+\docref{M}{https://github.com/METR/eval-analysis-public/tree/2cd6540cb56bd3bf33fff1afcb78a4251352a4bc}{METR public evaluation archive. Revision 2cd6540, 19 March 2025 UTC.}
+\docref{J}{https://github.com/METR/eval-analysis-public/tree/52d6b564d243aeb7531f1cbdc7c33a5a2cc98aaf}{Same archive. Revision 52d6b56, 21 January 2026 UTC, report 1.0.}
+\docref{L}{https://github.com/METR/eval-analysis-public/tree/52cb829c7a2efb2d659285c4b1768d191d97f8d2}{Same archive. Revision 52cb829, 6 March 2026 UTC, reports 1.0 and 1.1.}
+\endgroup
+\end{document}

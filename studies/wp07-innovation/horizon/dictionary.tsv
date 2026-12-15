@@ -1,0 +1,263 @@
+file	field	type	unit	nullable	definition
+data/deletions.csv	block	integer	omission ID	0	One common family removed at a time, same anonymous index across both anchor systems and protocols
+data/deletions.csv	vintage	text	vintage	0	M, L0 or L1 as specified in dictionary.md
+data/deletions.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+data/deletions.csv	intercept	float	log odds	0	Fitted natural log odds at one minute
+data/deletions.csv	slope	float	log odds per doubling	0	Logistic coefficient on log base two human minutes
+data/january.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+data/january.csv	runs	integer	rows	0	Machine attempts retained after the indicated restriction
+data/january.csv	same_id	integer	rows	0	Run identifiers common to both snapshots for the same alias
+data/january.csv	flagged	integer	rows	0	L0 clone markers on positions compared with J
+data/january.csv	changed_scores	integer	positions	0	Positional binary score changes between J and L0 including replacements
+data/january.csv	from_zero	integer	positions	0	Positional changes from failure in J to success in L0
+data/january.csv	changed_tasks	integer	tasks	0	Distinct task identifiers with a positional score change
+data/january.csv	max_minutes	float	minutes	1	Longest duration among changed positions, blank if none
+data/january.csv	old_success	float	share	0	Weighted binary success in J and L0 respectively, divided by total weight
+data/january.csv	new_success	float	share	0	Weighted binary success in J and L0 respectively, divided by total weight
+data/january.csv	early_penalty	float	loss coefficient	0	Upstream January coefficient, supplied for comparison
+data/january.csv	compared_penalty	float	loss coefficient	0	Common later penalty applied to both J and L0 files
+data/january.csv	intercept	float	log odds	0	Fitted natural log odds at one minute
+data/january.csv	slope	float	log odds per doubling	0	Logistic coefficient on log base two human minutes
+data/losses.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+data/losses.csv	primary	binary	flag	0	One if the normalised system key belongs to the six L0 primary test aliases
+data/losses.csv	method	text	projection	0	ols, published or flat projection, see dictionary.md
+data/losses.csv	brier	float	squared probability	0	Mean squared probability loss with task weights
+data/losses.csv	nll	float	nats	0	Weighted Bernoulli negative log likelihood with natural logarithms
+data/offset.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+data/offset.csv	intercept	float	log odds	0	Fitted natural log odds at one minute
+data/offset.csv	slope	float	log odds per doubling	0	Logistic coefficient on log base two human minutes
+data/overlap.csv	a	text	vintage	0	First archive in a comparison
+data/overlap.csv	b	text	vintage	0	Second archive in a comparison
+data/overlap.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+data/overlap.csv	rows_a	integer	rows	0	Number of machine attempts in the indicated vintage
+data/overlap.csv	rows_b	integer	rows	0	Number of machine attempts in the indicated vintage
+data/overlap.csv	same_id	integer	rows	0	Run identifiers common to both snapshots for the same alias
+data/overlap.csv	different_scores	integer	rows	0	Common run identifiers with changed binary score
+data/overlap.csv	different_cell	integer	rows	0	Common run identifiers with changed task, family or human duration
+data/overlap.csv	tasks_a	integer	tasks	0	Task counts by vintage or by protocol under the stated restriction
+data/overlap.csv	tasks_b	integer	tasks	0	Task counts by vintage or by protocol under the stated restriction
+data/overlap.csv	same_task_id	integer	tasks	0	Distinct task identifiers observed in both vintage records for the same system
+data/overlap.csv	recoded_minutes	integer	tasks	0	Shared task identifiers with changed reference duration
+data/overlap.csv	same_cell	integer	cells	0	Common task identifier, family and duration triples
+data/overlap.csv	same_cell_known_version	integer	cells	0	Common triples also sharing a nonmissing task version
+data/overlap.csv	families	integer	families	0	Distinct families in the common task cell set
+data/profiles.csv	vintage	text	vintage	0	M, L0 or L1 as specified in dictionary.md
+data/profiles.csv	alias	text	system	0	Exact evaluator alias including protocol suffix
+data/profiles.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+data/profiles.csv	released	date	ISO day	0	Archived date including proxy dates for early systems
+data/profiles.csv	listed_exclusion	binary	flag	0	One if named in an applicable evaluator exclusion list
+data/profiles.csv	scope	text	support	0	All available, paired, anchor or unflagged task coverage
+data/profiles.csv	spec	text	method	0	Weight and penalty treatment, or shared slope diagnostic
+data/profiles.csv	runs	integer	rows	0	Machine attempts retained after the indicated restriction
+data/profiles.csv	cloned_flags	integer	rows	0	Count of truthy clone markers, including zero when the field is absent
+data/profiles.csv	tasks	integer	tasks	0	Distinct task identifiers in scope
+data/profiles.csv	families	integer	families	0	Distinct task families in scope
+data/profiles.csv	minimum	float	minutes	0	Smallest recorded human duration in scope
+data/profiles.csv	maximum	float	minutes	0	Largest recorded human duration in scope
+data/profiles.csv	mass	float	weight sum	0	Sum of weights entering equation 1
+data/profiles.csv	penalty	float	loss coefficient	0	Coefficient lambda on half the squared slope in equation 1
+data/profiles.csv	intercept	float	log odds	0	Fitted natural log odds at one minute
+data/profiles.csv	slope	float	log odds per doubling	0	Logistic coefficient on log base two human minutes
+data/shared.csv	vintage	text	vintage	0	M, L0 or L1 as specified in dictionary.md
+data/shared.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+data/shared.csv	intercept	float	log odds	0	Fitted natural log odds at one minute
+data/shared.csv	slope	float	log odds per doubling	0	Logistic coefficient on log base two human minutes
+inputs.csv	file	text	filename	0	Local short name for the exact input bytes
+inputs.csv	bytes	integer	bytes	0	Expected byte count
+inputs.csv	lines	integer	lines	0	Line count using splitlines on the exact binary file
+inputs.csv	sha256	text	hex	0	SHA-256 of raw bytes including line endings
+inputs.csv	git_blob	text	hex	0	Git SHA-1 with blob header and NUL separator
+inputs.csv	commit	text	hex	0	Pinned upstream revision
+inputs.csv	path	text	path	0	Path under METR/eval-analysis-public at the indicated revision
+screen.tsv	item	text	record ID	0	Normalised result key number
+screen.tsv	normalized_key	text	discovery key	0	Normalised result locator or labelled unverified redirect, see evidence.md
+screen.tsv	returns	integer	results	0	Raw appearances of this discovery key across and within batches
+screen.tsv	batches_repeated_if_duplicated	text	batch IDs	0	Space-separated sequence of all batch appearances including duplicates
+screen.tsv	status	text	screening code	0	Manual decision recorded in evidence.md
+screen.tsv	family	text	family ID	1	Chapter source or auxiliary group when assigned
+screen.tsv	note	text	screening comment	1	Optional neighbouring topic or access limitation
+search.tsv	batch	text	batch ID	0	Search group ID, ordered as recorded
+search.tsv	date_utc	date	ISO day	0	Day of search in UTC
+search.tsv	route	text	index	0	Web or indexed arXiv full text
+search.tsv	token_budget	integer	tokens	0	Requested retrieval size for the entire query group
+search.tsv	queries	integer	strings	0	Number of non-empty strings in batch
+search.tsv	returned	integer	results	0	Number of discovery records returned in this batch before deduplication
+search.tsv	query_1	text	literal string	0	Actual query including operator and domain restrictions, blank where unused
+search.tsv	query_2	text	literal string	1	Actual query including operator and domain restrictions, blank where unused
+search.tsv	query_3	text	literal string	1	Actual query including operator and domain restrictions, blank where unused
+tables/balanced.csv	group	text	cohort	0	Evaluation cohort with optional estimator suffix, see dictionary.md
+tables/balanced.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/balanced.csv	method	text	projection	0	ols, published or flat projection, see dictionary.md
+tables/balanced.csv	labs	integer	developers	0	Number of distinct developer labels receiving equal weight
+tables/balanced.csv	mae	float	doublings	0	Mean absolute forecast error under stated weighting
+tables/balanced.csv	signed_mean	float	doublings	0	Mean signed error, positive for observations above the projection
+tables/bridge.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/bridge.csv	scope	text	support	0	All available, paired, anchor or unflagged task coverage
+tables/bridge.csv	n	integer	systems	0	Number of releases entering the reported calculation
+tables/bridge.csv	slope	float	log to log	0	OLS slope of log2 L1 minutes on log2 L0 minutes with intercept
+tables/bridge.csv	drop_min	float	log to log	0	Smallest linking slope dropping one system at a time
+tables/bridge.csv	drop_max	float	log to log	0	Largest linking slope dropping one system at a time
+tables/bridge.csv	mean_change	float	doublings	0	Average signed L1 minus L0 log duration
+tables/bridge.csv	abs_change	float	doublings	0	Average absolute L1 versus L0 difference in log duration
+tables/bridge.csv	material	integer	systems	0	Number of shifts at least half a doubling in magnitude
+tables/common.csv	spec	text	method	0	Weight and penalty treatment, or shared slope diagnostic
+tables/common.csv	group	text	cohort	0	Evaluation cohort with optional estimator suffix, see dictionary.md
+tables/common.csv	method	text	projection	0	ols, published or flat projection, see dictionary.md
+tables/common.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/common.csv	fit_days	float	days per doubling	0	OLS doubling time for the support and estimator, shown for every method
+tables/common.csv	n	integer	systems	0	Number of releases entering the reported calculation
+tables/common.csv	mae	float	doublings	0	Mean absolute forecast error under stated weighting
+tables/common.csv	signed_mean	float	doublings	0	Mean signed error, positive for observations above the projection
+tables/common.csv	signed_median	float	doublings	0	Median signed error
+tables/common.csv	flat_mae	float	doublings	0	Matched persistence mean absolute error
+tables/common.csv	ratio	float	factor	0	Mean absolute error divided by the corresponding persistence loss
+tables/common.csv	gain	float	doublings	0	Persistence mean absolute error minus method mean absolute error
+tables/common.csv	over_half	integer	systems	0	Number of absolute errors at least half a doubling
+tables/common.csv	positive	integer	systems	0	Number of strictly positive signed errors
+tables/crossing.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/crossing.csv	january	float	minutes	0	Fitted horizons using J or L0 with the same later penalty
+tables/crossing.csv	march	float	minutes	0	Fitted horizons using J or L0 with the same later penalty
+tables/crossing.csv	percent	float	percent	0	March relative to January, unrestricted slopes, 100 times ratio minus 100
+tables/crossing.csv	shared_january	float	minutes	0	Fitted horizons for J and L0 with common slope from M
+tables/crossing.csv	shared_march	float	minutes	0	Fitted horizons for J and L0 with common slope from M
+tables/crossing.csv	shared_percent	float	percent	0	March relative to January with the common slope, 100 times ratio minus 100
+tables/crossing.csv	pivot	binary	flag	0	One for the analytical intersection of unrestricted curves
+tables/errors.csv	group	text	cohort	0	Evaluation cohort with optional estimator suffix, see dictionary.md
+tables/errors.csv	method	text	projection	0	ols, published or flat projection, see dictionary.md
+tables/errors.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/errors.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+tables/errors.csv	provider	text	developer	0	System family label assigned by the membership rule
+tables/errors.csv	day	integer	days	0	Release date minus 19 March 2025
+tables/errors.csv	released	date	ISO day	0	Archived date including proxy dates for early systems
+tables/errors.csv	primary	binary	flag	0	One if the normalised system key belongs to the six L0 primary test aliases
+tables/errors.csv	actual	float	minutes	0	Fitted duration for the test alias
+tables/errors.csv	prediction	float	minutes	0	Projected duration at the test alias release date
+tables/errors.csv	error	float	doublings	0	Log base two of fitted duration over projection
+tables/errors.csv	absolute	float	doublings	0	Absolute value of signed error
+tables/errors.csv	factor	float	factor	0	Fitted test duration divided by projection
+tables/level_change.csv	group	text	cohort	0	Evaluation cohort with optional estimator suffix, see dictionary.md
+tables/level_change.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/level_change.csv	last_residual	float	doublings	0	Last training outcome minus historical line at its date
+tables/level_change.csv	after_last	float	doublings	0	Mean subsequent signed change relative to the unrounded fitted slope from the last observation
+tables/level_change.csv	published_mean	float	doublings	0	Mean signed error after anchoring the published rate at the last observation
+tables/level_change.csv	round_term	float	doublings	0	After-last error using unrounded slope minus published-rate error
+tables/level_change.csv	mean_error	float	doublings	0	Mean signed historical-line error including the last residual
+tables/levels.csv	vintage	text	vintage	0	M, L0 or L1 as specified in dictionary.md
+tables/levels.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+tables/levels.csv	provider	text	developer	0	System family label assigned by the membership rule
+tables/levels.csv	day	integer	days	0	Release date minus 19 March 2025
+tables/levels.csv	released	date	ISO day	0	Archived date including proxy dates for early systems
+tables/levels.csv	listed	binary	flag	0	One if named in an applicable evaluator exclusion list
+tables/levels.csv	selected	binary	flag	0	One for the eleven M training or six L0 primary test aliases, zero otherwise
+tables/levels.csv	log50	float	log2 minutes	0	Inverse fitted curve at the indicated percentage probability
+tables/levels.csv	log80	float	log2 minutes	0	Inverse fitted curve at the indicated percentage probability
+tables/levels.csv	minutes50	float	minutes	0	Fitted threshold duration at the indicated percentage probability
+tables/levels.csv	minutes80	float	minutes	0	Fitted threshold duration at the indicated percentage probability
+tables/levels.csv	ratio	float	factor	0	System 50% threshold divided by 80% threshold
+tables/levels.csv	below50	binary	flag	0	One for a fitted threshold below the shortest observed duration
+tables/levels.csv	below80	binary	flag	0	One for a fitted threshold below the shortest observed duration
+tables/levels.csv	above50	binary	flag	0	One for a fitted threshold above the longest observed duration
+tables/levels.csv	above80	binary	flag	0	One for a fitted threshold above the longest observed duration
+tables/omissions.csv	group	text	cohort	0	Evaluation cohort with optional estimator suffix, see dictionary.md
+tables/omissions.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/omissions.csv	method	text	projection	0	ols, published or flat projection, see dictionary.md
+tables/omissions.csv	omit	text	omission type	0	Training release, test release or provider of test releases removed
+tables/omissions.csv	name	text	omission label	0	Omitted alias or test developer
+tables/omissions.csv	fit_days	float	days per doubling	0	Projection doubling time in the specified training or published method
+tables/omissions.csv	n	integer	systems	0	Number of releases entering the reported calculation
+tables/omissions.csv	mae	float	doublings	0	Mean absolute forecast error under stated weighting
+tables/omissions.csv	signed_mean	float	doublings	0	Mean signed error, positive for observations above the projection
+tables/omissions.csv	signed_median	float	doublings	0	Median signed error
+tables/omissions.csv	flat_mae	float	doublings	0	Matched persistence mean absolute error
+tables/omissions.csv	ratio	float	factor	0	Mean absolute error divided by the corresponding persistence loss
+tables/omissions.csv	gain	float	doublings	0	Persistence mean absolute error minus method mean absolute error
+tables/omissions.csv	over_half	integer	systems	0	Number of absolute errors at least half a doubling
+tables/omissions.csv	positive	integer	systems	0	Number of strictly positive signed errors
+tables/proper.csv	group	text	cohort	0	Evaluation cohort with optional estimator suffix, see dictionary.md
+tables/proper.csv	score	text	loss type	0	Brier loss or Bernoulli log loss
+tables/proper.csv	method	text	projection	0	ols, published or flat projection, see dictionary.md
+tables/proper.csv	n	integer	systems	0	Number of releases entering the reported calculation
+tables/proper.csv	mean_loss	float	squared probability or nats	0	Mean across systems of within-system weighted loss
+tables/proper.csv	gain	float	squared probability or nats	0	Mean loss under persistence minus the reported mean loss
+tables/proper.csv	lower	integer	systems	0	Count with strictly smaller loss than persistence
+tables/revision.csv	spec	text	method	0	Weight and penalty treatment, or shared slope diagnostic
+tables/revision.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/revision.csv	fixed_days	float	days per doubling	0	Fitted doubling time for the original eleven or later twelve-system Figure 1 roster
+tables/revision.csv	figure_days	float	days per doubling	0	Fitted doubling time for the original eleven or later twelve-system Figure 1 roster
+tables/revision.csv	membership_change	float	days per doubling	0	Twelve-system fit minus eleven-system fit
+tables/revision.csv	target	integer	days per doubling	0	Published target for the indicated vintage and probability, blank without a specified comparison
+tables/revision.csv	delta	float	days per doubling	0	Estimated doubling time minus the relevant published target
+tables/revision.csv	pass_1d	binary	flag	0	One for absolute target discrepancy of at most one day
+tables/revision.csv	extra_minutes	float	minutes	0	Fitted o3 duration at the stated probability
+tables/scores.csv	group	text	cohort	0	Evaluation cohort with optional estimator suffix, see dictionary.md
+tables/scores.csv	method	text	projection	0	ols, published or flat projection, see dictionary.md
+tables/scores.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/scores.csv	fit_n	integer	systems	0	Number of aliases available to the projection, even if only the last level is used
+tables/scores.csv	n	integer	systems	0	Number of releases entering the reported calculation
+tables/scores.csv	mae	float	doublings	0	Mean absolute forecast error under stated weighting
+tables/scores.csv	signed_mean	float	doublings	0	Mean signed error, positive for observations above the projection
+tables/scores.csv	signed_median	float	doublings	0	Median signed error
+tables/scores.csv	flat_mae	float	doublings	0	Matched persistence mean absolute error
+tables/scores.csv	ratio	float	factor	0	Mean absolute error divided by the corresponding persistence loss
+tables/scores.csv	gain	float	doublings	0	Persistence mean absolute error minus method mean absolute error
+tables/scores.csv	over_half	integer	systems	0	Number of absolute errors at least half a doubling
+tables/scores.csv	positive	integer	systems	0	Number of strictly positive signed errors
+tables/transfer.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+tables/transfer.csv	post	binary	flag	0	One for releases strictly after cutoff
+tables/transfer.csv	primary	binary	flag	0	One if the normalised system key belongs to the six L0 primary test aliases
+tables/transfer.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/transfer.csv	scope	text	support	0	All available, paired, anchor or unflagged task coverage
+tables/transfer.csv	tasks_a	integer	tasks	0	Task counts by vintage or by protocol under the stated restriction
+tables/transfer.csv	tasks_b	integer	tasks	0	Task counts by vintage or by protocol under the stated restriction
+tables/transfer.csv	l0	float	minutes	0	Fitted thresholds in the two versions under stated support restriction
+tables/transfer.csv	l1	float	minutes	0	Fitted thresholds in the two versions under stated support restriction
+tables/transfer.csv	change	float	doublings	0	Log base two of L1 over L0 for a matched release
+tables/transfer.csv	material	binary	flag	0	One if absolute shift or discrepancy reaches half a doubling
+tables/translation.csv	vintage	text	vintage	0	M, L0 or L1 as specified in dictionary.md
+tables/translation.csv	scope	text	support	0	All available, paired, anchor or unflagged task coverage
+tables/translation.csv	spec	text	method	0	Weight and penalty treatment, or shared slope diagnostic
+tables/translation.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/translation.csv	low	float	minutes	0	Estimated threshold for the 130 and 150 ECI anchor respectively
+tables/translation.csv	high	float	minutes	0	Estimated threshold for the 130 and 150 ECI anchor respectively
+tables/translation.csv	factor	float	factor	0	Threshold for the high anchor divided by the low anchor
+tables/translation.csv	doublings	float	doublings	0	Log base two of the high anchor divided by the low anchor
+tables/translation.csv	delta	float	doublings	0	Anchor difference minus four doublings
+tables/translation.csv	points	float	ECI points per doubling	0	Twenty public index points divided by positive anchor change in doublings
+tables/translation.csv	material	binary	flag	0	One if absolute shift or discrepancy reaches half a doubling
+tables/translation.csv	deletions	integer	families	0	Number of common family omissions, zero when omitted by design
+tables/translation.csv	drop_min	float	doublings	1	Minimum and maximum difference between anchors after dropping a common task family
+tables/translation.csv	drop_max	float	doublings	1	Minimum and maximum difference between anchors after dropping a common task family
+tables/trends.csv	vintage	text	vintage	0	M, L0 or L1 as specified in dictionary.md
+tables/trends.csv	spec	text	method	0	Weight and penalty treatment, or shared slope diagnostic
+tables/trends.csv	period	text	training period	0	All fixed aliases or the subset dated from 2023 onwards
+tables/trends.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/trends.csv	n	integer	systems	0	Number of releases entering the reported calculation
+tables/trends.csv	at_cutoff	float	log2 minutes	0	Estimated intercept of log duration on dated release, day zero at cutoff
+tables/trends.csv	per_day	float	doublings per day	0	OLS slope against days since cutoff
+tables/trends.csv	days	float	days per doubling	0	Reciprocal positive OLS slope
+tables/trends.csv	r2	float	share	0	In-sample coefficient of determination of the release trend
+tables/trends.csv	target	integer	days per doubling	1	Published target for the indicated vintage and probability, blank without a specified comparison
+tables/trends.csv	delta	float	days per doubling	1	Estimated doubling time minus the relevant published target
+tables/trends.csv	pass_1d	binary	flag	1	One for absolute target discrepancy of at most one day
+tables/unflagged.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+tables/unflagged.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/unflagged.csv	method	text	projection	0	ols, published or flat projection, see dictionary.md
+tables/unflagged.csv	original	float	minutes	0	Estimated L0 threshold with all positions or excluding flagged positions
+tables/unflagged.csv	unflagged	float	minutes	0	Estimated L0 threshold with all positions or excluding flagged positions
+tables/unflagged.csv	delta	float	doublings	0	Log base two of the unflagged over the original fitted horizon
+tables/unflagged.csv	primary_mae	float	doublings	0	Primary error replacing the affected system by its unflagged fit
+tables/vintage.csv	key	text	system	0	Alias with only the final space and parenthesised Inspect removed
+tables/vintage.csv	p	float	percent	0	Modelled single-attempt success requirement, 80 primary and 50 secondary except the crossing diagnostic
+tables/vintage.csv	method	text	projection	0	ols, published or flat projection, see dictionary.md
+tables/vintage.csv	january	float	minutes	0	Fitted horizons using J or L0 with the same later penalty
+tables/vintage.csv	march	float	minutes	0	Fitted horizons using J or L0 with the same later penalty
+tables/vintage.csv	january_mae	float	doublings	0	Primary mean absolute error with J or L0 as the source of later outcomes and fixed later penalty
+tables/vintage.csv	march_mae	float	doublings	0	Primary mean absolute error with J or L0 as the source of later outcomes and fixed later penalty
+tables/vintage.csv	difference	float	doublings	0	March minus January primary mean absolute error
+claims.tsv	id	text	claim	0	Study-specific claim code
+claims.tsv	type	text	evidence class	0	Provenance of each claim
+claims.tsv	location	text	manuscript location	0	Section or front-matter locator
+claims.tsv	statement	text	claim	0	Substantive result or restriction
+claims.tsv	basis	text	evidential basis	0	Method or source class
+claims.tsv	replay_or_locator	text	pointer	0	Local tables or original sources
+claims.tsv	material_limit	text	limitation	0	Key constraint on interpretation

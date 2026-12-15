@@ -11,3 +11,5 @@ studies/wp05-trade/network/reviewed/** -whitespace
 studies/wp01-measurement/field/design.md whitespace=-blank-at-eof
 # Preserve the byte sequence of the frozen blind run.
 studies/wp01-measurement/exposure/audit/before.txt -whitespace
+# A terminal tab encodes an empty final field.
+*.tsv whitespace=-blank-at-eol

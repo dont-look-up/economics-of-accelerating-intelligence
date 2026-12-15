@@ -17,3 +17,5 @@ Corrections and qualifications in this draft include the following.
 2026-12-15 · Added WP01-B, WP05-I and WP06-B. Registered the industry plan comparison and archived 2027 forecast rule, alternative uses of a producer's cost saving and a loan-loss example with a sign change in spending. The German reading edition draws on earlier records and provides a reproducible additional comparison of reporting countries. It is a guide to the series and shares its evidence.
 
 * WP04-P traces indirect equity holdings, benefit calendars and household draw restrictions in Chile and Japan. SYN-G links geographic support across records. The inference about transfer systems is conditional on the allocation of informal employment and changes with reporting scope.
+
+* WP01-A and WP02-A add a common order of translations, checked production times, a separate quality requirement, Korean age-composition bounds and two releases of Japanese graduate data. The German reading edition now separates unemployment from other time out of work and checks its comparisons against 18 tables. SYN-G includes its verified typeset version.

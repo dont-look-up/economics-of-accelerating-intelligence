@@ -34,6 +34,12 @@ Experiment and survey audit. Experiments and Danish workers. Status as of 2026-1
 
 [Design](../../studies/wp01-measurement/field/design.md) · [Review](../../studies/wp01-measurement/field/review.md) · [Evidence](../../studies/wp01-measurement/field/claims.csv) · [LaTeX](../../studies/wp01-measurement/field/paper.tex) · [PDF](../../studies/wp01-measurement/field/paper.pdf) · [Deutsch](../../studies/wp01-measurement/field/DE.md) · [Frozen record 228846a80](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/228846a803c3cbbb1d7b3236754840f4c2d25cee/studies/wp01-measurement/field)
 
+### WP01-A · Can the publisher remove the reviewer?
+
+Reanalysis and bounds. Six target languages, 18 professionals and a common translation order. Status as of 2026-12-15 · internal research draft.
+
+[Design](../../studies/wp01-measurement/autonomy/design.md) · [Review](../../studies/wp01-measurement/autonomy/response.md) · [Evidence](../../studies/wp01-measurement/autonomy/claims.tsv) · [LaTeX](../../studies/wp01-measurement/autonomy/paper.tex) · [PDF](../../studies/wp01-measurement/autonomy/paper.pdf) · [Deutsch](../../studies/wp01-measurement/autonomy/DE.md) · [Frozen record 689e74a71](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/689e74a710524fce2827b6624a6e5dbc92132414/studies/wp01-measurement/autonomy)
+
 ### WP01-S · Can forecasts guide AI access?
 
 Trial reimplementation and assignment bounds. 246 completed developer issues, early 2025. Status as of 2026-12-15 · internal research draft.
@@ -59,6 +65,12 @@ Descriptive series and timing bounds. Six markets, 82 months. Status as of 2026-
 Published employee cohorts. Canadian employees. Status as of 2026-12-15 · internal research draft.
 
 [Design](../../studies/wp02-hiring/entry/design.md) · [Review](../../studies/wp02-hiring/entry/review/response.md) · [Evidence](../../studies/wp02-hiring/entry/claims.csv) · [LaTeX](../../studies/wp02-hiring/entry/paper.tex) · [PDF](../../studies/wp02-hiring/entry/paper.pdf) · [Deutsch](../../studies/wp02-hiring/entry/DE.md) · [Frozen record 05e96a23d](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/05e96a23d2c7e492046d8a0e0cec478e9a3d333a/studies/wp02-hiring/entry)
+
+### WP02-A · Who starts a first job and who remains?
+
+Official tables and selection bounds. South Korean school leavers and insured graduate hires in Japan. Status as of 2026-12-15 · internal research draft.
+
+[Design](../../studies/wp02-hiring/asia/design.md) · [Review](../../studies/wp02-hiring/asia/response.md) · [Evidence](../../studies/wp02-hiring/asia/claims.csv) · [LaTeX](../../studies/wp02-hiring/asia/paper.tex) · [PDF](../../studies/wp02-hiring/asia/paper.pdf) · [Deutsch](../../studies/wp02-hiring/asia/DE.md) · [Frozen record f0c60c954](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/f0c60c954238135a6ddbb34a58887f1792a60c92/studies/wp02-hiring/asia)
 
 ## WP03 · Displacement and adaptation
 
@@ -202,8 +214,8 @@ Historical synthesis and timing checks. Four historical transitions, a 154-econo
 
 ### SYN-G · Who disappears when studies are linked?
 
-Linked coverage, transfer targeting and trade incidence. 47 reporting areas and a recent subset of 27. Status as of 2026-12-15 · internal research draft, reproducible PDF from source.
+Linked coverage, transfer targeting and trade incidence. 47 reporting areas and a recent subset of 27. Status as of 2026-12-15 · internal research draft.
 
-[Design](../../studies/synthesis/geography/design.md) · [Review](../../studies/synthesis/geography/review.md) · [Evidence](../../studies/synthesis/geography/claims.csv) · [LaTeX](../../studies/synthesis/geography/paper.tex) · [Deutsch](../../studies/synthesis/geography/DE.md) · [Frozen record 359c55c1d](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/359c55c1d1bd1fcff4713bbdcbbba702a8af1a3f/studies/synthesis/geography)
+[Design](../../studies/synthesis/geography/design.md) · [Review](../../studies/synthesis/geography/review.md) · [Evidence](../../studies/synthesis/geography/claims.csv) · [LaTeX](../../studies/synthesis/geography/paper.tex) · [PDF](../../studies/synthesis/geography/paper.pdf) · [Deutsch](../../studies/synthesis/geography/DE.md) · [Frozen record 689e74a71](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/689e74a710524fce2827b6624a6e5dbc92132414/studies/synthesis/geography)
 
 [Initial collection 0.1](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/a2d4e177938db6bc924cb80f75a5b001b498e5e6) · [Restore from this checkout](../../archive/0.1/README.md)

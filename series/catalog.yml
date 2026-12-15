@@ -119,6 +119,33 @@
       "external_human_review": false
     },
     {
+      "id": "WP01-A",
+      "folder": "studies/wp01-measurement/autonomy",
+      "question": "Can the publisher remove the reviewer?",
+      "scope": "Six target languages, 18 professionals and a common translation order",
+      "finding": "Post-editing saved 38.40% of recorded hours on the common order. Most savings came on passages that still needed changes.",
+      "method": "Reanalysis and bounds",
+      "related": [
+        "WP01-F"
+      ],
+      "evidence": "claims.tsv",
+      "review": "response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "689e74a710524fce2827b6624a6e5dbc92132414",
+      "design_sha256": "abd3b5dfd84568373a7f72c28f644974f7fedb02e41e2c827ddee0c13b0a0be3",
+      "pdf_sha256": "2e18bf11297f8d63721365232f8efde0c9e3542e1a1bc12d9cb4d5059c047ae4",
+      "replay": "python3 -B series/v02/run.py WP01-A",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
       "id": "WP01-S",
       "folder": "studies/wp01-measurement/selective",
       "question": "Can forecasts guide AI access?",
@@ -221,6 +248,34 @@
       "design_sha256": "6b91c7b7c6e6bffc2be8a65ecf7c0e39dafbf5aac07ed4a492666c1c58b736b4",
       "pdf_sha256": "30f6c58c6c84e7a6ddc67fe3fda2ef25a6ed796ed55efd6859a4807203d6eec6",
       "replay": "python3 -B series/v02/run.py WP02-E",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP02-A",
+      "folder": "studies/wp02-hiring/asia",
+      "question": "Who starts a first job and who remains?",
+      "scope": "South Korean school leavers and insured graduate hires in Japan",
+      "finding": "In Korea the share with no post-school work increased by 2.93 points in four years. Completed waits omit those still waiting. In Japan an additional hire need not last through the first March.",
+      "method": "Official tables and selection bounds",
+      "related": [
+        "WP02-P",
+        "WP02-E"
+      ],
+      "evidence": "claims.csv",
+      "review": "response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "f0c60c954238135a6ddbb34a58887f1792a60c92",
+      "design_sha256": "fb26d2ec1643e6d1469e94550f3a07cc0108f4fbd5d3f71b8882c470bb0278a4",
+      "pdf_sha256": "70c47ae0307cdde607cde54a3a6de9279a78fa70658c17d09626a75582da757f",
+      "replay": "python3 -B series/v02/run.py WP02-A",
       "code_dependencies": [
         "publications/v02/preamble.tex"
       ],
@@ -824,10 +879,10 @@
       "design": "design.md",
       "entry": "README.md",
       "german": "DE.md",
-      "publication": null,
+      "publication": "paper.pdf",
       "tex": "paper.tex",
-      "status": "internal research draft, reproducible PDF from source",
-      "file_commit": "359c55c1d1bd1fcff4713bbdcbbba702a8af1a3f",
+      "status": "internal research draft",
+      "file_commit": "689e74a710524fce2827b6624a6e5dbc92132414",
       "design_sha256": "2e9fa742ade6af241a21a48431ed0e23645fd1093263daaa7ee8d657344f078d",
       "pdf_sha256": "6083b3b44fcbf76d8cf5e51350d8e769aa53f865634973ae92edffc56f68cd7c",
       "replay": "python3 -B series/v02/run.py SYN-G",

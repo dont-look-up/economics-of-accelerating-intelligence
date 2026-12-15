@@ -4,8 +4,8 @@ Read the [chapter register](series/v02/chapters.md) for each manuscript, design,
 
 | Question | Supported result or check | Important unresolved requirement |
 |---|---|---|
-| Measurement | Country grouping, imputation, pairwise discordance, rework checks, randomized developer time and forecast rule, robot contrasts and business forecast errors | No linked country panel of quality-equivalent autonomous hours, paid time and output |
-| Entry | Posting correction before launch, conservative delay bounds, start-share sensitivity | No linked first-job transition for applicants and nonapplicants in the six markets |
+| Measurement | Country grouping, imputation, pairwise discordance, rework checks, post-editing and unobserved autonomous quality across six languages, randomized developer time and forecast rule, robot contrasts and business forecast errors | No linked country panel of quality-equivalent autonomous hours, paid time and output |
+| Entry | Posting correction before launch, delay bounds, comparisons of school leavers in Korea and graduate retention in Japan | No linked first-job transition for applicants and nonapplicants in the six markets |
 | Speed | Analytical timing baselines, repeated implementation of the stopping benchmark, retrospective holdout, 251 historical windows, quarterly bridges, history and missing-data certificates | The aggregate first-order entry restriction fails on displacement surveys. Individual hazards, total displacement and feedback to vacancies require separate evidence. |
 | Distribution | Constructive household incidence, portfolio bounds, Chilean fund holdings, Japanese reserves and cash dates | True joint wage, asset, consumption and tax responses are unknown |
 | International transmission | Two vintages of international production accounts, national value-added and export margins, supplier equity and payment reconciliation, destination and transfer-channel bounds | Unmeasured employment and unobserved uses of cost savings can change the sign. Ultimate ownership remains incomplete |

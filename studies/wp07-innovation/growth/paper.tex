@@ -1,0 +1,758 @@
+\documentclass[11pt,a4paper]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\renewcommand{\draftdate}{15 December 2026}
+\hypersetup{pdftitle={Can a fixed energy budget slow research?},
+ pdfsubject={WP07-D. Timing, replacement spending and finite observations},
+ pdfauthor={The Economics of Accelerating Intelligence}}
+\paperhead{WP07-D \quad Research acceleration}{Research draft 0.2 \quad / \quad \draftdate}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\infpath}{x_{\infty}}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\newcommand{\phase}[1]{\par\smallskip\noindent{\sffamily\bfseries\color{sea}#1}\quad}
+\newcommand{\csym}{\mathcal C}
+\newcommand{\subhead}[1]{\par\smallskip\noindent{\bfseries #1}\enspace}
+\newcommand{\tagid}[1]{\textsf{\small\color{sea}#1}}
+\newcommand{\tabline}[1]{\par\smallskip\noindent\begin{minipage}{\linewidth}\captionof{table}{#1}\centering\small}
+\newcommand{\tabend}{\end{minipage}\par\smallskip}
+\newcommand{\figline}[1]{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering #1\par}
+\newcommand{\figend}[1]{\captionof{figure}{#1}\end{minipage}\par}
+\newcommand{\wpnext}{\clearpage}
+\newcommand{\code}[1]{\texttt{\small #1}}
+\captionsetup{hypcap=false}
+\makeatletter
+\let\rowinput\@@input
+\makeatother
+\begin{document}
+\opening{WP07-D \quad / \quad Theory and numerical checks}
+{Can a fixed energy budget\\slow research?}
+{Replacement spending, timing and the limits of a finite record}
+{Draft 0.2 \quad / \quad \draftdate}
+
+\noindent\textbf{Abstract.}
+A laboratory can generate ideas faster than it can verify them. Yet the same discoveries may improve verification per joule. We study a fixed energy allowance with separate delays for ideas and equipment. When both feedbacks are superlinear and new equipment can improve without bound, the time needed for each additional proportional gain tends to zero. Every finite date still has a finite stock of validated work. A ceiling on throughput per joule eventually makes these intervals grow. So can a spending constraint, even without any ceiling. If an improvement by a factor $B$ costs $B^\beta$ per renewed share of power and equipment efficiency scales with the stock to the power $q>1$, the boundary is $\beta=1-1/q$.
+
+An arbitrarily long finite record can fit both slow and accelerating regimes exactly. We characterize all matching ceilings and derive the losses just below the threshold. With persistent capacity constraints, a small ceiling shortfall has a second-order effect on measured equipment and a third-order effect on accumulated work. At a particular change of binding constraint the latter becomes fourth order. A measurement program can thus miss a real restriction despite recording positive output growth.
+
+\statement{Interpretation}{These are conditional mathematical statements. The numerical experiments measure sensitivity and approximation error. We have no estimate of the two feedback elasticities, a permanent engineering ceiling, or the cost elasticity needed to classify an actual site.}
+
+\phase{A decision the results can inform}
+Should a study of research acceleration measure equipment renewal and the cost of new capacity separately from tests of research performance? Yes, if faster progress can change the quality and price of the equipment bought with a given budget. A stock series alone can conceal both effects. A panel that also followed purchases, utilization, rejected work and the dates at which methods first changed subsequent research would separate several rival explanations.
+
+\phase{Why short panels are hard to interpret}
+In one uncalibrated example the next doubling takes 4.59 years from the initial date and 4.08 years from year 20. Someone looking only at those endpoints would see acceleration. Yet the same spending law implies that the time needed for the next doubling eventually exceeds any fixed number of years. The distinction survives a change of numerical method.
+
+\minor{Part of WP07, When AI Accelerates Its Own Development. This chapter studies a single research process. It does not estimate aggregate growth or date an institutional crisis. Limits and numerical illustrations are reported separately. \statusline}
+\wpnext
+
+\linespread{1.09}\selectfont
+\renewcommand{\arraystretch}{1.19}
+\section{What would count as outpacing adaptation?}
+
+Consider a reviewer who needs $D>0$ years to assess each $g$-fold increase in usable research output, $g>1$. For a rising stock $x$ define
+\[
+ H_g(t)=\inf\{s>0:x(t+s)\ge g x(t)\}.
+\]
+The horizon starts at $t$. It is a prospective crossing time, different from both a trailing growth rate and the lifetime of an experiment. If every such gain requires one completed response before the next gain, a review started at $t$ misses that deadline when $H_g(t)<D$. A fixed $D$ is an institutional hypothesis. A multiple of $x$ is a choice of trigger. Neither assumption follows from the technology.
+
+\subsection{The three measurements an explanation would have to connect}
+
+\subhead{Task performance.}
+Wijk et al.\ (RB) compare research engineering performance in seven environments. The 71 eight-hour attempts came from 61 human experts. Rankings change with time budgets and the aggregation of attempts. METR's separate pilot (MT) assigned 17 developers to two tools on one task and analyzed 14 after exclusions. A relative improvement in either design need not survive validation, generalize across projects, or make the next generation of research more productive.
+
+\subhead{Change in a laboratory.}
+METR (MA) reports a ratio of 1.9 between recent and earlier trends in one lab's capability index, with a reported 95\% interval of 1.5--2.8 and an October 2025 break. The same assessment notes redactions, potential benchmark artifacts and possible contributions unrelated to AI. It offers limited evidence of a binding bottleneck in the coming year, with considerable uncertainty. Anthropic's subsequent December update (AU, pp.\ 8, 13--14) reports 2.17 with a 95\% interval of 1.74--2.67 for its own index trend. The two estimates share a laboratory and much of the measurement setting. Neither compares a randomized assisted path to an unassisted one. That caution matters in both directions. Present slack would weaken an immediate verification explanation. It cannot establish slack at all later scales.
+
+\subhead{Inputs and installations.}
+The IEA (IEA) puts data-centre electricity at 485 TWh worldwide in 2025 and projects 950 TWh in 2030. These totals include activity outside research. The IEA also describes much longer lead times for some grid investments than for building a data centre (IEG). A growing global energy supply is consistent with a temporary constraint at a particular site. Neither statistic tells us the delay from a discovery to a change in the equipment actually used for verification.
+
+\statement{Missing link}{The variables of interest are the contribution of one cohort of verified work to the next, the eligible flow of proposals, and quality-adjusted throughput of new equipment per joule at an observed price. None of these is measured by a rating trend or aggregate TWh.}
+\minor{Source keys refer to the linked references on the final pages. The associated evidence register records version, access, institutional overlap and limits. The observations above have no role in fitting the numerical examples.}
+\wpnext
+
+\section{Which part of the mechanism is already known?}
+
+\subsection{A close overlap in the equation for research}
+Jones et al.\ (RJ, 10 December 2026, \S6) study input freezes and a delay between the research frontier and the tools available to researchers. Their equation (19), with coefficients relabeled to avoid collisions, has the form
+\[
+ \dot Q/Q=aR^\ell Q^{-b},\qquad R=\mathcal F(Q(t-\tau)K_{\rm c},N).
+\]
+Here $K_{\rm c}$ is compute, $N$ labor and $Q$ a research quality index. In the special case $R=cQ(t-\tau)$ with constant inputs, $x=(Q/Q_0)^b$ obeys
+\[
+ x'=b a c^\ell Q_0^{\ell-b} x(t-\tau)^{\ell/b}.
+\]
+This is exactly the first branch of our production equation under the corresponding parameter restrictions. We do not attribute this restriction to their full specification. The possibility that progress continues after freezing inputs, difficulty rising with knowledge, and the idea of delayed feedback all precede this chapter. Jones (J95) provides the earlier knowledge transformation. Appleby, McCarthy and Rodkina (AMR, Theorem 10) establish the double-log growth statistic for scalar delayed power-like feedback. Ord (ORD, pp.\ 17--18) distinguishes generation times from shrinking doubling times.
+
+\subsection{The strongest alternatives}
+A financing account can change the sign of a timing prediction without changing engineering potential. Davidson et al.\ (DH) model reinforcing innovation networks and research finance. Caballero (CAB) examines how beliefs and saving support capital accumulation. We keep investment exogenous and price the renewal of an installed power share. This deliberately narrow comparison separates a claim about physical efficiency from a claim that the lab can afford to embody it.
+
+A second rival starts with tasks. Jones and Tonetti (JT) study how remaining labor requirements slow growth. B.\ Jones (BJ25) emphasizes task coverage and productivity. Almeida et al.\ (ANS) obtain transitional overshooting under conditions where sustained acceleration fails. Cunningham et al.\ (CU) question the strength of current feedback under their calibration. Chan et al.\ (CHAN) discuss severe risks under more rapid feedback, with large uncertainty. A moving critical task or a change in demand could invalidate our two-channel account entirely.
+
+\phase{Scope of the contribution}
+We combine a delayed proposal flow with a separately delayed stock of equipment, derive the timing consequences of a spending constraint and characterize finite-record ambiguity including its local order. The narrower results below stand on their proofs. The literature screen does not establish priority. Overlapping organizations and data in recent work preclude treating these sources as independent quantitative confirmations.
+\wpnext
+
+\section{A site with a fixed verification allowance}
+
+Let $x=A^b$ denote accumulated work that passes a fixed quality test, with $A(0)=x(0)=1$ and $b>0$. The symbol $A$ here is a knowledge index, distinct from the series' employment measures. One unit of $x$ requires one unit of accepted verification, including an allowance for unsuccessful trials. With this convention $A'=x'A^{1-b}/b$. Results for $x$ imply log growth in $A$ divided by $b$ and a horizon $H_{g^b}$ in $x$ for a $g$-fold gain in $A$.
+
+Put $h=E\eta_0$, where $E$ is the annual energy allowance in joules and $\eta_0$ is initial accepted throughput per joule. Relative installed efficiency $K$ averages vintages using shares of assigned power. The same fraction $\mu\,\dd t$ of each share is renewed over a short interval $\dd t$. New vintages embody knowledge from $L$ years earlier. New ideas can enter proposal work after $\tau$ years. With fixed human input the two equations are
+\begin{align}
+ x'(t)&=\min\{P(t),hK(t)\},\qquad P(t)=k x(t-\tau)^p,\tag{V1}\\
+ K'(t)&=\mu[B(t)-K(t)],\qquad B(t)=\min\{x(t-L)^q,F\}. \tag{V2}
+\end{align}
+Histories are $x=K=1$ at all $t\le0$. Assume $p>1$, $q\ge0$, $k,h,\mu,\tau,L>0$, $1\le F\le\infty$. Both flows have units of accepted stock per year. $P$ measures the contemporaneous amount \emph{eligible} to pass at the maintained yield. It includes quality and reliability. A raw count of ideas cannot identify $p$.
+
+Energy draw $x'/(\eta_0 K)$ cannot exceed $E$. Unused allowances expire. Proposals expire too. There is no waiting stock. Upstream proposal work and equipment manufacture use resources outside the allowance. A finite $F$ implies at least $1/(\eta_0F)$ joules per accepted unit on the best equipment. Existence of such a floor depends on the unit and the task mix. No numerical floor is inferred here.
+
+\subhead{A physical interpretation with a precedent.}
+Naudé and Neves Sequeira (NS, Propositions 3, 4 and 7) already model construction delays, energy-balanced growth and the exhaustion of spare electricity capacity. Their constraint applies to operable capital in an economy. Here the allowance is fixed from the first date. A different margin adjusts as knowledge changes the effectiveness of the installed stock. Identifying the lag from an idea to a renewed power share would require more than the construction date of a new power plant.
+
+\subsection{Existence and accounting}
+On steps of length $\min(\tau,L)$ the delayed inputs are known. Solve the linear equipment equation, then integrate the continuous minimum. Induction gives a unique finite solution on every compact interval. Each input is positive and $x$ increases. With unit prehistory,
+\[
+ K(t)=\int_0^\infty\mu\ee^{-\mu u} B(t-u)\,\dd u.
+\]
+The target is nondecreasing, so $1\le K\le B$ and $K$ is nondecreasing. This proves $x(t)\ge1+t\min(k,h)$. Through the first shorter lag $K=1$ and $x=1+t\min(k,h)$. These bounds also justify comparison step by step whenever one path has weakly higher targets and proposal flows.
+
+\minor{The power share interpretation assumes assigned loads can be served in their stipulated proportions. With selective use of the newest equipment at low loads the average realized efficiency could differ from $K$.}
+\wpnext
+\section{Timing with constant turnover}
+
+Allow a fixed finite set of positive installation lags $L_j$ with weights $w_j>0$ summing to one. Average \emph{after} applying the ceiling, $B(t)=\sum_j w_j\min\{x(t-L_j)^q,F\}$. Write $d=\min_j L_j$, $D_L=\max_j L_j$. The preceding argument applies with step $\min(\tau,d)$. Set $\mathcal R=\lim_{t\to\infty}t^{-1}\log\log x(t)$.
+
+\begin{prop}[V3, V4 and V7]
+For $g>1$, the following classifications hold as $t\to\infty$. All logarithms are natural.
+\end{prop}
+\smallskip
+\noindent\begin{tabularx}{\linewidth}{@{}L{.275\linewidth}Y L{.262\linewidth}@{}}
+\toprule
+Assumption & Validated stock & Prospective horizon\\\midrule
+Finite $F$ and $q>0$ & $x(t)\sim hFt$ & $H_g(t)/t\to g-1$\\
+Any $F$, $q=0$ & $x(t)\sim ht$ & $H_g(t)/t\to g-1$\\
+$F=\infty$, $0<q<1$ & $x(t)\sim[(1-q)ht]^{1/(1-q)}$ & $H_g(t)/t\to g^{1-q}-1$\\
+$F=\infty$, $q=1$ & $x(t)\sim C\ee^{rt}$, \ $C>0$ & $H_g(t)\to(\log g)/r$\\
+$F=\infty$, $q>1$ & $\mathcal R=\min\{\log(p)/\tau,\log(q)/d\}$ & $H_g(t)\to0$\\
+\bottomrule
+\end{tabularx}
+
+\smallskip\noindent The positive rate at $q=1$ solves
+\[
+ r(r+\mu)=\mu h\sum_jw_j\ee^{-rL_j}. \tag{1}
+\]
+In all rows except the last, $\mathcal R=0$. Only the final row makes every fixed positive response time inadequate at all sufficiently late dates under the review rule of Section 1. At $q=1$ the strict comparison is to $(\log g)/r$. Equality of the limiting times alone does not determine a finite-date miss.
+
+\subhead{A units check.}
+Set $q=1$ and double the unit of time. Rates $k,h,\mu$ per new unit double, lags in that unit halve, and the positive root doubles. The horizon in new units halves. Comparisons with a deadline are unchanged only if its unit changes too. More generally the distinction between a level, a rate of log growth and a double-log rate matters. For $q=0.75$ the long-run stock is proportional to $t^4$, yet the next doubling requires an asymptotically positive fraction of elapsed time.
+
+\subsection{Proof for finite ceilings and sublinear efficiency}
+For finite $F$ and positive $q$, the rising stock eventually places every target at $F$. Then $K\to F$, and $P\to\infty$ makes proposals slack. At $q=0$ the target stays at one. The special case $F=1$ gives $x=1+ht$ from time zero only when $k\ge h$. With $k<h$ the initial slope is $k$.
+
+For $F=\infty$ and $q\le1$, $x'/x\le h x^{q-1}\le h$ implies $x(t-\tau)\ge\ee^{-h\tau}x(t)$, also across the initial history. Thus $P/(hK)$ eventually exceeds one since $p>1$. For $q<1$, $x'/x\to0$ and the ratio of $x$ at every fixed lag to its current value tends to one. Divide the moving average by $x(t)^q$. Each integrand ratio lies in $[0,1]$, so dominated convergence gives $K/x^q\to1$. Integrating $(x^{1-q})'\to(1-q)h$ gives the equivalent. For $x(t)\sim Ct^a$, comparison at dates $(g^{1/a}\pm\epsilon)t$ gives the displayed horizons by monotonicity.
+\wpnext
+
+\subsection{Proof at the boundary and a level check}
+The left side of (1) increases from zero, the right side falls from $\mu h$ to zero. Once $P$ is slack, put
+\[
+ X(t)=\ee^{-rt}x(t),\qquad Y(t)=\ee^{-rt}hK(t)/r,\qquad
+ v_j=\frac{w_j\ee^{-rL_j}}{\sum_iw_i\ee^{-rL_i}} .
+\]
+The normalized variables satisfy a linear averaging system
+\[
+ X'=r(Y-X),\qquad Y'=(r+\mu)\left(\sum_jv_j X(t-L_j)-Y\right). \tag{2}
+\]
+At any such date $T$, let $m,M$ be the smallest and largest values of the $X$ history on $[T-D_L,T]$ together with $Y(T)$. Both are finite and $m>0$. The integrating factors for (2) express each future value as a convex average of preceding values. The future range remains inside $[m,M]$ by steps.
+
+Fix $a>D_L$. Every $X$ in the new history at $T+a$ retains weight at least $\ee^{-ra}$ on $X(T)$ by its own integrating factor. In the integral for $Y(T+a)$ use just dates $T+u$ with $D_L\le u\le a$. All their delayed $X$ values also retain this weight. Hence every value in the new range shares at least
+\[
+ \epsilon=\ee^{-ra}\big[1-\ee^{-(r+\mu)(a-D_L)}\big]>0
+\]
+on $X(T)$. Subtract that common contribution. The diameter is at most $(1-\epsilon)(M-m)$. Iterating on nested ranges proves convergence to a common $C>0$. In particular $x(t+s)/x(t)\to\ee^{rs}$ at fixed $s$, proving the horizon limit. A bound on $\log x(t)/t$ alone would not suffice.
+
+\subhead{Verifiable level.}
+Differentiation of
+\[
+ I(T)=X(T)/r+Y(T)/(r+\mu)+\sum_j v_j\int_{T-L_j}^{T} X(u)\,\dd u
+\]
+using (2) gives zero. Therefore $C=I(T)/(1/r+1/(r+\mu)+\sum_jv_jL_j)$. When $k\ge h\ee^{h\tau}$, $kx(t-\tau)^p\ge h x(t)$ by $x(t-\tau)\ge1$ and the log bound. One may then evaluate $I$ at zero using $X(u)=\ee^{-ru}$ throughout the history.
+
+\subhead{Lag distribution.}
+With one lag write $J=2r+\mu+Lr(r+\mu)$. Implicit differentiation yields $\partial_Lr=-r^2(r+\mu)/J$ and $\partial_\mu r=r^2/(\mu J)$. A nontrivial mean-preserving spread of installation dates raises $r$ because $\ee^{-rL}$ is strictly convex in $L$ at positive $r$. This is a statement about an asymptotic rate. The ordering of finite crossing times can reverse.
+
+\subhead{A limiting check.}
+As $\mu$ grows without bound, the root approaches the unique solution to $r=h\sum_j w_j\ee^{-rL_j}$, by dividing (1) by $\mu$ and using $r\le h$. As $\mu\downarrow0$, $r^2\le\mu h$ forces $r\to0$, and $r/\sqrt{\mu h}\to1$ by the same equation. The limit concerns a family of positive turnover rates. At zero turnover the installed unit never changes and the transformed stock grows linearly.
+\wpnext
+
+\subsection{Proof for two superlinear channels}
+Suppose $q>1$ and $F=\infty$. An ordinary annual growth rate is a poor description of the limiting path. Put $z(t)=\log x(t)$. For each of $(m,\ell,c)=(p,\tau,k)$ and $(q,d,h)$, monotonicity and $K(t)\le x(t-d)^q$ give
+\[
+ x(t)\le 1+ct\, x(t-\ell)^m,\qquad
+ z(t)\le m z(t-\ell)+\log(1+ct).
+\]
+Iterating to the unit history bounds $z(t)$ by $\log(1+ct)m^{\lceil t/\ell\rceil}/(m-1)$. The two resulting upper rates for $\log z(t)/t$ apply simultaneously.
+
+Take $\epsilon>0$ and let $w_*$ be the mass on the earliest lag $d$. Integrate the final $\epsilon$ of output. At each date use the last $\epsilon$ of equipment renewal. For large $t$,
+\[
+ x(t)\ge\epsilon\min\{ k x(t-\tau-\epsilon)^p,\
+ h w_*(1-\ee^{-\mu\epsilon}) x(t-d-2\epsilon)^q\}. \tag{3}
+\]
+The two extra delays for equipment are essential. Write $\ell_1=\tau+\epsilon$, $\ell_2=d+2\epsilon$. Then $z(t)\ge\min\{p z(t-\ell_1),q z(t-\ell_2)\}-C_0$ for some $C_0\ge0$. Choose $\gamma>0$ with $M=\min\{p\ee^{-\gamma\ell_1},q\ee^{-\gamma\ell_2}\}>1$, then $B_0>C_0/(M-1)$ and $T$ late enough for $z>B_0$ throughout $[T-\max(\ell_1,\ell_2),T]$. In steps of the shorter enlarged lag,
+\[
+ z(t)\ge M B_0 \ee^{\gamma(t-T)}-C_0\ge B_0 \ee^{\gamma(t-T)}.
+\]
+Let $\gamma$ approach the smaller enlarged-lag rate, then let $\epsilon$ decrease to zero. This proves V4, including a tie.
+
+\subsection{Why the next proportional gain actually comes sooner}
+For arbitrary fixed $s>0$ the shifted path $(x(t+s),K(t+s))$ solves the same autonomous equations at late dates. Both stocks strictly increase eventually. Choose $T$ late enough that a common factor $c>1$ separates the shifted $x$ history over the longest lag and shifted $K(T)$ from their unshifted values. This lower factor persists by steps. Proposal and equipment inputs are at least $c^p$ and $c^q$ times their originals. The linear update preserves at least $c$ for $K$, and hence $x'\!$ and $x$.
+
+Suppose $R=\liminf x(t+s)/x(t)$ is finite. For each $1<a<R$ the eventual input ratios exceed $a^p,a^q$. The initial term in the equipment average vanishes, so $\liminf K(t+s)/K(t)\ge a^q$. The minimum and then integration give $R\ge\min(a^p,a^q)$ because $x$ diverges. Taking $a\uparrow R$ contradicts $R\ge c>1$. Thus each fixed $s$ eventually suffices for any given $g$. This proves $H_g(t)\to0$ and completes Proposition 1.\hfill$\square$
+
+\subhead{A continuous distribution of delays.}
+The argument also holds for a probability distribution supported on a bounded positive interval with essential infimum $d>0$. Replace sums by integrals, with the same exponential tilt in (2). For (3), take the strictly positive mass in $[d,d+\epsilon]$ and replace $d+2\epsilon$ there by $d+3\epsilon$. For each fixed $\epsilon$ the logarithm of that mass contributes only a constant to $C_0$. The limit in $t$ must come first. This extension does not cover a delay distribution that moves with the level of knowledge, or lags accumulating at zero.
+\wpnext
+\section{A spending constraint can reverse the conclusion}
+
+Return to one lag $L$, $q>1$, $F=\infty$. Let a new vintage of quality $B=x(t-L)^q$ cost $c B^\beta$ per renewed unit share of power. Give the site a constant annual replacement budget $c\mu_0$ with $\mu_0>0$, $0\le\beta\le1$. It always spends the allowance. A fixed turnover rate now requires constant cost per share. Let $\lambda=q(1-\beta)$. The altered equation is
+\[
+ K'=\mu_0 B^{-\beta}(B-K)
+   =\mu_0 x(t-L)^\lambda-\mu_0 B^{-\beta}K. \tag{V9}
+\]
+Even a fall in price per unit of useful throughput ($\beta<1$) can leave renewal too slow for persistently shrinking horizons. Holding $q$ fixed, the decisive comparison is between $\beta$ and $1-1/q$. The two budgets cover different flows. This is an accounting restriction on gross purchases, with no optimizing choice between proposals, energy and replacement.
+
+The distinction between the price of equipment and the price per quality-adjusted unit follows the investment-specific growth literature (GHK). A falling quality-adjusted price $cB^{\beta-1}$ is compatible with a rising cost $cB^\beta$ to renew a fixed share. The cost law assumes that a share of power, rather than a number of physical devices, is the unit acquired.
+
+\begin{prop}[Renewal at fixed expenditure]
+With V1 and V9 the following limits hold. Define $a=\sqrt{2h\mu_0/(1+\lambda)}$.
+\end{prop}
+\begin{align*}
+ \lambda>1\quad &\mathcal R=\min\{\log(p)/\tau,\log(\lambda)/L\},\qquad H_g(t)\to0,\\
+ \lambda=1\quad &x(t)\sim C\ee^{rt},\qquad r^2=h\mu_0\ee^{-rL},\qquad H_g(t)\to(\log g)/r,\\
+ 0\le\lambda<1\quad &x(t)\sim\left[\tfrac{1-\lambda}{2}at\right]^{2/(1-\lambda)},\qquad
+ H_g(t)/t\to g^{(1-\lambda)/2}-1.
+\end{align*}
+In the middle row $C>0$ and $r$ is the unique positive root. At proportional cost ($\beta=1$) the stock is asymptotic to $h\mu_0t^2/2$.
+
+\subsection{Proof with superlinear effective input}
+The method of steps still applies. The time-varying intensity is positive and bounded by $\mu_0$. The target is rising, so $1\le K\le B$, $K$ eventually increases strictly and the same linear lower bound for $x$ applies. Integrating $K'\le\mu_0 x(t-L)^\lambda$ gives
+\[
+ x(t)\le 1+ht+\tfrac12 h\mu_0t^2 x(t-L)^\lambda .
+\]
+The upper argument of Section 4 applies with another $O(\log t)$ term. Over the last $\epsilon$ of each equipment interval the input is at least $\mu_0 x(t-L-\epsilon)^\lambda$ at a terminal date $t$, and damping is bounded by $\mu_0$. Thus (3) holds with $w_*=1$, $\mu_0$ and $\lambda$ replacing $\mu$ and $q$. In the shift proof the later damping is weakly smaller. Contributions after the comparison date dominate the original ones by $a_1^\lambda$ for an eventual $x$ ratio above $a_1>1$. Earlier mass may persist but is bounded, while $K$ diverges by the same last-interval bound. The ratio argument therefore goes through.
+\wpnext
+
+\subsection{Proof with linear or sublinear effective input}
+A bound on $K/x$ needs care because the equipment target itself is superlinear. Set $R=K/x$, $d_0=1+\tau$, with one year as the comparison interval. Here $K'\le\mu_0 x$. Suppose at a sufficiently late date
+\[
+ R(t)>\max\{\mu_0+1/h,\ 2\mu_0d_0\}.
+\]
+Then $hK$ exceeds $x(t)$ numerically in stock units per year throughout $[t-1,t]$. The increment of $x$ across this year is strictly less than $x(t)$, so integrating V1 forces $x(t)>k x(t-d_0)^p$. Consequently
+\[
+ R(t-d_0)\ge[R(t)-\mu_0 d_0]\frac{x(t)}{x(t-d_0)}>R(t)
+\]
+whenever $k x(t-d_0)^{p-1}>2$. Iteration backwards bounds $R$ by the larger of the displayed cutoff and its maximum on a fixed earlier compact interval. Thus $x'/x$ is bounded. As in Section 4, $P$ is eventually slack and $K/B=O(x^{1-q})\to0$.
+
+\subhead{Below the boundary.}
+For $\lambda<1$, eventually $R'\le\mu_0 x^{\lambda-1}-hR^2$. Above any fixed positive threshold this derivative becomes bounded away from zero on the negative side. Hence $R\to0$, $x'/x\to0$ and $x(t-L)/x(t)\to1$. Now $K'\sim\mu_0 x^\lambda$, so
+\[
+ K\frac{\dd K}{\dd x}\sim\frac{\mu_0}{h}x^\lambda,\qquad
+ x'=hK\sim a x^{(1+\lambda)/2}.
+\]
+Two integrations yield the equivalent and the polynomial horizon in Proposition 2.
+
+\subhead{At the boundary.}
+For $\lambda=1$, eventually $K'\ge(\mu_0/2)x(t-L)$. Comparison on a late history with a sufficiently small multiple of $(1,r_0/h)\ee^{r_0 t}$, $r_0^2=(h\mu_0/2)\ee^{-r_0L}$, supplies an exponential lower bound. The damping $b_0(t)=\mu_0 x(t-L)^{-(q-1)}$ is thus integrable. Normalize by the root $r$ of Proposition 2. Equation (2) now has both averaging rates equal to $r$ and an additional term $-b_0(t)Y(t)$.
+
+From any late $T$ compare with the undamped normalized path from the same history. It converges to some $C_T>0$ by the contraction proof. It bounds the damped path above. The same undamped path multiplied by $\exp[-\int_T^t b_0(u)\,\dd u]$ for $t\ge T$, with unchanged history, bounds it below by steps. Indeed the multiplier decreases, so multiplying a delayed input by its earlier factor only increases that input relative to the current factor. Thus both normalized variables have liminf at least $C_T\exp[-\int_T^\infty b_0(u)\,\dd u]$ and limsup at most $C_T$. The $C_T$ are bounded by any earlier common range maximum. Let $T\to\infty$ to obtain convergence, with positivity from any fixed late lower bound.\hfill$\square$
+
+\subhead{Why the same elasticity can give different answers.}
+With $q=0.75$ and constant turnover, $x$ is asymptotically proportional to $t^4$. With $q=1.25$ and $\beta=0.4$ the positive input to equipment also has power $0.75$ in lagged knowledge. Yet $x$ is now proportional to $t^8$ in the limit. The second law also slows the retirement of the old stock. Thus a smaller effective input exponent alone cannot capture every effect of financing.
+\wpnext
+
+\section{What an exact finite record can identify}
+
+Fix the remaining parameters, quality convention, unit histories and terminal date $T>0$. Return to the hard minimum and a single installation lag in V1--V2. Write $x_F,K_F$ for the paths at ceiling $F$. The reference path has no ceiling. Put
+\[
+ H=x_\infty(T-L)^q,\qquad
+ \bar K_F(t)=\int_0^\infty\mu\ee^{-\mu u}\min\{x_\infty(t-u-L)^q,F\}\,\dd u .
+\]
+The bar holds the \emph{reference} knowledge path fixed rather than re-solving it. $H$ is the last equipment target available by $T$. The larger contemporaneous $x_\infty(T)^q$ can include work whose effect has yet to arrive.
+
+\begin{prop}[V5, sharp observational sets]
+An exact match to $K_\infty(T)$ alone, or to both complete histories, occurs precisely for $F\in[H,\infty]$. An exact match to $x_\infty(T)$ alone, or to its entire stock history, occurs precisely for $F\in[H_x,\infty]$, where
+\[
+ H_x=\min\{F\in[1,H]:h\bar K_F(t)\ge x_\infty'(t)\ \text{for all }0\le t\le T\}.
+\]
+Each terminal response is continuous, strictly increasing below its threshold and constant above it. If $hK_\infty(T)=x_\infty'(T)$ then $H_x=H$. Strict unused capacity at $T$ gives $H_x<H$ when $H>1$.
+\end{prop}
+
+\begin{proof}
+For $F<G$, comparison by steps gives ordered targets, installed stocks and output derivatives. Therefore $x_G-x_F$ is nondecreasing. A terminal stock match requires identical histories. The equipment gap is a positive-kernel average of target differences. For $F\ge H$ the reference paths solve both equations. If $F<H$, the smaller ceiling cuts the reference target on a positive interval before $T$ and $K_F(T)<K_\infty(T)$. When $q=0$ or $T\le L$ we simply have $H=1$.
+
+With the reference stock fixed, the equipment path must be $\bar K_F$. It sustains the reference output if and only if the displayed inequalities hold, since $\bar K_F\le K_\infty$. Continuity in $F$ by steps and compactness give the minimum. Binding at $T$ makes any smaller ceiling infeasible. For strict slack, a left neighborhood has a positive margin. As $F\uparrow H$ the affected interval contracts into that neighborhood and the equipment loss tends uniformly to zero.
+
+Finally if $F<H$, compare $G>F$ at the first time the target reaches $F$. Both paths have followed the reference that far. Afterwards the larger target strictly exceeds $F$ and $K_G>K_F$ at every later date. If the stock paths still coincide, their common proposals must set output from then on. The common stock also solves the uncapped system with its own uncapped equipment, so $F\ge H_x$. This proves strict increase below each threshold.
+\end{proof}
+
+\subhead{An external bound changes the answer.}
+A known engineering upper bound $F\le\bar F<\infty$ would make the uncapped record distinguishable in $K$ whenever $T>L+(\bar F^{1/q}-1)/\min(k,h)$ for $q>0$, using the linear lower bound on $x$. Without a common bound, the matching ceiling can vary with $T$. The result is therefore about lack of uniform discrimination. Each fixed finite ceiling can eventually reveal itself.
+\wpnext
+
+\subsection{A local loss of information}
+
+For $T>L$, $q>0$ let $Y_0(t)=x_\infty(t-L)^q$, $v=Y_0'(T)>0$, $F=H-\delta$, $\delta>0$. Write $\Delta K=K_\infty-K_F$, $\Delta x=x_\infty-x_F$ and $D(t)=P_\infty(t)-hK_\infty(t)$. All terminal limits below are as $\delta\downarrow0$.
+
+\begin{prop}[V8, orders of the terminal losses]
+The installed index satisfies $\Delta K(T)\sim\mu\delta^2/(2v)$. The stock loss depends on which flow is scarce.
+\begin{align*}
+ D\ge0\ \text{on a left neighborhood of }T
+   &\quad\Longrightarrow\quad \Delta x(T)\sim\frac{h\mu}{6v^2}\delta^3,\\
+ D(T)=0,\quad D'(T^-)=\alpha>0
+   &\quad\Longrightarrow\quad \Delta x(T)\sim
+       \frac{1}{2\alpha}\left(\frac{h\mu}{2v}\right)^2\delta^4,\\
+ D(T)<0 &\quad\Longrightarrow\quad \Delta x(T)=0
+       \quad\text{for small enough }\delta .
+\end{align*}
+\end{prop}
+
+\begin{proof}
+Write $a=Y_0^{-1}(F)$ on the increasing part. The paths agree through $a$ and $T-a=\delta/v+o(\delta)$, eventually shorter than both lags. Throughout the affected interval proposals and the knowledge input to new equipment still come from the common history. Thus, uniformly for $0\le u\le T-a$,
+\begin{align*}
+ \Delta K(T-u)&=\mu\int_a^{T-u}\ee^{-\mu(T-u-y)}[Y_0(y)-F]\,\dd y\\
+ &=\frac{\mu}{2v}(\delta-vu)_+^2+o(\delta^2).
+\end{align*}
+Indeed the exponential equals $1+O(\delta)$ on that interval and the target has uniform linearization error $o(\delta)$. Integrating $h\Delta K$ gives the first stock result. With strict proposal scarcity at $T$ apply Proposition 3.
+
+At the transverse contact $D(T-u)=-\alpha u+o(u)$, negative to the left. The lost flow is $(h\Delta K+D)_+$ there. Because $\Delta K=O(\delta^2)$ and $-D(T-u)\ge\alpha u/2$ for small $u$, this loss vanishes outside $u=O(\delta^2)$. Inside, its uniform expansion is $(h\mu\delta^2/(2v)-\alpha u)_++o(\delta^2)$. The area of this triangle yields the fourth-order result.
+\end{proof}
+
+\phase{Precision and sampling}
+If each candidate allows any absolute measurement error up to $e$, their terminal observations overlap exactly when the gap is at most $2e$. An observation fixed at the reference mean instead tolerates only $e$. For several dated intervals with unrestricted joint errors, intersect their scalar inverse images under Proposition 3. Each is an interval, possibly empty. Gaps to the uncapped reference in both stocks are nondecreasing in time because the equipment input gap also increases once the smaller ceiling binds. With equal error bounds and the same measured variable, the last sampled date is decisive.
+
+\subhead{A statistical implication with a narrow premise.}
+For $q>1$ choose any matching finite ceiling above $H$. If the observation mechanism depends only on the two histories and is identical in both regimes, even a randomized binary decision has the same probability of declaring acceleration in the two worlds. Its two error probabilities sum to one. At least one is at least one half. This argument supplies no population frequencies. It says precisely which new measurements or restrictions could break the equivalence.
+\wpnext
+\section{How small can the observed loss be?}
+
+\subsection{A direct calculation independent of the path solver}
+Take $T=3$, $\tau=L=2$, $p=2$, $q=1$, $\mu=1$, $k=0.4$. Put $v=\min(h,k)$ and $u=t-2\in[0,1]$. Through year two the stock is $1+vt$. With
+\[
+ S(u)=u-1+\ee^{-u},\quad J(u)=u^2/2-u+1-\ee^{-u},\quad u_0=1-\delta/v,
+\]
+we obtain $P=k(1+vu)^2$, $K_\infty=1+vS(u)$, $\Delta K=vS((u-u_0)_+)$ and $H=1+v$. In particular $J'=S$. The three cases differ only in $h$.
+
+\begin{itemize}
+\item At $h=0.2$, capacity binds since even $hK_\infty$ stays below $k$. Then $\Delta x(T)=hvJ(1-u_0)$.
+\item At $h=2$, proposal output never exceeds $0.784<h$ in the window. Here $H_x=1$ even though $H=1.4$. The equipment loss has no stock counterpart.
+\item At $h=k(1+k)^2/(1+k/\ee)\approx0.68343$, the uncapped target for output touches proposal supply at $T$. The left derivative of $D$ is positive since $P'\ge0.32$ and $hK_\infty'\le0.4h$. The same holds against capped capacity. Let $u_*$ be the unique crossing of $P$ and $hK_F$ after $u_0$. Integrate $P-hK_F$ between $u_*$ and one by differencing
+\[
+ \frac{(1+vu)^3}{3}-h[u+vJ(u)-vJ(u-u_0)] .
+\]
+The first term uses $v=k$ in this case.
+\end{itemize}
+
+\tabline{Local loss orders and ratios to the leading terms of V8. Simulated inputs.}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Case & $j$ & Order, $K$ & Ratio, $K$ & Order, $x$ & Ratio, $x$\\
+\midrule
+\rowinput tables/order.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{The deficit is $\delta_j=0.1\,2^{-j}$ for $j=0,\ldots,12$. Order is the base-two logarithm of the previous loss divided by the current loss. Dashes denote an identically zero stock loss. At $j=12$ all nonzero-loss ratios are within 0.1\% of unity and estimated orders within 0.002 of their limits. No sample of laboratory observations is involved.}
+\wpnext
+
+\subsection{A bounded-error exercise}
+Suppose an equipment audit or an output record could distinguish two terminal means only if their error intervals were disjoint. The calculation below uses arbitrary absolute error bounds on indices initialized at one. It makes no claim about achievable precision. A smaller required shortfall means greater sensitivity under the stated unit convention.
+
+\figline{\begin{tikzpicture}
+\begin{semilogyaxis}[journal,width=.95\linewidth,height=6.65cm,
+  xlabel={Number of halvings of the initial shortfall 0.1},
+  ylabel={Terminal loss, log scale},xmin=0,xmax=12,ymin=1e-19,ymax=1,
+  xtick={0,2,4,6,8,10,12},ytick={1,1e-4,1e-8,1e-12,1e-16},
+  legend style={at={(.02,.035)},anchor=south west,draw=none,fill=white,font=\sffamily\footnotesize,cells={anchor=west}}]
+\addplot[sea,thick,mark=*,mark size=1.3pt] table[x=j,y=capacity_K,col sep=comma]{synthetic_logplot.csv};
+\addlegendentry{Equipment, capacity binds}
+\addplot[blue,thick,dashed,mark=square*,mark size=1.2pt] table[x=j,y=capacity_x,col sep=comma]{synthetic_logplot.csv};
+\addlegendentry{Stock, capacity binds}
+\addplot[coral,thick,dashdotted,mark=triangle*,mark size=1.6pt] table[x=j,y=contact_x,col sep=comma]{synthetic_logplot.csv};
+\addlegendentry{Stock, endpoint contact}
+\end{semilogyaxis}
+\end{tikzpicture}}
+\figend{Halving a shortfall eventually divides the three losses by four, eight and sixteen respectively. Losses are differences from the uncapped path. Stock and equipment have separate normalized units. The smallest plotted loss uses high-precision primitives.}
+
+\tabline{Ceiling shortfall at which the two terminal error intervals just touch.}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Case & Variable & $e=10^{-3}$ & $e=10^{-5}$ & $e=10^{-7}$\\
+\midrule
+\rowinput tables/detection.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{Disjoint intervals require a strictly larger shortfall. Dashes denote overlap throughout $1\le F\le H$. Bisection solves the exact finite example at loss $2e$ rather than extrapolating the small-loss expansion.}
+
+At $e=10^{-3}$ in the contact case the equipment observation would discriminate a shortfall of 0.05. The stock observation would still overlap at 0.20. Better stock precision can help, but it cannot recover the ceiling in the proposal-only case. Allowing unknown $q$, missing quality adjustments or common systematic errors changes the exercise. There is no error distribution to justify a confidence interval or a gain from repeated observations.
+
+A direct measure of the newest vintage can be more informative. At $T$ its loss in this example is $\delta$ while the installed mean loses only order $\delta^2$. The comparison is conditional on a common task basket and directly observed output per joule. A headline device specification would leave the conversion to validated work unresolved.
+\wpnext
+
+\section{What the finite simulations add}
+
+\subsection{Identical beginnings, incompatible limits}
+The original deterministic design crosses three $q$ values $(0.75,1,1.25)$, $F=8$ or $\infty$, lag pairs $(\tau,L)=(1,2)$ or $(4,1)$ and $\mu=0.25$ or 1. Fix $b=1$, $p=1.5$, $h=0.2$, $k=0.4$. These 24 paths span different mechanisms. They carry no probability weights. In the post-design illustration below, $q=1.25$, $\tau=1$, $L=2$, $\mu=1$.
+
+\tabline{Validated stock at elapsed horizons in the original illustration.}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+$F$ & 6 months & 1 year & 2 years & 5 years & 10 years & 25 years\\\midrule
+\rowinput tables/history.tex
+\bottomrule
+\end{tabular}
+\tabend
+
+\figline{\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.17cm},
+ journal,width=.49\linewidth,height=5.8cm,xmin=1,xmax=25,
+ xtick={1,5,10,15,20,25},xlabel={Elapsed years}]
+\nextgroupplot[title={Validated stock},ymin=0,ymax=110,ytick={0,25,50,75,100},
+ legend style={at={(.02,.97)},anchor=north west,font=\sffamily\footnotesize,draw=none,fill=white,cells={anchor=west}}]
+\addplot[a] table[x=year,y=uncapped,col sep=comma]{synthetic_figure.csv};
+\addlegendentry{Uncapped}
+\addplot[b] table[x=year,y=fixed,col sep=comma]{synthetic_figure.csv};
+\addlegendentry{Ceiling of eight}
+\nextgroupplot[title={Annual log change $\times 100$},ymin=0,ymax=28,ytick={0,5,10,15,20,25}]
+\addplot[a] table[x=year,y=rate_uncapped,col sep=comma]{synthetic_figure.csv};
+\addplot[b] table[x=year,y=rate_fixed,col sep=comma]{synthetic_figure.csv};
+\end{groupplot}
+\end{tikzpicture}}
+\figend{Synthetic monthly samples from a 48-step annual grid. The right panel shows the trailing one-year log difference times 100, distinct from an ordinary percent change or the average since initialization. Curves coincide through year ten.}
+
+By year ten the delayed equipment input still uses year eight. Even the upper stock enclosure at year ten is below $8^{1/1.25}$, so neither ceiling can have affected verification yet. At year 25 the log changes times 100 differ by more than 19 points. The cap in this illustration was fixed at eight independently of the path.
+
+\subhead{A different test chooses ceilings after seeing the path.}
+For each of the twelve uncapped paths set $H=x_\infty(25-L)^q$ and $U=x_\infty(25)^q$. The first code used $2U$, described ambiguously in the design as twice the maximum sampled frontier. We report both conventions and equality at $H$. All three reproduce both complete hard-ceiling histories exactly on the grid. Under the smooth frontier in Section 9 the largest terminal log discrepancies are 0.00259647 for $2U$ and 0.00334710 for $2H$. For the illustrated uncapped path $H\approx174.0$ while $U\approx326.9$. This difference can matter to an analyst attempting to rule out a proposed ceiling from the same data. The constructed bounds have no independent engineering content.
+\wpnext
+\subsection{A spending law that initially looks like acceleration}
+Hold the engineering elasticity at $q=1.25$ without a ceiling and vary only the purchase law of Section 5. The critical cost elasticity is 0.2. All five curves below start from almost the same time to double. They need not agree about the second or the twentieth doubling.
+
+\figline{\begin{tikzpicture}
+\begin{axis}[journal,width=.97\linewidth,height=7.1cm,
+    xmin=0,xmax=20,ymin=2,ymax=12,xtick={0,5,10,15,20},ytick={2,4,6,8,10,12},
+    xlabel={Origin $t$ of the comparison, years},ylabel={Years to the next doubling},
+    legend style={at={(.02,.975)},anchor=north west,draw=none,fill=white,font=\sffamily\footnotesize,cells={anchor=west}}]
+\addplot[b] table[x=year,y=cap8,col sep=comma]{synthetic_timing.csv};
+\addlegendentry{Ceiling of eight, constant turnover}
+\addplot[slate,very thick,dotted] table[x=year,y=proportional,col sep=comma]{synthetic_timing.csv};
+\addlegendentry{Proportional cost, $\beta=1$}
+\addplot[blue,thick,dashdotted] table[x=year,y=subcritical,col sep=comma]{synthetic_timing.csv};
+\addlegendentry{Sublinear input, $\beta=0.4$}
+\addplot[ink,thick,densely dashed] table[x=year,y=threshold_spending,col sep=comma]{synthetic_timing.csv};
+\addlegendentry{Critical cost, $\beta=0.2$}
+\addplot[a] table[x=year,y=base,col sep=comma]{synthetic_timing.csv};
+\addlegendentry{Uncapped, constant turnover}
+\end{axis}
+\end{tikzpicture}}
+\figend{Synthetic prospective horizons. The ceiling applies only to the orange comparison. Quarterly origins use observations after the origin to find the crossing, sometimes beyond year 25. A real sample ending at that date would right-censor some answers.}
+
+\tabline{Replacement spending and retirement. All cases below have $F=\infty$.}
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+$\beta$ & $\rho$ & $\lambda$ & $x(25)$ & $H_2(0)$ & $H_2(10)$ & $H_2(20)$ & Limit of $H_2$\\\midrule
+\rowinput tables/finance.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{All horizons are in years. The final column is analytical. $\rho$ denotes a separately financed baseline replacement after equipment failure as discussed in Section 9. Zero denotes an exact limiting time, never a finite crossing.}
+
+At $\beta=0.4$, the horizon from year 20 is shorter than the initial one even though it must eventually diverge. An independent ordering calculation places these times in $[4.07470,4.07691]$ and $[4.59057,4.59083]$. The short-run difference survives numerical uncertainty in this comparison. The year-25 derivative of the transformed stock used in the proof still falls 41.3\% short of its asymptotic value.
+\wpnext
+
+\subsection{What an average lag hides}
+To isolate delivery dates we assign weights $(w,1-2w,w)$ to lags of one, two and three years. Every distribution has mean two. The widths differ. For fixed $q>1$ an arbitrarily small share installed early can determine the lower bound in (3). That fact can matter little during the observed window.
+
+\tabline{Fixed mean installation lag. Selected cases from 24 synthetic combinations.}
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+$q$ & $F$ & $w$ & $x(25)$ & $H_2(0)$ & $H_2(20)$ & Limit of $H_2$ & $\mathcal R$\\\midrule
+\rowinput tables/mix.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{The last two columns are asymptotic results. $\mathcal R$ is the double-log rate per year. All calculations in the table use the same midpoint method, including $w=0$. The original Runge--Kutta table can differ in the last printed digit.}
+
+For uncapped $q=1.25$, giving one percent to each tail raises the limiting double-log rate from $\log(1.25)/2$ to $\log(1.25)$. Yet the year-25 stock rises by only about 0.24\%. At $F=8$ the widest spread shortens the initial doubling time and lengthens the one from year 20. Once the equipment ceiling nearly binds everywhere, a site starting with a higher stock may need longer to double at a similar absolute flow. Dispersion thus has no uniform sign for finite horizons.
+
+\subsection{Turnover can hide feedback for decades}
+\tabline{Mean renewal interval and horizon sensitivity in the original illustration.}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Stock in year 25} & \multicolumn{2}{c}{Trailing log change $\times100$}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+$1/\mu$, years & $F=8$ & $F=\infty$ & $F=8$ & $F=\infty$\\\midrule
+\rowinput tables/duration.tex
+\bottomrule
+\end{tabular}
+\tabend
+
+As $\mu\downarrow0$, the equipment integral on any compact time interval converges to the installed initial unit by steps. The stock then approaches six in year 25 here. As $w\downarrow0$ the mixture paths likewise approach the single two-year lag on finite horizons. In both cases the limiting growth statistic can jump at zero. There is no uniform onset date.
+
+The five- and six-year rows were added after consulting accounting disclosures (AZ). Reported service lives are neither an empirical estimate of the hazard $\mu$ nor a confidence band. The 50- and 100-year rows illustrate a limiting argument. We assign no probability to any row.
+\wpnext
+
+\section{Which assumptions drive the result?}
+
+\subsection{Smooth capacity and imperfect complementarity}
+For $y=x(t-L)^q$, consider the alternative frontier and production laws
+\[
+ B_F(y)=\big[(1-F^{-4})y^{-4}+F^{-4}\big]^{-1/4},\qquad
+ M(a,b_1)=(a^{-4}+b_1^{-4})^{-1/4}. \tag{V6}
+\]
+The first starts at one, tends to $F$ as $y$ grows, and converges uniformly to $y$ on bounded subsets of $[1,\infty)$ as $F\to\infty$. For finite $F$ and $y>1$, it is strictly below $y$. At $q>0$ and $T>L$ the installed stock therefore differs strictly from the uncapped one even at a very high ceiling. Uniform path convergence on a fixed horizon follows by induction from the integral updates on bounded histories. Thus limited precision matters even where exact equality fails.
+
+The production function satisfies $2^{-1/4}\min(a,b_1)\le M(a,b_1)\le\min(a,b_1)$. The constants leave the V4 double-log bounds intact. Its level effect includes lower initial output. Even changing production alone can alter V8. With a hard frontier and smooth production, $\partial_2 M>0$. In the short final window the lost flow is $h\Delta K$ times $\partial_2 M$ at an intermediate argument. That derivative converges uniformly to its positive terminal value on the uncapped smooth-production path. Thus the stock loss becomes cubic even at the old type of capacity contact, using the new path's $H$ and $v$.
+
+\tabline{Year-25 stock in the original illustration under smooth alternatives.}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Restriction & $F=8$ & $F=\infty$\\\midrule
+\rowinput tables/smooth.tex
+\bottomrule
+\end{tabular}
+\tabend
+
+\subsection{Who pays for obsolescence?}
+Under V9 an old unit can remain productive forever. At $\beta=1$ a fixed purchase budget still gives $x(t)\sim h\mu_0t^2/2$. Suppose instead that a failure intensity $\rho>0$ restores each failed share only to baseline quality, using an additional maintenance allowance. This adds $\rho(1-K)$ to V9. Then
+\[
+ K'=\mu_0+\rho-(\rho+\mu_0/B)K,\qquad
+ 1\le K\le1+\mu_0/\rho .
+\]
+The bound follows by comparison and $B\to\infty$ as before. Sandwiching the damping between $\rho$ and $\rho+\epsilon$ at late dates gives $K\to1+\mu_0/\rho$ and $x(t)/t\to h(1+\mu_0/\rho)$. Merely changing retirement thus changes quadratic to linear accumulation. Counting repairs against the same investment budget would require a different constraint. The two final rows of the spending table use this explicit extra allowance.
+
+Rice (RICE) studies economic obsolescence and the difference between gross investment and the evolution of installed capacity in a two-asset growth model. The comparison matters here because the spending counterexample deliberately lets an old power share remain in place without expenditure. Observing gross purchases would not tell us whether existing units failed, were retired early, or were kept alongside the new equipment.
+\wpnext
+
+\subsection{Departures from the benchmark}
+
+\subhead{A larger energy budget.}
+Allow annual verification energy to grow as $\ee^{at}$, $a>0$, with finite $F$. Then $x'\le hF\ee^{at}$ and $x'\ge\min\{k x(t-\tau),h\ee^{at}\}$. Choose a small $0<s<a$ with $s<k\ee^{-s\tau}$. A sufficiently small positive multiple of $\ee^{st}$ lies below the initial history and is a lower solution by delayed comparison. Given this bound, integrate the final year of V1 using $p>1$ to raise the lower exponential rate to $\min(ps,a)$. Repeating finitely many times and using the upper bound yields $\log x(t)/t\to a$. The linear conclusion for a fixed allowance fails.
+
+\subhead{Useful work outside verification.}
+Suppose output also includes $\xi x(t-\tau)^p$, $\xi>0$, independently of the energy allocation. The resulting derivative lies between $\xi x(t-\tau)^p$ and $(k+\xi)x(t-\tau)^p$. The single-channel version of the V4 proof gives $\mathcal R=\log(p)/\tau$ even with a finite ceiling. That conclusion requires the additional work to be economically useful and recurrent in the same units. Unverified proposals or duplicate claims cannot establish such a channel.
+
+\subhead{A drifting elasticity.}
+Even an asymptotic elasticity of one can be misleading. Take $B=x(t-L)/(1+\log x(t-L))$. The target rises from one with log elasticity tending to one. Yet $x'/x\le h/(1+\log x)\to0$, by monotonicity of $B$ as a function of its argument. Fixed-lag ratios tend to one, proposals become slack, and the moving average divided by $x/(1+\log x)$ tends to one by dominated convergence. Thus
+\[
+ \frac{\dd}{\dd t}\big[\log x+\tfrac12(\log x)^2\big]\longrightarrow h,\qquad
+ \log x\sim\sqrt{2ht}.
+\]
+The time to any fixed proportional gain diverges because $x'/x\to0$. A fitted local exponent near one does not settle the boundary case.
+
+\subhead{Changing the quality unit.}
+With a fixed mapping $x=A^b$ the double-log statistic is invariant to reporting $A$ instead. But redefining each accepted unit through $\tilde x=x^a$ multiplies the flow by $a x^{a-1}$. A putative equipment index $\tilde K=x^{a-1}K$ then has log derivative $(a-1)x'/x+K'/K$. The original turnover law generally fails. Benchmark rescaling, progressive task selection, failures or changes in the market value of successful outcomes can all matter before a growth estimate is meaningful.
+
+\subhead{An external jump.}
+Even a recorded jump in the stock need not reproduce itself. If a finite external improvement changes the positive initial history once, the asymptotic comparison arguments apply again after the longest lag, provided the target and stock remain monotone and all later laws are unchanged. For example, an upward jump in $x$ with $K$ unchanged satisfies these conditions. The timing and size of that jump can alter every observed crossing in a short panel. Repeated jumps or declining quality are different models.
+
+\statement{Limit of the exercise}{The thought experiments isolate competing mechanisms. They cannot establish which law governs any laboratory. The capacity constraint is most credible when verification is indispensable, comparably measured and locally enforced.}
+\wpnext
+\section{What if a review takes calendar time?}
+
+Add a passive economic institution to the model. Arrival $t_j$ is the first date at which $x=g^j$, with $t_0=0$. At each arrival a review requiring $D$ years of one team's time begins or joins the end of its work list. Reviews can assess completed research while the site continues. This service rule is distinct from V1, where no proposals wait. If reviews are a prerequisite to further research, the entire feedback model must change.
+
+\subsection{Delays, clearing and instability}
+Let $W_j$ be years of unfinished work immediately before arrival $j$. Lindley's deterministic single-server recursion (LQ) and its explicit solution are
+\begin{align}
+ W_0&=0,\qquad W_{j+1}=\big[W_j+D-(t_{j+1}-t_j)\big]_+, \notag\\
+ W_j&=\max_{0\le i\le j}\{t_i-iD\}-(t_j-jD). \tag{V10}
+\end{align}
+The recursion counts time left after service between two arrivals. Substitution proves the maximum formula by induction. A review misses its next deadline if $W_{j+1}>0$. Even a long next interval may start with unfinished work.
+
+\begin{cor}[A conditional threshold]
+Let $d_*$ be the limiting $H_g(t)$ under Proposition 1 or 2. If $d_*>D$, including $d_*=\infty$, then eventually $W_j=0$. If $d_*<D$, then $W_j/j\to D-d_*$. At $d_*=D$ the backlog is bounded and converges to
+\[
+ \sup_{i\ge0}(t_i-iD)+(\log C)/r .
+\]
+\end{cor}
+\begin{proof}
+The successive intervals are $H_g(t_j)$, and $t_j\to\infty$ by finite-date existence. In the first case late service opportunities exceed $D$ by a uniform margin. In the second, taking averages gives $(t_j-jD)/j\to d_*-D<0$, so the running maximum is bounded. At equality $x(t)\sim C\ee^{rt}$ implies $t_j-jD\to-(\log C)/r$. Use V10.
+\end{proof}
+
+\subhead{A clean comparison at the same potential.}
+For any fixed list of milestones, stretch all dates by $a>0$ while holding $D$ fixed. The waiting work at $j$ becomes $\max_{i\le j}\{(j-i)D-a(t_j-t_i)\}$, a nonincreasing convex function of $a$. Faster realization weakly raises the workload at every matched milestone under this rule. This is mechanical. A policy that accelerates reviews too, changes their number, or lets one team's work cover several milestones need not obey that ordering.
+
+\subhead{A comparative static with finite work.}
+For any fixed $j$, the first waiting workload appears when $a$ falls below $\max_{i<j}(j-i)D/(t_j-t_i)$. This breakpoint depends on the entire set of preceding arrival intervals. Even with fixed $g$ there is no unique compression threshold across deadlines. With parallel reviewers or a different trigger, a new capacity calculation would be needed.
+\wpnext
+
+\subsection{The same four reviews under different arrival patterns}
+Compare projects that run from $x=1$ to $x=16$. A review is requested at $1,2,4,8$. Reaching 16 creates no further request. Let $S=\sum_{j=0}^3W_j$ be the sum of waiting times before review starts. $W_4$ records work left on the completion date. For a fixed $D$ the total service required is always $4D$. These projects match the output objective and the service requirement. They differ in the technology generating dates. The exact time rescaling on the previous page isolates pure compression.
+
+\tabline{Simulation at equal terminal stock. Dates, waits and workload are in years.}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& & $D=4$ & \multicolumn{3}{c}{$D=5$}\\\cmidrule(lr){3-3}\cmidrule(lr){4-6}
+Project & $t_4$ & $W_4$ & Misses & $S$ & $W_4$\\\midrule
+\rowinput tables/milestones.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{The first two rows use Figure 2. Row three changes $q$ to one. The last three use V9 without failure at $q=1.25$. At $D=3$ all 24 individual deadlines are met. The times $D=3,4,5$ are arbitrary design values. Two additional boundary cases use their own limiting doubling times in the replication file.}
+
+Under the five-year rule the capped and uncapped projects both miss every deadline, even though only the uncapped one faces permanently rising delays in an indefinite sequence. In the $q=1$ row three reviews miss their deadlines yet all four finish by the end. At its exact limiting service time of 5.148 years (rounded) the same project has about 0.503 years left at completion. A positive terminal delay need not imply instability.
+
+\subhead{Even equal completion dates can hide different losses.}
+For $D=4$ consider three hypothetical schedules, each finishing at year 16. A regular schedule $(0,4,8,12,16)$ leaves no delay. Front-loaded arrivals $(0,2,4,10,16)$ leave no terminal work either, but accumulate eight years of waiting. Back-loaded arrivals $(0,6,12,14,16)$ accumulate two years of waiting and leave four years of work. All values follow directly from V10. The ranking reverses according to whether one measures cumulative waiting or workload at completion.
+
+\phase{What the threshold leaves open}
+No utility weight is attached to waiting, to innovation arriving sooner or to risk from a delayed review. An organization could rationally pay some delay for another benefit. The trigger $g$, authority to interrupt, staffing, accountability and the welfare costs of a missed deadline require separate evidence.
+\wpnext
+
+\section{How to distinguish the explanations}
+
+\subsection{What could identify a binding constraint?}
+When $P$ and $K$ are held fixed, V1 predicts a contemporaneous elasticity of accepted flow with respect to $E$ of one if $P>hK$ and zero if $P<hK$. At equality the left elasticity is one and the right elasticity zero. Full utilization alone cannot distinguish equality from excess eligible work. This is a short-side observation problem of the kind studied by Fair and Jaffee (FJ). There is no stock of waiting proposals in V1 from which to read the regime.
+
+A useful design would compare externally scheduled allocation changes across otherwise similar sites, with contemporaneous eligible proposals and the installed mix measured independently before the change. Let $d$ be a small proportional change in allowance and $Y$ accepted flow at a fixed quality threshold. The local target is the change in $\log Y$ per change in $\log E$, conditional on the pre-event gap $P-hK$ being sufficiently positive that the increase cannot close it. A control group needs common demand, no transfer of trials, compatible definitions of $Y$, and no anticipation. Compare pre-trends, prior shocks, effects on proposals themselves and outcomes on unaffected cohorts. Selection into higher allowances after unusually promising results would break the design.
+
+The predicted proportional change applies over a window shorter than feedback or reallocation, but long enough to observe acceptance. A known verification delay would require moving the measurement window. If no such window exists, this contrast cannot identify the instantaneous elasticity. Include reliability, rejected trials, a measure of uncertainty clustered at the assignment level, and sensitivity to plausible contamination of the treated group. With few independent sites even many tasks could give poor precision.
+
+\subsection{What would change the interpretation?}
+\begin{itemize}
+\item A well-powered near-zero response excluding one in the strict excess group, with stable proposed quality and no displacement, would challenge V1. Failure to reject zero without precision would leave it open.
+\item Improvements in installed performance before any qualifying commissioning, with stable utilization and task mix, would challenge pure embodiment. Compare performance within the same vintage against the changing weighted mix.
+\item A sustained overshoot of an independently specified $F$ under common units would refute that ceiling. A flattening alone could reflect underuse, a changing task basket or deferred purchases.
+\item A measured decline in renewal cost per power share as quality rises would put $\beta<0$ under a literal power law, outside V9. A separately observed rise in spending would violate the fixed expenditure assumption. Neither should be absorbed into an estimated $q$.
+\end{itemize}
+No such experiment was carried out here. The response predictions specify what would need to be observed before using the model for a decision.
+\wpnext
+
+\subsection{A global interpretation requires ownership and routing}
+A lab may buy equipment in one economy, finance it from another and route trials and validated outputs elsewhere. A locally binding allowance can move work abroad. For sites $i$ with eligible flows $P_i$ and capacities $C_i$ an exact accounting identity gives the upper bound on the immediate gain from perfect pooling
+\[
+ \min\{\textstyle\sum_i P_i,\sum_i C_i\}-\sum_i\min(P_i,C_i)
+ =\tfrac12\left(\sum_i|P_i-C_i|-\left|\sum_i(P_i-C_i)\right|\right).
+\]
+It follows from $2\min(a,b)=a+b-|a-b|$. Equality to zero requires that all nonzero gaps share a sign. With $(P_i,C_i)=(3,1),(1,3)$ local throughput totals two while perfect pooling gives four. That gain assumes transferable proposals, compatible slots and no transit costs. If every site is short of capacity, rerouting alone cannot create more.
+
+An international measurement design would connect project identifiers and site-level power records to purchase prices, quantities, owners and destinations of validated work. Consolidate outsourced and rejected trials. Distinguish the region paying for energy, the region supplying equipment, the legal owner of the result and the place where it changes subsequent practice. Observe where validation moved after an allocation change. A rise in one site's output with a matching loss elsewhere is weak evidence for a global gain. Neither location of verification nor the residence of a shareholder determines who ultimately benefits. No international panel, incidence model or distributional estimate is available here.
+
+\subsection{Who can change the schedule or the objective?}
+The equations assume a principal can commit the energy allocation, choose an acceptance standard, pay the renewal bill and decide which results count. The review queue merely records delay. It has no veto. If authorization is required before each next gain, an enforceable rule $t_{j+1}\ge t_j+D$ implies $t_j\ge jD$ and directly excludes a vanishing interval between authorized releases. The internal research stock could still move sooner. Which series is observed becomes decisive.
+
+Delegated procurement, different objectives across owners, unobserved task selection or activity beyond the audited boundary can sever the link between a formal constraint and actual expenditure. Evidence would need to show who can refuse spending, enforce a pause across sites, change the objective and audit compliance, including actual departures from announced budgets. If the principal cannot do so, V1 and V9 no longer describe a controllable policy. Timing alone cannot establish this loss of authority.
+
+\statement{Conclusion}{A fixed energy allowance can coexist with shrinking, stationary or growing intervals between gains. Prices and renewal determine which efficiency improvements reach the installed stock. Finite aggregate observations may fit several explanations. The case for measuring these links is stronger than the case for forecasting a date.}
+\wpnext
+\section{Numerical audit}
+
+\subsection{The original illustration and replication}
+Delayed values use the unit history at nonpositive dates and linearly interpolated prior grid values between nodes. Classical Runge--Kutta uses 12, 24 and 48 steps per year with integer-year delays aligned exactly. Kinks and interpolation rule out assuming fourth-order global convergence. The largest absolute change in log stock at year 25 from 24 to 48 steps is $4.60\times10^{-5}$ against a tolerance of 0.001. An Euler recursion at 2,048 steps per year on four prespecified cases differs by at most 0.000248 against 0.01.
+
+At year 150 all twelve $F=8$ derivatives are within $10^{-4}$ in relative terms of $hF$. The largest difference between four uncapped $q=1$ trailing log changes and their bisected positive roots is below $10^{-7}$ against $10^{-5}$ allowed. An internal replication checks the characteristic residual divided by its derivative lower bound $\mu$, giving distance bounds up to $1.40\times10^{-7}$. For both high-ceiling conventions an exponential midpoint method at 512 steps per year agrees with the largest smooth log gaps to within $10^{-8}$.
+
+\subsection{An ordering calculation}
+The independent check for the original design constructs two grid paths. At each interval supply the lower and upper delayed endpoints respectively as constant inputs, integrate $K$ exactly at those inputs and use left and right output flows for the two stock increments. Order follows by induction because the delayed inputs, equipment and flow are nondecreasing. At 4,096 steps per year all 24 terminal stock pairs lie inside the brackets with an arithmetic allowance of $10^{-10}$. The largest log width is 0.000797 rounded up.
+
+The integrated check applies the same argument to V9, including retirement. For a fixed $K$ the derivative $\mu_0(B^{1-\beta}-KB^{-\beta})+\rho(1-K)$ is nondecreasing in $B$. The stationary level $(\mu_0B^{1-\beta}+\rho)/(\mu_0B^{-\beta}+\rho)$ increases with $B$. Thus $K$ is again nondecreasing, and endpoint bounds apply. All eight stock pairs are bracketed, maximum log width below 0.000397.
+
+For each doubling from $t$, take the last node before the upper stock first reaches twice the lower stock at $t$, and the first node where the lower stock reaches twice the upper stock at $t$. These bound the crossing. The largest width among 32 expenditure crossings is below 0.00269 years. These checks implement analytic inequalities in ordinary floating point. Without outward rounding they are numerical enclosures rather than formal interval certificates.
+
+\minor{The first replication used a separate AI reviewer and a solver that imports no study code. The expenditure check was added in integration. Neither constitutes independent human peer review.}
+
+\subhead{An initially scarce proposal flow.}
+An additional post-design check uses $k=0.07$, $q=1$, $F=\infty$, $\mu=1$ and the other inputs of Figure 2. Here $k<h$. At year 50 the stock exceeds $(h\ee^{ph\tau}/k)^{1/(p-1)}$, sufficient for permanent proposal slack by the log bound. The trapezoidal evaluation of the invariant there gives $C\approx0.445828$. At year 150 both normalized variables agree within $2.4\times10^{-7}$ in relative terms on a 256-step annual grid.
+
+\subhead{What a bracket verifies.}
+In the uncapped illustration the independent year-25 interval is $[102.6773,102.7181]$ rounded outwards for display. It contains the finer-grid midpoint result and the coarser Runge--Kutta value. Agreement supports the numerical path in the stated model. It cannot validate a power law far beyond the range that a laboratory could measure.
+\wpnext
+
+\subsection{Additional convergence and precision checks}
+
+\subhead{Lag mixtures and replacement spending.}
+Hold delayed targets and any damping at midpoint values and integrate the equipment equation exactly conditional on those inputs. Use midpoint output for the stock increment. On 128 and 256 steps per year the largest absolute change in log stock at year 25 is below $3.36\times10^{-6}$ across 24 lag mixtures and $2.96\times10^{-6}$ across eight expenditure designs. Doubling times use linear interpolation between the first two bracketing nodes. No crossing was censored by year 55 and every change was below $5.51\times10^{-6}$ years. Tolerances were 0.0001 in log stock and 0.001 years. The additional duration rows use 48 and 96 steps with a maximum log change below $4.21\times10^{-6}$.
+
+At $q=1$ in the four uncapped mixtures the largest year-150 log-rate discrepancy is below $1.32\times10^{-8}$ and both normalized stocks are within $1.96\times10^{-6}$ of $C$ in relative terms. The critical expenditure rate in the separate $q=1.25$ example is $0.3235824$ per year. The year-150 trailing log change differs by $1.15\times10^{-5}$, within the separate 0.0001 criterion. With $\rho=0.2,1$ and proportional cost, derivative gaps of 0.95\% and 0.64\% meet the 1\% criterion.
+
+\subhead{Slow convergence is a result.}
+For $\beta=0.4,0.6,1$ with $\rho=0$ the implied derivative of $x^{(1-\lambda)/2}$ still falls short of its limit by 41.26\%, 33.74\% and 27.54\% in year 25. In year 1,000 the gaps are 0.66\%, 0.26\% and 0.11\%. No tolerance was imposed on this diagnostic. The remote horizon tests an equivalent only. The matched-project calculation verifies both workload formulas. The maximum change in milestone dates, workloads and total waiting across the two grids is below 0.000011 years. No deadline classification changed.
+
+\tabline{Diagnostic behind the slow-convergence comparison.}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$\beta$ & $(1-\lambda)/2$ & Target derivative & Year 25 & Year 1,000\\\midrule
+\rowinput tables/derivative.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{The derivative is evaluated from V1 at the endpoint using the simulated history. Each row uses 256 steps per year. Targets are the limits in the sublinear proof.}
+
+\subhead{Small losses.}
+Section 7 uses decimal arithmetic with 68 significant digits, bisection for the transverse crossing and composite Simpson integration of the original minimum on each smooth segment. All 39 cases pass the $10^{-8}$ relative quadrature check with denominator floored at $10^{-30}$. At $\delta=0.1$ the absolute stock and equipment discrepancies against the separate 2,048-step solver are below $2.1\times10^{-9}$ against a $10^{-5}$ criterion. Subtracting ordinary floating-point terminal stocks would not reliably resolve the smallest loss, approximately $4.71\times10^{-19}$.
+
+\statement{Reproduction}{From the accompanying growth directory run \code{python3 -B verify.py}. The repository includes designs, prior review, a response, a variable dictionary, all synthetic outputs, generated table rows and build instructions. Neither the tests nor the numerical tolerances measure empirical uncertainty.}
+\wpnext
+\section*{References and provenance}
+\minor{Links identify versions or locations used. Keys also index the evidence and source registers. Some citations are working papers or organizational assessments. Earlier and later versions of the same work are grouped together.}
+
+\subsection*{Research production and competing accounts}
+\begingroup\normalsize\setlength{\parskip}{6pt}
+\record{J95}{C.\ I.\ Jones (1995). \src{https://web.stanford.edu/~chadj/JonesJPE95.pdf}{R\&D-Based Models of Economic Growth}. \emph{Journal of Political Economy} 103, p.\ 767, equations (7)--(8). The original WP07 note records the source check.}
+
+\record{BJ25}{B.\ Jones (2025). \src{https://ideas.repec.org/p/nbr/nberwo/34312.html}{Artificial Intelligence in Research and Development}. NBER Working Paper 34312. Abstract for task coverage and bottlenecks.}
+
+\record{RJ}{C.\ I.\ Jones, J.\ Hermle, B.\ F.\ Jones, A.\ Korinek, C.\ Tonetti and P.\ McCrory (2026). \src{https://web.stanford.edu/~chadj/rsi.pdf}{Recursive Self-Improvement and the Pace of AI Progress}. Anthropic Institute Working Paper 2026-04, December 10, pp.\ 25--29, equations (17)--(20). Five authors disclose Anthropic affiliations.}
+
+\record{NS}{W.\ Naudé and T.\ Neves Sequeira (2026). \src{https://docs.iza.org/dp19141.pdf}{Electricity Constraints and the Timing, Magnitude and Duration of AI-Driven Economic Growth}. IZA Discussion Paper 19141, November, Propositions 3, 4 and 7.}
+
+\record{DH}{T.\ Davidson, B.\ Halperin, T.\ Houlden and A.\ Korinek (2026). \src{https://thomas-houlden.com/assets/DHHK_oct26.pdf}{When Does Automating AI Research Produce Explosive Growth? Feedback Loops in Innovation Networks}. October manuscript, in particular the limitations on lags around p.\ 35. Earlier \src{https://doi.org/10.3386/w35155}{NBER 35155}.}
+
+\record{JT}{C.\ I.\ Jones and C.\ Tonetti (2026). \src{https://www-leland.stanford.edu/~chadj/JonesTonetti_Automation.pdf}{Past Automation and Future AI. How Weak Links Tame the Growth Explosion}. November manuscript, introduction. \src{https://doi.org/10.3386/w36050}{NBER 36050}.}
+
+\record{ANS}{D.\ Almeida, W.\ Naudé and T.\ Neves Sequeira (2024). \src{https://docs.iza.org/dp16766.pdf}{Artificial Intelligence and the Discovery of New Ideas. Is an Economic Growth Explosion Imminent?} IZA Discussion Paper 16766, transition paths and conclusion.}
+
+\record{CAB}{R.\ J.\ Caballero (2026). \src{https://economics.mit.edu/sites/default/files/2026-05/speculative_growth_AI_public.pdf}{Speculative-Growth and the AI \textquotedblleft Bubble\textquotedblright}. May 13 public draft, abstract and introduction. Funding feedback through beliefs and saving.}
+
+\record{ORD}{T.\ Ord (2026). \src{https://arxiv.org/abs/2608.14426}{The Dynamics of Intelligence Explosions}. arXiv 2608.14426, pp.\ 17--18 on doubling times and the duration of feedback cycles.}
+
+\record{CU}{T.\ Cunningham et al.\ (2026). \src{https://arxiv.org/abs/2609.15802}{The Economics of Recursive Self-Improvement}. September manuscript, sections 2.4 and 4.1. The authors acknowledge METR support.}
+
+\record{CHAN}{A.\ Chan et al.\ (2026). \src{https://arxiv.org/abs/2609.36054}{What if automating AI R\&D triggers an intelligence explosion?} arXiv 2609.36054, discussion of constraints, timing and uncertainty.}
+
+\endgroup
+\minor{Overlap is material. Jones, Tonetti, Korinek and Halperin recur across studies. Work by or on the same laboratories can reuse related observations. These papers articulate competing mechanisms. No quantitative meta-analysis is attempted.}
+\wpnext
+
+\subsection*{Mathematical and empirical comparisons}
+\begingroup\normalsize\setlength{\parskip}{5pt}
+
+\record{GHK}{J.\ Greenwood, Z.\ Hercowitz and P.\ Krusell (1997). \src{https://www.jeremygreenwood.net/papers/ghk97.pdf}{Long-Run Implications of Investment-Specific Technological Change}. \emph{American Economic Review} 87(3), 342--362, introduction and Figure 1.}
+
+\record{RICE}{J.\ Rice (2026). \src{https://doi.org/10.1017/S1365100526100911}{The macroeconomics of AI capacity. Insights from a two-asset growth model}. \emph{Macroeconomic Dynamics}. Publisher abstract on hardware obsolescence and replacement.}
+\record{AMR}{J.\ A.\ D.\ Appleby, M.\ J.\ McCarthy and A.\ Rodkina (2013). \src{https://arxiv.org/abs/1310.2356}{Exact Growth Rates of Solutions of Delay-Dominated Differential Equations with Regularly Varying Coefficients}. Preprint, Theorem 10, equation (2.27). The source register includes the mirror used for this check.}
+
+\record{FJ}{R.\ C.\ Fair and D.\ M.\ Jaffee (1972). \src{https://fairmodel.econ.yale.edu/rayfair/pdf/1972a200.pdf}{Methods of Estimation for Markets in Disequilibrium}. \emph{Econometrica} 40(3), opening model. A precedent for the observation of the short side.}
+
+\record{LQ}{D.\ V.\ Lindley (1952). \src{https://doi.org/10.1017/S0305004100027638}{The Theory of Queues with a Single Server}. \emph{Proceedings of the Cambridge Philosophical Society} 48, 277--289. For the recursion see also G.\ Weiss, \src{https://assets.cambridge.org/97811084/15323/excerpt/9781108415323_excerpt.pdf}{Scheduling and Control of Queueing Networks}, equation (1.2).}
+
+\record{RB}{H.\ Wijk et al.\ (2024). \src{https://arxiv.org/abs/2411.15114}{RE-Bench}. arXiv 2411.15114, abstract. Benchmark design, human attempts and time budgets.}
+
+\record{MA}{METR (5 November 2026). \src{https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/}{Assessment of Anthropic's AI R\&D acceleration}. Summary, benchmark trend comparison, limitations and assessment process. Public text only.}
+
+\record{AU}{Anthropic (2026). \src{https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf}{December 2026 AI R\&D Risk Update}, pp.\ 8 and 13--14. Related laboratory index and distinction between a change in slope and attribution.}
+
+\record{MT}{METR (30 November 2026). \src{https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/}{Measuring AI Uplift on a Fixed Research Task}. Pilot design and limitations.}
+
+\record{IEA}{International Energy Agency (2026). \src{https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary}{Key Questions on Energy and AI}. Executive summary. Distinguishes the 2025 base and 2030 projection.}
+
+\record{IEG}{International Energy Agency (2026). \src{https://www.iea.org/reports/electricity-2026/grids}{Electricity 2026, Grids}. Relative construction times in the discussion of grid technologies and regulation.}
+
+\record{AZ}{Amazon (2025 reporting year). \src{https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/R26.htm}{Form 10-K, property and equipment}. Estimated useful life of servers and networking equipment, including footnote 1. Accounting convention only.}
+
+\record{ML}{MLCommons. \src{https://mlcommons.org/benchmarks/inference-edge/}{MLPerf Inference Edge}. Workload-specific wall-power measurement offers a precedent for designing metering, with no conversion to research output.}
+
+\endgroup
+\subsection*{Disclosure}
+AI-assisted design, writing, derivations, implementation and internal review. The original draft, review and later analytical extensions are distinguished in the accompanying archive. The search was targeted and cannot exclude prior equivalent theorems. No participants, private laboratory records, parameter estimates, causal estimates or independent external evaluations enter the numerical study. Human mathematical and empirical review remains outstanding.
+\end{document}

@@ -1,0 +1,191 @@
+file	field	unit	definition
+synthetic_asymptotes.csv	q	elasticity	Frontier exponent in validated stock
+synthetic_asymptotes.csv	F	efficiency index	Hard upper bound or smooth frontier asymptote. inf denotes no ceiling
+synthetic_asymptotes.csv	tau	years	Proposal lag
+synthetic_asymptotes.csv	L	years	Installation lag
+synthetic_asymptotes.csv	mu	per year	Constant renewal intensity
+synthetic_asymptotes.csv	statistic	label	slope = derivative of x, log_slope = trailing one-year log change, transformed_slope = derivative of x^((1-lam)/2)
+synthetic_asymptotes.csv	target	statistic units	Analytical limit, simulated endpoint statistic or absolute difference as named. observed contains only simulated values
+synthetic_asymptotes.csv	observed	statistic units	Analytical limit, simulated endpoint statistic or absolute difference as named. observed contains only simulated values
+synthetic_asymptotes.csv	abs_error	statistic units	Analytical limit, simulated endpoint statistic or absolute difference as named. observed contains only simulated values
+synthetic_critical.csv	w	fraction	Mass on each of lags 1 and 3. Remaining mass on lag 2
+synthetic_critical.csv	r	per year	Positive characteristic root, simulated log slope in last year through 150, or absolute discrepancy
+synthetic_critical.csv	rate150	per year	Positive characteristic root, simulated log slope in last year through 150, or absolute discrepancy
+synthetic_critical.csv	error	per year	Positive characteristic root, simulated log slope in last year through 150, or absolute discrepancy
+synthetic_critical.csv	C	normalized index	Predicted common limit, x exp(-rt), or (hK/r) exp(-rt), simulated at year 150
+synthetic_critical.csv	x150_normalized	normalized index	Predicted common limit, x exp(-rt), or (hK/r) exp(-rt), simulated at year 150
+synthetic_critical.csv	K150_normalized	normalized index	Predicted common limit, x exp(-rt), or (hK/r) exp(-rt), simulated at year 150
+synthetic_critical.csv	max_relative	ratio	Maximum absolute relative deviation of the two normalized indices from C
+synthetic_detection.csv	case	label	Capacity, transverse endpoint contact or proposal scarcity, varied via h
+synthetic_detection.csv	measurement	label	One terminal observation of K or x
+synthetic_detection.csv	bound	measurement units	Hypothetical absolute error radius applied to both candidates
+synthetic_detection.csv	deficit_at_overlap	efficiency units	Frontier where loss equals twice the error bound. Empty if always overlapping
+synthetic_detection.csv	feasible_max_deficit	efficiency units	Largest deficit allowed by F>=1
+synthetic_detection.csv	can_distinguish_some	0 or 1	1 if some feasible deficit gives disjoint bounded-error intervals
+synthetic_duration.csv	duration	years	Reciprocal renewal intensity
+synthetic_duration.csv	F	efficiency index	Hard upper bound or smooth frontier asymptote. inf denotes no ceiling
+synthetic_duration.csv	mu	per year	Constant renewal intensity
+synthetic_duration.csv	x25	stock index	Validated stock at t, or at year 25 for x25
+synthetic_duration.csv	K25	efficiency index	Installed power-weighted efficiency at t, or at year 25 for K25
+synthetic_duration.csv	annual100	100 log units	Trailing one-year log change times 100 at year 25
+synthetic_duration.csv	diff_frozen	stock units	Difference x25 minus frozen-equipment benchmark of six
+synthetic_duration.csv	log_refinement	log units	Absolute change in log x25 for 128 vs 256 steps per year, or 48 vs 96 in duration
+synthetic_equivalence.csv	q	elasticity	Frontier exponent in validated stock
+synthetic_equivalence.csv	F	efficiency index	Hard upper bound or smooth frontier asymptote. inf denotes no ceiling
+synthetic_equivalence.csv	tau	years	Proposal lag
+synthetic_equivalence.csv	L	years	Installation lag
+synthetic_equivalence.csv	mu	per year	Constant renewal intensity
+synthetic_equivalence.csv	alternate_F	efficiency index	Twice undelayed x(25)^q, based on uncapped path
+synthetic_equivalence.csv	hard_gap25	stock units	Maximum absolute x discrepancy on the complete grid through 25 against uncapped hard model
+synthetic_equivalence.csv	smooth_gap25	log units	Log of uncapped terminal stock divided by smooth-ceiling stock for F=2U
+synthetic_euler.csv	q	elasticity	Frontier exponent in validated stock
+synthetic_euler.csv	F	efficiency index	Hard upper bound or smooth frontier asymptote. inf denotes no ceiling
+synthetic_euler.csv	x25	stock index	Validated stock at t, or at year 25 for x25
+synthetic_euler.csv	euler2048	stock index	Euler year-25 stock at 2048 steps per year
+synthetic_euler.csv	abs_log_difference	log units	Absolute log discrepancy of Euler and 48-step Runge-Kutta terminal stocks
+synthetic_figure.csv	year	years	Elapsed date or forward crossing origin, counted from initialization
+synthetic_figure.csv	fixed	stock index	Validated stock at F=8 and infinity respectively
+synthetic_figure.csv	uncapped	stock index	Validated stock at F=8 and infinity respectively
+synthetic_figure.csv	rate_fixed	100 log units	Trailing one-year change in log stock multiplied by 100, at F=8 and infinity respectively
+synthetic_figure.csv	rate_uncapped	100 log units	Trailing one-year change in log stock multiplied by 100, at F=8 and infinity respectively
+synthetic_finance.csv	beta	elasticity	Spending cost exponent with respect to B
+synthetic_finance.csv	rho	per year	Failure intensity with baseline restoration funded separately
+synthetic_finance.csv	lam	elasticity	Input exponent q(1-beta) for equipment under spending cap
+synthetic_finance.csv	x25	stock index	Validated stock at t, or at year 25 for x25
+synthetic_finance.csv	K25	efficiency index	Installed power-weighted efficiency at t, or at year 25 for K25
+synthetic_finance.csv	end	years	Last fine-grid date. Stop at first gridpoint covering year 25 and the last crossing, or at 55
+synthetic_finance.csv	log_refinement	log units	Absolute change in log x25 for 128 vs 256 steps per year, or 48 vs 96 in duration
+synthetic_finance.csv	H0	years	Elapsed time to double beginning at year 0. Empty if censored at year 55
+synthetic_finance.csv	diff0	years	Absolute grid difference for H0. Empty if censored
+synthetic_finance.csv	H5	years	Elapsed time to double beginning at year 5. Empty if censored at year 55
+synthetic_finance.csv	diff5	years	Absolute grid difference for H5. Empty if censored
+synthetic_finance.csv	H10	years	Elapsed time to double beginning at year 10. Empty if censored at year 55
+synthetic_finance.csv	diff10	years	Absolute grid difference for H10. Empty if censored
+synthetic_finance.csv	H20	years	Elapsed time to double beginning at year 20. Empty if censored at year 55
+synthetic_finance.csv	diff20	years	Absolute grid difference for H20. Empty if censored
+synthetic_finance.csv	H_limit	years	Limit of elapsed doubling time as origin increases. inf denotes divergence
+synthetic_finance_bounds.csv	beta	elasticity	Spending cost exponent with respect to B
+synthetic_finance_bounds.csv	rho	per year	Failure intensity with baseline restoration funded separately
+synthetic_finance_bounds.csv	lower_x	stock units	Spending model monotone endpoint bounds for x(25) at 4096 steps per year
+synthetic_finance_bounds.csv	upper_x	stock units	Spending model monotone endpoint bounds for x(25) at 4096 steps per year
+synthetic_finance_bounds.csv	lower_K	efficiency units	Spending model monotone endpoint bounds for K(25) at 4096 steps per year
+synthetic_finance_bounds.csv	upper_K	efficiency units	Spending model monotone endpoint bounds for K(25) at 4096 steps per year
+synthetic_finance_bounds.csv	width_log	log units	Log ratio of upper and lower year-25 stock bounds
+synthetic_finance_bounds.csv	lower_H0	years	Monotone endpoint bounds on H0 at 4096 steps per year
+synthetic_finance_bounds.csv	upper_H0	years	Monotone endpoint bounds on H0 at 4096 steps per year
+synthetic_finance_bounds.csv	lower_H5	years	Monotone endpoint bounds on H5 at 4096 steps per year
+synthetic_finance_bounds.csv	upper_H5	years	Monotone endpoint bounds on H5 at 4096 steps per year
+synthetic_finance_bounds.csv	lower_H10	years	Monotone endpoint bounds on H10 at 4096 steps per year
+synthetic_finance_bounds.csv	upper_H10	years	Monotone endpoint bounds on H10 at 4096 steps per year
+synthetic_finance_bounds.csv	lower_H20	years	Monotone endpoint bounds on H20 at 4096 steps per year
+synthetic_finance_bounds.csv	upper_H20	years	Monotone endpoint bounds on H20 at 4096 steps per year
+synthetic_finance_checks.csv	beta	elasticity	Spending cost exponent with respect to B
+synthetic_finance_checks.csv	rho	per year	Failure intensity with baseline restoration funded separately
+synthetic_finance_checks.csv	lam	elasticity	Input exponent q(1-beta) for equipment under spending cap
+synthetic_finance_checks.csv	t	years	Elapsed date or forward crossing origin, counted from initialization
+synthetic_finance_checks.csv	statistic	label	slope = derivative of x, log_slope = trailing one-year log change, transformed_slope = derivative of x^((1-lam)/2)
+synthetic_finance_checks.csv	target	statistic units	Analytical limit, simulated endpoint statistic or absolute difference as named. observed contains only simulated values
+synthetic_finance_checks.csv	observed	statistic units	Analytical limit, simulated endpoint statistic or absolute difference as named. observed contains only simulated values
+synthetic_finance_checks.csv	abs_error	statistic units	Analytical limit, simulated endpoint statistic or absolute difference as named. observed contains only simulated values
+synthetic_finance_checks.csv	rel_error	ratio	Simulated statistic divided by target minus one
+synthetic_local.csv	case	label	Capacity, transverse endpoint contact or proposal scarcity, varied via h
+synthetic_local.csv	j	integer	Deficit index, deficit=0.1 times 2^(-j)
+synthetic_local.csv	h	stock units per year	Base verification throughput at full use
+synthetic_local.csv	threshold	efficiency index	Local example uncapped delayed frontier at T=3
+synthetic_local.csv	deficit	efficiency units	Threshold minus imposed ceiling
+synthetic_local.csv	window_K	years	Duration of strictly positive equipment or output loss through year 3
+synthetic_local.csv	window_x	years	Duration of strictly positive equipment or output loss through year 3
+synthetic_local.csv	loss_K	efficiency units	Uncapped minus capped terminal K at year 3
+synthetic_local.csv	loss_x	stock units	Uncapped minus capped terminal x at year 3
+synthetic_local.csv	leading_K	efficiency units	Leading asymptotic term of terminal loss as deficit tends to zero
+synthetic_local.csv	leading_x	stock units	Leading asymptotic term of terminal loss as deficit tends to zero
+synthetic_local.csv	ratio_K	ratio	Loss divided by leading term. Empty when both zero
+synthetic_local.csv	order_K	power	Log base two of previous/current loss. Empty at first or zero loss
+synthetic_local.csv	ratio_x	ratio	Loss divided by leading term. Empty when both zero
+synthetic_local.csv	order_x	power	Log base two of previous/current loss. Empty at first or zero loss
+synthetic_local_rk.csv	case	label	Capacity, transverse endpoint contact or proposal scarcity, varied via h
+synthetic_local_rk.csv	deficit	efficiency units	Threshold minus imposed ceiling
+synthetic_local_rk.csv	loss_K	efficiency units	Uncapped minus capped terminal K at year 3
+synthetic_local_rk.csv	loss_x	stock units	Uncapped minus capped terminal x at year 3
+synthetic_local_rk.csv	err_K	efficiency units	Absolute discrepancy in loss from analytic result at deficit 0.1
+synthetic_local_rk.csv	err_x	stock units	Absolute discrepancy in loss from analytic result at deficit 0.1
+synthetic_logplot.csv	j	integer	Deficit index, deficit=0.1 times 2^(-j)
+synthetic_logplot.csv	deficit	efficiency units	Threshold minus imposed ceiling
+synthetic_logplot.csv	capacity_K	efficiency units	capacity example. Uncapped minus capped K at year 3
+synthetic_logplot.csv	capacity_x	stock units	capacity example. Uncapped minus capped x at year 3
+synthetic_logplot.csv	contact_K	efficiency units	contact example. Uncapped minus capped K at year 3
+synthetic_logplot.csv	contact_x	stock units	contact example. Uncapped minus capped x at year 3
+synthetic_milestones.csv	project	label	Uncapped or ceiling F=8 at q=1.25, linear_input q=1 uncapped, or cost_02, cost_04, cost_10 for beta=.2,.4,1
+synthetic_milestones.csv	D	years	Fixed service time for each of four milestone reviews
+synthetic_milestones.csv	critical	0 or 1	1 if D equals the analytical limiting doubling interval
+synthetic_milestones.csv	missed	count	Number of reviews unfinished at their next milestone
+synthetic_milestones.csv	sum_wait	years	Total pre-service waiting W0+W1+W2+W3. W0=0
+synthetic_milestones.csv	max_refinement	years	Maximum absolute change from 128 to 256 steps per year across dates, workloads and total wait
+synthetic_milestones.csv	changed_deadline	0 or 1	1 when at least one deadline classification changes on grid refinement
+synthetic_milestones.csv	t1	years	Date when x first reaches 2
+synthetic_milestones.csv	W1	years	Unfinished work at t1 immediately before any new review
+synthetic_milestones.csv	t2	years	Date when x first reaches 4
+synthetic_milestones.csv	W2	years	Unfinished work at t2 immediately before any new review
+synthetic_milestones.csv	t3	years	Date when x first reaches 8
+synthetic_milestones.csv	W3	years	Unfinished work at t3 immediately before any new review
+synthetic_milestones.csv	t4	years	Date when x first reaches 16
+synthetic_milestones.csv	W4	years	Unfinished work at t4 immediately before any new review
+synthetic_mixture.csv	q	elasticity	Frontier exponent in validated stock
+synthetic_mixture.csv	F	efficiency index	Hard upper bound or smooth frontier asymptote. inf denotes no ceiling
+synthetic_mixture.csv	w	fraction	Mass on each of lags 1 and 3. Remaining mass on lag 2
+synthetic_mixture.csv	mean	years	Mean lag or minimum lag of positive weight
+synthetic_mixture.csv	first	years	Mean lag or minimum lag of positive weight
+synthetic_mixture.csv	x25	stock index	Validated stock at t, or at year 25 for x25
+synthetic_mixture.csv	K25	efficiency index	Installed power-weighted efficiency at t, or at year 25 for K25
+synthetic_mixture.csv	log_refinement	log units	Absolute change in log x25 for 128 vs 256 steps per year, or 48 vs 96 in duration
+synthetic_mixture.csv	end	years	Last fine-grid date. Stop at first gridpoint covering year 25 and the last crossing, or at 55
+synthetic_mixture.csv	H0	years	Elapsed time to double beginning at year 0. Empty if censored at year 55
+synthetic_mixture.csv	diff0	years	Absolute grid difference for H0. Empty if censored
+synthetic_mixture.csv	H5	years	Elapsed time to double beginning at year 5. Empty if censored at year 55
+synthetic_mixture.csv	diff5	years	Absolute grid difference for H5. Empty if censored
+synthetic_mixture.csv	H10	years	Elapsed time to double beginning at year 10. Empty if censored at year 55
+synthetic_mixture.csv	diff10	years	Absolute grid difference for H10. Empty if censored
+synthetic_mixture.csv	H20	years	Elapsed time to double beginning at year 20. Empty if censored at year 55
+synthetic_mixture.csv	diff20	years	Absolute grid difference for H20. Empty if censored
+synthetic_mixture.csv	H_limit	years	Limit of elapsed doubling time as origin increases. inf denotes divergence
+synthetic_mixture.csv	double_log_rate	per year	Asymptotic log(log x) divided by elapsed time
+synthetic_paths.csv	q	elasticity	Frontier exponent in validated stock
+synthetic_paths.csv	F	efficiency index	Hard upper bound or smooth frontier asymptote. inf denotes no ceiling
+synthetic_paths.csv	tau	years	Proposal lag
+synthetic_paths.csv	L	years	Installation lag
+synthetic_paths.csv	mu	per year	Constant renewal intensity
+synthetic_paths.csv	t	years	Elapsed date or forward crossing origin, counted from initialization
+synthetic_paths.csv	x	stock index	Validated stock at t, or at year 25 for x25
+synthetic_paths.csv	K	efficiency index	Installed power-weighted efficiency at t, or at year 25 for K25
+synthetic_paths.csv	log_rate	per year	Average log change in x from zero to t
+synthetic_paths.csv	diff12_24	log units	Absolute log stock difference between the two named grids per year
+synthetic_paths.csv	diff24_48	log units	Absolute log stock difference between the two named grids per year
+synthetic_sensitivity.csv	q	elasticity	Frontier exponent in validated stock
+synthetic_sensitivity.csv	F	efficiency index	Hard upper bound or smooth frontier asymptote. inf denotes no ceiling
+synthetic_sensitivity.csv	tau	years	Proposal lag
+synthetic_sensitivity.csv	L	years	Installation lag
+synthetic_sensitivity.csv	mu	per year	Constant renewal intensity
+synthetic_sensitivity.csv	smooth_floor	0 or 1	1 applies the smooth efficiency frontier or smooth production function respectively
+synthetic_sensitivity.csv	smooth_min	0 or 1	1 applies the smooth efficiency frontier or smooth production function respectively
+synthetic_sensitivity.csv	x25	stock index	Validated stock at t, or at year 25 for x25
+synthetic_sensitivity.csv	K25	efficiency index	Installed power-weighted efficiency at t, or at year 25 for K25
+synthetic_thresholds.csv	q	elasticity	Frontier exponent in validated stock
+synthetic_thresholds.csv	tau	years	Proposal lag
+synthetic_thresholds.csv	L	years	Installation lag
+synthetic_thresholds.csv	mu	per year	Constant renewal intensity
+synthetic_thresholds.csv	H	efficiency index	Last uncapped delayed target x(25-L)^q
+synthetic_thresholds.csv	U	efficiency index	Contemporaneous uncapped x(25)^q
+synthetic_thresholds.csv	equal_x	stock units	Max absolute x discrepancy on grid against uncapped reference, F=H
+synthetic_thresholds.csv	equal_K	efficiency units	Max absolute K discrepancy on grid against uncapped reference, F=H
+synthetic_thresholds.csv	twice_x	stock units	Max absolute x discrepancy on grid against uncapped reference, F=2H
+synthetic_thresholds.csv	twice_K	efficiency units	Max absolute K discrepancy on grid against uncapped reference, F=2H
+synthetic_thresholds.csv	twice_smooth	log units	Log of uncapped terminal stock divided by smooth-ceiling stock for F=2H
+synthetic_thresholds.csv	terminal_x	stock units	Max absolute x discrepancy on grid against uncapped reference, F=2U
+synthetic_thresholds.csv	terminal_K	efficiency units	Max absolute K discrepancy on grid against uncapped reference, F=2U
+synthetic_thresholds.csv	terminal_smooth	log units	Log of uncapped terminal stock divided by smooth-ceiling stock for F=2U
+synthetic_timing.csv	year	years	Elapsed date or forward crossing origin, counted from initialization
+synthetic_timing.csv	cap8	years	Forward elapsed time to double for F=8, F=infinity, or uncapped spending variants beta=0.2 and beta=1 respectively
+synthetic_timing.csv	base	years	Forward elapsed time to double for F=8, F=infinity, or uncapped spending variants beta=0.2 and beta=1 respectively
+synthetic_timing.csv	threshold_spending	years	Forward elapsed time to double for F=8, F=infinity, or uncapped spending variants beta=0.2 and beta=1 respectively
+synthetic_timing.csv	proportional	years	Forward elapsed time to double for F=8, F=infinity, or uncapped spending variants beta=0.2 and beta=1 respectively
+synthetic_timing.csv	subcritical	years	Forward time to double for the beta=.4 spending case

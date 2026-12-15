@@ -1,0 +1,158 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,booktabs,pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal]{hyperref}
+\newtheorem{prop}{Proposition}
+\newcommand{\R}{\mathbb R}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\pagestyle{myheadings}\markright{WP07-D \quad The Economics of Accelerating Intelligence \hfill Research draft \quad}
+\setlength{\parskip}{3pt}\setlength{\parindent}{0pt}
+\raggedbottom
+\begin{document}
+{\small\bfseries GLOBAL WORKING PAPER SERIES \hfill 14 DECEMBER 2026}\par
+\vspace{7mm}
+{\LARGE\bfseries Can a fixed electricity budget contain\\[2pt] self-accelerating research?}\par
+{\large Equipment replacement, two feedback delays and the limits of extrapolation}\par
+\vspace{4mm}
+\textbf{Abstract.} An AI system may propose experiments faster than a laboratory can verify them. But the same discoveries may also raise verified output per joule. With fixed energy, positive delays and superlinear proposal feedback, we derive an exact asymptotic rate for a two-stage model. Under unbounded superlinear equipment gains, the slower of the two delay-adjusted feedback rates determines double-log growth. Any finite ceiling on effective throughput per joule reduces long-run growth of the transformed stock to linear accumulation. These regimes can produce identical observations on any chosen finite interval, even with perfectly measured equipment. We specify what additional evidence could discriminate between them. The estimates required for forecasting remain unavailable here.
+
+\section{An empirical ambiguity}
+A faster sequence of benchmark gains could reflect better proposals, better equipment, more resources, different testing or selection of projects. Consider three measurements at different scales.
+
+\begin{itemize}
+\item In RE-Bench, performance rankings varied with the time budget. Wijk et al.\ (2024, RB) studied seven research-engineering environments with 71 eight-hour attempts from 61 experts. Performance across attempts need not measure time to a validated discovery that benefits a successor.
+\item METR (2026, MA) reports a ratio of 1.9 (95\% interval 1.5--2.8) between recent and earlier trends in one laboratory's capability index, with October 2025 as the break. The public report describes redactions and possible non-AI contributions. It also reports limited evidence for an imminent binding constraint, with substantial uncertainty. Its separate 17-developer pilot (MT) compares tools on one optimization task. Neither design identifies the elasticity of hardware efficiency with respect to knowledge.
+\item The IEA (2026) puts total data-centre electricity consumption at 485 TWh in 2025 and projects 950 TWh for 2030. Global demand can expand while a particular site remains constrained. These totals include uses outside research.
+\end{itemize}
+
+We therefore study an enforceable site-level energy allocation. The object of analysis is a research pipeline, distinct from an economy-wide production function. All numerical examples below are synthetic.
+
+\section{Relation to competing accounts}
+Davidson et al.\ (2026, DH) study reinforcing innovation networks and research finance. Jones and Tonetti (2026, JT) allow growth explosions but emphasize weak links in automation. Almeida et al.\ (2024, ANS) obtain limited conditions for sustained explosions and discuss transitional overshooting. B.\ Jones (2025, BJ25) emphasizes coverage, task productivity and bottlenecks. Our exercise isolates a narrower question. Can rising effectiveness of the \emph{constrained} factor undo the constraint, and what can a finite history reveal about that possibility?
+
+For the scalar delay equation with power-like feedback, Appleby, McCarthy and Rodkina (2013, AMR, Theorem 10) establish the double-log statistic used here. We derive the rate for a minimum of two channels, one filtered through equipment turnover. No priority claim is made. Compared with the series' first WP07 exercise we hold human input fixed and constrain the flow of validated work rather than an efficiency multiplier per researcher.
+
+\section{A physically budgeted verification stage}
+Let $A$ index usable knowledge and $x=A^b$, $b>0$, index accumulated validated work. This transformation mirrors the difficulty term in C.\ Jones (1995, J95). One additional unit of $x$ requires one normalized unit of accepted verification, including the expected cost of failures. In $A$ units, $dA/dt=x' A^{1-b}/b$. A fixed $b$ is essential for interpreting units. It is not estimated.
+
+Let $E$ be the joules annually available to verification, $\eta_0$ initial verification units per joule, and $h=E\eta_0$ in normalized stock units per year. Existing equipment delivers relative efficiency $K$. The site allocates power across vintages in fixed proportions, replacing a fraction $\mu\,dt$ in a short interval. A new vintage reflects knowledge available $L$ years earlier. Proposed work can use findings after $\tau$ years:
+\begin{align}
+x'(t)&=\min\{k x(t-\tau)^p,\ hK(t)\},\tag{V1}\\
+K'(t)&=\mu[B(t)-K(t)],\qquad B(t)=\min\{x(t-L)^q,F\}.\tag{V2}
+\end{align}
+Take $x=K=1$ through zero, $p>1,\ q\ge0,\ k,h,\mu,\tau,L>0,\ 1\le F\le\infty$. The exponents are structural hypotheses. The number of proposals alone cannot establish $p$. Their effective quality and conversion to useful methods matter. $F<\infty$ means at least $1/(\eta_0 F)$ joules are required per normalized verification unit, even on the best vintage. No technological law fixing that quantity is assumed. The implied verification draw $x'/(\eta_0 K)$ is at most $E$. In slack periods the unused allowance expires. Proposals expire too. Energy for upstream proposal generation and equipment manufacture lies outside this budget. Cheap proposals, constant yields, replacement finance and no diversion to other sites are maintained assumptions.
+
+\section{Classification and proof}
+The method of steps over intervals of length $\min(\tau,L)$ yields a unique finite solution on every compact interval. Indeed $B$ and the proposal stream are then known from history, the equation for $K$ is linear and $x'$ is obtained by substitution. Because $x$ increases, $B$ is nondecreasing. Extending the unit history into the past gives
+\[
+ K(t)=\int_0^\infty \mu e^{-\mu u} B(t-u)\,du.
+\]
+Thus $1\le K\le B$, $K$ is nondecreasing, and $x(t)\ge1+t\min(k,h)$.
+
+\begin{prop}[Ceilings and the boundary, V3]
+For finite $F$ and $q>0$, $x(t)/t\to hF$. For $q=0$ the limit is $h$ for any ceiling. For $F=\infty$,
+\begin{align*}
+0\le q<1&:\quad x(t)\sim [(1-q)ht]^{1/(1-q)},\\
+q=1&:\quad t^{-1}\log x(t)\to r,\quad r(r+\mu)=\mu h e^{-rL},\quad r>0 .
+\end{align*}
+\end{prop}
+\begin{proof}
+For finite $F$ and positive $q$, eventually $B=F$, hence $K\to F$, and proposals exceed the capacity bound. At $q=0$, $B=1$. In the uncapped case with $q\le1$, $x'/x\le h x^{q-1}\le h$ yields $x(t-\tau)\ge e^{-h\tau}x(t)$ for $t\ge\tau$. Since $p>1$, eventually $kx(t-\tau)^p>hK(t)$. For $q<1$, $x'/x\to0$, hence $x(t-L-u)/x(t)\to1$ at every fixed $u$. Dominated convergence in the displayed average gives $K/x^q\to1$. Integrate $(x^{1-q})'\to(1-q)h$.
+
+For $q=1$, the eventual linear system admits $(x,K)=(1,r/h)e^{rt}$, with a unique positive root by monotonicity on either side of the equation. At a sufficiently late date sandwich the positive history and installed stock between two positive multiples of that solution. The convolution update over the next interval of length $L$ preserves ordering of $K$, and integrating $x'=hK$ preserves ordering of $x$. Iterate and take logarithms.
+\end{proof}
+The root decreases with construction delay and rises with turnover. For instance, writing $D=2r+\mu+Lr(r+\mu)>0$, implicit differentiation gives $\partial_L r=-r^2(r+\mu)/D$ and $\partial_\mu r=r^2/(\mu D)$. These statements hold for the boundary case only.
+
+\begin{prop}[Two delayed feedback channels, V4]
+If $F=\infty$ and $q>1$, then
+\[
+ \lim_{t\to\infty}\frac{\log\log x(t)}{t}
+ =\min\left\{\frac{\log p}{\tau},\frac{\log q}{L}\right\}.
+\]
+\end{prop}
+\begin{proof}
+Write $z=\log x$. For $(m,d,C)=(p,\tau,k)$ and $(q,L,h)$, monotonicity yields $x(t)\le1+Ct\,x(t-d)^m$. Thus $z(t)\le m z(t-d)+\log(1+Ct)$. Iterating to nonpositive time gives $z(t)\le \log(1+Ct)m^{\lceil t/d\rceil}/(m-1)$. Both upper rates apply simultaneously.
+
+Fix $\epsilon>0$. Over the final $\epsilon$ units of time, at least $1-e^{-\mu\epsilon}$ of the installed power share has been replaced within the preceding $\epsilon$ of each evaluation date. Thus
+\[
+ x(t)\ge\epsilon\min\{ kx(t-\tau-\epsilon)^p,\ %
+ h(1-e^{-\mu\epsilon})x(t-L-2\epsilon)^q\}.
+\]
+Set $d_1=\tau+\epsilon$, $d_2=L+2\epsilon$. For some finite $C_0\ge0$,
+$z(t)\ge\min\{p z(t-d_1),q z(t-d_2)\}-C_0$ for large $t$. Choose any $\gamma>0$ with $M=\min\{pe^{-\gamma d_1},qe^{-\gamma d_2}\}>1$. Pick $D>C_0/(M-1)$ and $T$ late enough for $z$ to exceed $D$ throughout $[T-\max(d_1,d_2),T]$. On each successive interval of length $\min(d_1,d_2)$ the lower bound propagates $z(t)\ge D e^{\gamma(t-T)}$, since $M D e^{\gamma(t-T)}-C_0\ge D e^{\gamma(t-T)}$. Let $\gamma$ approach the smaller adjusted rate and $\epsilon$ decrease to zero.
+\end{proof}
+
+A small positive replacement rate enters the lower proof only as an additive penalty in $z$. It can delay the onset of fast growth without changing this limiting rate. At $\mu=0$ the index stays fixed and the result fails. The limit in time is not uniform as $\mu$ approaches zero. At fixed $b$, transforming back to $A$ divides ordinary log growth by $b$ and preserves the double-log limit.
+
+\section{Identification, failure modes and tests}
+\textbf{V5. Finite-window equivalence.} Given any window $[0,T]$, take the uncapped solution $x_\infty$ and set $F>x_\infty(T)^q$. This entire solution satisfies the capped equations through $T$. Uniqueness gives identical stocks, validation draw and flows. If $q>1$, V3 and V4 still give incompatible long-run regimes. No further precision on the same observables inside that window resolves the ambiguity. This is a pairwise impossibility result over unrestricted ceilings, not an impossibility of learning under external engineering bounds.
+
+\textbf{V6. Smooth restrictions.} Replace the ceiling by
+$B_F(y)=[(1-F^{-4})y^{-4}+F^{-4}]^{-1/4}$, $y=x(t-L)^q$.
+It starts at one, approaches $F$ as $y$ grows, and converges uniformly to $y$ on each compact subset of $[1,\infty)$ as $F\to\infty$. Exact pre-binding equality generally disappears. Uniform convergence of the paths on a finite interval follows by induction over steps using the integral updates, bounded histories and continuity of the minimum. A smooth production aggregator $(a^{-4}+b_1^{-4})^{-1/4}$ for positive channel flows $a,b_1$ lies between $2^{-1/4}\min(a,b_1)$ and $\min(a,b_1)$. These constants leave the V4 proof intact. The exercise below tests both changes.
+
+\textbf{Counterexamples.} First allow annual validation energy to grow exponentially at rate $g>0$ with finite $F$. Then $x'\le hF e^{gt}$. Also $x'\ge\min\{kx(t-\tau),he^{gt}\}$ because $p>1$ and $x\ge1$. For any $0<s<g$ sufficiently small that $s<ke^{-s\tau}$, a small positive multiple of $e^{st}$ is a lower solution by delayed comparison. Once $x$ has this lower exponential rate, integrating the last unit interval raises the lower rate to $\min(ps,g)$. Iteration gives $\log(x)/t\to g$. Second, a bypass channel adding $\delta x(t-\tau)^p$ to V1 with any $\delta>0$ restores the scalar double-log rate $\log(p)/\tau$ even for finite $F$: integrate the upper bound $(k+\delta)x(t-\tau)^p$ and apply the one-channel lower argument to the bypass. This requires economically useful output outside the verified pipeline. Whether such a channel exists is substantive.
+
+\section{Deterministic experiments}
+All parameters deliberately span mathematical regimes. No empirical estimate of $q$, $p$ or $F$ is inferred. Set $k=.4$, $h=.2$, $p=1.5$, $b=1$. Cross $q\in\{.75,1,1.25\}$, $F\in\{8,\infty\}$, $(\tau,L)\in\{(1,2),(4,1)\}$ and $\mu\in\{.25,1\}$, using years as the reporting unit. With $q=1.25$, the two lag pairs switch the limiting channel in V4 from equipment to proposals. The limiting rates are respectively $\log(1.25)/2$ and $\log(1.5)/4$. These expressions are asymptotic, not extrapolations from the plotted window.
+
+\begin{figure}[ht]
+\centering
+\pgfplotsset{myaxis/.style={width=.485\linewidth,height=5.1cm,xmin=1,xmax=25,xtick={1,5,10,15,20,25},grid=major,grid style={gray!18},tick label style={font=\footnotesize},label style={font=\small},xlabel={Elapsed years}}}
+\begin{tikzpicture}\begin{axis}[myaxis,ylabel={Validated stock},legend style={font=\scriptsize,draw=none,at={(.02,.98)},anchor=north west}]
+\addplot[very thick,teal!85!black]table[x=year,y=uncapped,col sep=comma]{synthetic_figure.csv};
+\addlegendentry{Unbounded efficiency}
+\addplot[very thick,orange!90!black,dashed]table[x=year,y=fixed,col sep=comma]{synthetic_figure.csv};
+\addlegendentry{Ceiling of eight}
+\end{axis}\end{tikzpicture}
+\begin{tikzpicture}\begin{axis}[myaxis,ylabel={Annual log change $\times100$}]
+\addplot[very thick,teal!85!black]table[x=year,y=rate_uncapped,col sep=comma]{synthetic_figure.csv};
+\addplot[very thick,orange!90!black,dashed]table[x=year,y=rate_fixed,col sep=comma]{synthetic_figure.csv};
+\end{axis}\end{tikzpicture}
+\caption{Synthetic paths for $q=1.25,\ \tau=1,\ L=2,\ \mu=1$. Both accelerate between years 5 and 10. Only one continues accelerating to year 25. Growth uses the trailing one-year log difference.}
+\end{figure}
+
+For Figure 1 the two series agree through year ten at $x=4.607$. Indeed, the frontier at that date draws on year eight, before the stock can reach $8^{1/1.25}$ in the numerical solution. By year 25 the annual log change times 100 is 6.18 with the ceiling versus 25.67 without it. Both production and efficiency smoothing reduce the terminal stock moderately in this example (Table 1). The sign of this comparison follows from the more restrictive smooth functions. Its magnitude is illustrative.
+
+\begin{table}[ht]\centering
+\caption{Synthetic stock at year 25, same illustration.}
+\begin{tabular}{lrr}\toprule
+Restriction & $F=8$ & $F=\infty$\\\midrule
+Hard minimum and frontier &26.680 &102.698\\
+Smooth production only &26.625 &101.770\\
+Smooth efficiency only &25.975 &102.698\\
+Both smooth &25.921 &101.770\\\bottomrule
+\end{tabular}\end{table}
+
+The registered test of V5 constructs $F=2x_\infty(25)^q$ separately for each uncapped design. All twelve grid histories match exactly. With a smooth efficiency frontier the largest absolute year-25 log discrepancy is 0.00260. This deliberately selected ceiling demonstrates non-identification and has no independent engineering basis.
+
+\textbf{Checks.} Classical Runge--Kutta with lagged-state linear interpolation uses 12, 24 and 48 steps per year. Kinks and interpolation preclude assuming fourth-order global accuracy. The maximum absolute change in terminal log stock from 24 to 48 is $4.60\times10^{-5}$, below 0.001. A separate Euler recursion with 2,048 steps per year differs by at most 0.000248 in log stock on four specified cases (tolerance 0.01). In four $q=1$ uncapped cases the largest absolute gap between the year-150 trailing log change and the independently bisected growth root is below $10^{-7}$, against $10^{-5}$ allowed. All twelve finite-ceiling tests meet a relative derivative tolerance of $10^{-4}$ by year 150. These convergence checks confer no empirical validity.
+
+\section{An empirical decision rule}
+Build a cross-site panel with measured wall power and subsystem boundaries, active compute, elapsed queue time, recertified output at fixed quality, rejected trials, tool lineage, commissioning dates and vintage-level shares of power. MLCommons (ML) provides a precedent for workload-specific power metering. It does not convert inference performance into discoveries. Timestamp when an idea first improves a successor proposal and separately when it first improves a commissioned system. Treat missing lineage as censoring rather than an instantaneous link.
+
+Conditional on binding verification, a temporary proportional relaxation of $E$ with installed stock fixed should raise immediate accepted output proportionally until proposal supply binds. Under proposal scarcity the short-run elasticity is zero. Test this contrast using externally scheduled allocation changes, with pre-period queue strata, untreated sites, anticipatory behavior and rerouted jobs tracked. If allocations respond to expected discoveries, or power improves proposal generation simultaneously, the exclusion restriction fails. A precisely estimated null during a binding queue would challenge V1. A measured productivity jump before installation would challenge pure embodiment. Compare fixed-cohort efficiency with that of new equipment before inferring $q$ from frontier growth.
+
+For an international interpretation, location of computing and location of use can differ. A multinational lab may shift workloads across borders, leaving local caps binding and global energy use expanding. Consolidate exported trials and independently verified outputs by project identifier before summing. The aggregate of site minima is generally below the minimum of aggregate capacities. Neither a single laboratory trend nor total electricity consumption identifies this matching loss. The proposed panel and external engineering bounds remain unavailable here. No recommendation about regulation, electricity procurement or labor-market timing follows from these examples.
+
+\section*{Source guide and disclosure}
+Source keys refer to the full locators, scope and conflict notes in \texttt{evidence.md}. The following links make the principal comparisons auditable independently of the code archive.
+
+\small
+\textbf{Growth.} \src{https://web.stanford.edu/~chadj/JonesJPE95.pdf}{J95: C. Jones (1995), JPE, eqs. 7--8}.
+\src{https://arxiv.org/abs/1310.2356}{AMR: Appleby et al.\ (2013), Thm. 10}.
+\src{https://docs.iza.org/dp16766.pdf}{ANS: Almeida et al.\ (2024), IZA 16766}.
+\src{https://doi.org/10.3386/w34312}{BJ25: B. Jones (2025), NBER 34312}.
+\src{https://doi.org/10.3386/w35155}{DH: Davidson et al.\ (2026), NBER 35155}.
+\src{https://doi.org/10.3386/w36050}{JT: Jones and Tonetti (2026), NBER 36050}.
+
+\textbf{Measurement.} \src{https://arxiv.org/abs/2411.15114}{RB: Wijk et al.\ (2024), RE-Bench}.
+\src{https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/}{MA: METR (5 Nov.\ 2026), Anthropic assessment}.
+\src{https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/}{MT: METR (30 Nov.\ 2026), fixed-task pilot}.
+\src{https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary}{IEA: Key Questions on Energy and AI (2026)}.
+\src{https://mlcommons.org/benchmarks/inference-edge/}{ML: MLPerf Edge, power metrics}.
+
+AI-assisted design, proofs, numerical work and writing. No external peer review or independent empirical calibration. The companion files record the internal design, supplementary checks and outstanding objections.
+\end{document}

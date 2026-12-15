@@ -1,0 +1,17 @@
+test,left,right
+S and V near baseline at positive lag,641/1600000000,1/1000000
+S and V near baseline at zero lag,10234377/100000000000000,1/1000000
+mean Hessian with Taylor factor,1250001250000/76922923077,200
+root curvature denominator before 3/2 power,4,8999990000001/1000000000000
+root slope,1000003/3000000,1
+perturbation cost in first equation,38/5,8
+perturbation cost in second equation,28/5,6
+hazard floor,9/10,999999/1000001
+quadratic drift loss,201/1250000,1/100
+conversion to E,9/20,49/100
+Dini at E zero squared,832,841
+aggregate N at positive lag,88,768/5
+zero-lag u term,1001/5000000,1/10
+zero-lag X term,35200027/1600000,24
+aggregate N at zero lag,24,768/5
+improved minimum area bound on code support,23069924176242216760997066890507/33414389519365213426792485060300,1

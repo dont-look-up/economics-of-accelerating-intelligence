@@ -28,6 +28,7 @@ STEPS = {
     'WP03-C': ['replay.py'],
     'WP05-T5': ['verify.py'],
     'SYN-H': ['verify.py'],
+    'SYN-G': ['verify.py --studies ../.. --node'],
     'WP03-R': ['compare.py','@review/clock #','gains.py','figures.py','-m unittest -v',
                '@review/shape #'],
     'WP05-T2': ['replicate.py','compare_t3.py ../network'],
@@ -111,7 +112,7 @@ def run_chapter(stage, spec, args, logs):
                     launch(['python3','-B',*words],base)
             if (folder/'SHA256SUMS').exists():
                 entry['manifest_entries']=verify_manifest(folder)
-        if args.phase in ('paper','all') and spec['publication']:
+        if args.phase in ('paper','all') and spec.get('pdf_sha256'):
             path=folder/'build/paper.pdf'
             if (folder/'build-paper.sh').exists():
                 if name in REBUILD_ROOT:
@@ -134,7 +135,7 @@ def run_chapter(stage, spec, args, logs):
                 if args.allow_pdf_drift:
                     entry.setdefault('notices',[]).append('Nonidentical PDF bytes, inspect layout manually')
                 else:
-                    raise ValueError('PDF differs from the archive')
+                    raise ValueError('PDF differs from the reference digest')
         entry['status']='pass'
     except Exception as exc:
         entry['status']='fail'

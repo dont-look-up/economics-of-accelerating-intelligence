@@ -44,6 +44,10 @@ def check():
             raise ValueError('changed design '+name)
         if v['publication'] and h(folder/v['publication'])!=v['pdf_sha256']:
             raise ValueError('changed paper '+name)
+        if not v['publication'] and v.get('pdf_sha256'):
+            model = (folder/'paper.sha256').read_text().split()
+            if model != [v['pdf_sha256'],'build/paper.pdf']:
+                raise ValueError('reference build '+name)
         if not re.fullmatch('[0-9a-f]{40}',v['file_commit']):
             raise ValueError('invalid public snapshot '+name)
         for d in v['code_dependencies']:
@@ -74,6 +78,8 @@ def front():
             links=[]
             if s['publication']:
                 links.append('[PDF]('+p+s['publication']+')')
+            elif s['tex']:
+                links.append('[LaTeX]('+p+s['tex']+')')
             else:
                 links.append('[Analysis]('+p+s['entry']+')')
             links.append('[DE]('+p+s['german']+')')

@@ -94,6 +94,12 @@ Distribution bounds and construction. Constructed households and distribution ma
 
 [Design](../../studies/wp04-distribution/income/baseline/design.md) · [Review](../../studies/wp04-distribution/income/review/response.md) · [Evidence](../../studies/wp04-distribution/income/claims.csv) · [LaTeX](../../studies/wp04-distribution/income/paper.tex) · [PDF](../../studies/wp04-distribution/income/paper.pdf) · [Deutsch](../../studies/wp04-distribution/income/summary_de.md) · [Frozen record 4a415faf5](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/4a415faf5bd338a910ead49ef1780ebf41a75e70/studies/wp04-distribution/income)
 
+### WP04-P · Who can spend a supplier gain?
+
+Portfolio reconstruction, statutory cash flows and allocation bounds. Retirement assets in Chile and Japan. Status as of 2026-12-15 · internal research draft.
+
+[Design](../../studies/wp04-distribution/pensions/design.md) · [Review](../../studies/wp04-distribution/pensions/response.md) · [Evidence](../../studies/wp04-distribution/pensions/claims.csv) · [LaTeX](../../studies/wp04-distribution/pensions/paper.tex) · [PDF](../../studies/wp04-distribution/pensions/paper.pdf) · [Deutsch](../../studies/wp04-distribution/pensions/DE.md) · [Frozen record 9d3f3c517](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/9d3f3c51749d0322dd7cf791bc5dc52f0bf59b55/studies/wp04-distribution/pensions)
+
 ## WP05 · Trade, ownership and migration
 
 ### WP05-T2 · What stays at home after an import?
@@ -193,5 +199,11 @@ Social evidence and selection bounds. Finland and Bangladesh. Status as of 2026-
 Historical synthesis and timing checks. Four historical transitions, a 154-economy frame and service exports. Status as of 2026-12-15 · internal research draft.
 
 [Design](../../studies/synthesis/history/design.md) · [Review](../../studies/synthesis/history/response.md) · [Evidence](../../studies/synthesis/history/claims.tsv) · [LaTeX](../../studies/synthesis/history/paper.tex) · [PDF](../../studies/synthesis/history/paper.pdf) · [Deutsch](../../studies/synthesis/history/DE.md) · [Frozen record cf52c9dfa](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/cf52c9dfab9cd9cf7c905632831b4456678b9b52/studies/synthesis/history)
+
+### SYN-G · Who disappears when studies are linked?
+
+Linked coverage, transfer targeting and trade incidence. 47 reporting areas and a recent subset of 27. Status as of 2026-12-15 · internal research draft, reproducible PDF from source.
+
+[Design](../../studies/synthesis/geography/design.md) · [Review](../../studies/synthesis/geography/review.md) · [Evidence](../../studies/synthesis/geography/claims.csv) · [LaTeX](../../studies/synthesis/geography/paper.tex) · [Deutsch](../../studies/synthesis/geography/DE.md) · [Frozen record 359c55c1d](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/359c55c1d1bd1fcff4713bbdcbbba702a8af1a3f/studies/synthesis/geography)
 
 [Initial collection 0.1](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/a2d4e177938db6bc924cb80f75a5b001b498e5e6) · [Restore from this checkout](../../archive/0.1/README.md)

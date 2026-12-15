@@ -367,6 +367,35 @@
       "external_human_review": false
     },
     {
+      "id": "WP04-P",
+      "folder": "studies/wp04-distribution/pensions",
+      "question": "Who can spend a supplier gain?",
+      "scope": "Retirement assets in Chile and Japan",
+      "finding": "One supplier held through three US funds exceeds Chile’s direct foreign share and depositary receipt line. Pension valuations and available cash can move in opposite directions.",
+      "method": "Portfolio reconstruction, statutory cash flows and allocation bounds",
+      "related": [
+        "WP04-F2",
+        "WP05-T5",
+        "WP06-C"
+      ],
+      "evidence": "claims.csv",
+      "review": "response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "9d3f3c51749d0322dd7cf791bc5dc52f0bf59b55",
+      "design_sha256": "e9032f695814dc7ac213ce88c0f87cace09c0a01f5ce52c3f167fc5c2aacd7ce",
+      "pdf_sha256": "1a85a6d1cceeb37f4b661fb4d42e5db4719ab0a4b2ec023a659276f796d86518",
+      "replay": "python3 -B series/v02/run.py WP04-P",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
       "id": "WP05-T2",
       "folder": "studies/wp05-trade/margins",
       "question": "What stays at home after an import?",
@@ -773,6 +802,47 @@
       "replay": "python3 -B series/v02/run.py SYN-H",
       "code_dependencies": [
         "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "SYN-G",
+      "folder": "studies/synthesis/geography",
+      "question": "Who disappears when studies are linked?",
+      "scope": "47 reporting areas and a recent subset of 27",
+      "finding": "In a fixed-budget model the sign of the comparison switches under added group constraints. Simpler geographic evidence permits both signs. Missing areas cannot be presumed representative.",
+      "method": "Linked coverage, transfer targeting and trade incidence",
+      "related": [
+        "WP01-G",
+        "WP01-X",
+        "WP05-I",
+        "WP06-C",
+        "SYN-H"
+      ],
+      "evidence": "claims.csv",
+      "review": "review.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": null,
+      "tex": "paper.tex",
+      "status": "internal research draft, reproducible PDF from source",
+      "file_commit": "359c55c1d1bd1fcff4713bbdcbbba702a8af1a3f",
+      "design_sha256": "2e9fa742ade6af241a21a48431ed0e23645fd1093263daaa7ee8d657344f078d",
+      "pdf_sha256": "6083b3b44fcbf76d8cf5e51350d8e769aa53f865634973ae92edffc56f68cd7c",
+      "replay": "python3 -B series/v02/run.py SYN-G",
+      "code_dependencies": [
+        "publications/v02/preamble.tex",
+        "studies/wp01-measurement/global/data/frame.csv",
+        "studies/wp01-measurement/global/employment/roster.csv",
+        "studies/wp01-measurement/global/employment/levels.csv",
+        "studies/wp01-measurement/global/results/coverage.csv",
+        "studies/wp01-measurement/exposure/data/exposure.csv",
+        "studies/synthesis/history/tables/geography.csv",
+        "studies/wp05-trade/input-output/results/nodes_2019.csv",
+        "studies/wp05-trade/input-output/results/nodes_2022.csv",
+        "studies/synthesis/history/tables/windows.csv",
+        "studies/synthesis/history/tables/window_coverage.csv"
       ],
       "external_human_review": false
     }

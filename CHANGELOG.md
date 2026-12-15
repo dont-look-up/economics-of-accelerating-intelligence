@@ -15,3 +15,5 @@ Corrections and qualifications in this draft include the following.
 2026-12-15 · Added the full WP03-C article, retrospective H1 source recovery from compressed tables, WP03-Q frequency and country checks, WP01-S trial replication, WP05-T5 supplier accounts and SYN-H historical comparison to the common reading and verification routes. WP01-S and the earlier field study use the same developer experiment. The historical equipment test retains the empty common passage sample.
 
 2026-12-15 · Added WP01-B, WP05-I and WP06-B. Registered the industry plan comparison and archived 2027 forecast rule, alternative uses of a producer's cost saving and a loan-loss example with a sign change in spending. The German reading edition draws on earlier records and provides a reproducible additional comparison of reporting countries. It is a guide to the series and shares its evidence.
+
+* WP04-P traces indirect equity holdings, benefit calendars and household draw restrictions in Chile and Japan. SYN-G links geographic support across records. The inference about transfer systems is conditional on the allocation of informal employment and changes with reporting scope.

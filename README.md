@@ -16,6 +16,10 @@ Zehn Seiten mit Grafiken, Rechenbeispielen und Gegenbeispielen. [Quellen und Rec
 * **Is observed use enough to infer lost work?** The [international measurement study](studies/wp01-measurement/global/paper.pdf) asks when the same regional estimate appears under many country labels. A [field evidence audit](studies/wp01-measurement/field/paper.pdf) tracks checking time, corrections and the destination of saved minutes. A [randomized developer trial](studies/wp01-measurement/selective/paper.pdf) lets us ask whether forecasts help allocate access. [Recruitment data](studies/wp02-hiring/postings/paper.pdf) show why a visible decline can precede the proposed mechanism. [Business plans](studies/wp01-measurement/business/paper.pdf) can predict later reported use better than they predict vacancies.
 * **Where does the money go?** Follow an [imported service](studies/wp05-trade/margins/paper.pdf) through an exporter's accounts, examine [household purchasing power](studies/wp04-distribution/income/paper.pdf), then ask whether a [cross-border transfer](studies/wp08-policy/institutions/paper.pdf) arrives in time. A [supplier loan and a minority stake](studies/wp05-trade/supply/paper.pdf) illustrate the gap between a purchase and a claim on its proceeds. [Production networks](studies/wp05-trade/input-output/paper.pdf) connect a single purchase to work abroad. [Mortgage contracts](studies/wp06-fiscal/banks/paper.pdf) affect who can keep spending during adjustment.
 
+## Who is covered?
+
+The [geographic comparison](studies/synthesis/geography/README.md) traces which countries and territories remain when several reporting requirements are combined. Download [the offline reader](studies/synthesis/geography/scenarios.html) and open the file locally to vary displacement exposure, reporting groups and the budget. The ranking depends on the permitted country allocations.
+
 ## How to read the evidence
 
 The [historical comparison](studies/synthesis/history/paper.pdf) offers a caution about speed. Computer stocks grew faster than tractor stocks in all 100 matched first intervals. No economy records both complete passages through the same initial density band. A growth rate and a diffusion time answer different questions.
@@ -54,6 +58,7 @@ The chapters below belong to eight questions and their synthesis. Each row links
 | Question and record | Scope | Finding and limitation | Read |
 |---|---|---|---|
 | [WP04-F2](studies/wp04-distribution/income/README.md) · Who captures the gains? | Constructed households and distribution margins | Four of five households can lose purchasing power while the median rises 13.68%. The example changes ranks and does not estimate prevalence. | [PDF](studies/wp04-distribution/income/paper.pdf) · [DE](studies/wp04-distribution/income/summary_de.md) · [Evidence](studies/wp04-distribution/income/claims.csv) |
+| [WP04-P](studies/wp04-distribution/pensions/README.md) · Who can spend a supplier gain? | Retirement assets in Chile and Japan | One supplier held through three US funds exceeds Chile’s direct foreign share and depositary receipt line. Pension valuations and available cash can move in opposite directions. | [PDF](studies/wp04-distribution/pensions/paper.pdf) · [DE](studies/wp04-distribution/pensions/DE.md) · [Evidence](studies/wp04-distribution/pensions/claims.csv) |
 
 ### WP05 · Trade, ownership and migration
 
@@ -94,6 +99,7 @@ The chapters below belong to eight questions and their synthesis. Each row links
 | Question and record | Scope | Finding and limitation | Read |
 |---|---|---|---|
 | [SYN-H](studies/synthesis/history/README.md) · When does adoption look fast? | Four historical transitions, a 154-economy frame and service exports | PC stocks grow faster in all 100 comparable initial windows. No economy gives complete direct evidence on both passages through the chosen density band. | [PDF](studies/synthesis/history/paper.pdf) · [DE](studies/synthesis/history/DE.md) · [Evidence](studies/synthesis/history/claims.tsv) |
+| [SYN-G](studies/synthesis/geography/README.md) · Who disappears when studies are linked? | 47 reporting areas and a recent subset of 27 | In a fixed-budget model the sign of the comparison switches under added group constraints. Simpler geographic evidence permits both signs. Missing areas cannot be presumed representative. | [LaTeX](studies/synthesis/geography/paper.tex) · [DE](studies/synthesis/geography/DE.md) · [Evidence](studies/synthesis/geography/claims.csv) |
 
 ## Working record
 

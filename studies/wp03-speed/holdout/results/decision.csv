@@ -1,0 +1,9 @@
+criterion,task,reference,candidate,advantage,cutoff,passes
+stability,UE,fixed,pool3,3.4136214395,0.5000000000,1
+stability,UE,fixed,pool12,3.0118566651,0.5000000000,1
+ridge,UE,pool3,ridge,-0.0058300527,0.5000000000,0
+ridge,UE,pool12,ridge,0.3959347217,0.5000000000,0
+stability,D12,fixed,pool3,0.4478611631,0.1000000000,1
+stability,D12,fixed,pool12,0.4102476259,0.1000000000,1
+ridge,D12,pool3,ridge,0.0037600052,0.1000000000,0
+ridge,D12,pool12,ridge,0.0413735424,0.1000000000,0

@@ -1,0 +1,182 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={How stable are US job-finding rates?},
+  pdfsubject={WP03-C H1. A retrospective forecast check}}
+\captionsetup{hypcap=false}
+\paperhead{WP03-C \enspace / \enspace H1}{A retrospective forecast check of monthly US labor market flows}
+\newcommand{\ue}{\ensuremath{U\!\to\!E}}
+\makeatletter
+\let\inputrows\@@input
+\makeatother
+\begin{document}
+\opening{WP03-C \enspace / \enspace H1}{How stable are US job-finding rates?}
+{Forecasting the wait for work from monthly population flows}
+{Supplement 0.2 \enspace / \enspace \draftdate}
+
+\noindent A model using US transition rates from 1995--2007 overpredicts
+the monthly probability of moving from unemployment to work by 4.10 percentage points on average
+from January 2008 to September 2025. For a hypothetical arrival in unemployment
+it predicts 5.47 months without a first job in a 12-month window. Applying
+the same calculation to subsequent population flows gives 6.05 months on
+average. These are model-implied durations. Individual spells are unobserved.
+
+\statement{H1.1 \quad The fixed rates failed the forecast test}{Updating from
+the latest three months cuts mean absolute error from 4.656 to 1.242 percentage
+points for the next transition into work and from 0.600 to 0.152 months for
+the implied wait. The three- and twelve-month pools meet all four improvement criteria. A richer multivariate model clears none against the rolling pools.}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=\linewidth,height=5.12cm,xmin=0,xmax=202,ymin=4.2,ymax=7.2,
+  xtick={1,25,49,73,97,121,145,169,193},
+  xticklabels={2008,2010,2012,2014,2016,2018,2020,2022,2024},
+  ytick={4.5,5,5.5,6,6.5,7},ylabel={Months},legend columns=3,
+  legend style={at={(.5,1.02)},anchor=south,font=\sffamily\footnotesize,draw=none,
+    /tikz/every even column/.append style={column sep=7pt}}]
+\addplot[blue,very thick,no marks] table[x=index,y=target,col sep=comma]{figure.csv};
+\addlegendentry{Implied by later flows}
+\addplot[coral,thick,no marks] table[x=index,y=pool3,col sep=comma]{figure.csv};
+\addlegendentry{Trailing three months}
+\addplot[sea,thick,dashed,no marks] table[x=index,y=fixed,col sep=comma]{figure.csv};
+\addlegendentry{Fixed rates}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Restricted wait by forecast origin, December 2007 to October 2024.
+Each target uses eleven later transitions. The three-month rule misses most in April 2020.}
+\end{center}
+
+\section{What the forecast tests}
+The US Bureau of Labor Statistics (BLS) publishes seasonally adjusted flows
+between employment $E$, unemployment $U$ and nonparticipation $N$.
+Dividing by each origin's total within these states yields $P_t$. We exclude
+entries to and exits from the survey population. The first target is
+$100P_{t+1}(U,E)$ at 213 monthly origins.
+
+For the second, a synthetic displaced worker enters $U$ at $t$. Count the
+arrival month. Treat the first job as absorbing and count time in
+$N$. For $Q_s=P_s[\{U,N\},\{U,N\}]$ the expected restricted wait is
+\[
+ D_H(t)=1+\sum_{k=1}^{H-1}(1,0)Q_{t+1}\cdots Q_{t+k}\mathbf{1}.
+\]
+We compare predicted and realized paths of rates over 203 complete 12-month
+windows. Both ignore differences by duration, prior job and cause of separation.
+
+\newpage
+\section{What does a richer forecast add?}
+At each origin models use only observations dated through that month.
+Each projects a complete path without updating it from later observations.
+The fixed reference pools the 156 training months by origin counts. Other
+forecasts persist the last matrix or pool the last three or twelve months.
+A damped path gives the three-month pool weight $2^{-(j-1)/12}$ at step $j$
+and assigns the rest to a five-year pool.
+
+The multivariate benchmark fits six off-diagonal log odds relative to staying.
+Predictors are their latest values and trailing three- and twelve-month means.
+At each origin we standardize features, fit ridge regressions on all prior
+one-step pairs with penalty 24 and an unpenalized intercept, and forecast
+recursively. We constrain each projected log odds to its historical range.
+A variant drops the $E$-origin predictors. The blend averages probabilities
+from the two short pools and full ridge. No parameter was selected on scores.
+
+\begin{center}
+\captionof{table}{Forecast errors across the complete evaluation period}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{Next month, percentage points}&\multicolumn{3}{c}{$D_{12}$, months}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Forecast&\ue\ MAE&\ue\ RMSE&All 9 MAE&MAE&RMSE&Worst\\
+\midrule
+\inputrows score_rows.tex
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{MAE is mean absolute error. RMSE is root mean squared error. All 9 averages equally across
+matrix cells. Worst is the largest absolute duration error. Dates receive equal weight.}
+
+\noindent\textbf{H1.2 \quad Decision rule.} Before scoring we required \emph{each} rolling
+pool to reduce fixed-rate MAE by at least 0.5 percentage points for \ue\
+and 0.10 month for $D_{12}$. The three- and twelve-month pools improve
+on fixed rates by 3.414 and 3.012 points and by 0.448 and 0.410 months,
+respectively. Full ridge faces the same hurdles against each pool. Against
+the three-month rule its transition MAE is 0.006 point worse and its duration
+MAE only 0.004 month better. Against the twelve-month rule its gains are
+0.396 point and 0.041 month. These are practical criteria, without a formal
+stationarity or equivalence test.
+
+\subsection{Why the time horizon matters}
+\noindent\textbf{H1.3} Restrict all durations to the 155 origins that allow
+60 observations, ending October 2020. At horizons of 6, 12, 24 and 60
+months, fixed-rate MAE rises from 0.347 to 0.715, 1.282 and 2.011 months.
+The corresponding three-month errors are 0.074, 0.158, 0.285 and 0.462.
+Later origins cannot inform the five-year comparison.
+
+Replace predicted rows of $Q$ by their realized counterparts one at a time
+and average the two possible replacement orders. The signed contributions
+sum exactly to the duration error. For the fixed model the mean absolute
+$N$-row contribution rises from 0.088 month at 12 observations to 0.646 at
+60 using all eligible origins for each horizon. Omitting nonparticipation
+would erase a source of long-horizon error. Absolute contributions need
+not add because signed errors can offset.
+
+\newpage
+\section{When updating made forecasts worse}
+\noindent\textbf{H1.4} The fixed reference beats both rolling pools for the
+one-month transition in 2018--19. During 2020--21 it beats both on duration
+for windows contained in that period. A monthly forecast can therefore
+improve while the projected wait worsens. Much of the unconditional gain
+comes from the persistent difference between 2010--17 and the training years.
+
+\begin{center}
+\captionof{table}{Mean absolute error within calendar periods}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrrr@{}}
+\toprule
+&\multicolumn{5}{c}{\ue, percentage points}&\multicolumn{5}{c}{$D_{12}$, months}\\
+\cmidrule(lr){2-6}\cmidrule(l){7-11}
+Period&$n$&Fixed&3 mo.&12 mo.&Ridge&$n$&Fixed&3 mo.&12 mo.&Ridge\\
+\midrule
+\inputrows period_rows.tex
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Only complete sets of forecast transitions inside each date range enter. Crossing windows
+remain in Table 1. The periods were chosen in advance and are descriptive calendar bins.}
+
+In April 2020, full ridge forecasts a 16.03\% \ue\ rate for May. The realized
+aggregate rate is 33.74\%. The three-month forecast is 23.25\%. Those paths
+imply waits of 7.278 and 6.495 months against 4.571 from subsequent flows.
+The fixed prediction misses by just 0.898 month. Full ridge clips 35 of 66
+projected log odds in this window. Dropping $E$-origin inputs lowers the
+duration error here from 2.707 to 1.459 months. These failures remain in
+the published comparisons.
+
+\subsection{Dependence and limits}
+\noindent\textbf{H1.5} The transition into work from $U$ correlates 0.730
+with that from $N$ in levels and 0.451 in changes. Its correlation with
+$U$ to $N$ switches from 0.414 to $-0.618$. Shared row denominators,
+sample overlap and common shocks complicate behavioral interpretation.
+
+The three-month advantage over fixed rates has lag-one correlation 0.929
+for duration. Adjacent forecasts share ten future transitions. Splitting
+origins into eleven phases with disjoint target windows gives MAE reductions
+of 0.381 to 0.472 month. Dropping all windows touching each successive
+two-year block in turn gives 0.299 to 0.540. For ridge versus the three-month
+pool, phase gains range from $-0.023$ to $+0.055$ month. These sensitivity
+ranges do not measure sampling uncertainty. The phases still share training data.
+
+\statement{Implication for speed comparisons}{Recent rates carry information
+about near-term transitions but can extrapolate a short shock too far.
+Calendar, forecast origin and alternative rate paths should be reported
+together. The exercise cannot identify the effect of AI or validate a
+displacement cohort's actual return to work.}
+
+\minor{Source \enspace US BLS, \href{https://www.bls.gov/cps/cps_flows.htm}{CPS research flows}
+via FRED, 14 December 2026 vintage. Stop before the
+\href{https://www.bls.gov/cps/methods/2025-federal-government-shutdown-impact-cps.htm}{2025 data interruption}.
+The evaluator locked the method and code in internal commit \texttt{94ae773a3cd7} before reading holdout
+rows. The parent study had already used these data. Revisions can incorporate later information. This
+is a retrospective pseudo-out-of-sample check. No external registration or human review.}
+\end{document}

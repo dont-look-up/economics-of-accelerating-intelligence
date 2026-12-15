@@ -1,0 +1,8 @@
+claim_id,type,source_or_rule,artifact,location,limitation
+H1.1,retrospective forecast comparison,calendar/data/flows.csv,results/scores.csv,all UE and D12 fixed pool3 pool12,Current vintage and population kernels
+H1.2,predefined decision,protocol.md,results/decision.csv,eight cells,Operational margins without formal test size
+H1.3,conditional implication,protocol.md,results/scores.csv,common60 horizons and all N effects,First job absorbs and initial U is imposed
+H1.4,observed forecast failure,calendar/data/flows.csv,results/scores.csv,inside_2018_19 and inside_2020_21,Excludes crossing windows
+H1.4a,worst case,protocol.md,results/durations.csv.xz,origin 2020-04 D12,Retrospective extreme from all origins
+H1.5,dependence diagnostic,protocol.md,results/contrasts.csv,D12 fixed pool3 and pool3 ridge,Phase and deletion ranges are descriptive
+H1.5a,correlation,protocol.md,results/co_movement.csv,all NE and UN,Shared denominators and common shocks

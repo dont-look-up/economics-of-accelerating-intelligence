@@ -1,0 +1,30 @@
+country,sector,indicator,period,value,unit,source,locator,url,accessed
+SG,SSIC J62-63,avg_monthly_recruits,2023,2.4,% employees,MOM Labour Market Report Q4 2025,PDF p.49 Table 7.1,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=49,2026-12-14
+SG,SSIC J62-63,avg_monthly_recruits,2024,2.1,% employees,MOM Labour Market Report Q4 2025,PDF p.49 Table 7.1,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=49,2026-12-14
+SG,SSIC J62-63,avg_monthly_recruits,2025,2,% employees,MOM Labour Market Report Q4 2025,PDF p.49 Table 7.1,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=49,2026-12-14
+SG,all covered industries,avg_monthly_recruits,2023,2.2,% employees,MOM Labour Market Report Q4 2025,PDF p.49 Table 7.1,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=49,2026-12-14
+SG,all covered industries,avg_monthly_recruits,2024,2,% employees,MOM Labour Market Report Q4 2025,PDF p.49 Table 7.1,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=49,2026-12-14
+SG,all covered industries,avg_monthly_recruits,2025,1.8,% employees,MOM Labour Market Report Q4 2025,PDF p.49 Table 7.1,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=49,2026-12-14
+SG,SSIC J62-63,avg_monthly_resignations,2023,1.6,% employees,MOM Labour Market Report Q4 2025,PDF p.50 Table 7.2,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=50,2026-12-14
+SG,SSIC J62-63,avg_monthly_resignations,2024,1.5,% employees,MOM Labour Market Report Q4 2025,PDF p.50 Table 7.2,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=50,2026-12-14
+SG,SSIC J62-63,avg_monthly_resignations,2025,1.4,% employees,MOM Labour Market Report Q4 2025,PDF p.50 Table 7.2,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=50,2026-12-14
+SG,SSIC J62-63,weekly_paid_hours,2023,40.7,hours/employee,MOM Labour Market Report Q4 2025,PDF p.53 Table 8.1,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=53,2026-12-14
+SG,SSIC J62-63,weekly_paid_hours,2024,40.7,hours/employee,MOM Labour Market Report Q4 2025,PDF p.53 Table 8.1,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=53,2026-12-14
+SG,SSIC J62-63,weekly_paid_hours,2025,40.8,hours/employee,MOM Labour Market Report Q4 2025,PDF p.53 Table 8.1,https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=53,2026-12-14
+US,Information,gross_hires,2021,1338,thousand annual NSA,BLS JOLTS January 2026 release,HTML Table 17,https://www.bls.gov/news.release/jolts.t17.htm,2026-12-14
+US,Information,gross_hires,2022,1270,thousand annual NSA,BLS JOLTS January 2026 release,HTML Table 17,https://www.bls.gov/news.release/jolts.t17.htm,2026-12-14
+US,Information,gross_hires,2023,874,thousand annual NSA,BLS JOLTS January 2026 release,HTML Table 17,https://www.bls.gov/news.release/jolts.t17.htm,2026-12-14
+US,Information,gross_hires,2024,904,thousand annual NSA,BLS JOLTS January 2026 release,HTML Table 17,https://www.bls.gov/news.release/jolts.t17.htm,2026-12-14
+US,Information,gross_hires,2025,903,thousand annual NSA,BLS JOLTS January 2026 release,HTML Table 17,https://www.bls.gov/news.release/jolts.t17.htm,2026-12-14
+US,Information,total_separations,2021,1074,thousand annual NSA,BLS JOLTS January 2026 release,HTML Table 19,https://www.bls.gov/news.release/jolts.t19.htm,2026-12-14
+US,Information,total_separations,2022,1153,thousand annual NSA,BLS JOLTS January 2026 release,HTML Table 19,https://www.bls.gov/news.release/jolts.t19.htm,2026-12-14
+US,Information,total_separations,2023,1010,thousand annual NSA,BLS JOLTS January 2026 release,HTML Table 19,https://www.bls.gov/news.release/jolts.t19.htm,2026-12-14
+US,Information,total_separations,2024,972,thousand annual NSA,BLS JOLTS January 2026 release,HTML Table 19,https://www.bls.gov/news.release/jolts.t19.htm,2026-12-14
+US,Information,total_separations,2025,962,thousand annual NSA,BLS JOLTS January 2026 release,HTML Table 19,https://www.bls.gov/news.release/jolts.t19.htm,2026-12-14
+AU,Information media and telecommunications,Hours actually worked,2026Q1,81,million quarterly SA,ABS Labour Account Australia June 2026,HTML Hours actually worked by industry seasonally adjusted,https://www.abs.gov.au/statistics/labour/labour-accounts/labour-account-australia/jun-2026,2026-12-14
+AU,Information media and telecommunications,Hours actually worked,2026Q2,82,million quarterly SA,ABS Labour Account Australia June 2026,HTML Hours actually worked by industry seasonally adjusted,https://www.abs.gov.au/statistics/labour/labour-accounts/labour-account-australia/jun-2026,2026-12-14
+AU,Information media and telecommunications,Quarterly hours worked per job,2026Q1,393.8,hours/job SA,ABS Labour Account Australia June 2026,HTML Quarterly hours worked per job by industry seasonally adjusted,https://www.abs.gov.au/statistics/labour/labour-accounts/labour-account-australia/jun-2026,2026-12-14
+AU,Information media and telecommunications,Quarterly hours worked per job,2026Q2,392.1,hours/job SA,ABS Labour Account Australia June 2026,HTML Quarterly hours worked per job by industry seasonally adjusted,https://www.abs.gov.au/statistics/labour/labour-accounts/labour-account-australia/jun-2026,2026-12-14
+IN,Software services,software exports excluding overseas commercial presence,2023-24,190.7,USD billion,RBI 2024-2025/1339,HTML highlights Table 2,https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58937,2026-12-14
+IN,Software services,off-site share,2023-24,90,percent,RBI 2024-2025/1339,HTML highlights Table 7,https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58937,2026-12-14
+IN,Software services,US destination share,2023-24,54,percent,RBI 2024-2025/1339,HTML highlights Table 5,https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58937,2026-12-14

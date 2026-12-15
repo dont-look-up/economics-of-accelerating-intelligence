@@ -1,0 +1,469 @@
+\documentclass[11pt]{article}
+\input{../../../publications/v02/preamble.tex}
+\hypersetup{pdftitle={Who captures the gains? Ownership, cash access and the changing median},pdfsubject={WP04 F2, research draft 0.2}}
+\paperhead{WP04 / F2}{Household incidence \quad / \quad Research draft 0.2}
+\newcommand{\med}{\operatorname{med}}
+\newcommand{\GNI}{\mathrm{GNI}}
+\newcommand{\GDP}{\mathrm{GDP}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\lineref}[2]{\href{#1}{\textsf{#2}}}
+\captionsetup{hypcap=false}
+\begin{document}
+\opening{WP04 \enspace / \enspace F2}{Who captures the gains?}{Ownership, cash access and the changing median}{\draftdate}
+
+\noindent\textbf{Abstract.} Can a cheaper product and higher output leave most households with less to spend? In a constructed open economy, four of five households lose purchasing power even as aggregate real cash rises 1.13\%. Assigning the same portfolios to different wage earners can lift the cross-sectional median by 13.68\% while four still lose. We bound that median change without choosing the association between wages and portfolios. When both states order portfolios alike, we prove that allowing a wage group to split across portfolios leaves the sharp quantile-ratio endpoints unchanged. Separate assignment of direct and retirement claims widens the range in 18 of 54 illustrative settings. Giving foreign buyers independent demand changes the sign classification in ten. Published US and euro-area tables support a separate calculation of how far an equity-only payment could reach. They cannot identify a household's exposure to AI profits.
+
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,font=\sffamily\small]
+\node[anchor=west,ink,font=\sffamily\bfseries] at (0,3.38) {One fixed assignment, three readings of the same change};
+\foreach \x in {-5,0,5,10,15} {
+ \pgfmathsetmacro{\pos}{7.35+.465*\x}
+ \draw[faint] (\pos,.38)--(\pos,3.06);
+ \node[anchor=north,slate,font=\sffamily\footnotesize] at (\pos,.34) {\x\%};}
+\draw[ink,line width=.55pt] (7.35,.38)--(7.35,3.06);
+\foreach \yy/\xx/\title/\val/\paint in {
+  2.61/13.6838/Median level/{$+13.68\%$}/sea,
+  1.71/-1.5296/Median of individual changes/{$-1.53\%$}/coral,
+  .81/-2.2634/Initially middle household/{$-2.26\%$}/coral}{
+  \node[anchor=west,ink] at (0,\yy) {\title};
+  \pgfmathsetmacro{\pos}{7.35+.465*\xx}
+  \draw[\paint,line width=3pt] (7.35,\yy)--(\pos,\yy);
+  \fill[\paint] (\pos,\yy) circle(2.7pt);
+  \ifdim\xx pt>0pt
+  \node[anchor=west,\paint] at (\pos+.05,\yy) {\val};
+  \else
+  \node[anchor=west,\paint] at (7.44,\yy) {\val};
+  \fi}
+\end{tikzpicture}
+\captionof{figure}{The initially middle household loses ground. Another moves into its place from below. Synthetic assignment 51234 in Table~\ref{tab:rank}. Percentages use the corresponding baseline in each comparison.}
+\end{center}
+
+\section{Which household is in the middle?}
+When an automated service requires fewer hours, lower prices can expand sales and make a given pay cheque go further. A household might also own the firms that earn higher profits. Whether those profits cover its bills depends on the size of its claim and when payment arrives. Even a rising median can conceal a majority loss if the household at the median changes.
+
+We separate three questions. Does domestic value added rise at constant prices? How much resident income is available to spend today? Which households receive it? A one-period example isolates these questions. The evidence section uses separate survey aggregates. No observed ownership share sets a model parameter.
+
+\minor{\statusline\quad Exploratory comparative statics. No country forecasts.}
+\clearpage
+
+\section{What earlier work already establishes}
+\label{sec:literature}
+\subsection{Technology, profits and incidence}
+Acemoglu and Restrepo (2019, pp.~3--5) distinguish the displacement of labour in existing tasks from extra demand made possible by lower costs and the creation of new tasks. Acemoglu (2024, abstract and introduction) connects task-level savings to aggregate productivity. Here an imported service replaces a fixed component of a job. Remaining hours per unit fall by assumption. Total hours depend on sales. We allow no new occupations, no endogenous adoption and no inference from exposure to actual hours saved.
+
+Moll, Rachel and Restrepo (2022, pp.~2645--2647) explain how returns on wealth transmit automation to income and wealth inequality in a dynamic economy. Rockall, Tavares and Pizzinelli (2025, abstract and introduction) study displacement at different earnings levels, complementarity and adoption choices. Concentrating displacement among high earners could narrow wage differences. Our wage bill scales proportionally across households. This suppresses that channel and lets us isolate ownership and payment timing.
+
+\subsection{The closest comparison}
+Briglia, Luetticke and Rachel (2026, pp.~1--3, 7--8 and Appendix~A) use US and euro-area household data on productive capital, including businesses and individual retirement accounts, in a calibrated model of wages, savings, lifetime gains and political support. Their Appendix~B, Proposition~B.2, gives a break-even capital stake in a restricted dynamic case. Their simulations allow the distribution of displacement to alter support for automation. The coexistence of output growth and household losses, the capital threshold and the choice of surveys all have close precedents.
+
+Our narrower question asks how much one can infer when the joint assignment of wages and portfolios is missing. We hold both marginal lists fixed and use the same matching in both states. A result on quantile ratios lets us replace all ways of splitting each group across matched portfolios with a finite assignment problem for the endpoints. We then examine what breaks when direct and pension claims can be assigned separately and when exports respond differently. The survey exercise uses only public summaries and does not reproduce the microdata estimates of Briglia et al.
+
+\subsection{Prices and unknown dependence}
+Fajgelbaum and Khandelwal (2015, introduction) show how variation in consumption baskets can distribute the gains from trade unevenly. We start from identical budget shares and vary them across economies. Real households can face sharply different prices. A common price index is a maintained restriction, especially consequential when the same good is both consumed at home and exported.
+
+Firpo and Ridder (2019, abstract) distinguish pointwise bounds from joint restrictions on treatment-effect distributions. Here even the marginal distributions of the two income levels depend on the assignment. Combining the most favourable median from one matching with the least favourable baseline from another is generally inadmissible. Our result is an assignment argument, with no claim of priority in discrete optimisation or of causal identification.
+\clearpage
+
+\section{From a task to a household budget}
+\label{sec:market}
+\subsection{Production and prices}
+There are two alternative one-period states, indexed by $t=0,1$. The domestic economy produces a single good of fixed quality. One unit initially requires $0.80$ domestic labour hours. A task accounting for $0.38$ hours can instead be supplied by $0.13$ units of an imported service. All other tasks still take $0.42$ hours. Both the wage per hour and the price of the imported service are one in units of an imported consumption good. There are no domestic fixed costs, investment or depreciation. The accounting profit is the residual after variable costs.
+
+Let $a_t$ and $f_t$ be hours and imported services per unit. The price is a stipulated multiple $m_t$ of variable cost. Total sales initially follow a constant-elasticity schedule,
+\begin{equation}
+ p_t=m_t(a_t+f_t),\quad Q_t=p_t^{-\varepsilon},\quad
+ W_t=a_tQ_t,\quad R_t=(p_t-a_t-f_t)Q_t. \label{eq:market}
+\end{equation}
+Here $m_0=1.25$, hence $p_0=Q_0=1$. A constant markup passes a lower unit cost through proportionately. Raising $m_1$ to 1.50 instead produces a smaller price cut and a larger profit margin. These rules do not solve a monopolist's pricing problem. An unrestricted constant-elasticity monopolist would generally choose another price, and may lack a finite optimum. The fixed wage and sufficient available labour allow hours to expand or contract without modelling vacancies or involuntary job loss.
+
+\subsection{Residence, liquidity and foreign demand}
+Suppress $t$ within a state. Non-residents receive $0.2R$. Residents receive $0.4R$ directly. A resident funded institution gets the remaining $0.4R$, pays fraction $\lambda$ now and acquires foreign assets worth $S$ with the balance. Households spend their entire current cash $C$. We exclude borrowing, asset sales, other transfers and returns on prior foreign investments. The accounts are
+\begin{align}
+ \GDP&=(p-f)Q=W+R,&\quad \GNI&=W+0.8R, \label{eq:accounts}\\
+ C&=W+0.4(1+\lambda)R,& S&=0.4(1-\lambda)R=\GNI-C. \label{eq:cash}
+\end{align}
+Every household spends a common share $b$ on the home good. Export receipts $X$ and imports $M$ include final consumption and, for imports, intermediate services,
+\begin{equation}
+ X=pQ-bC,\qquad M=fQ+(1-b)C,\qquad X-M-0.2R=S. \label{eq:external}
+\end{equation}
+The last equality follows by substitution. Net exports finance non-residents' profits and net foreign asset acquisition. We stipulate foreign absorption of residual sales and reject negative exports. At a given price and total quantity, an extra cash unit reduces exports by $b$. This strong demand restriction is relaxed in Section~\ref{sec:foreign}.
+
+\subsection{A numerical check on the external accounts}
+For $(m_1,\varepsilon,\lambda,b)=(1.25,1.5,.4,.15)$ the flows below are in imported consumption units. The final two columns agree because net foreign investment equals the current account.
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+State & $\GDP$ & $\GNI$ & $C$ & $X$ & $M$ & $.2R$ & $X-M-.2R$ & $S$ \\
+\midrule
+Baseline &1.0000&.9600&.9120&.8632&.7752&.0400&.0480&.0480\\
+Adoption &.9780&.9298&.8719&1.0753&.9691&.0482&.0579&.0579\\
+\bottomrule
+\end{tabular}
+\end{center}
+\statement{Measurement}{Current cash excludes retained pension income. Accrued resident income includes it. The two states start afresh. There is no compounding, valuation gain or promise that deferred wealth is worthless.}
+\clearpage
+
+\section{Real output, prices and the gain threshold}
+\subsection{Two deflators}
+With output valued at its initial price and intermediate consumption at a reference price $\kappa$, real domestic value added is $V_t=(1-\kappa f_t)Q_t$. This separate valuation follows the logic of double deflation (Eurostat, discussion following Figure~5). We set $\kappa=1$. The imported service has no baseline transactions, so this reference price is a stipulation. The series provides no observed price for this new service.
+
+Write $p=p_1=0.55m_1$. Then $V_1/V_0=0.87p^{-\varepsilon}$ and real value added per hour rises by the factor $(0.87/0.42)/(1/0.80)=1.6571$. The latter increase is mechanical and partly reflects the switch to an imported input. Measured hours change by $0.525p^{-\varepsilon}-1$ in proportional terms. Since $p\le0.825$ and $\varepsilon\ge1$ on the grid, $V$ always rises there. Changing $\kappa$ reverses that implication when $\kappa>(1-p^{\varepsilon})/0.13$. At $m_1=1.50$ and $\varepsilon=1$ the cutoff is 1.3462.
+
+Households maximise $c_h^b c_m^{1-b}$ over domestic and imported final consumption. Optimal quantities are $bn/p$ and $(1-b)n$ given nominal cash $n$. Substitution gives the exact cost-of-living ratio $P=p^b$. Thus real cash is $n/P$ in initial consumption units. This index need not move with the value-added deflator.
+
+\subsection{Who gains at fixed assignments?}
+Five equally frequent household slots have wage bill shares $L_i$. Portfolio $j$ receives fraction $d_j$ of distributed direct income and fraction $s_j$ of paid pension income. Each line sums to one. The first row ranks labour slots. The other two rows rank portfolios, before matching them to labour.
+\begin{center}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Slot or portfolio &1&2&3&4&5\\\midrule
+Labour $L$ &.08&.13&.19&.25&.35\\
+Direct $d$ &0&0&.03&.07&.90\\
+Pension $s$ &0&.05&.15&.30&.50\\\bottomrule
+\end{tabular}
+\end{center}
+A fixed permutation $\pi$ assigns a paired portfolio to each labour slot in both states. Define $H_j=0.4(d_j+\lambda s_j)$. With five households as the accounting unit, the real cash vectors are
+\begin{equation}
+ x_i=.80L_i+.20H_{\pi(i)},\qquad
+ y_i=p^{-\varepsilon-b}\big[.42L_i+(p-.55)H_{\pi(i)}\big]. \label{eq:levels}
+\end{equation}
+Their sums equal $C_0$ and $C_1/P$. Subtracting gives a gain precisely when
+\begin{equation}
+ H_{\pi(i)}(R_1-PR_0)>L_i(PW_0-W_1). \label{eq:threshold}
+\end{equation}
+For positive left coefficient one divides by it to obtain a minimum $H/L$ ratio. A negative coefficient reverses the inequality. If it vanishes only real wages matter. A claim-free household gains if and only if $b>\log(.80/.42)/(-\log p)-\varepsilon$ when $p<1$.
+
+For the numerical case in Section~3, the price falls $31.25\%$ and sales volume rises $75.42\%$. Yet $W$ falls from $.8000$ to $.7368$, while $R$ rises from $.2000$ to $.2412$. The lower price raises the purchasing power of a given nominal balance by $5.78\%$. That is enough to turn the aggregate decline in current cash into a real gain, even as real wage income falls $2.58\%$.
+\clearpage
+
+\section{How far can unknown matching move the median?}
+\label{sec:quantile}
+Our primary outcome is $100[\med(y)/\med(x)-1]$. The median of the five ratios answers another question. A third follows the initial median slot if unique. We also report the change in the minimum, which equals bottom-quintile mean growth here, the initially poorest slot's own outcome and the count of losses. We weight households equally and do not aggregate utility.
+
+The $5!=120$ assignments give attainable endpoints for coupled, indivisible household types. The set between them may have holes. But what if wage groups contain many households and only the marginal shares of each paired portfolio are known? A common ordering across the two states is enough to preserve both endpoints, even when portfolios may be spread across wage groups.
+
+\begin{prop}[Common portfolio order]\label{prop:main}
+Let $x_{ij},y_{ij}>0$ be two $n\times n$ arrays. In every row, both are weakly increasing in the same column order. Each row and each column has probability $1/n$. Use a common joint probability table for both arrays. For $0<\tau\le1$, the largest and smallest ratios $q_\tau(y)/q_\tau(x)$ across all such tables are attained by permutations, where $q_\tau$ is the lower quantile.
+\end{prop}
+
+\begin{proof}
+Fix any feasible table. Let $u=q_\tau(x)$ and $v=q_\tau(y)$, where $q_\tau(z)=\min\{r:\Pr(z\le r)\ge\tau\}$. In each row the columns with $x\le u$ form a prefix and those with $y\ge v$ a suffix. Scale the table by $n$. Its prefix and suffix totals $A,B$ satisfy
+\[
+ A\ge n\tau,\qquad B>n(1-\tau).
+\]
+The strict inequality follows from $\Pr(y<v)<\tau$. By the Birkhoff--von Neumann theorem (Tropp, 2022, Theorem~5.6), the scaled table is a mixture of permutations. Consequently the maxima over permutations of $A$, $B$ and $A+B$ are integers at least $k=\lceil n\tau\rceil$, $n+1-k$ and $n+1$, respectively.
+
+We show how to increase a permutation's prefix count by one, if below its maximum, while sacrificing at most one suffix hit. Index rows by their currently assigned columns $j$. Let $r_j$ be the last column of the row's prefix, zero for an empty prefix. Take the first miss $v_0=\min\{j:r_j<j\}$. Let $h$ be the smallest start of an increasing chain ending at $v_0$, each next column at most the current row's $r_j$. The one-element chain is allowed. All columns $j<h$ have $r_j<h$, else they could start an earlier chain.
+
+Some missed row $k_0$ has $r_{k_0}\ge h$. Otherwise the $h-1$ earlier rows and every missed row require the same first $h-1$ columns to score. The current prefix count would be maximal. Append $k_0$ to the chain if it exceeds $v_0$. Give each row its successor's column and the last row column $h$. Earlier hits remain hits, $v_0$ stays a miss if it has a successor, and $k_0$ becomes a hit. Only the last row moves left, so at most one suffix hit is lost.
+
+Start at a sum-maximising permutation. If its prefix count falls short of $k$, repeat this operation until $k$ is met. The sum stays at least $n+1$. If the suffix is initially deficient, reflect the column order and exchange the roles. Both targets now hold, so a single permutation has $q_\tau(x)\le u$ and $q_\tau(y)\ge v$. This proves the upper endpoint claim. Interchange the arrays for the lower endpoint.
+\end{proof}
+\clearpage
+
+\section{The finite experiment}
+\label{sec:grid}
+\subsection{What determines each bound?}
+The design crosses $m_1\in\{1.25,1.50\}$, $\varepsilon\in\{1,1.5,2\}$, $\lambda\in\{0,.4,1\}$ and $b\in\{.05,.15,.35\}$. These are illustrative inputs with no probability weights. Compare each assignment against its own baseline. The equal alternative grants every slot one fifth of both resident portfolios and changes the marginals. It lies outside the bounds experiment.
+
+Removing the common factor $p^{-\varepsilon-b}$ from \eqref{eq:levels} leaves six distinct rank problems. Write $U_\pi$ for the ratio of the resulting median to the baseline median. A gain requires
+\begin{equation}
+ p^{-\varepsilon-b}U_\pi>1
+ \quad\Longleftrightarrow\quad
+ \varepsilon+b>\frac{\log(1/U_\pi)}{-\log p}. \label{eq:frontier}
+\end{equation}
+Since $p-.55>.20(.42/.80)$ in both regimes and $H_j\ge0$, every post-change unscaled value is at least $.525x_i$. Order statistics preserve this inequality. Giving the zero-claim portfolio to the middle wage slot in assignment 23145 attains equality for the median in all six problems. Thus the lower endpoint follows analytically. Enumeration identifies the upper endpoint and its witness.
+
+\begin{center}
+\captionof{table}{Selected economic settings. Changes in percent, relative to each setting's baseline. The final two columns fix the match or replace the ownership distribution.}\label{tab:grid}
+\small
+\begin{tabular}{@{}rrrrrrrrrr@{}}
+\toprule
+$m_1$ & $\varepsilon$ & $\lambda$ & $b$ & $V$ & $\GNI$ & $C/P$ & Median range & 12345 & Equal\\
+\midrule
+1.25&1&0&.05&26.55&$-19.70$&$-20.00$&$[-22.19,-12.34]$&$-21.82$&$-19.90$\\
+\rowcolor{fog}1.25&1.5&.4&.15&52.62&$-3.15$&1.13&$[-2.58,14.88]$&$-1.21$&1.30\\
+1.25&1.5&.4&.35&52.62&$-3.15$&9.00&$[5.00,23.82]$&6.47&9.18\\
+1.25&2&1&.15&84.07&16.80&23.56&$[17.50,40.64]$&20.64&23.82\\
+1.50&1&.4&.15&5.45&$-19.19$&$-21.48$&$[-34.50,3.34]$&$-29.70$&$-20.88$\\
+1.50&2&1&.35&27.82&$-2.05$&4.77&$[-17.49,30.10]$&$-5.93$&5.74\\
+\bottomrule
+\end{tabular}
+\end{center}
+\minor{Synthetic results from \code{synthetic\_income.csv}. $V$ is real domestic value added, $\GNI$ is nominal and $C/P$ is resident purchasing power. All ranges report attainable endpoints.}
+
+The median falls under every paired assignment in 11 settings, rises in 12 and admits both signs in 31. The minimum falls throughout 29 settings, rises throughout 12 and admits both signs in 13. In the 12 uniformly positive median settings even the claim-free wage income rises in real terms. There are no individual losses there. In the other 42, at least one household loses under every assignment. Real cash rises in 17 settings, including four where the co-ranked median falls. No setting has both higher aggregate real cash and a median loss under \emph{every} paired assignment.
+
+\subsection{Cash access in the highlighted setting}
+The reference setting has $p=.6875$, $P=.94535$ and $Q_1=1.75425$. The gain threshold in \eqref{eq:threshold} is $H/L>.373858$. In the co-ranked middle slot this requires $\lambda>.983885$. Full payout produces only $+0.032\%$ there. This compares institutional regimes applying the same payout fraction before and after adoption. It does not describe releasing past savings.
+\clearpage
+
+\section{A higher median with four losing households}
+\label{sec:ranks}
+In the highlighted setting, hold the wage bill, output, each marginal portfolio distribution and the payout rule fixed. Assignment 51234 gives slot 1 the fifth portfolio, slot 2 the first, and so on. Its cash claim is largest for the household earning the fewest wages. The original middle household and three others lose. The sole winner overtakes the original middle household, raising the median level.
+
+\begin{center}
+\captionof{table}{Fixed portfolio assignment 51234. Cash is in baseline consumption units. Rank 1 denotes the lowest real cash.}\label{tab:rank}
+\begin{tabular}{@{}crrrrrrr@{}}
+\toprule
+Wage slot & Portfolio & $H$ & $x$ & $y$ & Change (\%) & Rank 0 & Rank 1\\
+\midrule
+\rowcolor{fog}1&5&.440&.1520&.17462&14.88&2&3\\
+2&1&0&.1040&.10132&$-2.58$&1&1\\
+3&2&.008&.1536&.15012&$-2.26$&3&2\\
+4&3&.036&.2072&.20403&$-1.53$&4&4\\
+5&4&.076&.2952&.29217&$-1.02$&5&5\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent The change in the median equals $100(.174618\ldots/.1536-1)=13.68\%$. The median individual percentage change is $-1.53\%$. Slot 3, initially at the median, loses $2.26\%$. All three statistics are well-defined without a tie in this example. Under the reverse assignment 54321, median growth is $9.68\%$. Neither ranking the portfolios together with wages nor reversing them attains the upper endpoint of $14.88\%$.
+
+\subsection{Rank switches, tied positions and the bottom fifth}
+For the 120 assignments in this setting, 36 have disjoint sets of slots at the two median positions. Six have a tied initial median, including the upper witness 52134. In that witness, slots 1 and 3 start at $.152$ exactly. The median level is unique even though its holder is not. In 60 assignments the change in that level and the median of individual growth rates have opposite signs. The latter ranges only from $-1.82\%$ to $+0.47\%$. Counts are combinatorial, with no random assignment interpretation.
+
+Bottom-quintile tracking also matters. With $(m_1,\varepsilon,\lambda,b)=(1.50,1.5,1,.15)$ and assignment 41235, the initial minimum $.09360$ belongs to slot 1. Its real cash rises to $.10206$, a gain of $9.03\%$. Slot 2 drops from $.10400$ to $.07500$, replacing it at the bottom. The bottom fifth therefore loses $19.88\%$. A repeated cross section can identify a change in a quantile without establishing the fate of the households originally there.
+
+\statement{What stable means}{The labour slot and its portfolio stay linked. Ranks in total real cash are free to change. Reassigning portfolios at the shock would require a separately financed asset trade or other transfer.}
+\clearpage
+
+\section{What if foreign buyers choose their own quantity?}
+\label{sec:foreign}
+Consider an alternative in which foreign orders alone equal $p_t^{-\varepsilon}$ in physical units, independently of payments to residents. Write $\alpha_t=a_t+.4(1+\lambda)(p_t-a_t-f_t)$ for cash per unit. The goods market and the ratio of growth factors under the two closures satisfy
+\begin{align}
+ (p_t-b\alpha_t)Q_t^F &= p_t^{1-\varepsilon},&
+ \rho(b)=\frac{Q_1^F/Q_0^F}{p^{-\varepsilon}}
+ &=\frac{1-b\alpha_0}{1-b\alpha_1/p}. \label{eq:foreign}
+\end{align}
+All denominators are positive. This pins down output uniquely. The autonomous export scale cancels from growth. The comparison uses its own baseline $Q_0^F=1/(1-b\alpha_0)$. At fixed $b$ each real growth \emph{factor}, including both median endpoints, is multiplied by $\rho$. Now a higher payout can increase sales. Under both closures, changing the assignment at fixed payout leaves aggregate demand unchanged because $b$ is common.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.99\linewidth,height=6.4cm,xmin=0,xmax=50,ymin=-11,ymax=33,
+xtick={0,10,20,30,40,50},ytick={-10,0,10,20,30},xlabel={Budget share of the domestic product (\%)},
+ylabel={Change in median (\%)},legend columns=2,legend style={at={(.02,.97)},anchor=north west,draw=none,fill=white,font=\sffamily\footnotesize,cells={anchor=west}},clip=true]
+\addplot[slate!70,thin,forget plot] coordinates {(0,0) (50,0)};
+\addplot[sea,very thick,no marks] table[x=budget_pct,y=high,col sep=comma]{prices.csv};
+\addlegendentry{Total sales\quad}
+\addplot[blue,thick,dashed,no marks] table[x=budget_pct,y=foreign_high,col sep=comma]{prices.csv};
+\addlegendentry{Foreign orders}
+\addplot[sea,very thick,no marks,forget plot] table[x=budget_pct,y=low,col sep=comma]{prices.csv};
+
+\addplot[blue,thick,dashed,no marks,forget plot] table[x=budget_pct,y=foreign_low,col sep=comma]{prices.csv};
+
+\addplot[coral,only marks,mark=*,mark size=2.1pt,forget plot] coordinates {(21.9691,0) (35.3322,-4.299)};
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Sharp paired endpoints as the budget share changes. The two highlighted points mark the wage-only break-even share under total sales and the maximum of the lower endpoint under independent foreign demand. Synthetic extension of the reference setting. Curves trace endpoints only.}\label{fig:prices}
+\end{center}
+
+For the highlighted setting, $\alpha_0=.912$ and $d=\alpha_1/p=.72291$. Since $\alpha_0>d$, $\rho<1$ at positive $b$. At $.15$, real domestic production grows $47.76\%$, total real cash \emph{falls} $2.09\%$ and the median range becomes $[-5.68,11.23]\%$. The claim-free household breaks even at $b=.219691$ under imposed total sales. With independent foreign orders its real growth factor $g=.525p^{-\varepsilon-b}\rho$ satisfies
+\[
+ \frac{d\log g}{db}=-\log p-\frac{\alpha_0-d}{(1-b\alpha_0)(1-bd)}.
+\]
+The right side decreases strictly on $[0,1]$ and crosses zero at $b=.35332$. Even there $g=.95701$. The price benefit alone can no longer protect this household.
+\clearpage
+
+\section{Which restrictions matter together?}
+\label{sec:joint}
+\subsection{Unbundling household assets}
+The original lists make direct and pension ownership move together. Separate assignment preserves each list but allows any association between them. There are $5!/2=60$ distinct arrangements of direct holdings because two entries vanish, and $5!=120$ pension arrangements. Each of the $7{,}200$ combinations stays fixed over the shock. When $\lambda=0$ many induce the same cash flow. Counts of assignments do not weight outcomes.
+
+\begin{center}
+\captionof{table}{Sharp upper ratios before multiplication by $p^{-\varepsilon-b}$. The lower ratio is $21/40$ throughout. The witness column uses the paired lists.}\label{tab:fractions}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$m_1$ & $\lambda$ & Paired upper & Witness & Separate upper\\
+\midrule
+1.25&0&$1041/1760$&15234&$1041/1760$\\
+1.25&.4&$941/1520$&52134&$941/1520$\\
+1.25&1&$553/880$&51234&$553/880$\\
+1.50&0&$1127/1520$&51243&$1127/1520$\\
+1.50&.4&$1259/1520$&52143&$1347/1520$\\
+1.50&1&$1457/1760$&51243&$207/200$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Under the total-sales schedule, two rows widen across all nine combinations of elasticity and budget share. None changes sign class. In the last row with $\varepsilon=2$ and $b=.35$, the upper endpoint rises from $30.10\%$ to $62.66\%$. A witness has direct shares $(.90,0,0,.07,.03)$ and pension shares $(.30,.05,0,.50,.15)$. These bounds are over five indivisible slots with two separate asset lists. Proposition~\ref{prop:main} addresses one fixed list of portfolio pairs. It does not prove sharpness over fractional three-way tables of wages, direct claims and pension claims.
+
+\subsection{Combining the two changes}
+\begin{center}
+\captionof{table}{Number of settings by sign of median growth across all allowed assignments. Each row covers the same 54 settings.}\label{tab:counts}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Demand schedule & Claim assignments & All negative & Both signs & All positive\\
+\midrule
+Total sales & Paired &11&31&12\\
+Total sales & Separate &11&31&12\\
+Foreign orders & Paired &18&27&9\\
+Foreign orders & Separate &15&30&9\\
+\bottomrule
+\end{tabular}
+\end{center}
+With paired assets, independent foreign demand moves seven mixed settings to uniformly negative and three positive settings to mixed. Real domestic production declines in three of the 18 uniformly negative settings. Of those 18, three allow a positive median after separating the lists. For example, at $(1.50,1,.4,.15)$ the upper bound moves from $-0.40\%$ to $+6.56\%$ while real production rises $1.64\%$. The apparent sign robustness of pairing in the first two rows is conditional on the demand closure.
+\clearpage
+
+\section{Accounting for losses and possible transfers}
+\subsection{A household decomposition}
+For fixed $j=\pi(i)$, let $n_{it}$ denote nominal spendable income after any tax $T_{it}$ and transfer $B_{it}$. Write $w_t$ for hourly pay and $h_{it}$ for labour hours. An exact decomposition assigns the price--income interaction to the final term,
+\begin{align}
+ y_i-x_i={}&w_0\Delta h_i+h_{i1}\Delta w+.4d_j\Delta R+.4s_j\Delta(\lambda R)\notag\\
+            &-\Delta T_i+\Delta B_i+n_{i1}(P^{-1}-1). \label{eq:decompose}
+\end{align}
+In the reference case, wages per hour are fixed, $h_{it}=L_i a_tQ_t$, taxes and transfers vanish, and $\lambda$ is unchanged. The following table uses \eqref{eq:decompose} to show why the cheap good almost covers the earnings loss for the middle slot.
+
+\begin{center}
+\captionof{table}{Co-ranked reference allocation. Changes in thousandths of an initial consumption unit, except the last column. Columns may differ by rounding.}\label{tab:decomp}
+\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Slot & Initial & Hours & Direct & Pension & Prices & Final & Change (\%)\\
+\midrule
+1&64.00&$-5.06$&0&0&3.41&62.35&$-2.58$\\
+2&105.60&$-8.22$&0&.33&5.65&103.36&$-2.12$\\
+\rowcolor{fog}3&159.20&$-12.01$&.49&.99&8.60&157.27&$-1.21$\\
+4&215.20&$-15.80$&1.15&1.98&11.71&214.24&$-.45$\\
+5&368.00&$-22.13$&14.84&3.30&21.04&385.05&4.63\\
+\midrule
+Sum&912.00&$-63.22$&16.48&6.59&50.41&922.27&1.13\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Feasible compensation versus a chosen policy}
+Let $g_i=Px_i-n_{i1}$ before any redistribution. Budget-balanced lump-sum compensation can preserve all baseline consumption utilities if and only if total positive gaps $L^+=\sum_i(g_i)_+$ are at most total surpluses $S^+=\sum_i(-g_i)_+$. Necessity follows by summing minimum expenditures. For sufficiency, pay each shortfall by collecting the fraction $L^+/S^+$ of each surplus. If both vanish, collect nothing. Equal expenditure shares leave aggregate home demand unchanged.
+
+In Table~\ref{tab:decomp}, $L^+=.006414$ and $S^+=.016119$, so collecting $39.79\%$ of the sole winner's excess over baseline needs suffices. A different rule taxes all additional distributed profit $.023077$ and rebates $.004615$ to each slot. All five then gain, the median by $.87\%$. Under independent foreign demand the reference economy has falling aggregate real cash, so no balanced transfer within current household cash can achieve universal compensation there. The construction ignores collection and information costs, behavioural responses and the value of future pension claims.
+
+\subsection{Time as a separate welfare choice}
+Cash assigns no value to released hours. Adding $\nu(h_{i0}-h_{i1})$ to the consumption change, in baseline units, would remove slot 3's loss for $\nu\ge .161$ per released hour. This additive comparison is a stated value judgement. It cannot establish whether reduced paid hours mean voluntary leisure, unpaid care, search effort or involuntary unemployment.
+\clearpage
+
+\section{How far can ownership alone reach?}
+\label{sec:surveys}
+\subsection{An exercise with different evidence}
+Let $E$ be exposure to a specified cash shortfall and $H$ ownership of a qualifying asset within the same population. Write $e=\Pr(E)$ and $h=\Pr(H)$. An owner-only mechanism cannot directly pay a non-holder. The sharp share exposed and ineligible by ownership is
+\begin{equation}
+ \max(0,e-h)\ \le\ \Pr(E\cap H^c)\ \le\ \min(e,1-h). \label{eq:overlap}
+\end{equation}
+The lower bound nests the smaller event in the larger. The upper separates them until the population is exhausted. Both constructions yield nonnegative two-by-two tables with the stated margins. Divide by $e>0$ for the fraction \emph{among the exposed}. These bounds concern eligibility only. Even eligible households can hold the wrong firms, have locked accounts or receive too little. Falling prices or public transfers can help non-holders.
+
+\subsection{US families and publicly traded stock}
+The 2022 Survey of Consumer Finances (SCF) groups families by usual income. A family is the primary economic unit, which can differ from the full household. Box~2 includes stock held through funds and retirement arrangements. The age restriction of the neighbouring retirement-plan box does not apply. The figures below are published summaries, with no microdata imputation or standard-error calculation by this study.
+
+\begin{center}
+\captionof{table}{US SCF, 2022. Holding rates use all families in each bin. Dollar amounts are in thousands of 2022 USD among holders. The final column is our reconstruction.}\label{tab:scf}
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Usual income & Bin weight & Hold (\%) & Median & Mean & Stock share (\%)\\
+\midrule
+Bottom half &.50&34&12.6&81.5&4.86\\
+50th--90th percentile &.40&78&53.2&217.4&23.82\\
+Top tenth &.10&95&608.0&2,138.2&71.32\\
+All families &1&58&52.0&491.8&100.00\\
+\bottomrule
+\end{tabular}
+\end{center}
+\minor{Source. Board of Governors of the Federal Reserve System, 2022 SCF, Aladangady et al. (2023), Box 2, Figure A and Table A, printed pp. 19--20. Derived shares divide each bin's contribution by the sum over bins.}
+
+Use percentile widths $\omega_g$ as weights and holder means $\mu_g$. The reconstructed stock amount per family is $\sum_g\omega_gh_g\mu_g=284.8128$, compared with $.58\times491.8=285.2440$ in the overall row, a discrepancy of $-0.1512\%$. Participation reconstructs to $57.7\%$. The top decile's $71.32\%$ uses the subgroup denominator. Perturbing each subgroup rate by half a percentage point and each mean by half its final printed unit gives $71.05$--$71.59\%$ at the extreme corners. This is display sensitivity, with fixed bin widths. Sampling uncertainty, imputation and ties remain.
+
+Directly held stock alone reaches $21.0\%$ of families (SCF Table~3, p.~15). Hence about $37$ percentage points hold stock only indirectly. Multiplying $.210$ by the direct-holder mean $403.9$ and dividing by $285.2440$ gives an approximate direct value share of $29.74\%$. Neither this dollar share nor the participation difference identifies pension access or ownership of a particular technology.
+\clearpage
+
+\section{Two limits on equity-only offsets}
+\subsection{An amount condition in the United States}
+Suppose a quarter of bottom-half families face an annual gap of USD 2,000 and the payment cannot exceed $5\%$ of stock value. Full coverage needs at least USD 40,000 of qualifying shares. The conditional median is only USD 12,600. Taking the printed rate and median as population restrictions, at most half of the $34\%$ with stock can meet the threshold, even if all stock qualifies. Thus at least $25-17=8$ percentage points of the \emph{bottom half}, or $32\%$ of the exposed in it, cannot close the gap through this channel. At a $34.5\%$ holding rate the bound is $7.75$ points. The gap, payment cap and exposure rate are assumptions. The bound is a conditional sensitivity calculation, without a confidence guarantee for the survey population.
+
+\subsection{An eligibility condition in the euro area}
+The Household Finance and Consumption Survey (HFCS) wave 2021 distinguishes publicly traded shares from mutual funds, managed accounts and pension products. We use its euro-area column covering 19 participating countries. Bins refer to household gross income. Asset and income reference periods vary by country. The figures cannot be compared directly with the SCF's combined rate.
+
+\begin{center}
+\captionof{table}{HFCS, euro area. Participation and its survey standard error in percentage points. The last column applies equation~\eqref{eq:overlap} with $e=.10$ to each indicated population separately.}\label{tab:hfcs}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Gross household income & Hold (\%) & SE (pp) & Exposed without shares (pp)\\
+\midrule
+Bottom fifth &3.0&.4&$[7.0,10]$\\
+20th--40th percentile &4.2&.4&$[5.8,10]$\\
+40th--60th percentile &8.0&.5&$[2.0,10]$\\
+60th--80th percentile &13.8&.6&$[0,10]$\\
+80th--90th percentile &19.2&1.1&$[0,10]$\\
+Top tenth &31.7&1.3&$[0,10]$\\
+\midrule
+All, unrestricted location of exposure &10.9&.3&$[0,10]$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\minor{Source. ECB, HFCS wave 2021, July 2023 statistical tables v4.0, C5, printed p. 20, and C1, indicator DA2105i. ECB statistics are available free of charge. The bounds are our calculations.}
+
+With $10\%$ exposure in \emph{each} income bin, the aggregate lower bound is $.2(7+5.8+2)=2.96$ percentage points of all households, or $29.6\%$ of exposed households. The upper bound is ten points. The bottom fifth alone has at least $70\%$ of its exposed households outside this channel. If exposure is constrained only economy-wide, all exposed households could instead be among holders. The lower bound becomes zero. These are different restrictions on exposure.
+
+Reweighting the six displayed rates gives $10.89\%$. Shifting each rate by two reported standard errors in the same direction moves the stratified lower bound between $2.44$ and $3.48$ points. The source uses replicate weights and multiple imputation. This perturbation does not use their joint covariance and is not a confidence interval.
+\clearpage
+
+\section{What evidence would change the interpretation?}
+\subsection{From a counterexample to an empirical test}
+The exercise establishes a possibility, not its prevalence. A defensible empirical design would start with the household earning wages before adoption, link its employer to the change in task hours at comparable output and quality, and trace the household's claims through intermediaries to actual beneficiaries. Measure both restricted balances and spendable receipts. Record exit from employment, re-employment, new tasks, secondary earners, unpaid hours and transfers. Follow original households as well as repeated cross sections. Otherwise neither a rank switch nor a change of sample composition is observable.
+
+Time ordering matters. Initial portfolios and occupation shape both exposure and subsequent adoption choices. Anticipated earnings changes can alter saving before deployment. Demand, input prices and financing conditions can change adoption and wages together. After adoption, productivity affects prices, world orders and hours, which determine profits and payouts. Spending feeds back into orders. Spillovers reach competing firms, foreign owners and suppliers. Controlling for post-adoption profits or hours would block part of the effect of interest. This study supplies no exogenous source of adoption timing and no causal estimate. Without hiring delays, saving dynamics or cohort histories there is also no identified comparison of a twelve-month adoption path with a five-year path.
+
+\subsection{Three ways the examples could fail}
+\begin{enumerate}
+\item \textbf{A stronger employment response.} A larger demand response, additional tasks or wage growth can protect even zero-claim households. In the total-sales model the relevant comparison is the wage factor $.525p^{-\varepsilon-b}$ against one. A panel showing that displaced households' total real earnings rose would weaken the interpretation that existing claims were necessary for protection.
+\item \textbf{A different demand schedule.} Measure home quantities and exports separately at comparable prices. When pension payments shift expenditure, the benchmark predicts domestic purchases displace exports one for one at fixed total output. Independent foreign orders instead predict a quantity response. Measuring only total sales cannot separate the two.
+\item \textbf{A different portfolio or cost of living.} Pension rules, asset sales, cross-border holdings, product-level consumption and markups matter. With fixed but heterogeneous shares $b_i$, household prices become $p^{b_i}$. Under given sales the common-order proof still applies if the portfolio ranking is preserved. With independent exports, cash-weighted demand also changes with the matching and equation~\eqref{eq:foreign} no longer supplies a common multiplier.
+\end{enumerate}
+
+\subsection{Conclusion}
+A report of higher real domestic output should be accompanied by current and deferred resident receipts, a household price index, and both a cross-sectional and a longitudinal distribution measure. In this example the decision to pool direct and retirement assets affects the width of the bounds. The decision about who buys extra output can also change their sign. When portfolios are consistently ordered, the matching theorem makes the range auditable without observing every link. The surveys tell us how restrictive an equity-only channel might be under a chosen exposure pattern. They do not establish who will lose income or how fast a real economy will adjust.
+\clearpage
+
+\appendix
+\section{Mathematical and computational supplement}
+\label{sec:appendix}
+\subsection{When the order condition fails}
+Proposition~\ref{prop:main} uses a common ordering of portfolios across all rows in both states. Merely knowing the marginal lists and imposing stable assignments is insufficient. For three rows and columns take $x_{ij}=2-A_{ij}$ and $y_{ij}=1+B_{ij}$, with
+\[
+ A=\begin{pmatrix}0&0&1\\0&1&0\\1&0&0\end{pmatrix},
+ \qquad
+ B=\begin{pmatrix}0&0&0\\0&0&1\\1&0&0\end{pmatrix}.
+\]
+In lexicographic order the six permutations give the following pairs of hit counts.
+\[
+ (1,0),\quad (0,1),\quad (0,0),\quad (1,2),\quad (1,0),\quad (3,1).
+\]
+None reaches two hits for each array. The maximum pure lower-median ratio is one. Mixing 231 with weight $3/4$ and 321 with weight $1/4$ uses identical uniform margins in both states. The masses on $x=1$ and $y=2$ are respectively $6/12$ and $7/12$. The ratio is two. The lower-quantile convention at a mass of exactly one half matters. This counterexample concerns general tables. It does not arise from the fixed paired portfolio list.
+
+\subsection{An exact feasibility check}
+For a fixed pair of thresholds in the five-slot case, list the counts $(A_\pi,B_\pi)$ for each permutation. A fractional matching must achieve average $A\ge 5/2$ and $B>5/2$. Maximise $B$ over the convex hull of these pairs cut by $A\ge 5/2$. A maximiser is a pure point or the intersection of its boundary $A=5/2$ with a segment joining two points. The check in \code{split.py} tests each candidate using integers, keeping the largest $B$ at each $A$. Sorting candidate ratios of cell levels and checking the first feasible one recovers the upper endpoint. Inverting and interchanging the two tables recovers the lower. All six unscaled endpoint pairs coincide with the pure calculation in Table~\ref{tab:fractions}.
+
+As a separate check, when arrays are monotone in both dimensions, each prefix set is described by five weakly decreasing cutoffs between 0 and 5. The suffix complement has the same description. There are $\binom{10}{5}^2=63{,}504$ pairs. The convex hull test, direct permutation search and the three integer maxima in the proof agree for every pair, with $36{,}513$ feasible and $26{,}991$ infeasible. A further test varies all $(n+1)^n$ row cutoffs for each $n=1,\ldots,6$ in current column order, allowing unrelated rows, and checks that a chain exists whenever the prefix count is below its brute-force maximum. These checks illustrate the argument. The proof covers general $n$.
+
+\subsection{Scope of the audit}
+The 54-setting paired design predates the numerical supplement. The independent demand schedule, rank illustrations, separate portfolios, fractional proof, transfers, leisure and display sensitivities are exploratory additions. Another AI process checked the paired outcomes with 40-digit decimal arithmetic, reported no tied initial minima and relaxed the asset pairing. Its model reimplementation shares the design and printed inputs. Human verification, microdata replication and external review remain open.
+\clearpage
+
+\section{References and replication}
+\small
+\record{Acemoglu, D. (2024).}{\lineref{https://doi.org/10.3386/w32487}{The Simple Macroeconomics of AI}. NBER Working Paper 32487, May version, abstract and introduction.}
+\record{Acemoglu, D. and P. Restrepo (2019).}{\lineref{https://doi.org/10.1257/jep.33.2.3}{Automation and New Tasks: How Technology Displaces and Reinstates Labor}. \emph{Journal of Economic Perspectives} 33(2), 3--30, especially pp.~3--5.}
+\record{Aladangady, A., J. Bricker, A. C. Chang, S. Goodman, J. Krimmel, K. B. Moore, S. Reber, A. H. Volz and R. A. Windle (2023).}{\lineref{https://doi.org/10.17016/8799}{Changes in U.S. Family Finances from 2019 to 2022: Evidence from the Survey of Consumer Finances}. Board of Governors of the Federal Reserve System, October. Table 3, p.~15, Box 2, pp.~19--20, Appendix B.}
+\record{Briglia, L.-M., R. Luetticke and L. Rachel (2026).}{\lineref{https://www.ralphluetticke.com/files/Who_Owns_Growth_Dec26.pdf}{Who Owns Growth? Household Portfolios and Political Support for AI}. Author manuscript, 4 December, pp.~1--3, 7--8, Appendix A and Proposition B.2. \lineref{https://cepr.org/publications/dp22250}{CEPR Discussion Paper 22250}.}
+\record{European Central Bank (2023).}{\lineref{https://www.ecb.europa.eu/home/pdf/research/hfcn/HFCS_Statistical_Tables_Wave_2021_July2023.pdf}{The Household Finance and Consumption Survey, Wave 2021, Statistical Tables}. July, v4.0. Tables C1 and C5, printed pp.~15 and 20. General notes, definitions and reference periods, pp.~64--66. Results here are our calculations and may differ from those of the data producers.}
+\record{Eurostat.}{\lineref{https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Building_the_System_of_National_Accounts_-_volume_measures}{Building the System of National Accounts: Volume measures}. \emph{Statistics Explained}, discussion of intermediate consumption after Figure 5, consulted 14 December 2026.}
+\record{Fajgelbaum, P. D. and A. K. Khandelwal (2015).}{\lineref{https://doi.org/10.3386/w20331}{Measuring the Unequal Gains from Trade}. NBER Working Paper 20331, August revision, pp.~1--3. Published in \emph{Quarterly Journal of Economics} 131(3), 1113--1180 (2016).}
+\record{Firpo, S. and G. Ridder (2019).}{\lineref{https://doi.org/10.1016/j.jeconom.2019.04.012}{Partial identification of the treatment effect distribution and its functionals}. \emph{Journal of Econometrics} 213(1), 210--234. Abstract consulted via RePEc.}
+\record{Moll, B., L. Rachel and P. Restrepo (2022).}{\lineref{https://doi.org/10.3982/ECTA19417}{Uneven Growth: Automation's Impact on Income and Wealth Inequality}. \emph{Econometrica} 90(6), 2645--2683, especially pp.~2645--2647.}
+\record{Rockall, E., M. M. Tavares and C. Pizzinelli (2025).}{\lineref{https://www.imf.org/en/Publications/WP/Issues/2025/04/04/AI-Adoption-and-Inequality-565729}{AI Adoption and Inequality}. IMF Working Paper 25/68, April release. Abstract and introduction.}
+\record{Tropp, J. A. (2022).}{\lineref{https://www.tropp.caltech.edu/notes/Tro22-Matrix-Analysis-LN.pdf}{Matrix Analysis}. Caltech ACM 204, Winter. Lecture 5, Theorem 5.6 on the Birkhoff--von Neumann decomposition.}
+
+\subsection*{Replication record}
+The design and reproduction instructions accompany \code{income.py}. From that directory run
+\begin{center}
+\code{python3 -B -m unittest -v test\_income test\_supplement}
+\end{center}
+\noindent \code{synthetic\_income.csv} contains the original grid, \code{sensitivity.csv} the joint restrictions, \code{rankings.csv} every reference assignment, \code{decomposition.csv} the household records and \code{prices.csv} the source of Figure~\ref{fig:prices}. The source and search ledgers distinguish observed values from our calculations. All numerical code uses the Python standard library. No confidential data or randomness enter the calculation.
+\end{document}

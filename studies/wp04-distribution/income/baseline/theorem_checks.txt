@@ -1,0 +1,11 @@
+n, row-prefix vectors, successful rotations
+1, 2, 0
+2, 9, 2
+3, 64, 31
+4, 625, 434
+5, 7776, 6479
+6, 117649, 107586
+5 x 5 monotone threshold pairs, feasible and infeasible
+(36513, 26991)
+3 x 3 no common order, pure counts and mixed counts out of 12
+([(1, 0), (0, 1), (0, 0), (1, 2), (1, 0), (3, 1)], (6, 7))

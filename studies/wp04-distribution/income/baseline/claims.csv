@@ -1,0 +1,15 @@
+id,kind,claim,manuscript,inputs_or_proof,output,check
+F2-M1,identity,Current account equals retained institutional income,Section 3 equations 2-4,income.py market and design.md,Section 3 account table,test_income.Study.test_accounting
+F2-M2,mathematical implication,Reference-price sensitivity and household gain condition,Section 4 equations 5-6,design.md and validation.py,derived.txt and sensitivity.csv,test_income.Study.test_threshold
+F2-M3,mathematical implication,Common-order quantile-ratio endpoints admit pure assignments,Section 5 Proposition 1 and Appendix A,proof with L8 and split.py and theorem_check.py,theorem_checks.txt and exact_bounds.csv,test_supplement.Supplement.test_endpoints
+F2-C1,conditional counterfactual,11 negative and 31 mixed and 12 positive paired median settings,Section 6 Table 1,design.md and income.py,synthetic_income.csv,test_supplement.Supplement.test_grid_counts
+F2-C2,conditional counterfactual,Median level can rise despite four losses,Section 7 Table 2 and Figure 1,supplement.py assignment and decomposition,rankings.csv and decomposition.csv,test_supplement.Supplement.test_paper_conclusions
+F2-C3,conditional counterfactual,Initial minimum can gain as cross-sectional minimum declines,Section 7,supplement.py assignment,order 41235 in decomposition.csv,test_supplement.Supplement.test_grid_counts
+F2-C4,post-design counterfactual,Independent foreign demand reclassifies ten paired settings,Section 8 equation 8 and Figure 2,supplement.py demands,sensitivity.csv and prices.csv,test_supplement.Supplement.test_foreign_demand
+F2-C5,post-design counterfactual,Separating direct and pension assignments widens eighteen settings,Section 9 Tables 3-4,review/pairing.py and supplement.py unpaired,review/unbundled.csv and exact_bounds.csv,test_supplement.Supplement.test_referee
+F2-C6,post-design counterfactual,Balanced compensation can cover reference losses under the total-sales closure,Section 10 equation 9 and Table 5,supplement.py decomposition,decomposition.csv,test_supplement.Supplement.test_decomposition
+F2-O1,published observations,US stock participation and holder amounts,Section 11 Table 6,S1 in sources.md,observed.csv and observed_direct.csv,test_supplement.Supplement.test_source_transcription
+F2-O2,published observations,Euro-area share participation and standard errors,Section 12 Table 7,S2 in sources.md,observed.csv,test_supplement.Supplement.test_source_transcription
+F2-D1,derived descriptive statistic,Top US usual-income decile share uses weighted bin denominator,Section 11,S1 and validation.py,derived.txt and source_checks.txt,test_income.Study.test_empirical
+F2-D2,conditional bound,At least eight points lack full coverage within the bottom half at assumed exposure and cap,Section 12.1,S1 plus imposed annual gap and cap,derived.txt and source_checks.txt,test_supplement.Supplement.test_archive
+F2-D3,conditional bound,Stratified lower bound 2.96 points versus pooled zero under distinct premises,Section 12.2,S2 plus imposed exposure and equation 10,source_checks.txt and derived.txt,test_income.Study.test_reach

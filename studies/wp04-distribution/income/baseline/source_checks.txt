@@ -1,0 +1,13 @@
+HFCS aggregate lower bound (percentage points of all households)
+Equal 10% exposure in each group. Shift every holding rate by k standard errors.
+k=-2 gives 3.4800 pp
+k=0 gives 2.9600 pp
+k=2 gives 2.4400 pp
+SCF aggregate direct holdings (84.8190 thousand USD per family)
+SCF implied indirect-only participation 37.0 pp
+SCF direct amount as share of all stock 29.7356 percent
+SCF top decile reconstructed share at display corners 71.0457 to 71.5938 percent
+SCF lower bound on uncompensated within bottom half (percentage points)
+h=33.5 gives 8.25 pp of the bin and 33.00 percent of its exposed families
+h=34.0 gives 8.00 pp of the bin and 32.00 percent of its exposed families
+h=34.5 gives 7.75 pp of the bin and 31.00 percent of its exposed families

@@ -1,0 +1,25 @@
+id	date	query	returned	decision	other_hits
+Q01	2026-12-14	site:federalreserve.gov information website copyright public domain reuse federal reserve board publications	5	1 Board disclaimer	FOIA and availability rules do not govern this extract
+Q02	2026-12-14	site:ecb.europa.eu legal copyright reuse statistical data ECB statistics reproduction source	5	1 policy read in English and 4 website terms	background quality documents excluded
+Q03	2026-12-14	site:aeaweb.org Acemoglu Restrepo automation new tasks labor share productivity displacement 2019	5	1 final article	other versions of same family
+Q04	2026-12-14	site:nber.org Fajgelbaum Khandelwal Measuring unequal gains trade nonhomothetic demand prices	5	3 revised NBER PDF	1 landing page failed, 2 older version, 4 duplicate, 5 adjacent topic
+Q05	2026-12-14	site:imf.org artificial intelligence impact income inequality capital returns pensions complementarity generative AI household inequality model	5	1 IMF 25/68	4 and 5 same family, 2 and 3 broader macro context
+Q06	2026-12-14	site:academic.oup.com "Measuring the Unequal Gains from Trade" non-homothetic 1113	3	1 indexed publication metadata	direct open failed, 2 and 3 duplicate URLs
+Q07	2026-12-14	site:imf.org or site:ec.europa.eu double deflation output intermediate consumption constant prices reference year value added	4	4 general national accounts guidance	1 to 3 duplicate agricultural manual excluded
+Q08	2026-12-14	site:nber.org automation ownership capital distribution household stock inequality robots workers consumption real wages ai profits	4	1 NBER PDF related to Q24	2 same paper, 3 concentration and 4 rents outside scope
+Q09	2026-12-14	site:ideas.repec.org rearrangement partial identification quantile treatment cross sectional median bounds distribution effects ranks unknown matching	4	1 RePEc abstract	others concern different identification designs
+Q10	2026-12-14	site:cepr.org AI inequality household capital gains ownership profits wages adoption distribution	4	1 DP22250 abstract	broader capital-share, saving or price studies excluded
+Q11	2026-12-14	site:nber.org AI macroeconomics capital share productivity inequality simple macroeconomics Acemoglu	3	1 NBER PDF	2 duplicate, 3 generic framework
+Q12	2026-12-14	"Who Owns Growth?" Rachel Briglia Luetticke automation stock ownership 2026 survey pdf	5	4 author site then linked 4 Dec PDF	1 repeats Q10, 2 author listing, 3 and 5 secondary sources
+Q13	2026-12-14	site:aeaweb.org "Uneven Growth" Moll Rachel automation inequality technology return wealth	3	none	three versions of unrelated paper with same title prefix
+Q14	2026-12-14	site:arxiv.org automation capital AI household capital ownership labor gains inequality dividends	3	none	aggregate dynamics or generic inequality, no matched ownership test
+Q15	2026-12-14	"Ferrers" "matrices" "permutations" prefix suffix assignment two thresholds bipartite simultaneous submatrix rook maximum	5	none	rook and counting results, no matching claim borrowed
+Q16	2026-12-14	optimal transport "quantile" ratio bounds sum comonotone coupling marginal quantiles rearrangement quantiles empirical permutation copulas joint monotone	5	none	martingale or general transport subjects only
+Q17	2026-12-14	"two" "laminar" exact matching red blue complete bipartite assignment Ferrers bipartite graph exact matching interval algorithms	4	none	no named result used for two ordered threshold counts
+Q18	2026-12-14	arxiv.org quantile optimal transport assignment simultaneous sharp bounds two sums increasing matching comonotonic couplings	4	1 screened abstract only	risk of portfolio order statistics differs from ratios of two population quantiles, 3 and 4 duplicates
+Q19	2026-12-14	site:ideas.repec.org bounds for quantiles marginal treatment effects rank invariance couplings distribution Makarov quantile sum	3	1 confirms Q09	2 related version, 3 different risk estimand
+Q20	2026-12-14	Birkhoff 1946 doubly stochastic matrices Birkhoff von Neumann decomposition theorem permutation matrices 1946 pdf Hall theorem lecture notes	4	2 Caltech lecture notes Theorem 5.6	1 alternate notes, 3 and 4 software documentation
+Q21	2026-12-14	site:openalex.org capital ownership household portfolios automation wages saving income inequality	3	none	participation and family outcomes outside joint matching question
+Q22	2026-12-14	site:ssrn.com AI automation inequality capital ownership labor gains households portfolios profit	3	1 indexed abstract screened only	direct open failed, 2 same family, 3 duplicate IMF
+Q23	2026-12-14	site:crossref.org distribution gains automation Moll Restrepo uneven growth returns to wealth publication	3	none	no usable publication record for target, see Q24
+Q24	2026-12-14	"Uneven Growth" Moll Restrepo capital Econometrica 2022 doi	3	2 university-hosted journal version	same family as Q08, 1 and 3 other copies or metadata

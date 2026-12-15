@@ -1,0 +1,23 @@
+SCF subgroup sum (USD thousands per family) 284.8128
+SCF overall row (USD thousands per family) 285.2440
+SCF subgroup minus overall (% of overall) -0.1512
+usual_income_bottom50 estimated share (%) 4.8646
+usual_income_50_90 estimated share (%) 23.8152
+usual_income_top10 estimated share (%) 71.3202
+SCF22 reconstructed participation (%) 57.7000
+HFCS21 reconstructed participation (%) 10.8900
+SCF22 usual_income_bottom50 excluded at 10% exposure (pp): 0.00 10.00
+SCF22 usual_income_50_90 excluded at 10% exposure (pp): 0.00 10.00
+SCF22 usual_income_top10 excluded at 10% exposure (pp): 0.00 5.00
+SCF22 all excluded at 10% exposure (pp): 0.00 10.00
+HFCS21 income_bottom20 excluded at 10% exposure (pp): 7.00 10.00
+HFCS21 income_20_40 excluded at 10% exposure (pp): 5.80 10.00
+HFCS21 income_40_60 excluded at 10% exposure (pp): 2.00 10.00
+HFCS21 income_60_80 excluded at 10% exposure (pp): 0.00 10.00
+HFCS21 income_80_90 excluded at 10% exposure (pp): 0.00 10.00
+HFCS21 income_top10 excluded at 10% exposure (pp): 0.00 10.00
+HFCS21 all excluded at 10% exposure (pp): 0.00 10.00
+SCF minimum uncompensated as share of bottom half (%) 8.0000
+Benefit threshold ratio 0.373858
+Co-ranked middle payout threshold 0.983885
+No-equity threshold budget share 0.219691

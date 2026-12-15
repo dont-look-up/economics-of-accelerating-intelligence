@@ -1,0 +1,84 @@
+hit	query	position_in_batch	family_in_paper	same_url_as	use_or_exclusion	source
+1	1	1	5		linked family, see source register	https://www.iza.org/en/publications/dp/18723
+2	1	2	4		linked family, see source register	https://thedocs.worldbank.org/en/doc/07f7fe676b8331172af31de2c3fc11e1-0050062026/
+3	1	3			other outcomes or broader survey	https://thedocs.worldbank.org/en/doc/3eba06287709efbfb29bd02c5df93370-0310012026/original/SAEU-April-2026.pdf#page=77
+4	2	4	6		linked family, see source register	https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/
+5	2	5	6	4	same normalized address or different anchor	https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/
+6	1	6			other outcomes or broader survey	https://link-up.files.svdcdn.com/production/documents/Research/Generative_AI_and_Firm_Hiring_Demand_Georgia_State_University.pdf#page=1
+7	2	7			other outcomes or broader survey	https://www.indeed.com/news/releases/indeed-q3-2026-labor-market-outlook-survey?co=US
+8	1	8	3		linked family, see source register	https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf#page=3
+9	1	9	1		linked family, see source register	https://libertystreeteconomics.newyorkfed.org/2026/05/do-job-postings-show-early-labor-market-effects-of-ai/
+10	1	10			other outcomes or broader survey	https://www.dallasfed.org/~/media/documents/research/papers/2026/wp2642.pdf#page=17
+11	3	1	11		linked family, see source register	https://www.nber.org/system/files/working_papers/w32320/w32320.pdf#page=2
+12	3	2	11		linked family, see source register	https://www.nber.org/papers/w32320
+13	3	3	11	11	same normalized address or different anchor	https://www.nber.org/system/files/working_papers/w32320/w32320.pdf#page=19
+14	3	4			different dating criterion or secondary account	https://www.jobvetta.com/research/how-long-jobs-stay-open
+15	3	5			different dating criterion or secondary account	https://fraser.stlouisfed.org/files/docs/historical/frbrich/econbrief/frbrich_eb_21-28.pdf#page=3
+16	3	6	11	11	same normalized address or different anchor	https://www.nber.org/system/files/working_papers/w32320/w32320.pdf#page=11
+17	3	7	11		same research line, no independent count	https://static1.squarespace.com/static/5e2ea3a8097ed30c779bd707/t/5e31571592580770732dac3b/1580291866530/Application%2BFlows%2BFebruary%2B2018.pdf#page=3
+18	3	8	12		linked family, see source register	https://www.nber.org/system/files/working_papers/w25118/w25118.pdf#page=16
+19	3	9	12	18	same normalized address or different anchor	https://www.nber.org/system/files/working_papers/w25118/w25118.pdf#page=13
+20	3	10			different dating criterion or secondary account	https://www.richmondfed.org/publications/research/economic_brief/2021/eb_21-28
+21	4	1			different release, scope or definitions	https://www.bls.gov/jlt/jltfaq.htm
+22	4	2	14		linked family, see source register	https://www.bls.gov/jlt/jltdef.htm
+23	5	3	13		linked family, see source register	https://iab.de/das-iab/befragungen/iab-stellenerhebung/aktuelle-ergebnisse/
+24	4	4			different release, scope or definitions	https://www.bls.gov/beta/nextgen/jolts/job-openings-and-labor-turnover-survey-about-2026-09-17.htm
+25	4	5			different release, scope or definitions	https://www.bls.gov/news.release/pdf/jolts.pdf#page=5
+26	4	6			different release, scope or definitions	https://www.bls.gov/opub/mlr/2026/article/debunking-common-misconceptions-about-the-job-openings-and-labor-turnover-survey-bls-research-disproves-overcounting-and-other-myths-in-jolts-data.htm
+27	5	7			different release, scope or definitions	https://doku.iab.de/forschungsbericht/2022/fb0922.pdf#page=203
+28	5	8			different release, scope or definitions	https://iab.de/daten/befristungen-bei-neueinstellungen/
+29	5	9			different release, scope or definitions	https://doku.iab.de/forschungsbericht/2023/fb0723.pdf#page=13
+30	6	10			different release, scope or definitions	https://hiringlab.indeed.com/indeed-data-faq-2/
+31	7	1	4	2	same normalized address or different anchor	https://thedocs.worldbank.org/en/doc/07f7fe676b8331172af31de2c3fc11e1-0050062026/
+32	8	2	3	8	same normalized address or different anchor	https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf#page=2
+33	8	3	3		linked family, see source register	https://www.elibrary.imf.org/view/journals/001/2026/220/001.2026.issue-220-en.xml
+34	8	4	3	33	same normalized address or different anchor	https://www.elibrary.imf.org/view/journals/001/2026/220/001.2026.issue-220-en.xml
+35	8	5	3	8	same normalized address or different anchor	https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf#page=1
+36	8	6			other edition, topic index or overview	https://www.elibrary.imf.org/subject/BUS070030
+37	8	7			other edition, topic index or overview	https://www.elibrary.imf.org/subject/BUS069030
+38	9	8	1	9	same normalized address or different anchor	https://libertystreeteconomics.newyorkfed.org/2026/05/do-job-postings-show-early-labor-market-effects-of-ai/
+39	8	9	3	8	same normalized address or different anchor	https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf#page=5
+40	8	10			other edition, topic index or overview	https://www.elibrary.imf.org/subject/EUR?t=BUS069030&type_0=book&type_1=journalissue
+41	10	1	11	12	same normalized address or different anchor	https://www.nber.org/papers/w32320
+42	10	2	11	11	same normalized address or different anchor	https://www.nber.org/system/files/working_papers/w32320/w32320.pdf#page=2
+43	10	3	11	11	same normalized address or different anchor	https://www.nber.org/system/files/working_papers/w32320/w32320.pdf#page=1
+44	10	4	11		linked family, see source register	https://papers.ssrn.com/sol3/Delivery.cfm/nber_w32320.pdf?abstractid=4794369
+45	10	5	11		same research line, no independent count	https://siepr.stanford.edu/publications/work/application-flows
+46	10	6	11		same research line, no independent count	https://iza.org/publications/dp/16903/application-flows
+47	10	7	11		updated Figure 6 checked	https://static1.squarespace.com/static/5e2ea3a8097ed30c779bd707/t/6ac42407fa4f076126786b8e/1791239175246/Application%2BFlows%2C%2B2%2BOctober%2B2026.pdf#page=1
+48	10	8	11		same research line, no independent count	https://hoover-s3-website.s3.us-west-2.amazonaws.com/s3fs-public/research/docs/24102-Davis-Samaniego%20de%20la%20Parra-2.pdf#page=1
+49	10	9	11	17	same normalized address or different anchor	https://static1.squarespace.com/static/5e2ea3a8097ed30c779bd707/t/5e31571592580770732dac3b/1580291866530/Application%2BFlows%2BFebruary%2B2018.pdf#page=44
+50	10	10	11		same research line, no independent count	https://repec.iza.org/dp16903.pdf#page=47
+51	11	1	9		linked family, see source register	https://www.ontario.ca/laws/statute/00e41/v81
+52	12	2	9		linked family, see source register	https://www.ontario.ca/laws/regulation/240476
+53	11	3	9		linked family, see source register	https://www.ontario.ca/laws/statute/00e41?search=Employment+Standards+Act
+54	11	4	9	53	same normalized address or different anchor	https://www.ontario.ca/laws/statute/00e41?search=disconnecting+from+work
+55	11	5	9	53	same normalized address or different anchor	https://www.ontario.ca/laws/statute/00e41?highlight=false&lang=en&option=%7B%22selection%22%3A%5B%22current%22%5D%2C%22result%22%3A%5B%22statute%22%5D%7D&paging=%7B%22page%22%3A1%2C%22pageSize%22%3A50%2C%22sort%22%3A%22AZ%22%7D&searchMode=browse&searchWithin=%5B%22title%22%2C%22body%22%5D&searchWithinResult=false&selection=consolidated+law&trigger=0&useExact=false
+56	11	6	9		linked family, see source register	https://www.ontario.ca/laws/statute/00e41/v80
+57	11	7	9		linked family, see source register	https://www.ontario.ca/laws/statute/00e41/v83
+58	11	8	9	53	same normalized address or different anchor	https://www.ontario.ca/laws/statute/00e41
+59	11	9			other edition, topic index or overview	https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job
+60	11	10	9		linked family, see source register	https://www.ontario.ca/laws/statute/00e41/v82
+61	13	1			other period, population or overview	https://stats.mom.gov.sg/iMAS_Tables1/LabourForce/LabourForce_2025/mrsd_2025LabourForce_survey_findings.pdf#page=40
+62	13	2	15		linked family, see source register	https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=28
+63	13	3	15	62	same normalized address or different anchor	https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=6
+64	13	4			other period, population or overview	https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-3Q-2025.pdf#page=31
+65	13	5			other period, population or overview	https://stats.mom.gov.sg/statistics/labour-turnover/
+66	13	6		64	same normalized address or different anchor	https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-3Q-2025.pdf#page=27
+67	13	7	15	62	same normalized address or different anchor	https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf#page=62
+68	14	8			other period, population or overview	https://stats.mom.gov.sg/Pages/Labour-Market-Report-4Q-2025.aspx?PageVersion=1024
+69	13	9			other period, population or overview	https://stats.mom.gov.sg/publications/article-key-indicators-from-2q-2026/
+70	14	10			other period, population or overview	https://stats.mom.gov.sg/publications/report-labour-market-fourth-quarter-2025/
+71	15	1			other period, population or overview	https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd_qtlmr133.pdf#page=40
+72	15	2			other period, population or overview	https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd_qtlmr143.pdf#page=42
+73	15	3			other period, population or overview	https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd_qtlmr132.pdf#page=40
+74	16	1			other application or estimator	https://stacks.cdc.gov/view/cdc/111435/cdc_111435_DS6.pdf#page=6
+75	16	2	19		linked family, see source register	https://pubmed.ncbi.nlm.nih.gov/623091/
+76	16	3			other application or estimator	https://academic.oup.com/aje/article/194/11/3373/8211059?searchresult=1
+77	16	4			other application or estimator	https://academic.oup.com/ije/article-pdf/52/3/942/50525245/dyac239.pdf#page=3
+78	16	5			other application or estimator	https://bmjopen.bmj.com/content/bmjopen/5/1/e006029.draft-revisions.pdf#page=37
+79	16	6			other application or estimator	https://wwwnc.cdc.gov/eid/article/27/11/21-0636-app1.pdf#page=6
+80	16	7			other application or estimator	https://pmc.ncbi.nlm.nih.gov/articles/PMC7619182/
+81	17	8	20		linked family, see source register	https://proceedings.mlr.press/v80/lipton18a.html
+82	16	9			other application or estimator	https://pmc.ncbi.nlm.nih.gov/articles/PMC7619182/pdf/#page=2
+83	16	10			other application or estimator	https://ora.ox.ac.uk/objects/uuid%3A396e7f7b-345c-4e07-8d54-afa3706f1d51/files/rgb19f839p#page=2

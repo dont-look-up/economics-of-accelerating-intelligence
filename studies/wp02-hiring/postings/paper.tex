@@ -1,0 +1,542 @@
+\documentclass[a4paper,11pt]{article}
+\input{../../../publications/v02/preamble.tex}
+\renewcommand{\draftdate}{15 December 2026}
+\hypersetup{pdftitle={When fewer software ads need not mean fewer starts},pdfauthor={The Economics of Accelerating Intelligence}}
+\paperhead{WP02-P\quad Advertising and starts}{WP02-P \quad Research draft 0.2 \hspace{1em} \draftdate}
+\newcommand{\src}[1]{\textcolor{sea}{\sffamily\small[#1]}}
+\newcommand{\TV}{\mathrm{TV}}
+\newcommand{\geomean}{\mathcal{G}}
+\captionsetup{hypcap=false}
+\makeatletter\let\rows\@@input\makeatother
+\newcommand{\tabfit}[2]{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#1@{}}\toprule#2\bottomrule\end{tabular*}}
+\pgfplotsset{calendar/.style={journal,xmin=0,xmax=81,xtick={0,11,23,35,47,59,71,81},
+ xticklabels={Feb 20,Jan 21,Jan 22,Jan 23,Jan 24,Jan 25,Jan 26,Nov 26},
+ legend columns=3,legend style={at={(.5,1.04)},anchor=south,draw=none,cells={anchor=west},font=\sffamily\small}}}
+\newcommand{\pseries}[2]{\addplot[#1] table[x=t,y=#2,col sep=comma]{exhibits/paths.csv};}
+\newcommand{\marker}[2]{\draw[slate,thin,densely dotted] (axis cs:33.5,#1)--(axis cs:33.5,#2);}
+\begin{document}
+\opening{WP02-P \quad 0.2}{When fewer software ads need not mean fewer starts}
+{How timing changes what can be learned from six hiring markets}
+{\draftdate}
+
+\noindent\textbf{Abstract.}
+An advertisement can be counted several times, lead to several starts or lead to none. Even setting these problems aside, changing the time between advertising and starting work can reverse a short-window comparison. We separate these issues using 82 months of national occupational indices from Indeed Hiring Lab. Between the first and third quarters of 2022, new software advertising relative to installation and maintenance fell in every covered market, by 15.59\% in the equal-market geometric mean. From the third quarter of 2022 to the third quarter of 2026 it fell 28.28\%. Starting in 2023 instead gives a 9.56\% increase.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[calendar,width=.99\linewidth,height=5.65cm,ymin=10,ymax=125,ytick={20,40,60,80,100,120}]
+\path[fill=fog] (axis cs:28.5,10) rectangle (axis cs:31.5,125);
+\path[fill=fog] (axis cs:76.5,10) rectangle (axis cs:79.5,125);
+\marker{10}{125}
+\pseries{a}{software}\addlegendentry{Software}
+\pseries{b}{install}\addlegendentry{Installation}
+\pseries{c}{national}\addlegendentry{National}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{New listings. Each path is an equal-market geometric mean rebased to 100 in 2022 Q3. Shading identifies the primary quarters. The dotted line marks the end of November 2022. Data and transformations in Section~\ref{data}.}
+\end{center}
+
+Allow each unit of the advertising signal to enter an illustrative start index once within three months. Under stationary delay distributions the four-year comparison remains negative. Under independent timing changes by occupation, reallocating as little as 7.70\% of each month's signal can erase it. Requiring the time-varying part to move identically in both occupations leaves a decline of at least 14.51\%. Near equality of timing has different implications if almost no signal has to remain in a quarter. We give sharp bounds with minimum volumes and show why a year of data on each side is more informative here.
+
+\statement{Interpretation}{We can date a decline in relative advertising before the public launch of ChatGPT. The comparison identifies neither an impact of AI nor the probability of starting a first job. The timing bounds expose which employer records could change that conclusion.}
+\minor{\statusline\quad No sponsor, affiliation or external endorsement is claimed.}
+\clearpage
+
+\section{The missing date in a recruitment story}
+
+An employer lists a job on 10 September, accepts a candidate on 25 September and records the start on 10 October. The advertisement and the start fall in different quarters. An earlier start would raise third-quarter hiring without creating a position. A firm can also fill a position without advertising, keep an advertisement open after an offer, or hire several people from the same posting. Those changes affect the amount of activity assigned to the observations. In this paper we ask which timing changes alone could matter, then set out what remains unidentified about the amounts.
+
+\subsection{Three claims that require different evidence}
+
+\record{P-OBS}{If the observed correction in software advertising began only after 30 November 2022, comparable windows entirely before that date should show no material decline. A substantial earlier decline contradicts a claim about the start of the entire correction. It is consistent with additional later effects.}
+\record{P-TIME}{If the timing and intensity of recruitment were sufficiently stable, a falling relative advertising index might imply falling relative starts. We derive the weakest changes, within specified classes, that defeat this implication.}
+\record{P-ENTRY}{If entry deteriorated while the incumbents remained, one might see fewer first starts at stable headcount. Even perfect data on gross starts would leave the split by prior work history open. We give explicit observationally equivalent histories.}
+
+\subsection{How the data are selected}
+
+At date $t-1$, financing conditions, a firm's order book and post-pandemic staffing plans affect hiring budgets, technology adoption and contractor use. Expected automation can act before an observed launch. At $t$, adoption can change desired tasks, the screening process, the choice to advertise and who applies. A platform observes some advertisements, then classifies, smooths and revises them. At $t+\ell$, starts depend on applicant supply, screening, offers and acceptance. At later dates, retention feeds back into vacancy creation. A buyer may transfer work to a supplier in another country without opening any local position.
+
+This sequence creates two selection problems. Conditioning on continued posting excludes firms that cease advertising. Conditioning on applicant characteristics after adoption can remove changes in selection that are themselves of interest. A launch date offers no independent variation here. Six common observations of a decline provide no six-experiment estimate. Cross-country shocks and platform changes can align their signs.
+
+\statement{Scope of the test}{The primary outcome is a change in relative platform indices. A change in the corresponding relative number of jobs, if that were observed, could itself coexist with a rise in the number of software hires. We report both component series wherever their sign changes the interpretation.}
+\clearpage
+
+\section{Which earlier results should this evidence change?}
+\label{prior}
+
+\subsection{A pre-existing trend and a conditional decline can coexist}
+
+Audoly, Guerin and Topa \src{1} follow US Lightcast postings by a task-based exposure measure. Their high-exposure relative decline starts before the launch. Within their high-exposure group they find no clear persistent junior--senior divergence. They weight occupations by 2019 postings. Their earlier trend and an earlier industry assessment of the technology cycle \src{2} make the existence of a correction a poor novelty claim.
+
+Ando et al.\ \src{3} reach a different conditional reading with about 700 million Lightcast postings, November 2021 to April 2026. They compare exposed and less exposed occupations within economy, industry and month, allowing for differential remote-work trends. They report little evidence of a differential pretrend after controls and a relative decline approaching 10\%, emerging from late 2023 and subsequently stabilizing. The 110-economy sample has coverage filters including 2025 postings and recent platform penetration. Selection matters both for external validity and for interpreting a changing panel.
+
+Huang et al.\ \src{4} use 555 million postings across 84 countries over 2021 Q1--2025 Q2. Their abstract reports a 5.8\% relative decline for high-income economies in occupations above the median of substitution vulnerability, with a smaller, statistically inconclusive estimate elsewhere. That contrast cautions against using six high-income markets to represent the world. The two international papers use a common data vendor and different exposure models. We cannot treat the estimates as independent confirmations.
+
+\subsection{The choice of occupation changes the population}
+
+Westby, Modestino and Cheng \src{5} report a 14--15\% relative fall in junior versus senior US software developer vacancies and changes in requirements. A software-specific shift can coexist with a flat comparison across a broader set of high-exposure occupations. The role label itself can change when employers redefine entry requirements. Neither comparison follows the same eligible graduates into their first sustained positions.
+
+Gallacher \src{6} attributes 71\% of a US software posting increase between May 2025 and May 2026 to senior roles and 37\% to positions with AI in their titles. These groups overlap. That analysis concerns a different period, series and composition from our comparison of new listings between third quarters.
+
+\subsection{What this paper adds}
+
+We fix a concrete occupational comparison on another platform and make its two dates, its country exceptions and its dependence on advertising-to-start timing observable. We give a set of feasible answers under alternative restrictions on that timing, including changes common to both occupations. This does not replicate the controlled regressions. A relative trend for two raw categories cannot refute or validate parallel trends for different residuals.
+\clearpage
+
+\section{A finite market panel}\label{data}
+
+\subsection{Construction}
+
+The 11 December 2026 vintage of Indeed Hiring Lab's Job Postings Index \src{7} supplies 12 national and occupational files for Australia, Canada, France, Germany, the United Kingdom (GB), and the United States. The audit covers 1,374,450 daily records through 4 December, including four days outside our full-month sample. We retain February 2020 to November 2026. National rows provide adjusted and unadjusted measures. The analysis uses seasonally adjusted series throughout. The occupation series are separately adjusted.
+
+The indices use a trailing seven-day average relative to 1 February 2020. A new advertisement has appeared on the platform for seven days or less. A total listing may also be new. Neither index counts distinct filled positions. Seven-day smoothing induces overlap. Even a monthly integral of the new index need not equal a count of unique postings. A provider change to seasonal adjustment in November 2024 and retrospective revisions limit any interpretation as real-time information.
+
+Software Development includes software engineer and full stack developer examples. Installation \& Maintenance includes technician and maintenance technician. The latter is a physically oriented category with its own investment and construction cycle. The example titles offer no guarantee of constant work content, and the classification is broader than a precise task or industry code. We avoid a synthetic international crosswalk. English category labels match across the files. Of 34--49 categories per market, 27 occur in all six. We retain the missing categories as missing. The 147 nonpositive daily values occur in other categories in 2020. Excluding their 12 affected monthly cells from logs leaves complete focal sequences.
+
+\subsection{Estimand and precision}
+
+Let $X_{rjt}$ denote the arithmetic mean of all available calendar days in a \emph{complete} month $t$, market $r$, occupation $j\in\{S,I\}$. Write $g_{rj}(W)$ for the mean of $\log X_{rjt}$ over the months in window $W$. With $B$ the baseline, $E$ the end and $R$ the number of supported markets, report
+\begin{align}
+ D(B,E)&=\frac1R\sum_r\big[g_{rS}(E)-g_{rS}(B)-g_{rI}(E)+g_{rI}(B)\big],\label{obs}\\
+ \Delta(B,E)&=100\left[\exp D(B,E)-1\right].\nonumber
+\end{align}
+Any time-constant positive normalization specific to occupation and market cancels. A proportional monthly demand shock common to both occupations cancels as well. We do not weight by GDP or by the number of jobseekers. No market shares for weighting underlying volumes are supplied.
+
+The population is the covered index panel. We report its finite contrasts and dependence on the design. Without a sampling model for the platform or a treatment assignment process, conventional daily confidence intervals, statistical power calculations and tests of a launch effect would answer a different question.
+\clearpage
+
+\section{When did relative advertising fall?}
+
+\begin{center}\small
+\captionof{table}{Calendar comparisons. Each date is the first of three months. All changes in percent. Software and installation columns are for new listings. The next two columns compare software with installation in the indicated series. The last counts negative new-listing contrasts.}
+\tabfit{llrrrrr}{
+Start & End & Software & Installation & New ratio & Total ratio & Negative\\\midrule
+\rows{exhibits/calendar.tex}}
+\end{center}
+
+The relative decline over the year to 2022 Q3 came with \emph{rising} software advertising. Over the shorter, fully pre-launch comparison from 2022 Q1 to Q3, software fell 10.37\% and installation rose 6.18\%. Over the four years from 2022 Q3, both fell sharply. The end of that period looks quite different. From 2024 Q3 to 2025 Q3 the denominator fell much faster, raising the ratio 17.36\%. Over the following year both fell by about a tenth. A change of $-0.18$\% in the ratio is a poor description of the level of demand. Three of six country contrasts were negative in that last year.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[calendar,height=5.25cm,width=.965\linewidth,ymin=-30,ymax=20,ytick={-30,-20,-10,0,10,20},ylabel={Percent}]
+\path[fill=fog] (axis cs:30.5,-30) rectangle (axis cs:31.5,20);
+\marker{-30}{20}
+\draw[slate] (axis cs:0,0)--(axis cs:81,0);
+\addplot[a] table[x=t,y=value,col sep=comma]{exhibits/rolling.csv};
+\addplot[coral,only marks,mark=*,mark size=2.1pt] coordinates {(31,-15.59062165)};
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Changes in the relative new index between three-month windows six months apart, dated by the last month in the second window. The point marks 2022 Q1 to Q3. The line marks the end of November 2022.}
+\end{center}
+
+Of 74 rolling comparisons, 37 are negative. The range is $-25.24$\% to $+16.79$\%. The comparisons share months, and the extremes were seen after plotting. An end-of-November launch is a poor candidate for the unique onset of the entire decline. A separate contrast from September--November to December--February includes the launch day in its base. October alone already stood 11.79\% below the Q3 ratio. These unequal intervals do not estimate a rate change at the event.
+\clearpage
+
+\section{Whose labor market is represented?}
+
+\begin{center}\small
+\captionof{table}{New postings by market. Pre is the Q1 to Q3 2022 relative change. The remaining changes cover 2022 Q3 to 2026 Q3. $S$ and $I$ give component changes. Ratios compare software with installation, construction and production. Rank gives the software percentile in the local change distribution.}
+\setlength{\tabcolsep}{2.5pt}
+\tabfit{lrrrrrrr}{
+Market & Pre & $S$ & $I$ & $S/I$ & $S/C$ & $S/P$ & Rank\\\midrule
+\rows{exhibits/countries.tex}}
+\end{center}
+
+France is the only market with a software increase over the pre-period. Installation rose faster. The four-year software decline in the UK was close to that in the US, but 21 of 49 British categories fell further, compared with two of 47 in the US. The UK also changes sign when compared with construction or production. A uniform story about relative weakness across physical work would lose this distinction.
+
+\begin{center}\small
+\captionof{table}{Changing the denominator. Changes in percent. Final columns give the number negative and the extreme leave-one-out results for the four-year new ratio.}
+\setlength{\tabcolsep}{2.6pt}
+\tabfit{lrrrrrrr}{
+ &\multicolumn{2}{c}{Pre}&\multicolumn{2}{c}{Four years}& &\multicolumn{2}{c}{Omit one}\\
+Against & New & Total & New & Total & Signs & Low & High\\\midrule
+\rows{exhibits/comparison.tex}}
+\end{center}
+
+The primary sign survives the design's two other full-support physical comparisons, both new and total indices and single-market exclusions. Driving has support only in the UK and US. Its pre-period new contrast ranges from $-11.01$\% to $+2.57$\% with one of the two omitted. The national aggregate includes software. The other median uses the median of the log changes of the 26 other common categories in each country. For percentile ranks we add half the number tied to the number strictly lower and divide by the local category count.
+
+Using only one weekday throughout, repeated for each day of the week, gives $-15.71$\% to $-15.44$\% before the event and $-28.47$\% to $-28.06$\% in the four-year comparison. This reduces overlap in the underlying seven-day summaries. It cannot test an entire platform's coverage or its seasonal revision history.
+
+\statement{Transport}{The same signs in these six markets do not identify the direction for a service exporter outside the panel. Employers may source work through contracting, informal networks or overseas suppliers. Those jobs can evade this sampling frame even if the final purchaser is present.}
+\clearpage
+
+\section{An observable failure of a tempting AI measure}
+
+A growing share of advertisements using AI terminology might appear to supply the missing adoption dates. Canada's national series offers a direct warning about what that measure includes. We use the separate broad AI Tracker \src{8}, without attempting to assign the national share to our occupations.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.98\linewidth,height=6.0cm,xmin=2018.65,xmax=2025.35,xtick={2019,2020,2021,2022,2023,2024,2025},xticklabels={2019,2020,2021,2022,2023,2024,2025},ymin=-2,ymax=12,
+ytick={-2,0,2,4,6,8,10,12},ylabel={Percentage points},xlabel={October of starting year},
+legend columns=2,legend style={at={(.5,1.04)},anchor=south,draw=none,font=\sffamily\small}]
+\draw[slate] (axis cs:2018.65,0)--(axis cs:2025.35,0);
+\addplot[sea,thick,mark=*] table[x expr=2019+\coordindex,y=canadian_change_pp,col sep=comma]{results/disclosure.csv};
+\addlegendentry{Canada}
+\addplot[coral,thick,dashed,mark=square*] table[x expr=2019+\coordindex,y=other_mean_pp,col sep=comma]{results/disclosure.csv};
+\addlegendentry{Other five, equal mean}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Change from October through the following May in the national share of postings containing AI terms. The measure spans all covered postings. This check was added after seeing the Canadian disclosure discussion.}
+\end{center}
+
+Canada's mean share rose from 6.23\% in October 2025 to 17.08\% in May 2026. The increase of 10.85 percentage points compares with 2.02 points in the other five markets. Their individual changes range from 1.24 to 3.46 points. The corresponding Canadian excess a year earlier was only 0.22 points. We do not estimate a policy effect from this difference.
+
+Ontario's rules have required covered employers using AI to screen, assess or select applicants to disclose this in public job advertisements since January 2026, subject to scope and exemptions \src{9}. Woessner and Bernard \src{10} report a rise from 9\% to 28\% for Ontario over October to May. The province and the nation are distinct populations. A disclosure about screening can enter a keyword statistic for a job that does not require the holder to use AI at all.
+
+\subsection{A test that could separate meanings}
+
+Take a frozen sample from before and after the rule, stratify by employer size, province and occupation, and retain employer and template identifiers. Code screening disclosures, skills demanded, products sold and incidental language separately with raters blind to date. Estimate classification error in each period. An unchanged share of skill requirements within templates alongside more disclosures would weaken a skill-demand interpretation. Persistent growth in task-specific requirements after removing boilerplate would weaken the pure-disclosure account. Even that would measure requirements, leaving actual use and autonomous work to be observed.
+\clearpage
+
+\section{From an advertisement to a start}\label{translation}
+
+A US synthesis by Davis and Samaniego de la Parra \src{11} puts 9.4 days of online posting on Dice next to an illustrative 56.4 days from first posting to employment. The latter combines estimates from several sources. Austrian linked vacancy data \src{12} distinguish first advertising, the desired start and filling or lapse. The German IAB survey \src{13} separates intended search time from delay beyond the desired date. The US JOLTS requirement that work \emph{could} begin within 30 days is a definition of a job opening \src{14}. None of these is a measured delay kernel for this panel. We use one to six months as sensitivity supports.
+
+\subsection{An accounting identity}
+
+For a strictly positive measure $H_{rjt}$ of actual starts and any positive, delayed proxy $Y_{rjt}$ define $K_{rjt}=Y_{rjt}/H_{rjt}$. With $D$ applied as in (\ref{obs}),
+\begin{equation}
+                  D(H)=D(Y)-D(K).                    \label{identity}
+\end{equation}
+$K$ absorbs the scale of an index, repeated advertising, employer selection, unused postings, hires per advertisement, changes in reporting, and whatever timing mismatch remains. Holding $K$ stable in relative logs is a strong economic restriction. Without a bound on $D(K)$ any real value of $D(H)$ can fit the same observation. If $|D(K)|\le c$, subtract and add $c$ to the log endpoints. This is also sharp when $K$ is otherwise unrestricted, by applying a constant multiplier to one occupation in one window.
+
+For zero delay the four-year advertising ratio is $0.71724$ times its initial value. Two economies are observationally equivalent. In one, relative starts decline by this same factor with stable relative intensity. In the other, intensity declines by a factor of $0.60$ relative to its initial value and relative starts \emph{rise} by about 19.54\%. If $|\Delta\log K|$ is instead bounded in each of the four occupation-by-period means relative to a fixed reference, the worst log error is four times that bound. Independent signs can attain it. A per-cell deviation of $0.08309$ log units can then erase the primary contrast.
+
+\subsection{What we deliberately hold fixed}
+
+We now set $D(K)=0$ to isolate one source of uncertainty. A unit in our assignment is a seasonally adjusted index amount measured in one month. The experiment conserves these units by construction in the cohort models. It cannot repair duplicates in the input. A change in the rate at which advertisements lead to starts belongs in (\ref{identity}), as does a change in the probability that an employer uses the platform at all.
+\clearpage
+
+\section{Fixed delay distributions}\label{fixed}
+
+For each market choose two probability vectors $\pi_S,\pi_I$ on lags $\ell=0,\dots,L$, held fixed across the two dates. Suppress $r$ when clear. The proxy and distance restriction are
+\begin{equation}
+  Y_{jt}=\sum_{\ell=0}^L \pi_{j\ell} X_{j,t-\ell},
+  \qquad \TV(\pi_S,\pi_I)=\tfrac12\sum_{\ell=0}^L|\pi_{S\ell}-\pi_{I\ell}|\le \rho .
+\label{mix}
+\end{equation}
+This model mixes the \emph{levels} before taking logs. In particular, replacing it by an average of lagged log ratios changes the optimization. The occupation-specific distributions can be written
+$\pi_j=(1-\rho)\alpha+\rho\beta_j$
+with three unconstrained probability vectors. The overlap $\sum_\ell\min(\pi_{S\ell},\pi_{I\ell})$ is at least $1-\rho$, so take that much common mass. Conversely this representation satisfies the bound even if the residuals overlap. At either endpoint discard the unused vectors.
+
+\begin{prop}[Sharp continuous bounds with certificates]\label{cert}
+For a pair of three-month windows with positive input levels, the attainable values of $D(Y)$ under (\ref{mix}) form a compact interval. Market extrema combine independently. Both endpoints can be enclosed by rational product bounds before taking logarithms.
+\end{prop}
+
+\begin{proof}
+Continuity and compact connected domains establish the interval claim. For a given market let $A$ collect the three end software levels and the three initial installation levels, and $B'$ the opposite six. Both are positive affine functions on the product of simplices. Denote geometric mean by $\geomean$. At a point $v$ in a cell and for $z=\sum_i\lambda_i v_i$ a combination of its vertices, the arithmetic--geometric mean inequality and concavity give
+\[
+ \frac{\geomean(A(z))}{\geomean(B'(z))}
+ \le
+ \frac{\geomean(A(v))\sum_i\lambda_i \frac16\sum_j A_j(v_i)/A_j(v)}
+      {\sum_i\lambda_i\geomean(B'(v_i))}
+ \le\max_i
+ \frac{\geomean(A(v))\frac16\sum_j A_j(v_i)/A_j(v)}
+      {\geomean(B'(v_i))}.
+\]
+Raising to the sixth power gives a rational bound on the product ratio at rational vertices. Evaluate all vertices for an attainable value and use the best as $v$. Bisect a longest edge of a factor simplex in level coordinates where necessary, covering both children. As the level diameter contracts the two bounds meet by positivity and continuity. The computation stops only on an explicit enclosure. Interchange numerator and denominator for the lower endpoint. Multiply the six market products and take the eighteenth root to recover $\exp D$. The optimization is separable because the distance cap is applied within each market.
+\end{proof}
+
+The relative product tolerance is $10^{-9}$ per market. Evaluating only corners can fail. A pair of numerator coordinates $(1,4)$ and $(4,1)$ with the rest constant gives 4 at each end and 6.25 at their midpoint. The synthetic regression test forces the algorithm to handle this case.
+\clearpage
+
+\section{Which part of the timing claim survives?}
+
+\begin{center}\small
+\captionof{table}{Extremes of the relative change (\%) in the distributed proxy. $L$ in months. The last two columns give the smallest additional absolute log disturbance in (\ref{identity}) that would permit equality.}
+\setlength{\tabcolsep}{3pt}
+\tabfit{rrrrrrrr}{
+&&\multicolumn{2}{c}{2022 Q1 to Q3}&\multicolumn{2}{c}{2022 Q3 to 2026 Q3}&\multicolumn{2}{c}{Log disturbance}\\
+$L$&$\rho$&Low&High&Low&High&Pre&Four years\\\midrule
+\rows{exhibits/stationary.tex}}
+\end{center}
+
+\subsection{An earlier advertising decline can precede stable relative starts}
+
+With delays of up to two months, no fixed pair of sector-specific distributions overturns the pre-period comparison. At three months, equal timing within countries still leaves a decline of at least 4.92\%. Allowing different timing admits zero for the first time at a maximum within-country distance between $0.6766672$ and $0.6766677$. At least one market must therefore allow roughly 67.7 percentage points of probability mass to differ between occupations. At six months even the same occupational timing in a market can suffice. Nothing in these data estimates the support.
+
+\subsection{Discrete clocks give a useful warning about equality}
+
+With just one fixed delay per occupation and market, there are $16^6$ configurations at $L=3$. The pre-period endpoints have opposite signs but the closest attainable log change has magnitude about $2.64\times 10^{-7}$. We sort the products or log sums of half the countries and match the other half to the nearest inverse. The distinction between opposite signs and exact equality is mathematically real. The distance is far below a defensible economic precision for rounded indices. Continuous mixtures fill this gap.
+
+\subsection{The main window behaves differently}
+
+At $L=3$ even an additional intensity change of 0.20 log units leaves the upper four-year change below zero. The favorable boundary requires an intensity factor of about 0.7343 or less to keep relative starts flat. If it falls further, starts can rise. An extra diagnostic allows a different normalized mix of past signals \emph{for each start month}. Its upper changes are $+15.27$\% before launch and $-16.40$\% over four years. That diagnostic may reuse input signals. It also cannot concentrate more than one unit of normalized weight in a target month. The next model changes both features.
+\clearpage
+
+\section{A conserved signal that can change its timing}\label{cohort}
+
+Allow a share $1-q$ of every origin month's index to follow a stationary distribution within an occupation and market. The remaining share $q$ may be allocated differently by posting cohort. Write $p_{ju\ell}$ for any probability vector on the same support at origin $u$. The amount assigned to $t$ is
+\begin{equation}
+ Y_{jt}=\sum_{u=t-L}^t X_{ju}\big[(1-q)\pi_{j,t-u}+q p_{ju,t-u}\big].
+ \label{account}
+\end{equation}
+Every unit has one destination in aggregate, potentially split across dates. Later destinations outside the chosen windows are permitted. No condition says that every origin's schedule must change. Nor do we assert that $q$ is the observed fraction of ads that changed dates.
+
+For this section aggregate levels \emph{before} taking logs. Let $Y_j(W)=\sum_{t\in W}Y_{jt}$. The relative growth factor in one market is
+\[
+                R=\frac{Y_S(E)Y_I(B)}{Y_S(B)Y_I(E)} .
+\]
+Report the geometric mean of market factors, expressed as a percentage change. This is a different outcome from (\ref{obs}). We return to that outcome in Section~\ref{return}. The day-weighted exercise replaces $X_{ju}$ by the number of calendar days in its \emph{origin} month times that level.
+
+\begin{prop}[Sharp totals under separate timing]\label{cohortsharp}
+For $W=[a,b]$ let $P_j(W)$ be the sum of origins from $a-L$ to $b$, and $F_j(W)$ the sum from $a$ to $b-L$, zero for an empty range. Put $T_{j\ell}(W)=\sum_{t\in W}X_{j,t-\ell}$. For two disjoint windows, the greatest single-occupation end-to-base ratio equals
+\[
+ \max_{0\le\ell\le L}
+ \frac{(1-q)T_{j\ell}(E)+qP_j(E)}
+      {(1-q)T_{j\ell}(B)+qF_j(B)}.
+\]
+The reciprocal experiment gives the minimum. Infinite values refer to limits with positive volumes.
+\end{prop}
+\begin{proof}
+A cohort can enter $W$ precisely in the outer range and must enter precisely in the inner range. Route into $E$ whenever possible. Otherwise avoid $B$ whenever possible. The two objectives agree even if eligible origin sets intersect, since the destination windows are disjoint. For fixed flexible assignments a mixture of pure stationary ratios is weighted by its denominator contributions. A best pure lag therefore attains the optimum for positive denominators. Optimize the opposite direction for installation and multiply across markets. Positive convex combinations supply intermediate ratios by continuity.
+\end{proof}
+
+Increasing $q$ cannot shrink the feasible set. Put any extra flexible mass on the old stationary law. The first crossing can therefore be found by bisection. When $L$ reaches window length, $F_j$ vanishes. This singular case is central to the interpretation of the short comparison.
+\clearpage
+
+\section{How much time variation would suffice?}
+
+\begin{center}\small
+\captionof{table}{Smallest flexible share $q$ permitting equality, in percent of each cohort. End months are September 2022 and 2026 unless shown. Primary support is zero to three months. The last column widens it to six months.}
+\tabfit{lrrrr}{
+Windows & Equal months & Days & Omit one, equal & $L=6$, equal\\\midrule
+\rows{exhibits/cohort.tex}}
+\end{center}
+
+The primary threshold is about 7.73\%. At 10\% flexibility the admissible four-year quarterly contrast runs from $-56.37$\% to $+9.58$\%. Increasing the window from a quarter to a year raises the minimum flexibility for equality to 42.16\%. Some months now have to enter their window regardless of the chosen delay. Design-wide variation matters more than the difference between equal months and days.
+
+At two years, three months of delay no longer allow equality even if all timing is flexible. The upper bound is $-0.83$\%. Dropping Germany alone leaves a crossing at 98.90\% flexibility. Expanding the delay support to six months allows equality at 34.78\% in the complete sample. Longer comparisons change the economic period too. They can include more of the earlier boom. The table cannot be read as a pure effect of longer averaging at an unchanged baseline.
+
+\subsection{Why boundary months have disproportionate influence}
+
+Let the level be constant at one, use two well separated windows each of width $w$ and write $m=\min(L,w)$. In the favorable direction the end-window total can become $w+qL$ while the base can fall to $w-qm$. For the occupational ratio of ratios, opposing assignments can multiply the unit baseline by
+\begin{equation}
+                       \left(\frac{w+qL}{w-qm}\right)^2 .\label{constant}
+\end{equation}
+At $w=L=3$, $q=.10$ gives a factor of 1.494. At $w=12$ and $L=3$ the factor falls to 1.105. A large response of a short-window ratio therefore requires no structural break in the input levels. It follows from which cohorts can cross a boundary. The observed levels determine how far that generic capacity can go in these particular markets.
+
+\statement{A strong adversary}{Each end of the interval allows coordinated movement in opposite directions at the two dates, by occupation and in every market. An extremum answers whether a sign can be lost. No empirical frequency of such behavior follows from it.}
+\clearpage
+
+\section{Keep the original monthly outcome}\label{return}
+
+The calculation just made replaces a mean of logs by a log of totals. To separate that change from the new flexibility in (\ref{account}), we first recover (\ref{obs}) exactly for the primary quarters. For $w=L=3$, every flexible origin can avoid the unfavorable window. All inputs capable of reaching the favorable quarter can enter it. We still have to decide how to spread them across its three months.
+
+\begin{prop}[Balancing constrained months]\label{water}
+For a fixed stationary distribution and $q<1$, let $b_i>0$ be the stationary contribution in favored month $i$ and $m_u$ each flexible supply with nonempty set $C_u$ of possible months. A vector $z$ of attainable totals maximizing their product can be constructed by finding a nonempty subset $J$ minimizing
+\[
+        \frac{\sum_{i\in J}b_i+\sum_{u:C_u\cap J\ne\varnothing} m_u}{|J|}.
+\]
+Assign this level to each month in $J$. Remove $J$ and its incident supplies and repeat until no months remain.
+\end{prop}
+\begin{proof}
+Write $h$ for this minimum. Each $b_i\le h$ in the minimizing set, since dropping a larger $b_i$ could only lower its average. Any subset requires at most its available incident mass to reach $h$, by minimality. The supply-to-month network with fractional flows therefore satisfies every cut, and total required mass exactly exhausts the incident supply. The next level is at least $h$, since a smaller level would yield a lower average on the union. Every supply thus goes to a lowest attainable final level among its neighbors. With weights $1/z_i$ it attains the greatest feasible weighted sum. The tangent inequality for $\sum_i\log z_i$ establishes global optimality.
+\end{proof}
+
+To bound the stationary law as well, replace the numerator tangent in Proposition~\ref{cert} by a support proportional to
+\[
+            \sum_i b_i(\pi)/z_i+
+            \sum_u m_u\max_{i\in C_u}1/z_i .
+\]
+This support is affine in the law $\pi$ and touches the optimized geometric mean after scaling by $\geomean(z)/3$. The denominator remains a positive geometric mean of affine stationary contributions because flexible cohorts can avoid it. The separate market-occupation product tolerance is $10^{-8}$.
+
+\statement{P-BRIDGE}{The monthly-log crossing is 7.6993\%, roughly 0.026 percentage point below the result for totals. A separate computation checked feasible assignments at both ends and bracketed the crossing between 0.07699298 and 0.07699311. Almost all the difference from fixed delays here comes from timing flexibility.}
+\clearpage
+
+\section{When both occupations move together}\label{shared}
+
+A platform-wide screening change or a hiring holiday might have similar effects across occupations. We now impose $p_{Su\ell}=p_{Iu\ell}$ on the flexible component in (\ref{account}). We distinguish free stationary timing, which allows $\pi_S\ne\pi_I$, from tied timing, which also equates the stationary laws. Use window totals and pairs with \emph{disjoint eligible origins}. The latter requirement is stronger than disjoint windows. We omit the pre-period six-month support in comparisons needing that condition.
+
+\subsection{A finite search over shared dates}
+
+For any fixed stationary laws, write a favored window's ratio as
+\[
+                \frac{a+\sum_u z_u s_u}{b+\sum_u z_u i_u},
+                  \qquad 0\le z_u\le 1 .
+\]
+Here $a,b$ include stationary and mandatory terms. Optional cohorts each have at least one date inside and another outside the window. Each fraction $z_u$ can be assigned to the inside date in both occupations. To exceed a candidate ratio $K$, maximize the numerator minus $K$ times the denominator. Include all optional contributions with $s_u/i_u>K$. Check all prefixes of decreasing $s_u/i_u$, including the empty set when admissible. At baseline swap the occupations. The two decisions are separable because eligibility is disjoint.
+
+\subsection{One or two lags suffice}
+
+With free stationary timing, optimize each occupation's end-to-base growth at a pure lag conditional on the two cutoff choices. With a tied law the objective is the product of two ratios in a common simplex coordinate $x$,
+\[
+                J(x)=\frac{(a'x)(b'x)}{(c'x)(d'x)},
+\]
+with positive components for $q<1$. An interior edge solution can improve on every pure lag. Fix $(a'x)/(c'x)$ at its optimizing value. This adds one hyperplane to the simplex. The other ratio attains its maximum at a vertex of that slice, so at most two coordinates need be positive.
+
+For a proposed ceiling $M$, expand $M(c'x)(d'x)-(a'x)(b'x)$ on each edge as $Au^2+Buv+Cv^2$. For $u,v\ge0$ the expression is nonnegative if and only if $A,C\ge0$ and $B\ge-2\sqrt{AC}$. Rational tests of these inequalities bound $J$ and produce violating weights when a ceiling fails. At $q=1$ only the shared flexible part matters. Exclude any empty window, as a ratio with two zero totals has no value.
+
+\minor{This edge test uses a dimension reduction specific to a product of two ratios. The three-month geometric comparison still uses the general enclosure and the fractional assignment calculation.}
+\clearpage
+
+\section{Common delays preserve the four-year sign}
+
+\begin{center}\small
+\captionof{table}{Maximum changes under independent flexible timing with two outcome definitions, then bounds on the change in window ratios under common flexible timing. Primary quarters, $L=3$, percent.}
+\tabfit{rrrrrrr}{
+&\multicolumn{2}{c}{Independent, max}&\multicolumn{2}{c}{Common, free fixed}&\multicolumn{2}{c}{Common, tied fixed}\\
+$q$&Monthly&Totals&Low&High&Low&High\\\midrule
+\rows{exhibits/shared.tex}}
+\end{center}
+
+At 10\% flexibility, imposing common timing changes the upper quarterly result from $+9.58$\% to $-25.95$\% with free stationary laws. The assumption that flexible movements can differ by occupation does substantial work. The common case with free fixed timing need not be nested as $q$ increases. At 12 months, for example, the upper contrast \emph{falls} from $-32.40$\% at $q=0$ to $-33.42$\% at $q=1$. Checking a few shares alone cannot exclude a reversal.
+
+\subsection{A continuous check added after the grid}
+
+Allow each market its own $q\in[0,1]$. For fixed cuts and fixed pure stationary lags, $J$ above is a function of $(1-q,q)$. Apply the edge test to this pair. If the common flexible allocation avoids a whole period, cancel its vanishing $(1-q)$ from both occupational totals in that period before taking a limit. The upper limit as $q$ approaches one can differ from the maximum at exactly one. For the main quarter this occurs in Canada and Germany for the maximizing policies.
+
+\begin{center}\small
+\captionof{table}{Upper bounds across every market-specific share, with common flexible movements. Equal month weights, percent. Columns two through five use $L=3$. Largest local is the least negative or most positive single-market upper bound.}
+\setlength{\tabcolsep}{3pt}
+\tabfit{lrrrrr}{
+& All six & \multicolumn{2}{c}{Omit one country} & Largest & All six\\
+Window & $L=3$ & Low & High & local & $L=6$\\\midrule
+\rows{exhibits/allq.tex}}
+\end{center}
+
+For $L=3$, the four-year quarterly sign survives even if all market weight were assigned to the single most favorable country. The corresponding earlier comparison does admit both signs. Using day weights and six-month delays, the least negative upper change among the five main window choices is $-11.91$\%, for half-year windows. Even that case stays negative after omitting Germany ($-11.10$\%). This is a statement about the observed support. An unmeasured foreign supplier could move differently.
+\clearpage
+
+\phantomsection\label{variation}\input{review/delays/variation.tex}
+\clearpage
+
+\section{Almost common timing with positive volumes}\label{floor}
+
+A small occupational difference can matter greatly for a ratio when both occupations route most inputs elsewhere. To study this objection without presuming a stable subpopulation, allow the \emph{whole} timing law to change with each cohort. Let each pair of occupational laws have total variation distance at most $d$. Impose four volume floors per market
+\begin{equation}
+                 Y_j(W)\ge f\sum_{t\in W} X_{jt},\qquad
+                 j\in\{S,I\},\quad W\in\{B,E\},\qquad 0\le f\le1.
+\end{equation}
+The floor is relative to the unshifted total. An earlier cohort can replace an origin that moved outside the window. There is no requirement to keep particular advertisements in their initial period. Zero delay always satisfies the restrictions. We assume disjoint sets of eligible origins for the two windows.
+
+\begin{prop}[Volume-constrained timing]\label{sharp}
+For one window, label the favored numerator $S$ and denominator $I$. Let optional origins have positive levels $s_u,i_u$. After including the mandatory contribution in each occupation, trace the following upper boundary of attainable numerator against denominator.
+\begin{enumerate}
+\item Admit fraction $d$ of every optional numerator and zero of its denominator.
+\item In decreasing order of $s_u/i_u$, admit up to a further $1-d$ of both, using the same fractional increment in each. Once all numerators enter, admit the remaining denominators in any order.
+\item Restrict the resulting segments to both floors. Check both endpoints of each retained segment. At a common zero use only positive ratios and their one-sided limits.
+\end{enumerate}
+The highest such ratio is sharp. Reverse the occupations at baseline. Multiplying the two optima and then aggregating across markets gives the sharp upper bound. Interchange dates to get the lower one.
+\end{prop}
+
+\begin{proof}
+For optional $u$ let $a_u,b_u$ be the fractions admitted. Necessarily $|a_u-b_u|\le d$ by the event definition of total variation. The same pair of feasible dates, one inside and one outside, realizes any such pair. Given $b_u$, the largest numerator fraction is $\min(1,b_u+d)$. For a fixed denominator mass each additional unit of denominator buys $s_u/i_u$ numerator up to the cap, then zero. An exchange improves the numerator whenever a lower slope is used while a higher slope remains available. This establishes the frontier. A feasible point below it is dominated at the same denominator. On each linear segment the ratio is monotone or constant. The floors cut segments at explicit rational intersections. Feasible probabilities form a convex set with continuous positive ratios away from a zero volume, so an attainable sign reversal implies an attainable equality.
+\end{proof}
+\clearpage
+
+\section{How much occupational separation is required?}
+
+\begin{center}\small
+\captionof{table}{Minimum maximum within-cohort distance $d$ in percentage points for equality, by volume floor $f$. Both occupational distributions may vary over time. Equal index months, $L=3$.}
+\setlength{\tabcolsep}{4pt}
+\tabfit{lrrrrrr}{
+$f$ of unshifted total & 0\% & 25\% & 50\% & 75\% & 90\% & 100\%\\\midrule
+\rows{exhibits/floors.tex}}
+\minor{$0^+$ means that zero is excluded but every positive cap permits equality. A numerical zero means identical timing can suffice. A cell marked none excludes equality even at distance one.}
+\end{center}
+
+The main quarter illustrates a discontinuity. With no floor, equal routing retains a decline, yet every strictly positive distance cap permits equality. Requiring each total to reach at least half the unshifted level puts the crossing at 2.79 points. At 90\% the threshold is 6.38 points, ranging from 6.08 to 6.76 points with one country omitted.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.97\linewidth,height=6.45cm,xmin=0,xmax=20,xtick={0,5,10,15,20},
+ymin=-42,ymax=60,ytick={-40,-20,0,20,40,60},xlabel={Maximum distance between timing laws (percentage points)},
+ylabel={Upper change (\%)},legend columns=3,legend style={at={(.5,1.03)},anchor=south,draw=none,font=\sffamily\small}]
+\draw[slate] (axis cs:0,0)--(axis cs:20,0);
+\addplot[sea,thick,mark=*] table[x=tv,y=main,col sep=comma]{exhibits/separation.csv};
+\addlegendentry{Quarter}
+\addplot[coral,thick,dashed,mark=square*] table[x=tv,y=half,col sep=comma]{exhibits/separation.csv};
+\addlegendentry{Half year}
+\addplot[blue,thick,densely dotted,mark=triangle*] table[x=tv,y=year,col sep=comma]{exhibits/separation.csv};
+\addlegendentry{Year}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Points give the greatest possible change at each displayed restriction, with a 90\% floor and up to three months of delay. Lines join computed points. The table uses separate bisections on the underlying problem.}
+\end{center}
+
+In the annual comparison the 90\% floor raises the required distance from 38.89 to 43.82 points. At a five-point cap the four-year change is bounded above by $-5.04$\% comparing quarters and $-30.34$\% comparing years. The annual comparison ending in October is somewhat more vulnerable. The conclusions remain conditional on volume, support and the mapping of advertisements into starts. None of the plotted caps has been estimated.
+\clearpage
+
+\input{labels/insert.tex}
+\section{What aggregate hiring can tell us}\label{entry}
+
+\subsection{Benchmarks closer to the outcome}
+
+\record{Singapore \src{15}}{The average monthly recruitment rate for IT and other information services moved from 2.4\% in 2023 to 2.1\% in 2024 and 2.0\% in 2025. All covered industries moved from 2.2\% through 2.0\% to 1.8\%. The difference of changes is zero at printed precision. Nearest-tenth rounding alone allows deviations up to 0.2 percentage points before sampling uncertainty. The aggregate includes IT. The survey covers the public sector and private establishments employing at least 25 people. It need not reflect small technology firms.}
+\record{United States \src{16}}{Annual hires in Information fell from 1,270 thousand in 2022 to 874 thousand in 2023, then reached 904 and 903 thousand. Total separations of 1,010 thousand in 2023 and 962 thousand in 2025 imply flow balances of $-136$ and $-59$ thousand. A smaller imbalance accompanies gross hiring far below 2022. The two survey flows cannot independently establish the change in the employment stock.}
+\record{Australia \src{17}}{From the March to June quarters of 2026 in information media and telecommunications, seasonally adjusted actual hours rose from 81.0 to 82.0 million while quarterly hours per job fell from 393.8 to 392.1. Opposite movements in average and total hours can occur in one release.}
+\record{India \src{18}}{For fiscal 2023--24, excluding overseas commercial presence, 54\% of software services exports went to the US and 90\% were off-site. If exact and from the same universe, their intersection could be 44--54\% of all exports by the elementary overlap bounds. These are revenue shares. Off-site delivery provides no count of jobs previously located in the US.}
+
+These observations concern distinct industries, countries, years and denominators. A sector employs people in many occupations. A software developer can work outside the information sector. None calibrates the occupations' delay distributions. The scope checks remain separate and the underlying figures are archived with publication locators.
+
+\subsection{Why a hiring count would still be insufficient}
+
+Consider an employer with 100 employees, 10 annual departures and 10 replacements, all at equal pay. In one year six replacements enter their first job. In another, only one does. Headcount, average wages, gross hires and separations are unchanged. Even if the employer advertises all ten jobs in both years and every vacancy generates one hire on the same schedule, first starts fall by five. With identical advertising the stories can also be run in reverse. Changing the number of eligible entrants changes the rate again. This construction establishes non-identification even at $q=d=c=0$.
+\clearpage
+
+\section{Which observation would change the conclusion?}
+
+\subsection{A minimal linked design}
+
+Start with a preselected cohort eligible to enter work. Construct prior employment histories through education, training, student employment, internships, migration and return to work. Define the first sustained paid job, for example 90 days or more within a twelve-month horizon. Report short starts, time to first offer, hours and real pay alongside it. Keep entrants of any age distinct from younger workers. Link positions across postings and employers to identify duplicates, cancellations, multiple starts, unadvertised recruits and contractors. A record of the intended start is valuable even when a vacancy lapses.
+
+A linked panel would estimate four quantities directly. For the jobs actually filled, measure the distribution of first-advertisement to payroll-start dates by cohort and occupation, including longer tails. Estimate the time-varying coverage and multiplicity of advertised positions. Track the share of each window's hires from older advertisements. Finally, measure outside hiring, internal transfers and exits separately at the employer boundary and in the economy. Left censoring matters for the first start and right censoring for long delays.
+
+\subsection{Empirical ways to lose the proposed interpretation}
+
+\begin{itemize}
+\item A matching decline in exposure-blind historical data before any verified use would strengthen an earlier sectoral correction story. A decline appearing only after a platform recoding would weaken even the cross-platform timing claim.
+\item Stable gross hires and stable first starts at comparable firms alongside a shrinking ad share would support an intensity change. A falling first-start hazard at constant eligibility and advertising coverage would weaken that explanation.
+\item A financing-sensitive retrenchment predicts sharper changes among firms with nearer debt maturities or higher dependence on new capital. A buyer moving work abroad should leave supplier-side traces in contracts, billed volumes and payroll. Different vacancy responses alone cannot distinguish either mechanism from software substitution.
+\item An incremental AI claim needs pre-adoption histories and a defensible source of exposure variation. If rollout dates were staggered, compare cohorts with appropriate yet-to-adopt firms, examine anticipatory changes, establish overlap and investigate shared suppliers. A null pretrend from a small number of employer groups would require its detectable effect and uncertainty.
+\end{itemize}
+
+\statement{Conclusion}{The earlier decline is visible in the measured advertising series. Inference about relative starts is sensitive to changes that distinguish the occupations and to how much activity must remain in each window. Directly observing entry requires workers who never become applicants or employees to remain in the denominator.}
+
+\minor{A companion WP02-E analysis examines Canadian occupational groups by age and short tenure. It changes the observable and the people covered. Pooling those estimates with these six advertising markets would have no common denominator.}
+\clearpage
+
+\section*{Replication and internal review}
+\addcontentsline{toc}{section}{Replication and internal review}
+
+\record{P1}{The initial design fixed countries, occupations, primary periods and the sensitivity rule before our direct calculation. A reviewer independently read the public daily files. The subsequent timing note recorded the treatment of ambiguous dates, comparators, the post hoc disclosure illustration and the unobserved intensity analysis. No treatment contrast was registered with a third party.}
+\record{P2--P3}{The discrete sign reversal was known before adding distributed timing, and the fixed distribution results before the conservation study. The reviews reconstructed extrema directly from the monthly sufficient statistics. The independent code eliminates dominated lag choices and bounds polynomial ratios. It also tests schedules with and without simultaneous access to the same origin months.}
+\record{P4}{The two bridge tests were specified after seeing the window-total result. Another calculation, using explicit feasible flows, reproduces the monthly crossing. An independent all-share bound uses denominator-weighted ratios at the two dates to bound the common-timing case. The direct edge test tightens this relaxation. The review subsequently added the flexible-component distance test on page~\pageref{variation}.}
+\record{P5}{The almost-empty-window objection led to the volume experiment. This later calculation checks the zero and unit distance limits against the earlier work, reconstructs optimal probabilities and compares small examples with a separate rational enumeration of the vertices of a constrained four-dimensional polytope. It has no independent full-panel replication.}
+
+\record{P6}{The Table 1 and C1 checks followed inspection of the source and are an audit of its numerical summaries. Both enumerations use the same transcription. Missing-label sensitivity does not audit the original training code or identify latent skills.}
+\subsection*{Audit path}
+
+From \href{\gitroot/tree/main/studies/wp02-hiring/postings}{the WP02-P directory}, use a standard Python installation with assertions enabled. The \texttt{replicate.py} entry point re-runs numerical tests, regenerates the exhibits in temporary storage, replays the review and checks the official aggregates. The \texttt{README} also gives the path from original pinned Git objects to daily aggregation. Rebuilding the PDF needs pdf\LaTeX{} and the series style. The appendix code stores outer bounds and attainable inner solutions separately.
+
+An initial test mistook an inner approximation for an exact optimum in a synthetic example. The corrected assertion requires the prespecified bracket to enclose the known optimum, and verifies the mixed solution. No production threshold moved. The review compared 5,067 rows spanning P2--P4. Numerical checks within one AI-assisted project share the panel and economic assumptions. They cannot detect every error in those assumptions or substitute for specialist review.
+
+\statement{Status}{Exploratory working paper with descriptive measurements and mathematical sensitivity results. Historical revisions, the exposure of the comparison occupations and unlinked employer and worker records remain material uncertainties. The selection of surrounding studies is targeted. No claim of systematic coverage or formal bias-adjusted pooling is made.}
+\clearpage
+
+\section*{Sources and editions}
+\addcontentsline{toc}{section}{Sources and editions}
+\begingroup\small
+\record{\src{1}}{R. Audoly, M. Guerin and G. Topa (14 May 2026). \href{https://doi.org/10.59576/lse.20260514}{Do Job Postings Show Early Labor-Market Effects of AI?} Federal Reserve Bank of New York, Liberty Street Economics. Event study and junior--senior panels.}
+\record{\src{2}}{S. Gudell (2025). \href{https://www.hiringlab.org/wp-content/uploads/2025/09/Adapting-to-Uncertainty-Dr-Svenja-Gudell.pdf\#page=26}{Adapting to Uncertainty}. Indeed Hiring Lab presentation, slide 26. Provider context.}
+\record{\src{3}}{S. Ando, D. Kirti, W. Lin and A. Szami Ilman (October 2026). \href{https://www.elibrary.imf.org/downloadpdf/view/journals/001/2026/220/001.2026.issue-220-en.pdf}{How Is Labor Demand Changing as AI Improves? New Global Evidence}. IMF WP 26/220, introduction and Sections 2--3.}
+\record{\src{4}}{J. Huang, Y. Liu, H. Wang and S. Yu (27 July 2026). \href{https://thedocs.worldbank.org/en/doc/07f7fe676b8331172af31de2c3fc11e1-0050062026/}{Who Takes the Hit?} World Bank document page, abstract only.}
+\record{\src{5}}{S. Westby, A. S. Modestino and P. Cheng (June 2026). \href{https://www.iza.org/en/publications/dp/18723}{Generative AI and the Redefinition of Entry-Level Software Work}. IZA DP 18723, Sections 3--4, Table 1 and Appendix C, \href{https://docs.iza.org/dp18723.pdf}{PDF}.}
+\record{\src{6}}{G. Gallacher (8 July 2026). \href{https://hiringlab.indeed.com/2026/07/08/ai-and-job-postings-from-destruction-to-creation/}{AI and Job Postings}. Indeed Hiring Lab, US software contribution chart.}
+\record{\src{7}}{Indeed Hiring Lab. \href{https://github.com/hiring-lab/job_postings_tracker/tree/783e77fd9dde68e3144043dbc051fd327e05fe4c}{Job Postings Index}, December 2026 revision. Sector and national daily files, job examples and definitions.}
+\record{\src{8}}{Indeed Hiring Lab. \href{https://github.com/hiring-lab/ai-tracker/tree/f80c70685a53184b5e7c7b5744956517785fd74a}{AI Tracker}, October 2026 endpoint. Both datasets under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. Reaggregation, filters, rebasing, figures and sensitivity models by this project.}
+\record{\src{9}}{Ontario. \href{https://www.ontario.ca/laws/statute/00e41}{Employment Standards Act, 2000}, Part III.1, s.~8.4, and \href{https://www.ontario.ca/laws/regulation/240476}{Regulation 476/24}, s.~1, January 2026.}
+\record{\src{10}}{A. Woessner and B. Bernard (8 July 2026). \href{https://hiringlab.indeed.com/en-ca/2026/07/08/ontario-job-postings-highlight-the-widespread-use-of-ai-in-hiring-processes/}{Ontario Job Postings Highlight the Widespread Use of AI in Hiring Processes}. Indeed Hiring Lab Canada, first chart.}
+\record{\src{11}}{S. J. Davis and B. Samaniego de la Parra. \href{https://www.nber.org/papers/w32320}{Application Flows}. NBER WP 32320, December 2025 revision, Table 4 and Figure 6. DHI Group compensation disclosed. The same durations appear in the 2 October 2026 manuscript, Figure 6.}
+\record{\src{12}}{A. I. Mueller, D. Osterwalder, J. Zweimüller and A. Kettemann. \href{https://www.nber.org/papers/w25118}{Vacancy Durations and Entry Wages}. NBER WP 25118, July 2020 revision, Figures 3--4.}
+\record{\src{13}}{IAB, \href{https://iab.de/das-iab/befragungen/iab-stellenerhebung/aktuelle-ergebnisse/}{Stellenerhebung}. Definitions under Besetzungsdauern.}
+\record{\src{14}}{BLS, \href{https://www.bls.gov/jlt/jltdef.htm}{JOLTS definitions}. See opening, active recruitment and hire.}
+\record{\src{15}}{Singapore Ministry of Manpower, \href{https://stats.mom.gov.sg/iMAS_PdfLibrary/mrsd-Labour-Market-Report-4Q-2025.pdf}{Labour Market Report 4Q 2025}. Table 7.1, p.~A18 and coverage notes.}
+\record{\src{16}}{BLS, \href{https://www.bls.gov/news.release/archives/jolts_03132026.htm}{JOLTS January 2026}, released 13 March. Annual unadjusted industry flows, Tables 17 and 19.}
+\record{\src{17}}{ABS, \href{https://www.abs.gov.au/statistics/labour/labour-accounts/labour-account-australia/jun-2026}{Labour Account Australia, June 2026}. Seasonally adjusted industry tables for actual and per-job hours.}
+\record{\src{18}}{Reserve Bank of India, \href{https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=58937}{software and ITES exports survey 2023--24}, release 2024-2025/1339, Tables 5 and 7.}
+\record{\src{19}}{W. J. Rogan and B. Gladen (1978). \href{https://doi.org/10.1093/oxfordjournals.aje.a112510}{Estimating prevalence from the results of a screening test}. American Journal of Epidemiology. Binary correction, rederived here.}
+\record{\src{20}}{Z. Lipton, Y.-X. Wang and A. Smola (2018). \href{https://proceedings.mlr.press/v80/lipton18a.html}{Detecting and Correcting for Label Shift with Black Box Predictors}. ICML, PMLR 80. Shift assumption and invertibility.}
+\endgroup
+\end{document}

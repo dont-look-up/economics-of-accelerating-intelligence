@@ -14,3 +14,13 @@
 |Personal first-job data are absent.|Age, experience, prior employment and actual spells require other evidence. The measured result concerns postings only. Selection into platform coverage remains unquantified.|
 
 Open checks include out-of-vintage replication, stable employer identifiers, task-level classifications and direct gross hires in exchangeable populations. None can be supplied by treating six countries as independent trials.
+
+## P2–P6 · Decisions after the timing review
+
+[Independent audit](delays/review.md) · [proofs](delays/proofs.md) · [5,067 numerical comparisons](delays/comparison.txt).
+
+* A weak assumption about timing at each destination can implicitly use inputs more than once. The additional cohort calculation imposes conservation and changes the estimand. The return to the original monthly outcome isolates the difference, about 0.026 percentage point in the quarterly threshold.
+* Opposite routing by occupation may exaggerate feasible change. We added fully common flexible movements, a separate stationary restriction and an all-share envelope. The internal reviewer also tested a distance bound for the flexible share. We include their derivation and the near-empty-window counterexample in the manuscript. The referee's thresholds at q=1 and the zero-floor bounds agree.
+* Small deviations from common routing can overturn the answer when volume collapses. The [later full-law calculation](../floor-design.md) quantifies this exactly. Its floor is sensitivity input only. The test suite compares synthetic vertex solutions and boundary cases. An independent full-data reproduction of P5 is open.
+* The label calculation came after reading a published appendix. It conditions on rounded aggregate counts and distinguishes uncertainty over the validation table from transport to unlabelled records. Separate integer enumerations share the same transcription. The supplementary analysis cannot invalidate the labelled estimates or reconcile every printed share. An independent labelled validation set from missing-requirement jobs would change this assessment.
+* Conclusions surviving all the checks remain about relative advertising and the assumptions needed to translate it. Field validation of actual delays, survey selection, contractor flows, entrant populations and prior histories remains open. Reviewers were AI agents with access to the same work environment and data. No human referee was involved.

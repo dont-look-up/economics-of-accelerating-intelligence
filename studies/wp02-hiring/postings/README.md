@@ -1,6 +1,8 @@
 # WP02-P · The timing of the software advertising correction
 
-**Research draft 0.2.** Relative demand as expressed in the advertising on one platform was already falling before the public ChatGPT launch. The sign over the next four years depends on where the comparison starts. The actual first-job rate cannot be recovered from these observations. [Deutsch](DE.md) · [original design](design.md) · [clarifications](timing-amendment.md) · [independent calculation](review/review.md) · [response](review/response.md).
+[Paper (PDF)](paper.pdf) · [TeX](paper.tex) · [Section and source map](records.md) · [Deutsch](DE.md)
+
+**Research draft 0.2 · 15 December 2026.** Relative demand as expressed in the advertising on one platform was already falling before the public ChatGPT launch. The direction of a comparison ending in 2026 depends on the baseline. The actual first-job rate cannot be recovered from these observations. [Deutsch](DE.md) · [original design](design.md) · [clarifications](timing-amendment.md) · [independent calculation](review/review.md) · [response](review/response.md).
 
 The new-postings Software Development index relative to Installation & Maintenance fell in Australia, Canada, France, Germany, the UK and the US from 2022 Q1 to Q3, before the launch. The equal-market geometric change was −15.59%. Over 2022 Q3 to 2026 Q3 it was −28.28%. Replacing the start with 2023 Q3 yields +9.56% while both component indices fall. These are differently sized intervals and retrospective comparisons. The annual 2025–26 Q3 comparison is almost flat in relative terms despite declining demand on both sides.
 
@@ -62,3 +64,11 @@ The first replay of a synthetic test incorrectly required a computed inner solut
 ## How different must the two schedules be?
 
 The [volume plan](floor-design.md) addresses the case where the common rule routes almost everything away from a short window. [retention.py](retention.py) puts a floor under total proxy activity in every country, occupation and period, as a fraction of the same signal without delay. It caps total variation between the **whole** distributions within an origin month. The [full grid](floors/volume.csv) covers 924 combinations. The [separation boundary](floors/separation.csv) contains 132 base designs and 72 omissions. An open boundary means every strictly positive cap permits equality, yet identical routing precludes it. For positive floors the feasible set is compact with strictly positive window volumes. The accompanying tests include a separate rational polytope vertex enumeration, both earlier limiting cases, an overlap rejection and a fresh byte-for-byte comparison.
+
+## Full chapter and source audit
+
+Run `python3 -B replicate.py` from here for the complete offline chain. It checks all file digests, performs the numerical reconstructions, runs the independent delay reviewer in its own folder, runs the published-cell audit and regenerates every plotted series and table with the frozen pure-Python code. The deliberately separate raw-file audit above requires the originals in shared/data's pinned layout. Use `sh build-paper.sh` with the shared preamble and TeX Live for the typeset version. Compare the resulting build/paper.pdf with the distributed paper.pdf. Minor binary differences can arise on different TeX installations.
+
+[The label audit](labels/design.md) is a separate sensitivity of one US paper's supplements. It uses transcribed published figures only. [Computations](labels/labels.py) and [alternative checks](labels/check.py) generate all five transformations of the published regressions, the compatible integer classification counts, model-based adjustments conditional on transferred error rates and auxiliary binomial diagnostics. The two printed ranges are explored separately. The reclassification exercise is unrelated to the numerical timing optimization. See [evidence and caveats](records.md) for scope.
+
+All materials in this folder are part of one contribution. P1–P6 describe evolving internal analyses using common inputs. Their agreement cannot be counted as six independent replications.

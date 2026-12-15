@@ -1,0 +1,43 @@
+
+\section{How reliable is a junior label?}\label{labels}
+
+A supplementary audit reads a closer occupational study. Westby, Modestino and Cheng \src{5} distinguish postings requiring up to three years of experience from those requiring at least four. Their main release indicator starts in November 2022. Their US title-by-month-by-area design uses log vacancy counts split by experience and restricts support. Table 1 reports 575,397 underlying advertisements and 54,456 observations, with a minimum of five postings in title--month--area cells. Their event study compares with October 2022. These dates and exposure definitions differ from ours.
+
+\begin{center}\small
+\captionof{table}{The five junior-by-period coefficients in the source's Table 1. Exponential transforms of published summaries. The last two columns use a normal reference of $\hat b\pm1.96\,\mathrm{SE}$ on the log scale.}
+\tabfit{rrrrrr}{
+Column & Log estimate & SE & Change (\%) & Low (\%) & High (\%)\\\midrule
+\rows{exhibits/coefficients.tex}}
+\end{center}
+
+The published 14--15\% decline survives this arithmetic check after rounding. These are alternative, dependent specifications, with no new verification of sampling errors, parallel trends, zero cells or identification. A worker in the junior bin could have previous jobs. At the column 1 multiplier, a compensating increase of 16.30\% in first-start yield per advertisement relative to the comparison group would suffice to offset the ratio change, \emph{if} that multiplier applied to the corresponding hiring accounts. The data here give no such mapping.
+
+\subsection{The explicitly labelled and inferred samples}
+
+The main calculation excludes missing experience requirements. Appendix C reports 35.7\% missing among software engineer postings and 54.7\% in the broader sample. The authors predict junior or senior status in a supplementary exercise and report a similar change after inclusion. Their classifier is evaluated on labelled records. Table C1 gives 69,477 junior and 69,921 senior observations with precision, recall and F1 by class and a rounded accuracy of 0.74.
+
+We check whether a single integer confusion matrix can produce all those rounded rates. Fix each class support and enumerate the 485,106 diagonal pairs compatible with the two recalls. Of these, 66,405 satisfy all six class metrics, overall accuracy, and the macro and support-weighted summaries. A second calculation fixes predicted senior count first. Every rounded metric then imposes a linear interval on the number of correct senior predictions. Intersecting these yields the identical set.
+
+\minor{All nearest-hundredth intervals include both half ties. These constraints describe compatible pooled tables. They would change under averages of distinct validation folds. No individual records were reconstructed.}
+\clearpage
+
+\section{Why a large test set need not settle the share}
+
+Write $z$ for the true senior fraction among postings with no stated experience requirement and $u$ for the fraction classified senior. If the senior true-positive rate $s$ and false-positive rate $a$ transfer to those postings, the standard binary prevalence identity \src{19,20} gives
+\begin{equation}
+                 u=a+(s-a)z,\qquad z=\frac{u-a}{s-a}.
+\end{equation}
+With both target rates within $e$ of their validation values, the probability of a senior prediction for fixed $z$ can move by $e$ in either direction. Throughout this exercise both rates remain interior and $s>a$. The compatible $z$ for a particular table range from $(u-a-e)/(s-a)$ to $(u-a+e)/(s-a)$, intersected with $[0,1]$. Moving both rates by the same amount attains the limits. Take extrema across the integer tables. The displayed intervals are envelopes. The discrete feasible values at $e=0$ need not fill their interiors.
+
+\begin{center}\small
+\captionof{table}{True senior fractions compatible with selected predicted fractions, in percent. The $e$ restriction applies to each classification rate separately. These sensitivity ranges omit sampling uncertainty.}
+\setlength{\tabcolsep}{3pt}
+\tabfit{lrrrr}{
+Predicted & $e=0$ & $e=.025$ & $e=.05$ & $e=.10$\\\midrule
+\rows{exhibits/transfer.tex}}
+\end{center}
+
+The source gives 37.7--49.3\% in the discussion after Table C1 and 30.3--40.6\% around Figure C2 for software postings in the text on the next page. We retain both as separate probes. We could not establish a common denominator, reconcile the ranges or assign either pair to dates. The 42\% probe is the midpoint of a reported interval. For the reported monthly counts of 12,514 to 41,005, an ordinary binomial 95\% half-width at 42\% is 0.86 to 0.48 percentage point. Such precision conditional on a classification process says little about systematic error or dependence between repeated employers.
+
+One qualification matters. If the two error rates remain common and informative, $z_2-z_1=(u_2-u_1)/(s-a)$ has the observed sign. Changing the level need not overturn the ordering. If rates can move independently by five points across the two cases, the 37.7 to 49.3 contrast still implies at least 3.34 points of separation. At ten it permits $-17.83$ to $+67.06$ points. With no transfer restrictions each true fraction can range from zero to one. These are contrasts between printed values, not dated changes. This critique concerns the auxiliary classifier and leaves the direct Table 1 calculation intact.
+\clearpage

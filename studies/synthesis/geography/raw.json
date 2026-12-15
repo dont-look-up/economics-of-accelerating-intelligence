@@ -1,0 +1,202 @@
+{
+  "ilo_continuous": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c4dd68c687df8162835e1684cffec8723b19eee8",
+    "path": "ddf--concepts--continuous.csv",
+    "sha": "1aa1d753402206cef49570b591226761df4c1b04",
+    "size": 352929,
+    "sha256": "7690bcfcb4365446b54db882bde873aa2efcc18725d33de059f03f78be7101c6"
+  },
+  "ilo_classif1": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c4dd68c687df8162835e1684cffec8723b19eee8",
+    "path": "ddf--entities--classif1.csv",
+    "sha": "e01ea063596f4add847cb0b3d3f9ac5b9dd759e3",
+    "size": 82792,
+    "sha256": "41837492e73eaaca8d66ecea16dc2c17354c9ac10ad940044aa44e6594af8f93"
+  },
+  "ilo_ref_area": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c4dd68c687df8162835e1684cffec8723b19eee8",
+    "path": "ddf--entities--ref_area.csv",
+    "sha": "e48c890355b2f884c096b8a8edac0eff35c3fc72",
+    "size": 6528,
+    "sha256": "2512da0dd14b657181180d899a86d718212876f78a54930481b07952dcd9a50b"
+  },
+  "ilo_sex": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c4dd68c687df8162835e1684cffec8723b19eee8",
+    "path": "ddf--entities--sex.csv",
+    "sha": "86f9fbe7f872e7cba13bda06a4ae1d9c13f1121b",
+    "size": 62,
+    "sha256": "4082e092651c2010482e114e74222145e822c9e13c4c5f873df773ad7015cf6c"
+  },
+  "emp_2ifl_sex_nb": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c4dd68c687df8162835e1684cffec8723b19eee8",
+    "path": "datapoints/ddf--datapoints--emp_2ifl_sex_nb--by--ref_area--sex--time.csv",
+    "sha": "d6265c89926e3cfe9913805a7e7bb2803cbee6b8",
+    "size": 148718,
+    "sha256": "fbf447b1f3dc1a5201753b98b867a1a4ef53238cbf9848132e76722b02924895"
+  },
+  "emp_2ifl_sex_rt": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c4dd68c687df8162835e1684cffec8723b19eee8",
+    "path": "datapoints/ddf--datapoints--emp_2ifl_sex_rt--by--ref_area--sex--time.csv",
+    "sha": "09e102d870d2ed5707641f4f94cb697b6e23ee89",
+    "size": 130312,
+    "sha256": "2a1f26ed73046ab1e34145b0d1130758a7f456fbc57b116982da99f3917331cd"
+  },
+  "sdg_0131_sex_soc_rt": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c4dd68c687df8162835e1684cffec8723b19eee8",
+    "path": "datapoints/ddf--datapoints--sdg_0131_sex_soc_rt--by--ref_area--sex--classif1--time.csv",
+    "sha": "3af0e246fda9261ba4695441dd026a2b984b7b6f",
+    "size": 1358901,
+    "sha256": "d4ebc10dd8dac1a95fbffa709dfe46515fffe6a08fcf282401962f3907519c35"
+  },
+  "sdg_0831_sex_eco_rt": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c4dd68c687df8162835e1684cffec8723b19eee8",
+    "path": "datapoints/ddf--datapoints--sdg_0831_sex_eco_rt--by--ref_area--sex--classif1--time.csv",
+    "sha": "1f2645bf2d8bfe735cd19c931c1b0b20c00deebc",
+    "size": 1950512,
+    "sha256": "ba2f4074e569eafdab78ae45d0f0c039ae489cfe19f13655b6885fce2bb22951"
+  },
+  "bm_gsr_royl_cd": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--bm_gsr_royl_cd--by--geo--time.csv",
+    "sha": "77e0375a37c4ca6bae20a24399d3816b13e44a11",
+    "size": 115591,
+    "sha256": "ecffa5aa4581171bd6780b964b4fedade6360a42605ccf898ae4427a0e64b9f0"
+  },
+  "bx_gsr_ccis_cd": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--bx_gsr_ccis_cd--by--geo--time.csv",
+    "sha": "e7b825963ac7c4ba2c0d4c71076cf0833705cd13",
+    "size": 120866,
+    "sha256": "40c4fe8cf73ad59f8cf01afe1da856b606fed67541465e683f3f776af8e6789d"
+  },
+  "bx_gsr_gnfs_cd": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--bx_gsr_gnfs_cd--by--geo--time.csv",
+    "sha": "214795cdead4e49f1c8232becd8fbfc3aabe1c8f",
+    "size": 191781,
+    "sha256": "20be8ced044304855109cedb5c0bd9ea5e134138d580773c73727726a76095ba"
+  },
+  "bx_gsr_nfsv_cd": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--bx_gsr_nfsv_cd--by--geo--time.csv",
+    "sha": "e5d589ccb04816ba7615b0e3166340d9712371c7",
+    "size": 186636,
+    "sha256": "23d18857e532904f8cad38770fcdef6197290cafd0902d2713e86ac2d209af19"
+  },
+  "bx_gsr_royl_cd": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--bx_gsr_royl_cd--by--geo--time.csv",
+    "sha": "bc175d6718e7823ed01f8ae00cac45a26c43bc83",
+    "size": 86899,
+    "sha256": "caa49a32ff9dce46d9d620beea8d9976059d2be17121191c080378a8d2f2e7f7"
+  },
+  "bx_klt_dinv_wd_gd_zs": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--bx_klt_dinv_wd_gd_zs--by--geo--time.csv",
+    "sha": "07b60550eeba1625e54c2aa6e66d5375faae768c",
+    "size": 160291,
+    "sha256": "6cdba58320ae573196937548da4dbbb4f8a1bfcfd6c7aefabb691ca24e3e5fc9"
+  },
+  "eg_elc_accs_zs": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--eg_elc_accs_zs--by--geo--time.csv",
+    "sha": "b1c2f3b42bcd072c458f81c994b5143aa21f9267",
+    "size": 91990,
+    "sha256": "32057f6428a57a13a0834ef8bcc2890147bf4c09c041e50b4487de8ae46ac491"
+  },
+  "ic_elc_outg_zs": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--ic_elc_outg_zs--by--geo--time.csv",
+    "sha": "d9b89c2346f951ca861c3e3601bcc9fa18d00fc0",
+    "size": 8356,
+    "sha256": "489131498ce89292dfe2dd5624217aa987218bdd1cf7e0245314965fa3a4728f"
+  },
+  "per_si_allsi_cov_pop_tot": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--per_si_allsi_cov_pop_tot--by--geo--time.csv",
+    "sha": "dff615b237259bc1b54fa2f3f7d50cb5026016c9",
+    "size": 9146,
+    "sha256": "0a36c416fbb7789c1a8d60ab368f7318d9e484b2ac80a1be044dd331e2078c73"
+  },
+  "sp_pop_0014_to_zs": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--sp_pop_0014_to_zs--by--geo--time.csv",
+    "sha": "038b597d8bb14f10a0f0c4114dcdef82743d90ea",
+    "size": 254677,
+    "sha256": "0bcfe99b1aecfb62f5757cb5ce3e2a0ac60809939c7489a3d19fe91e7b820653"
+  },
+  "sp_pop_65up_to_zs": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "datapoints/ddf--datapoints--sp_pop_65up_to_zs--by--geo--time.csv",
+    "sha": "2e7673137c82120ba9d772a9cdddecf68c02413b",
+    "size": 243654,
+    "sha256": "22e48cf58e084202e2abe6a5f29e5a59ff9c399bb956beadb24b1db40cb020a1"
+  },
+  "wdi_country": {
+    "repo": "open-numbers/ddf--open_numbers--world_development_indicators",
+    "ref": "1bd7fac42b3d5012353607bf2464a485557fd049",
+    "path": "ddf--entities--geo--country.csv",
+    "sha": "7cfaa643f43431f7d77f2887b19e5f5819581f6d",
+    "size": 52934,
+    "sha256": "eb9428941f8a2d7b6ce10feada30d723f8b5284fcb47e566128851a1637a4e35"
+  },
+  "base_continuous": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c745ba5403f3c8203222473af3285975026a3a0a",
+    "path": "ddf--concepts--continuous.csv",
+    "sha": "a39f7869e6d4aef87738b3a9a517f5a77efafa36",
+    "size": 257081,
+    "sha256": "2c668c9003820edcd6253dae9b51ef988bd3301fd03ac406adb975a047ff95a9"
+  },
+  "emp_2emp_sex_age_nb": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c745ba5403f3c8203222473af3285975026a3a0a",
+    "path": "ddf--datapoints--emp_2emp_sex_age_nb--by--ref_area--sex--classif1--time.csv",
+    "sha": "71a85eef72a980281fbf0a7288c38f3f6aab89a6",
+    "size": 3851123,
+    "sha256": "60eb80242ced32a8dbe363e8f089df09d8587484c8807f1e962d4f61d925431f"
+  },
+  "une_2une_sex_age_nb": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c745ba5403f3c8203222473af3285975026a3a0a",
+    "path": "ddf--datapoints--une_2une_sex_age_nb--by--ref_area--sex--classif1--time.csv",
+    "sha": "d804ddcb90fe1a7b679a0b6592dbb83db644aadf",
+    "size": 3755041,
+    "sha256": "6b148b67292a2b3b54d0eb1757299f562929b4bd20723a9cbc434a166269f2b1"
+  },
+  "base_classif1": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c745ba5403f3c8203222473af3285975026a3a0a",
+    "path": "ddf--entities--classif1.csv",
+    "sha": "6a6ccbb6d5a59a802a44803192ba8932a6321f00",
+    "size": 82309,
+    "sha256": "972ccd343445c2060e2828dbbc2d44f23fd723f157ce3fc169fd69452e63417c"
+  },
+  "base_ref_area": {
+    "repo": "open-numbers/ddf--ilo--ilostat",
+    "ref": "c745ba5403f3c8203222473af3285975026a3a0a",
+    "path": "ddf--entities--ref_area.csv",
+    "sha": "45ab3ab386f4915371984509cbc78e1bd3daf07a",
+    "size": 6752,
+    "sha256": "fbce1c4bf973dcf67e6f15425a4678ecc9aedf61fd44288d9fe2676ae5b7d8b8"
+  }
+}

@@ -1,0 +1,780 @@
+code,raw,name,item,year,pct
+ABW,abw,Aruba,injury,2019,69.8
+ABW,abw,Aruba,injury,2021,71.7
+ABW,abw,Aruba,U,2019,15.7
+AFG,afg,Afghanistan,injury,2019,4.2
+AFG,afg,Afghanistan,U,2019,1.7
+AGO,ago,Angola,U,2019,0
+AGO,ago,Angola,U,2020,0
+AGO,ago,Angola,U,2021,0
+AGO,ago,Angola,U,2022,0
+AIA,aia,Anguilla,injury,2020,95.7
+ALB,alb,Albania,injury,2019,34
+ALB,alb,Albania,injury,2021,40.7
+ALB,alb,Albania,U,2021,2.6
+AND,and,Andorra,injury,2020,100
+AND,and,Andorra,U,2022,8.4
+ARE,are,United Arab Emirates,injury,2019,2.7
+ARE,are,United Arab Emirates,injury,2022,3
+ARE,are,United Arab Emirates,U,2019,0.3
+ARE,are,United Arab Emirates,U,2022,0.4
+ARG,arg,Argentina,injury,2019,47.4
+ARG,arg,Argentina,injury,2021,45.8
+ARG,arg,Argentina,U,2019,10.8
+ARG,arg,Argentina,U,2021,14.3
+ARM,arm,Armenia,injury,2021,33.5
+ARM,arm,Armenia,U,2019,0
+ARM,arm,Armenia,U,2020,0
+ARM,arm,Armenia,U,2021,0
+ARM,arm,Armenia,U,2022,0
+ATG,atg,Antigua and Barbuda,injury,2020,67.9
+ATG,atg,Antigua and Barbuda,U,2020,0
+AUS,aus,Australia,injury,2019,72
+AUS,aus,Australia,injury,2021,79.9
+AUS,aus,Australia,U,2022,100
+AUT,aut,Austria,injury,2019,100
+AUT,aut,Austria,injury,2021,100
+AUT,aut,Austria,U,2019,100
+AUT,aut,Austria,U,2021,99
+AZE,aze,Azerbaijan,injury,2019,32.1
+AZE,aze,Azerbaijan,injury,2022,33.1
+BDI,bdi,Burundi,injury,2021,6.3
+BDI,bdi,Burundi,U,2019,0
+BDI,bdi,Burundi,U,2020,0
+BDI,bdi,Burundi,U,2022,0
+BEL,bel,Belgium,injury,2019,63.1
+BEL,bel,Belgium,injury,2022,79
+BEL,bel,Belgium,U,2019,100
+BEL,bel,Belgium,U,2022,100
+BEN,ben,Benin,injury,2019,4
+BEN,ben,Benin,injury,2020,7.2
+BEN,ben,Benin,U,2019,0
+BEN,ben,Benin,U,2020,0
+BEN,ben,Benin,U,2022,0
+BFA,bfa,Burkina Faso,injury,2019,8.2
+BFA,bfa,Burkina Faso,injury,2021,9
+BFA,bfa,Burkina Faso,U,2019,0
+BFA,bfa,Burkina Faso,U,2020,0
+BFA,bfa,Burkina Faso,U,2021,0
+BFA,bfa,Burkina Faso,U,2022,0
+BGD,bgd,Bangladesh,injury,2019,12.5
+BGD,bgd,Bangladesh,U,2019,0
+BGD,bgd,Bangladesh,U,2020,0
+BGD,bgd,Bangladesh,U,2021,0
+BGD,bgd,Bangladesh,U,2022,0
+BGR,bgr,Bulgaria,injury,2019,86.8
+BGR,bgr,Bulgaria,injury,2022,85.1
+BGR,bgr,Bulgaria,U,2019,35.4
+BGR,bgr,Bulgaria,U,2022,39.4
+BHR,bhr,Bahrain,injury,2019,15.4
+BHR,bhr,Bahrain,injury,2022,17.8
+BHR,bhr,Bahrain,U,2019,46.6
+BHS,bhs,Bahamas,injury,2019,67.4
+BHS,bhs,Bahamas,U,2019,30.1
+BHS,bhs,Bahamas,U,2020,26.9
+BIH,bih,Bosnia and Herzegovina,U,2019,5.3
+BLR,blr,Belarus,injury,2019,70.9
+BLZ,blz,Belize,injury,2019,61.2
+BLZ,blz,Belize,injury,2021,57.7
+BLZ,blz,Belize,U,2019,0
+BLZ,blz,Belize,U,2020,0
+BLZ,blz,Belize,U,2021,0
+BLZ,blz,Belize,U,2022,0
+BMU,bmu,Bermuda,injury,2019,32.2
+BMU,bmu,Bermuda,U,2019,0
+BMU,bmu,Bermuda,U,2020,0
+BOL,bol,Bolivia (Plurinational State of),injury,2019,18.5
+BOL,bol,Bolivia (Plurinational State of),injury,2021,13.9
+BOL,bol,Bolivia (Plurinational State of),U,2019,0
+BOL,bol,Bolivia (Plurinational State of),U,2020,0
+BOL,bol,Bolivia (Plurinational State of),U,2021,0
+BOL,bol,Bolivia (Plurinational State of),U,2022,0
+BRA,bra,Brazil,injury,2019,48.7
+BRA,bra,Brazil,injury,2022,52.2
+BRA,bra,Brazil,U,2019,17.6
+BRA,bra,Brazil,U,2020,13.3
+BRA,bra,Brazil,U,2021,13.9
+BRB,brb,Barbados,injury,2020,76.7
+BRB,brb,Barbados,U,2019,94
+BRB,brb,Barbados,U,2020,88
+BRN,brn,Brunei Darussalam,injury,2019,91.2
+BRN,brn,Brunei Darussalam,injury,2021,88.3
+BRN,brn,Brunei Darussalam,U,2019,0
+BRN,brn,Brunei Darussalam,U,2020,0
+BRN,brn,Brunei Darussalam,U,2021,0
+BRN,brn,Brunei Darussalam,U,2022,0
+BTN,btn,Bhutan,injury,2019,28.4
+BTN,btn,Bhutan,U,2019,0
+BTN,btn,Bhutan,U,2020,0
+BTN,btn,Bhutan,U,2022,0
+BWA,bwa,Botswana,injury,2019,43.1
+BWA,bwa,Botswana,injury,2022,35
+BWA,bwa,Botswana,U,2019,0
+BWA,bwa,Botswana,U,2020,0
+BWA,bwa,Botswana,U,2022,0
+CAN,can,Canada,injury,2019,84.5
+CAN,can,Canada,injury,2022,83.6
+CAN,can,Canada,U,2019,37.8
+CAN,can,Canada,U,2022,47.4
+CHE,che,Switzerland,injury,2021,80.1
+CHE,che,Switzerland,U,2019,62
+CHE,che,Switzerland,U,2021,55.4
+CHL,chl,Chile,injury,2019,68.7
+CHL,chl,Chile,injury,2021,74.4
+CHL,chl,Chile,U,2019,27
+CHL,chl,Chile,U,2021,24.3
+CHL,chl,Chile,U,2022,24.6
+CHN,chn,China,injury,2019,31.8
+CHN,chn,China,injury,2021,35.9
+CHN,chn,China,U,2019,24.1
+CHN,chn,China,U,2021,21.9
+CIV,civ,Côte d'Ivoire,injury,2019,14.7
+CIV,civ,Côte d'Ivoire,injury,2022,11
+CIV,civ,Côte d'Ivoire,U,2019,0
+CIV,civ,Côte d'Ivoire,U,2020,0
+CIV,civ,Côte d'Ivoire,U,2022,0
+CMR,cmr,Cameroon,injury,2019,6.9
+CMR,cmr,Cameroon,injury,2020,11.2
+CMR,cmr,Cameroon,U,2019,0
+CMR,cmr,Cameroon,U,2020,0
+CMR,cmr,Cameroon,U,2022,0
+COD,cod,"Congo, Democratic Republic of the",injury,2019,2.1
+COD,cod,"Congo, Democratic Republic of the",injury,2020,1.6
+COD,cod,"Congo, Democratic Republic of the",injury,2021,1.8
+COD,cod,"Congo, Democratic Republic of the",injury,2022,1.8
+COD,cod,"Congo, Democratic Republic of the",U,2022,0
+COG,cog,Congo,injury,2019,14.2
+COG,cog,Congo,U,2019,0
+COG,cog,Congo,U,2020,0
+COK,cok,Cook Islands,U,2022,0
+COL,col,Colombia,injury,2019,37.7
+COL,col,Colombia,injury,2021,43.5
+COL,col,Colombia,injury,2022,45.6
+COL,col,Colombia,U,2021,2.7
+COM,com,Comoros,injury,2022,7.4
+COM,com,Comoros,U,2022,0
+CPV,cpv,Cabo Verde,injury,2019,50
+CPV,cpv,Cabo Verde,injury,2020,44.7
+CPV,cpv,Cabo Verde,U,2019,3.3
+CPV,cpv,Cabo Verde,U,2020,7.3
+CPV,cpv,Cabo Verde,U,2021,7.1
+CPV,cpv,Cabo Verde,U,2022,3.2
+CPV,cpv,Cabo Verde,U,2023,6
+CRI,cri,Costa Rica,injury,2019,58.1
+CRI,cri,Costa Rica,injury,2021,51.2
+CRI,cri,Costa Rica,injury,2022,54.1
+CUB,cub,Cuba,injury,2020,100
+CUB,cub,Cuba,U,2019,0
+CUB,cub,Cuba,U,2020,0
+CUB,cub,Cuba,U,2022,0
+CUW,cuw,Curaçao,injury,2020,60.4
+CUW,cuw,Curaçao,U,2019,0
+CUW,cuw,Curaçao,U,2020,0
+CUW,cuw,Curaçao,U,2022,0
+CYM,cym,Cayman Islands,injury,2021,100
+CYM,cym,Cayman Islands,U,2019,0
+CYM,cym,Cayman Islands,U,2020,0
+CYP,cyp,Cyprus,injury,2022,77.7
+CYP,cyp,Cyprus,U,2022,21.6
+CZE,cze,Czechia,injury,2019,66.2
+CZE,cze,Czechia,injury,2021,65.8
+CZE,cze,Czechia,U,2019,45.7
+CZE,cze,Czechia,U,2021,56.6
+DEU,deu,Germany,injury,2019,100
+DEU,deu,Germany,injury,2020,100
+DEU,deu,Germany,injury,2022,100
+DEU,deu,Germany,U,2019,100
+DEU,deu,Germany,U,2022,100
+DJI,dji,Djibouti,injury,2019,15.1
+DJI,dji,Djibouti,U,2019,0
+DJI,dji,Djibouti,U,2020,0
+DMA,dma,Dominica,injury,2019,68.3
+DMA,dma,Dominica,injury,2020,63.3
+DMA,dma,Dominica,U,2019,0
+DNK,dnk,Denmark,injury,2019,88
+DNK,dnk,Denmark,injury,2022,87.7
+DNK,dnk,Denmark,U,2019,93.7
+DNK,dnk,Denmark,U,2022,95.6
+DOM,dom,Dominican Republic,injury,2019,45.2
+DOM,dom,Dominican Republic,injury,2021,47.6
+DOM,dom,Dominican Republic,U,2019,0
+DOM,dom,Dominican Republic,U,2020,0
+DOM,dom,Dominican Republic,U,2022,0
+DZA,dza,Algeria,injury,2019,53.8
+DZA,dza,Algeria,U,2020,13.1
+ECU,ecu,Ecuador,injury,2019,43.1
+ECU,ecu,Ecuador,injury,2021,35.5
+ECU,ecu,Ecuador,U,2019,2.8
+ECU,ecu,Ecuador,U,2021,3.8
+EGY,egy,Egypt,injury,2019,54.5
+EGY,egy,Egypt,injury,2021,67
+EGY,egy,Egypt,U,2019,0
+EGY,egy,Egypt,U,2020,0
+EGY,egy,Egypt,U,2021,0
+EGY,egy,Egypt,U,2022,0
+ESP,esp,Spain,injury,2019,76.2
+ESP,esp,Spain,injury,2022,81.9
+ESP,esp,Spain,U,2019,44.2
+ESP,esp,Spain,U,2022,57.2
+EST,est,Estonia,injury,2019,76.8
+EST,est,Estonia,injury,2022,79.5
+EST,est,Estonia,U,2019,47.5
+EST,est,Estonia,U,2022,44
+ETH,eth,Ethiopia,injury,2019,7.8
+ETH,eth,Ethiopia,U,2019,0
+ETH,eth,Ethiopia,U,2020,0
+ETH,eth,Ethiopia,U,2022,0
+FIN,fin,Finland,injury,2021,80.4
+FIN,fin,Finland,U,2019,100
+FIN,fin,Finland,U,2021,100
+FJI,fji,Fiji,injury,2019,48.4
+FJI,fji,Fiji,injury,2020,55.7
+FJI,fji,Fiji,U,2019,0
+FJI,fji,Fiji,U,2020,0
+FJI,fji,Fiji,U,2022,0
+FRA,fra,France,injury,2019,92.8
+FRA,fra,France,injury,2022,90.2
+FRA,fra,France,U,2019,100
+FRA,fra,France,U,2021,100
+FSM,fsm,Micronesia (Federated States of),U,2019,0
+FSM,fsm,Micronesia (Federated States of),U,2020,0
+GAB,gab,Gabon,injury,2019,45
+GAB,gab,Gabon,U,2019,0
+GAB,gab,Gabon,U,2020,0
+GBR,gbr,United Kingdom of Great Britain and Northern Ireland,injury,2019,68
+GBR,gbr,United Kingdom of Great Britain and Northern Ireland,injury,2022,81.5
+GBR,gbr,United Kingdom of Great Britain and Northern Ireland,U,2022,94.1
+GEO,geo,Georgia,injury,2019,44.4
+GEO,geo,Georgia,injury,2021,45.5
+GEO,geo,Georgia,U,2019,0
+GEO,geo,Georgia,U,2020,0
+GEO,geo,Georgia,U,2022,0
+GGY,ggy,Guernsey,injury,2020,99.8
+GGY,ggy,Guernsey,U,2019,100
+GHA,gha,Ghana,injury,2019,16.6
+GHA,gha,Ghana,U,2019,0
+GHA,gha,Ghana,U,2020,0
+GHA,gha,Ghana,U,2022,0
+GHA,gha,Ghana,U,2023,0
+GIN,gin,Guinea,injury,2021,2.9
+GIN,gin,Guinea,U,2019,0
+GIN,gin,Guinea,U,2020,0
+GIN,gin,Guinea,U,2021,0
+GLP,glp,Guadeloupe,injury,2019,36.6
+GLP,glp,Guadeloupe,injury,2020,42.2
+GLP,glp,Guadeloupe,U,2019,79.1
+GLP,glp,Guadeloupe,U,2021,58.2
+GMB,gmb,Gambia,injury,2019,20.6
+GMB,gmb,Gambia,U,2019,0
+GMB,gmb,Gambia,U,2020,0
+GMB,gmb,Gambia,U,2021,0
+GMB,gmb,Gambia,U,2022,0
+GNB,gnb,Guinea-Bissau,injury,2020,1.5
+GNB,gnb,Guinea-Bissau,U,2019,0
+GNB,gnb,Guinea-Bissau,U,2021,0
+GNB,gnb,Guinea-Bissau,U,2022,0
+GNQ,gnq,Equatorial Guinea,injury,2019,14.5
+GNQ,gnq,Equatorial Guinea,injury,2021,13
+GNQ,gnq,Equatorial Guinea,U,2019,0
+GNQ,gnq,Equatorial Guinea,U,2020,0
+GNQ,gnq,Equatorial Guinea,U,2021,0
+GNQ,gnq,Equatorial Guinea,U,2022,0
+GRC,grc,Greece,injury,2019,46.9
+GRC,grc,Greece,injury,2020,76.4
+GRC,grc,Greece,U,2023,22.3
+GRD,grd,Grenada,injury,2019,92.4
+GRD,grd,Grenada,injury,2020,77.3
+GRD,grd,Grenada,U,2019,0
+GRD,grd,Grenada,U,2020,0
+GRD,grd,Grenada,U,2022,0
+GRL,grl,Greenland,injury,2019,88
+GRL,grl,Greenland,injury,2020,88
+GRL,grl,Greenland,injury,2022,87.7
+GRL,grl,Greenland,U,2019,93.7
+GRL,grl,Greenland,U,2020,93.7
+GRL,grl,Greenland,U,2022,95.6
+GTM,gtm,Guatemala,injury,2019,18.6
+GTM,gtm,Guatemala,injury,2021,21.6
+GTM,gtm,Guatemala,U,2019,0
+GTM,gtm,Guatemala,U,2020,0
+GTM,gtm,Guatemala,U,2022,0
+GUF,guf,French Guiana,injury,2021,16.2
+GUF,guf,French Guiana,U,2021,50
+GUY,guy,Guyana,injury,2019,100
+GUY,guy,Guyana,injury,2020,100
+GUY,guy,Guyana,U,2019,0
+GUY,guy,Guyana,U,2020,0
+HKG,hkg,"Hong Kong, China",injury,2019,77.7
+HKG,hkg,"Hong Kong, China",injury,2023,77.2
+HKG,hkg,"Hong Kong, China",U,2019,8.2
+HKG,hkg,"Hong Kong, China",U,2023,9.6
+HND,hnd,Honduras,injury,2019,15.5
+HND,hnd,Honduras,injury,2021,17.4
+HND,hnd,Honduras,U,2022,0
+HRV,hrv,Croatia,injury,2019,86.6
+HRV,hrv,Croatia,injury,2022,89.5
+HRV,hrv,Croatia,U,2022,19.3
+HTI,hti,Haiti,injury,2022,3
+HTI,hti,Haiti,U,2019,0
+HTI,hti,Haiti,U,2020,0
+HTI,hti,Haiti,U,2022,0
+HUN,hun,Hungary,injury,2020,96
+HUN,hun,Hungary,U,2019,26.3
+HUN,hun,Hungary,U,2022,21.4
+IDN,idn,Indonesia,injury,2019,22.5
+IDN,idn,Indonesia,injury,2021,26.3
+IDN,idn,Indonesia,U,2019,0
+IDN,idn,Indonesia,U,2020,0
+IDN,idn,Indonesia,U,2021,0
+IDN,idn,Indonesia,U,2022,0
+IMN,imn,Isle of Man,injury,2022,100
+IND,ind,India,injury,2019,3.7
+IND,ind,India,injury,2022,8.3
+IND,ind,India,U,2019,0
+IND,ind,India,U,2020,0
+IND,ind,India,U,2022,0
+IRL,irl,Ireland,injury,2019,71.8
+IRL,irl,Ireland,injury,2022,82.8
+IRL,irl,Ireland,U,2019,100
+IRL,irl,Ireland,U,2022,100
+IRN,irn,Iran (Islamic Republic of),injury,2019,45.8
+IRN,irn,Iran (Islamic Republic of),injury,2023,45.9
+IRN,irn,Iran (Islamic Republic of),U,2019,6.7
+IRN,irn,Iran (Islamic Republic of),U,2023,5.3
+IRQ,irq,Iraq,injury,2022,44.6
+IRQ,irq,Iraq,U,2019,0
+IRQ,irq,Iraq,U,2020,0
+IRQ,irq,Iraq,U,2022,0
+ISL,isl,Iceland,injury,2019,95.1
+ISL,isl,Iceland,injury,2021,94
+ISR,isr,Israel,injury,2019,100
+ISR,isr,Israel,injury,2022,100
+ISR,isr,Israel,U,2019,42
+ISR,isr,Israel,U,2022,42.8
+ITA,ita,Italy,injury,2019,100
+ITA,ita,Italy,injury,2022,100
+ITA,ita,Italy,U,2022,51.5
+JAM,jam,Jamaica,injury,2020,39.6
+JAM,jam,Jamaica,U,2019,0
+JAM,jam,Jamaica,U,2020,0
+JAM,jam,Jamaica,U,2022,0
+JEY,jey,Jersey,injury,2021,100
+JOR,jor,Jordan,injury,2019,57.5
+JOR,jor,Jordan,injury,2022,48.3
+JOR,jor,Jordan,U,2019,5.3
+JOR,jor,Jordan,U,2022,5.5
+JPN,jpn,Japan,injury,2019,83.6
+JPN,jpn,Japan,injury,2020,89.9
+JPN,jpn,Japan,U,2019,22.4
+JPN,jpn,Japan,U,2020,24.9
+KAZ,kaz,Kazakhstan,injury,2019,75.4
+KAZ,kaz,Kazakhstan,injury,2022,71.9
+KAZ,kaz,Kazakhstan,U,2019,22
+KAZ,kaz,Kazakhstan,U,2022,23.2
+KEN,ken,Kenya,injury,2019,12.4
+KEN,ken,Kenya,U,2019,0
+KEN,ken,Kenya,U,2020,0
+KEN,ken,Kenya,U,2021,0
+KEN,ken,Kenya,U,2022,0
+KGZ,kgz,Kyrgyzstan,injury,2019,64.6
+KGZ,kgz,Kyrgyzstan,injury,2021,58.3
+KGZ,kgz,Kyrgyzstan,U,2019,2.7
+KGZ,kgz,Kyrgyzstan,U,2021,0.3
+KHM,khm,Cambodia,injury,2019,17.2
+KHM,khm,Cambodia,injury,2022,32.1
+KHM,khm,Cambodia,U,2019,0
+KHM,khm,Cambodia,U,2020,0
+KHM,khm,Cambodia,U,2022,0
+KIR,kir,Kiribati,injury,2019,32.8
+KIR,kir,Kiribati,U,2019,0
+KIR,kir,Kiribati,U,2020,0
+KNA,kna,Saint Kitts and Nevis,injury,2020,100
+KNA,kna,Saint Kitts and Nevis,U,2019,0
+KNA,kna,Saint Kitts and Nevis,U,2020,0
+KOR,kor,Republic of Korea,injury,2019,95.1
+KOR,kor,Republic of Korea,U,2021,100
+XKX,kos,Kosovo,U,2021,0
+KWT,kwt,Kuwait,injury,2019,16.9
+KWT,kwt,Kuwait,injury,2021,17.4
+KWT,kwt,Kuwait,U,2019,4.4
+KWT,kwt,Kuwait,U,2021,2.8
+LAO,lao,Lao People's Democratic Republic,injury,2019,8
+LAO,lao,Lao People's Democratic Republic,injury,2021,10.3
+LAO,lao,Lao People's Democratic Republic,U,2019,7.6
+LAO,lao,Lao People's Democratic Republic,U,2021,30.8
+LBN,lbn,Lebanon,injury,2022,4.6
+LBN,lbn,Lebanon,U,2019,0
+LBN,lbn,Lebanon,U,2020,0
+LBN,lbn,Lebanon,U,2022,0
+LBR,lbr,Liberia,injury,2019,7.5
+LBR,lbr,Liberia,U,2019,0
+LBR,lbr,Liberia,U,2020,0
+LBY,lby,Libya,U,2022,0
+LCA,lca,Saint Lucia,injury,2019,53.6
+LCA,lca,Saint Lucia,injury,2020,63.3
+LCA,lca,Saint Lucia,U,2019,0
+LCA,lca,Saint Lucia,U,2020,0
+LCA,lca,Saint Lucia,U,2022,0
+LIE,lie,Liechtenstein,injury,2021,87.7
+LIE,lie,Liechtenstein,U,2019,100
+LIE,lie,Liechtenstein,U,2021,100
+LKA,lka,Sri Lanka,injury,2019,30.9
+LKA,lka,Sri Lanka,injury,2021,36.6
+LKA,lka,Sri Lanka,U,2019,0
+LKA,lka,Sri Lanka,U,2020,0
+LKA,lka,Sri Lanka,U,2022,0
+LSO,lso,Lesotho,U,2019,0
+LSO,lso,Lesotho,U,2020,0
+LTU,ltu,Lithuania,injury,2022,90.7
+LTU,ltu,Lithuania,U,2022,88.2
+LUX,lux,Luxembourg,injury,2019,100
+LUX,lux,Luxembourg,injury,2021,100
+LUX,lux,Luxembourg,U,2019,49.8
+LUX,lux,Luxembourg,U,2022,57.4
+LVA,lva,Latvia,injury,2019,69.2
+LVA,lva,Latvia,injury,2021,82.1
+LVA,lva,Latvia,U,2019,40
+LVA,lva,Latvia,U,2022,46.1
+MAC,mac,"Macao, China",U,2019,4.4
+MAC,mac,"Macao, China",U,2022,6.8
+MAR,mar,Morocco,injury,2019,39
+MAR,mar,Morocco,U,2021,1.4
+MCO,mco,Monaco,injury,2022,70.5
+MDA,mda,Republic of Moldova,injury,2020,44
+MDA,mda,Republic of Moldova,U,2022,25.6
+MDG,mdg,Madagascar,injury,2019,9.3
+MDG,mdg,Madagascar,injury,2022,6.2
+MDG,mdg,Madagascar,U,2019,0
+MDG,mdg,Madagascar,U,2020,0
+MDG,mdg,Madagascar,U,2022,0
+MDV,mdv,Maldives,U,2019,0
+MDV,mdv,Maldives,U,2020,0
+MDV,mdv,Maldives,U,2022,0
+MEX,mex,Mexico,injury,2019,35.4
+MEX,mex,Mexico,injury,2021,36.8
+MEX,mex,Mexico,injury,2022,41.7
+MEX,mex,Mexico,U,2019,6
+MEX,mex,Mexico,U,2022,8.3
+MHL,mhl,Marshall Islands,U,2019,0
+MHL,mhl,Marshall Islands,U,2020,0
+MHL,mhl,Marshall Islands,U,2022,0
+MKD,mkd,North Macedonia,injury,2021,62.5
+MKD,mkd,North Macedonia,U,2019,3
+MKD,mkd,North Macedonia,U,2022,4
+MLI,mli,Mali,injury,2019,5.3
+MLI,mli,Mali,injury,2022,4.6
+MLI,mli,Mali,U,2019,0
+MLI,mli,Mali,U,2020,0
+MLI,mli,Mali,U,2022,0
+MLT,mlt,Malta,injury,2021,99.5
+MLT,mlt,Malta,U,2021,61.6
+MMR,mmr,Myanmar,injury,2019,8.5
+MMR,mmr,Myanmar,U,2019,0
+MMR,mmr,Myanmar,U,2020,0
+MNE,mne,Montenegro,injury,2022,78.2
+MNE,mne,Montenegro,U,2019,29.3
+MNE,mne,Montenegro,U,2022,23.3
+MNG,mng,Mongolia,injury,2019,76
+MNG,mng,Mongolia,injury,2021,80.7
+MNG,mng,Mongolia,U,2019,28.8
+MNG,mng,Mongolia,U,2021,26.7
+MOZ,moz,Mozambique,injury,2019,6.2
+MOZ,moz,Mozambique,injury,2021,6.8
+MOZ,moz,Mozambique,U,2019,0
+MOZ,moz,Mozambique,U,2020,0
+MOZ,moz,Mozambique,U,2021,0
+MOZ,moz,Mozambique,U,2022,0
+MRT,mrt,Mauritania,injury,2019,11.8
+MRT,mrt,Mauritania,injury,2020,12
+MRT,mrt,Mauritania,U,2019,0
+MRT,mrt,Mauritania,U,2020,0
+MRT,mrt,Mauritania,U,2022,0
+MTQ,mtq,Martinique,injury,2019,59
+MTQ,mtq,Martinique,injury,2020,57.7
+MTQ,mtq,Martinique,U,2019,88.6
+MTQ,mtq,Martinique,U,2021,100
+MUS,mus,Mauritius,injury,2019,68.2
+MUS,mus,Mauritius,injury,2021,64.5
+MUS,mus,Mauritius,U,2021,1.2
+MWI,mwi,Malawi,injury,2022,1.5
+MWI,mwi,Malawi,U,2019,0
+MWI,mwi,Malawi,U,2020,0
+MWI,mwi,Malawi,U,2022,0
+MYS,mys,Malaysia,injury,2019,49.8
+MYS,mys,Malaysia,injury,2023,43.8
+MYS,mys,Malaysia,U,2019,10.4
+NAM,nam,Namibia,injury,2019,47.1
+NAM,nam,Namibia,U,2019,0
+NAM,nam,Namibia,U,2020,0
+NAM,nam,Namibia,U,2022,0
+NCL,ncl,New Caledonia,injury,2022,67.7
+NCL,ncl,New Caledonia,U,2020,14.6
+NER,ner,Niger,injury,2019,6.9
+NER,ner,Niger,U,2019,0
+NER,ner,Niger,U,2020,0
+NGA,nga,Nigeria,injury,2022,10.1
+NGA,nga,Nigeria,U,2019,0
+NGA,nga,Nigeria,U,2020,0
+NGA,nga,Nigeria,U,2021,0
+NGA,nga,Nigeria,U,2022,0
+NIC,nic,Nicaragua,injury,2021,22.6
+NIC,nic,Nicaragua,U,2019,0
+NIC,nic,Nicaragua,U,2020,0
+NIC,nic,Nicaragua,U,2021,0
+NIC,nic,Nicaragua,U,2022,0
+NLD,nld,Netherlands,injury,2019,97.6
+NLD,nld,Netherlands,injury,2021,100
+NLD,nld,Netherlands,U,2022,56.7
+NOR,nor,Norway,injury,2019,89.6
+NOR,nor,Norway,injury,2022,96.3
+NOR,nor,Norway,U,2020,87.4
+NOR,nor,Norway,U,2021,85.6
+NOR,nor,Norway,U,2022,43.3
+NPL,npl,Nepal,injury,2019,4.5
+NPL,npl,Nepal,injury,2020,3.4
+NPL,npl,Nepal,injury,2022,7.1
+NPL,npl,Nepal,U,2019,0
+NPL,npl,Nepal,U,2020,0
+NPL,npl,Nepal,U,2022,0
+NRU,nru,Nauru,injury,2020,88.6
+NRU,nru,Nauru,U,2019,2.8
+NRU,nru,Nauru,U,2020,0
+NRU,nru,Nauru,U,2022,0
+NZL,nzl,New Zealand,injury,2019,100
+NZL,nzl,New Zealand,injury,2023,100
+NZL,nzl,New Zealand,U,2023,100
+OMN,omn,Oman,injury,2019,20.1
+OMN,omn,Oman,injury,2022,27.1
+OMN,omn,Oman,U,2022,25.8
+PAK,pak,Pakistan,injury,2019,2.7
+PAK,pak,Pakistan,injury,2021,2.8
+PAK,pak,Pakistan,U,2019,0
+PAK,pak,Pakistan,U,2020,0
+PAK,pak,Pakistan,U,2021,0
+PAK,pak,Pakistan,U,2022,0
+PAN,pan,Panama,injury,2021,67.5
+PAN,pan,Panama,injury,2022,61.5
+PAN,pan,Panama,U,2022,0
+PER,per,Peru,injury,2019,7.4
+PER,per,Peru,injury,2021,12.8
+PER,per,Peru,U,2021,0
+PER,per,Peru,U,2022,0
+PHL,phl,Philippines,injury,2019,27.8
+PHL,phl,Philippines,injury,2021,33.4
+PHL,phl,Philippines,U,2019,0
+PHL,phl,Philippines,U,2021,5.6
+PLW,plw,Palau,U,2019,0
+PLW,plw,Palau,U,2020,0
+PNG,png,Papua New Guinea,injury,2019,20.5
+PNG,png,Papua New Guinea,U,2019,0
+PNG,png,Papua New Guinea,U,2020,0
+POL,pol,Poland,injury,2019,86.6
+POL,pol,Poland,injury,2022,85.5
+POL,pol,Poland,U,2020,31.2
+PRI,pri,Puerto Rico,injury,2019,97.4
+PRI,pri,Puerto Rico,injury,2021,86.9
+PRI,pri,Puerto Rico,U,2019,6.2
+PRI,pri,Puerto Rico,U,2022,12.7
+PRT,prt,Portugal,injury,2019,77.3
+PRT,prt,Portugal,injury,2021,100
+PRT,prt,Portugal,U,2019,40.2
+PRT,prt,Portugal,U,2022,62.3
+PRY,pry,Paraguay,injury,2019,22.4
+PRY,pry,Paraguay,injury,2021,25.4
+PRY,pry,Paraguay,U,2019,0
+PRY,pry,Paraguay,U,2020,0
+PRY,pry,Paraguay,U,2022,0
+PSE,pse,Palestine (State of),injury,2022,0
+PSE,pse,Palestine (State of),U,2019,0
+PSE,pse,Palestine (State of),U,2020,0
+PSE,pse,Palestine (State of),U,2022,0
+QAT,qat,Qatar,injury,2022,4
+QAT,qat,Qatar,U,2019,1
+ROU,rou,Romania,injury,2019,63.1
+ROU,rou,Romania,injury,2022,67.2
+ROU,rou,Romania,U,2022,9.9
+RUS,rus,Russian Federation,injury,2019,65.1
+RUS,rus,Russian Federation,injury,2021,65.2
+RUS,rus,Russian Federation,U,2021,61.9
+RWA,rwa,Rwanda,injury,2019,8.5
+RWA,rwa,Rwanda,injury,2023,17.3
+RWA,rwa,Rwanda,U,2019,0
+RWA,rwa,Rwanda,U,2023,0
+SAU,sau,Saudi Arabia,injury,2020,23.1
+SAU,sau,Saudi Arabia,injury,2022,23.6
+SAU,sau,Saudi Arabia,U,2019,6.4
+SAU,sau,Saudi Arabia,U,2022,3
+SDN,sdn,Sudan,injury,2019,3
+SDN,sdn,Sudan,injury,2021,5.3
+SDN,sdn,Sudan,U,2019,0
+SDN,sdn,Sudan,U,2020,0
+SDN,sdn,Sudan,U,2021,0
+SDN,sdn,Sudan,U,2022,0
+SEN,sen,Senegal,injury,2019,10
+SEN,sen,Senegal,U,2019,0
+SEN,sen,Senegal,U,2020,0
+SEN,sen,Senegal,U,2022,0
+SGP,sgp,Singapore,injury,2019,86
+SGP,sgp,Singapore,injury,2021,95.9
+SGP,sgp,Singapore,U,2019,0
+SGP,sgp,Singapore,U,2020,0
+SLB,slb,Solomon Islands,injury,2019,33.3
+SLB,slb,Solomon Islands,injury,2021,35.9
+SLB,slb,Solomon Islands,U,2019,0
+SLB,slb,Solomon Islands,U,2020,0
+SLB,slb,Solomon Islands,U,2021,0
+SLB,slb,Solomon Islands,U,2022,0
+SLE,sle,Sierra Leone,injury,2019,6.1
+SLE,sle,Sierra Leone,U,2019,0
+SLE,sle,Sierra Leone,U,2020,0
+SLV,slv,El Salvador,injury,2019,30.7
+SLV,slv,El Salvador,injury,2021,32.3
+SLV,slv,El Salvador,U,2019,0
+SLV,slv,El Salvador,U,2020,0
+SLV,slv,El Salvador,U,2021,0
+SLV,slv,El Salvador,U,2022,0
+SMR,smr,San Marino,injury,2019,96.9
+SMR,smr,San Marino,injury,2023,100
+SOM,som,Somalia,injury,2023,0
+SOM,som,Somalia,U,2023,0
+SPM,spm,Saint Pierre and Miquelon,injury,2019,66.2
+SPM,spm,Saint Pierre and Miquelon,injury,2021,60.9
+SPM,spm,Saint Pierre and Miquelon,U,2019,41.5
+SPM,spm,Saint Pierre and Miquelon,U,2020,41.5
+SPM,spm,Saint Pierre and Miquelon,U,2021,44.4
+SRB,srb,Serbia,injury,2019,66.2
+SRB,srb,Serbia,injury,2021,66.7
+SRB,srb,Serbia,U,2019,6.6
+SRB,srb,Serbia,U,2021,10
+SSD,ssd,South Sudan,injury,2023,0
+SSD,ssd,South Sudan,U,2019,0
+SSD,ssd,South Sudan,U,2020,0
+SSD,ssd,South Sudan,U,2023,0
+STP,stp,Sao Tome and Principe,injury,2019,20.9
+STP,stp,Sao Tome and Principe,injury,2021,34.9
+STP,stp,Sao Tome and Principe,U,2019,0
+STP,stp,Sao Tome and Principe,U,2020,0
+STP,stp,Sao Tome and Principe,U,2021,0
+STP,stp,Sao Tome and Principe,U,2022,0
+SUR,sur,Suriname,U,2019,0
+SUR,sur,Suriname,U,2020,0
+SUR,sur,Suriname,U,2021,0
+SVK,svk,Slovakia,injury,2019,66.4
+SVK,svk,Slovakia,injury,2021,75.2
+SVK,svk,Slovakia,U,2022,19.8
+SVN,svn,Slovenia,injury,2019,93.3
+SVN,svn,Slovenia,injury,2022,93.2
+SVN,svn,Slovenia,U,2021,39.1
+SWE,swe,Sweden,injury,2019,84.8
+SWE,swe,Sweden,injury,2022,88.6
+SWE,swe,Sweden,U,2022,59.6
+SWZ,swz,Eswatini,injury,2019,38.9
+SWZ,swz,Eswatini,injury,2022,45.9
+SWZ,swz,Eswatini,U,2019,0
+SWZ,swz,Eswatini,U,2020,0
+SWZ,swz,Eswatini,U,2022,0
+SYC,syc,Seychelles,injury,2019,69.1
+SYC,syc,Seychelles,injury,2021,87.7
+SYC,syc,Seychelles,U,2019,18
+SYR,syr,Syrian Arab Republic,injury,2019,47.8
+TCA,tca,Turks and Caicos Islands,injury,2019,85.6
+TCA,tca,Turks and Caicos Islands,U,2019,0
+TCA,tca,Turks and Caicos Islands,U,2020,0
+TCD,tcd,Chad,injury,2019,4.7
+TCD,tcd,Chad,injury,2020,6.8
+TCD,tcd,Chad,U,2019,0
+TCD,tcd,Chad,U,2020,0
+TCD,tcd,Chad,U,2021,0
+TCD,tcd,Chad,U,2022,0
+TGO,tgo,Togo,injury,2019,8.3
+TGO,tgo,Togo,injury,2022,13.8
+TGO,tgo,Togo,U,2022,0
+THA,tha,Thailand,injury,2019,30.9
+THA,tha,Thailand,U,2019,62.8
+TJK,tjk,Tajikistan,injury,2019,0
+TJK,tjk,Tajikistan,injury,2021,0
+TJK,tjk,Tajikistan,U,2019,5.8
+TJK,tjk,Tajikistan,U,2021,6.5
+TKM,tkm,Turkmenistan,injury,2019,52.6
+TLS,tls,Timor-Leste,injury,2019,8.4
+TLS,tls,Timor-Leste,injury,2023,14.8
+TLS,tls,Timor-Leste,U,2019,0
+TLS,tls,Timor-Leste,U,2023,0
+TON,ton,Tonga,U,2019,0
+TON,ton,Tonga,U,2020,0
+TON,ton,Tonga,U,2022,0
+TTO,tto,Trinidad and Tobago,injury,2019,67.8
+TTO,tto,Trinidad and Tobago,injury,2022,67.2
+TTO,tto,Trinidad and Tobago,U,2019,0
+TTO,tto,Trinidad and Tobago,U,2020,0
+TTO,tto,Trinidad and Tobago,U,2022,0
+TUN,tun,Tunisia,injury,2019,28.9
+TUN,tun,Tunisia,injury,2021,30.4
+TUN,tun,Tunisia,U,2019,3
+TUR,tur,Türkiye,injury,2019,60.3
+TUR,tur,Türkiye,injury,2022,76.5
+TUR,tur,Türkiye,U,2022,2.5
+TUV,tuv,Tuvalu,U,2019,0
+TUV,tuv,Tuvalu,U,2020,0
+TWN,twn,"Taiwan, China",U,2019,11.1
+TWN,twn,"Taiwan, China",U,2023,6.9
+TZA,tza,"Tanzania, United Republic of",injury,2021,3.8
+TZA,tza,"Tanzania, United Republic of",U,2019,8.6
+TZA,tza,"Tanzania, United Republic of",U,2021,10.7
+UGA,uga,Uganda,injury,2019,16
+UGA,uga,Uganda,U,2019,0
+UGA,uga,Uganda,U,2020,0
+UGA,uga,Uganda,U,2022,0
+URY,ury,Uruguay,injury,2019,71.4
+URY,ury,Uruguay,injury,2021,66.8
+URY,ury,Uruguay,U,2019,31
+URY,ury,Uruguay,U,2020,31.6
+URY,ury,Uruguay,U,2021,31.4
+USA,usa,United States of America,injury,2019,84.8
+USA,usa,United States of America,injury,2023,87.2
+USA,usa,United States of America,U,2019,27.9
+USA,usa,United States of America,U,2021,50.5
+UZB,uzb,Uzbekistan,injury,2019,44.1
+UZB,uzb,Uzbekistan,U,2022,6
+VCT,vct,Saint Vincent and the Grenadines,injury,2019,79.7
+VCT,vct,Saint Vincent and the Grenadines,U,2019,0
+VGB,vgb,British Virgin Islands,injury,2019,100
+VGB,vgb,British Virgin Islands,injury,2020,100
+VGB,vgb,British Virgin Islands,U,2019,0
+VGB,vgb,British Virgin Islands,U,2020,0
+VIR,vir,United States Virgin Islands,injury,2019,68.6
+VIR,vir,United States Virgin Islands,injury,2022,82.5
+VIR,vir,United States Virgin Islands,U,2019,3.2
+VIR,vir,United States Virgin Islands,U,2022,3.4
+VNM,vnm,Viet Nam,injury,2019,26.2
+VNM,vnm,Viet Nam,injury,2022,29.6
+VNM,vnm,Viet Nam,U,2019,66.6
+VNM,vnm,Viet Nam,U,2021,59.2
+VUT,vut,Vanuatu,injury,2019,28.1
+VUT,vut,Vanuatu,U,2019,0
+VUT,vut,Vanuatu,U,2020,0
+VUT,vut,Vanuatu,U,2022,0
+WSM,wsm,Samoa,injury,2019,53.5
+WSM,wsm,Samoa,injury,2021,44.2
+WSM,wsm,Samoa,U,2019,0
+WSM,wsm,Samoa,U,2020,0
+WSM,wsm,Samoa,U,2022,0
+WSM,wsm,Samoa,U,2023,0
+YEM,yem,Yemen,injury,2019,9.9
+YEM,yem,Yemen,injury,2022,11.3
+YEM,yem,Yemen,U,2019,0
+YEM,yem,Yemen,U,2020,0
+YEM,yem,Yemen,U,2022,0
+ZAF,zaf,South Africa,injury,2020,38.8
+ZAF,zaf,South Africa,U,2019,11.9
+ZAF,zaf,South Africa,U,2020,14.1
+ZMB,zmb,Zambia,injury,2020,7.2
+ZMB,zmb,Zambia,injury,2022,6.7
+ZMB,zmb,Zambia,U,2019,0
+ZMB,zmb,Zambia,U,2020,0
+ZMB,zmb,Zambia,U,2022,0
+ZWE,zwe,Zimbabwe,injury,2021,26.3
+ZWE,zwe,Zimbabwe,U,2019,0
+ZWE,zwe,Zimbabwe,U,2020,0
+ZWE,zwe,Zimbabwe,U,2021,0
+ZWE,zwe,Zimbabwe,U,2022,0

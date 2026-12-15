@@ -1,0 +1,12 @@
+item,id,meaning,unit,window,provider,licence,link
+bm_gsr_royl_cd,BM.GSR.ROYL.CD,Charges for the use of intellectual property paid,current USD,2024,IMF Balance of Payments,CC BY 4.0,https://data.worldbank.org/indicator/BM.GSR.ROYL.CD
+bx_gsr_ccis_cd,BX.GSR.CCIS.CD,ICT service exports,current USD,2024,IMF Balance of Payments,CC BY 4.0,https://data.worldbank.org/indicator/BX.GSR.CCIS.CD
+bx_gsr_gnfs_cd,BX.GSR.GNFS.CD,Exports of goods and services,current USD,2024,IMF Balance of Payments,CC BY 4.0,https://data.worldbank.org/indicator/BX.GSR.GNFS.CD
+bx_gsr_nfsv_cd,BX.GSR.NFSV.CD,Service exports,current USD,2024,IMF Balance of Payments,CC BY 4.0,https://data.worldbank.org/indicator/BX.GSR.NFSV.CD
+bx_gsr_royl_cd,BX.GSR.ROYL.CD,Charges for the use of intellectual property received,current USD,2024,IMF Balance of Payments,CC BY 4.0,https://data.worldbank.org/indicator/BX.GSR.ROYL.CD
+bx_klt_dinv_wd_gd_zs,BX.KLT.DINV.WD.GD.ZS,Foreign direct investment net inflows,percent of GDP,2024,IMF and World Bank and OECD GDP inputs,CC BY 4.0,https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS
+eg_elc_accs_zs,EG.ELC.ACCS.ZS,Access to electricity,percent of population,2024,World Bank SDG 7.1.1 Electrification Dataset,CC BY 4.0,https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+ic_elc_outg_zs,IC.ELC.OUTG.ZS,Firms experiencing electrical outages,percent of surveyed firms,latest 2019–24,World Bank Enterprise Surveys,CC BY 4.0,https://data.worldbank.org/indicator/IC.ELC.OUTG.ZS
+per_si_allsi_cov_pop_tot,per_si_allsi.cov_pop_tot,Coverage of social insurance programs,percent of population,latest 2019–24,World Bank ASPIRE,CC BY 4.0,https://data.worldbank.org/indicator/per_si_allsi.cov_pop_tot
+sp_pop_0014_to_zs,SP.POP.0014.TO.ZS,Population aged 0 to 14,percent of total population,2024,UN Population Division World Population Prospects,CC BY 4.0,https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+sp_pop_65up_to_zs,SP.POP.65UP.TO.ZS,Population aged 65 and above,percent of total population,2024,UN Population Division World Population Prospects,CC BY 4.0,https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS

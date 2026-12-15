@@ -1,0 +1,7 @@
+concept,concept_label,last_update,collection
+emp_2emp_sex_age_nb,"Employment by sex and age -- ILO modelled estimates, Nov. 2024 (thousands)",21/05/2025 17:34:46,ILOEST
+une_2une_sex_age_nb,"Unemployment by sex and age -- ILO modelled estimates, Nov. 2024 (thousands)",21/05/2025 17:34:46,ILOEST
+emp_2ifl_sex_nb,"Informal employment by sex -- ILO modelled estimates, Nov. 2024 (thousands)",21/05/2025 18:34:46,ILOEST
+emp_2ifl_sex_rt,"Informal employment rate by sex -- ILO modelled estimates, Nov. 2024 (%)",21/05/2025 18:34:46,ILOEST
+sdg_0831_sex_eco_rt,SDG indicator 8.3.1 - Proportion of informal employment in total employment by sex and economic activity (%),25/02/2026 07:02:04,SDG
+sdg_0131_sex_soc_rt,SDG indicator 1.3.1 - Proportion of population covered by social protection floors/systems (%),02/06/2025 14:54:30,SDG

@@ -1,0 +1,40 @@
+\begin{tikzpicture}[x=.472cm,y=.58cm,font=\small\sffamily]
+\foreach \x in {-12,-9,-6,-3,0,3,6}{
+  \draw[faint] (\x,-.45)--(\x,5.5);
+  \node[below,text=slate] at (\x,-.48) {$\x$};}
+\draw[ink,line width=.65pt] (0,-.45)--(0,5.5);
+\node[anchor=east,text=slate,font=\footnotesize\sffamily] at (-12.35,5.95) {Reporting group};
+\node[anchor=west,text=coral,font=\footnotesize\sffamily\bfseries] at (-12,5.95) {Portable restores more};
+\node[anchor=east,text=sea,font=\footnotesize\sffamily\bfseries] at (6,5.95) {Formal restores more};
+\node[anchor=east,text=slate,font=\footnotesize\sffamily] at (12.5,5.95) {Difference in points};
+\node[anchor=east,text=ink] at (-12.35,0) {189, whole model};
+\draw[blue,line width=2pt] (0.433368730,0)--(0.433368766,0);
+\fill[blue] (0.433368730,0) circle (2.25pt);
+\fill[blue] (0.433368766,0) circle (2.25pt);
+\node[anchor=east,text=blue] at (12.5,0) {$+0.43$};
+\node[anchor=east,text=ink] at (-12.35,1) {142, outside the 47};
+\draw[coral,line width=2pt] (-6.829849189,1)--(-0.343094769,1);
+\fill[coral] (-6.829849189,1) circle (2.25pt);
+\fill[coral] (-0.343094769,1) circle (2.25pt);
+\node[anchor=east,text=coral] at (12.5,1) {$-6.83$ to $-0.34$};
+\node[anchor=east,text=ink] at (-12.35,2) {20, removed by date};
+\draw[sea,line width=2pt] (4.761904762,2)--(4.761904762,2);
+\fill[sea] (4.761904762,2) circle (2.25pt);
+\fill[sea] (4.761904762,2) circle (2.25pt);
+\node[anchor=east,text=sea] at (12.5,2) {$+4.76$};
+\node[anchor=east,text=ink] at (-12.35,3) {27, recent records};
+\draw[coral,line width=2pt] (-11.999086307,3)--(-2.193454685,3);
+\fill[coral] (-11.999086307,3) circle (2.25pt);
+\fill[coral] (-2.193454685,3) circle (2.25pt);
+\node[anchor=east,text=coral] at (12.5,3) {$-12.00$ to $-2.19$};
+\node[anchor=east,text=ink] at (-12.35,4) {47, linked studies};
+\draw[sea,line width=2pt] (1.153400153,4)--(4.761904762,4);
+\fill[sea] (1.153400153,4) circle (2.25pt);
+\fill[sea] (4.761904762,4) circle (2.25pt);
+\node[anchor=east,text=sea] at (12.5,4) {$+1.15$ to $+4.76$};
+\node[anchor=east,text=ink] at (-12.35,5) {47, basic margins};
+\draw[slate,line width=2pt] (-0.892454354,5)--(4.761904762,5);
+\fill[slate] (-0.892454354,5) circle (2.25pt);
+\fill[slate] (4.761904762,5) circle (2.25pt);
+\node[anchor=east,text=slate] at (12.5,5) {$-0.89$ to $+4.76$};
+\end{tikzpicture}

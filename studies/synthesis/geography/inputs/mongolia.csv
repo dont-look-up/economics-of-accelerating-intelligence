@@ -1,0 +1,9 @@
+issue,year,indicator,pct
+old,2023,eco_sector_agr,93.01
+old,2023,eco_sector_total,41.942
+new,2023,eco_sector_agr,92.832
+new,2024,eco_sector_agr,60.073
+new,2023,eco_sector_nag,22.015
+new,2024,eco_sector_nag,17.167
+new,2023,eco_sector_total,41.892
+new,2024,eco_sector_total,27.153

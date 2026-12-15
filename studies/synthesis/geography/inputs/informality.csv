@@ -1,0 +1,464 @@
+code,raw,name,item,year,pct
+AFG,afg,Afghanistan,informal,2021,86.125
+AGO,ago,Angola,informal,2019,88.056
+AGO,ago,Angola,informal,2020,89.104
+AGO,ago,Angola,informal,2021,89.395
+AGO,ago,Angola,informal,2022,92.135
+AGO,ago,Angola,informal,2023,95.188
+AGO,ago,Angola,informal,2024,95.276
+ARG,arg,Argentina,informal,2019,49.918
+ARG,arg,Argentina,informal,2020,46.981
+ARG,arg,Argentina,informal,2021,49.142
+ARG,arg,Argentina,informal,2022,51.196
+ARG,arg,Argentina,informal,2023,50.445
+ARG,arg,Argentina,informal,2024,51.576
+AUT,aut,Austria,informal,2019,2.255
+AUT,aut,Austria,informal,2020,1.978
+AUT,aut,Austria,informal,2021,1.548
+AUT,aut,Austria,informal,2022,1.381
+AUT,aut,Austria,informal,2023,0.956
+AUT,aut,Austria,informal,2024,1.325
+BEL,bel,Belgium,informal,2019,1.717
+BEL,bel,Belgium,informal,2020,1.262
+BEL,bel,Belgium,informal,2021,1.465
+BEL,bel,Belgium,informal,2022,1.262
+BEL,bel,Belgium,informal,2023,1.06
+BEL,bel,Belgium,informal,2024,1.369
+BEN,ben,Benin,informal,2022,96.347
+BFA,bfa,Burkina Faso,informal,2022,95.964
+BFA,bfa,Burkina Faso,informal,2023,95.093
+BGD,bgd,Bangladesh,informal,2022,84.87
+BGD,bgd,Bangladesh,informal,2023,84.141
+BGD,bgd,Bangladesh,informal,2024,84.037
+BGR,bgr,Bulgaria,informal,2019,2.959
+BGR,bgr,Bulgaria,informal,2020,2.726
+BGR,bgr,Bulgaria,informal,2021,1.261
+BGR,bgr,Bulgaria,informal,2022,1.305
+BGR,bgr,Bulgaria,informal,2023,1.24
+BGR,bgr,Bulgaria,informal,2024,1.2
+BHS,bhs,Bahamas,informal,2019,18.252
+BIH,bih,Bosnia and Herzegovina,informal,2019,23.125
+BIH,bih,Bosnia and Herzegovina,informal,2020,14.083
+BIH,bih,Bosnia and Herzegovina,informal,2021,19.49
+BIH,bih,Bosnia and Herzegovina,informal,2022,18.752
+BIH,bih,Bosnia and Herzegovina,informal,2023,18.527
+BIH,bih,Bosnia and Herzegovina,informal,2024,16.567
+BOL,bol,Bolivia (Plurinational State of),informal,2019,93.511
+BOL,bol,Bolivia (Plurinational State of),informal,2022,84.316
+BOL,bol,Bolivia (Plurinational State of),informal,2023,83.882
+BOL,bol,Bolivia (Plurinational State of),informal,2024,83.875
+BRA,bra,Brazil,informal,2019,38.913
+BRA,bra,Brazil,informal,2020,36.73
+BRA,bra,Brazil,informal,2021,38.276
+BRA,bra,Brazil,informal,2022,37.634
+BRA,bra,Brazil,informal,2023,37.035
+BRA,bra,Brazil,informal,2024,36.504
+BRN,brn,Brunei Darussalam,informal,2019,31.436
+BRN,brn,Brunei Darussalam,informal,2020,34.824
+BRN,brn,Brunei Darussalam,informal,2021,34.041
+BRN,brn,Brunei Darussalam,informal,2022,31.028
+BRN,brn,Brunei Darussalam,informal,2023,28.429
+BRN,brn,Brunei Darussalam,informal,2024,21.392
+BWA,bwa,Botswana,informal,2019,70.985
+BWA,bwa,Botswana,informal,2020,73.852
+BWA,bwa,Botswana,informal,2021,71.306
+BWA,bwa,Botswana,informal,2022,74.397
+BWA,bwa,Botswana,informal,2023,76.137
+BWA,bwa,Botswana,informal,2024,75.582
+CHE,che,Switzerland,informal,2019,1.1
+CHE,che,Switzerland,informal,2020,1.242
+CHE,che,Switzerland,informal,2021,1.066
+CHE,che,Switzerland,informal,2022,0.883
+CHE,che,Switzerland,informal,2023,1.138
+CHE,che,Switzerland,informal,2024,1.476
+CHL,chl,Chile,informal,2019,28.066
+CHL,chl,Chile,informal,2020,25.83
+CHL,chl,Chile,informal,2021,27.354
+CHL,chl,Chile,informal,2022,27.355
+CHL,chl,Chile,informal,2023,27.355
+CHL,chl,Chile,informal,2024,27.458
+CIV,civ,Côte d'Ivoire,informal,2019,91.677
+CIV,civ,Côte d'Ivoire,informal,2022,92.125
+COK,cok,Cook Islands,informal,2019,29.171
+COK,cok,Cook Islands,informal,2023,40.178
+COL,col,Colombia,informal,2019,61.95
+COL,col,Colombia,informal,2021,63.242
+COL,col,Colombia,informal,2022,58.148
+COL,col,Colombia,informal,2023,56.506
+COL,col,Colombia,informal,2024,56.143
+COM,com,Comoros,informal,2021,88.809
+CRI,cri,Costa Rica,informal,2019,41.847
+CRI,cri,Costa Rica,informal,2020,40.016
+CRI,cri,Costa Rica,informal,2021,41.315
+CRI,cri,Costa Rica,informal,2022,39.869
+CRI,cri,Costa Rica,informal,2023,37.102
+CRI,cri,Costa Rica,informal,2024,37.376
+CYP,cyp,Cyprus,informal,2019,2.6
+CYP,cyp,Cyprus,informal,2020,2.459
+CYP,cyp,Cyprus,informal,2021,2.452
+CYP,cyp,Cyprus,informal,2022,2.37
+CYP,cyp,Cyprus,informal,2023,1.838
+CYP,cyp,Cyprus,informal,2024,1.684
+CZE,cze,Czechia,informal,2019,1.625
+CZE,cze,Czechia,informal,2020,1.551
+CZE,cze,Czechia,informal,2021,1.638
+CZE,cze,Czechia,informal,2022,1.63
+CZE,cze,Czechia,informal,2023,2.024
+CZE,cze,Czechia,informal,2024,2.264
+DEU,deu,Germany,informal,2020,4.013
+DEU,deu,Germany,informal,2021,1.946
+DEU,deu,Germany,informal,2022,2.49
+DNK,dnk,Denmark,informal,2019,2.815
+DOM,dom,Dominican Republic,informal,2019,54.284
+DOM,dom,Dominican Republic,informal,2020,54.453
+DOM,dom,Dominican Republic,informal,2021,57.314
+DOM,dom,Dominican Republic,informal,2022,56.457
+DOM,dom,Dominican Republic,informal,2023,55.676
+DOM,dom,Dominican Republic,informal,2024,54.704
+ECU,ecu,Ecuador,informal,2019,63.468
+ECU,ecu,Ecuador,informal,2021,68.616
+ECU,ecu,Ecuador,informal,2022,68.681
+ECU,ecu,Ecuador,informal,2023,68.146
+ECU,ecu,Ecuador,informal,2024,68.633
+EGY,egy,Egypt,informal,2019,67.002
+EGY,egy,Egypt,informal,2023,71.33
+EGY,egy,Egypt,informal,2024,68.613
+ESP,esp,Spain,informal,2019,3.278
+ESP,esp,Spain,informal,2020,2.938
+ESP,esp,Spain,informal,2021,4.012
+ESP,esp,Spain,informal,2022,2.612
+ESP,esp,Spain,informal,2023,1.982
+ESP,esp,Spain,informal,2024,2.203
+EST,est,Estonia,informal,2019,2.112
+EST,est,Estonia,informal,2020,2.452
+EST,est,Estonia,informal,2021,2.815
+EST,est,Estonia,informal,2022,2.61
+EST,est,Estonia,informal,2023,2.17
+EST,est,Estonia,informal,2024,2.404
+ETH,eth,Ethiopia,informal,2021,77.654
+FIN,fin,Finland,informal,2019,1.864
+FIN,fin,Finland,informal,2020,1.944
+FIN,fin,Finland,informal,2021,1.75
+FIN,fin,Finland,informal,2022,2.046
+FIN,fin,Finland,informal,2023,2.147
+FIN,fin,Finland,informal,2024,2.186
+FJI,fji,Fiji,informal,2024,45.702
+FRA,fra,France,informal,2019,5.576
+FRA,fra,France,informal,2020,3.9
+FRA,fra,France,informal,2021,3.525
+FRA,fra,France,informal,2022,3.564
+FRA,fra,France,informal,2023,3.346
+FRA,fra,France,informal,2024,3.149
+GEO,geo,Georgia,informal,2019,51.275
+GEO,geo,Georgia,informal,2020,55.627
+GEO,geo,Georgia,informal,2021,55.202
+GEO,geo,Georgia,informal,2022,53.516
+GEO,geo,Georgia,informal,2023,52.104
+GEO,geo,Georgia,informal,2024,51.46
+GMB,gmb,Gambia,informal,2023,83.882
+GNB,gnb,Guinea-Bissau,informal,2022,94.774
+GRC,grc,Greece,informal,2019,6.211
+GRC,grc,Greece,informal,2020,5.5
+GRC,grc,Greece,informal,2021,4.711
+GRC,grc,Greece,informal,2022,4.469
+GRC,grc,Greece,informal,2023,4.116
+GRC,grc,Greece,informal,2024,3.576
+GRD,grd,Grenada,informal,2019,57.449
+GRD,grd,Grenada,informal,2020,49.963
+GRD,grd,Grenada,informal,2021,50.331
+GRD,grd,Grenada,informal,2023,48.048
+GTM,gtm,Guatemala,informal,2019,78.985
+GTM,gtm,Guatemala,informal,2021,81.935
+GTM,gtm,Guatemala,informal,2022,79.727
+GTM,gtm,Guatemala,informal,2023,83.185
+GTM,gtm,Guatemala,informal,2024,75.932
+GUY,guy,Guyana,informal,2019,50.966
+HRV,hrv,Croatia,informal,2019,2.423
+HRV,hrv,Croatia,informal,2020,1.619
+HRV,hrv,Croatia,informal,2021,1.717
+HRV,hrv,Croatia,informal,2022,1.558
+HRV,hrv,Croatia,informal,2023,1.442
+HRV,hrv,Croatia,informal,2024,1.167
+HUN,hun,Hungary,informal,2019,1.606
+HUN,hun,Hungary,informal,2020,1.306
+IDN,idn,Indonesia,informal,2019,80.343
+IDN,idn,Indonesia,informal,2022,80.158
+IDN,idn,Indonesia,informal,2023,80.975
+IND,ind,India,informal,2019,88.762
+IND,ind,India,informal,2020,89.306
+IND,ind,India,informal,2021,88.718
+IND,ind,India,informal,2022,88.858
+IND,ind,India,informal,2023,88.584
+IND,ind,India,informal,2024,88.127
+IRL,irl,Ireland,informal,2019,1.518
+IRL,irl,Ireland,informal,2020,1.621
+IRL,irl,Ireland,informal,2021,1.414
+IRL,irl,Ireland,informal,2022,2.053
+IRL,irl,Ireland,informal,2023,1.999
+IRL,irl,Ireland,informal,2024,1.9
+IRQ,irq,Iraq,informal,2021,67.639
+ISL,isl,Iceland,informal,2019,1.397
+ISL,isl,Iceland,informal,2020,1.968
+ITA,ita,Italy,informal,2019,4.856
+ITA,ita,Italy,informal,2020,4.379
+ITA,ita,Italy,informal,2021,4.531
+ITA,ita,Italy,informal,2022,3.797
+ITA,ita,Italy,informal,2023,3.489
+ITA,ita,Italy,informal,2024,3.422
+JAM,jam,Jamaica,informal,2019,56.427
+JAM,jam,Jamaica,informal,2020,57.973
+JAM,jam,Jamaica,informal,2021,58.27
+JAM,jam,Jamaica,informal,2022,55.438
+JAM,jam,Jamaica,informal,2023,54.64
+JOR,jor,Jordan,informal,2019,52.513
+JOR,jor,Jordan,informal,2020,53.422
+JOR,jor,Jordan,informal,2021,51.506
+JOR,jor,Jordan,informal,2022,53.152
+JOR,jor,Jordan,informal,2023,55.121
+KEN,ken,Kenya,informal,2019,86.489
+KGZ,kgz,Kyrgyzstan,informal,2019,57.621
+KGZ,kgz,Kyrgyzstan,informal,2020,56.565
+KGZ,kgz,Kyrgyzstan,informal,2021,58.259
+KGZ,kgz,Kyrgyzstan,informal,2022,57.513
+KGZ,kgz,Kyrgyzstan,informal,2023,57.548
+KHM,khm,Cambodia,informal,2019,89.392
+KIR,kir,Kiribati,informal,2019,45.894
+KIR,kir,Kiribati,informal,2020,56.121
+KIR,kir,Kiribati,informal,2023,61.523
+KOR,kor,Republic of Korea,informal,2019,29.122
+LAO,lao,Lao People's Democratic Republic,informal,2022,90.489
+LBN,lbn,Lebanon,informal,2019,55.448
+LCA,lca,Saint Lucia,informal,2019,32.352
+LCA,lca,Saint Lucia,informal,2020,45.493
+LCA,lca,Saint Lucia,informal,2021,32.824
+LCA,lca,Saint Lucia,informal,2022,31.587
+LCA,lca,Saint Lucia,informal,2023,30.78
+LCA,lca,Saint Lucia,informal,2024,28.258
+LKA,lka,Sri Lanka,informal,2019,66.674
+LKA,lka,Sri Lanka,informal,2020,66.948
+LKA,lka,Sri Lanka,informal,2021,67.421
+LKA,lka,Sri Lanka,informal,2022,66.947
+LKA,lka,Sri Lanka,informal,2023,67.568
+LSO,lso,Lesotho,informal,2019,80.697
+LSO,lso,Lesotho,informal,2024,89.134
+LTU,ltu,Lithuania,informal,2019,2.532
+LTU,ltu,Lithuania,informal,2020,2.87
+LTU,ltu,Lithuania,informal,2021,2.491
+LTU,ltu,Lithuania,informal,2022,2.55
+LTU,ltu,Lithuania,informal,2023,3.139
+LTU,ltu,Lithuania,informal,2024,3.198
+LUX,lux,Luxembourg,informal,2019,1.993
+LUX,lux,Luxembourg,informal,2020,2.322
+LUX,lux,Luxembourg,informal,2021,3.192
+LUX,lux,Luxembourg,informal,2022,1.545
+LUX,lux,Luxembourg,informal,2023,3.462
+LUX,lux,Luxembourg,informal,2024,1.928
+LVA,lva,Latvia,informal,2019,2.114
+LVA,lva,Latvia,informal,2020,2.386
+LVA,lva,Latvia,informal,2021,2.568
+LVA,lva,Latvia,informal,2022,1.978
+LVA,lva,Latvia,informal,2023,2.396
+LVA,lva,Latvia,informal,2024,2.168
+MDA,mda,Republic of Moldova,informal,2019,54.641
+MDA,mda,Republic of Moldova,informal,2020,56.38
+MDA,mda,Republic of Moldova,informal,2021,57.208
+MDA,mda,Republic of Moldova,informal,2022,55.919
+MDA,mda,Republic of Moldova,informal,2023,52.214
+MDA,mda,Republic of Moldova,informal,2024,52.222
+MDG,mdg,Madagascar,informal,2022,96.081
+MDV,mdv,Maldives,informal,2019,47.329
+MEX,mex,Mexico,informal,2019,57.608
+MEX,mex,Mexico,informal,2020,56.169
+MEX,mex,Mexico,informal,2021,57.751
+MEX,mex,Mexico,informal,2022,57.419
+MEX,mex,Mexico,informal,2023,57.038
+MEX,mex,Mexico,informal,2024,56.407
+MHL,mhl,Marshall Islands,informal,2019,23.564
+MHL,mhl,Marshall Islands,informal,2021,32.575
+MKD,mkd,North Macedonia,informal,2019,13.991
+MKD,mkd,North Macedonia,informal,2020,11.75
+MKD,mkd,North Macedonia,informal,2021,10.124
+MKD,mkd,North Macedonia,informal,2022,10.276
+MKD,mkd,North Macedonia,informal,2023,9.692
+MKD,mkd,North Macedonia,informal,2024,11.089
+MLI,mli,Mali,informal,2020,93.187
+MLI,mli,Mali,informal,2022,94.116
+MLI,mli,Mali,informal,2023,94.423
+MLT,mlt,Malta,informal,2019,0.627
+MLT,mlt,Malta,informal,2020,0.629
+MMR,mmr,Myanmar,informal,2019,80.106
+MMR,mmr,Myanmar,informal,2020,80.71
+MNG,mng,Mongolia,informal,2019,47.138
+MNG,mng,Mongolia,informal,2020,46.24
+MNG,mng,Mongolia,informal,2021,45.016
+MNG,mng,Mongolia,informal,2022,45.136
+MNG,mng,Mongolia,informal,2023,41.892
+MNG,mng,Mongolia,informal,2024,27.153
+MRT,mrt,Mauritania,informal,2019,89.31
+MUS,mus,Mauritius,informal,2019,53.409
+MUS,mus,Mauritius,informal,2021,31.812
+MUS,mus,Mauritius,informal,2022,32.485
+MUS,mus,Mauritius,informal,2023,33.901
+MUS,mus,Mauritius,informal,2024,23.451
+MWI,mwi,Malawi,informal,2024,92.649
+NER,ner,Niger,informal,2022,98.49
+NGA,nga,Nigeria,informal,2023,92.928
+NGA,nga,Nigeria,informal,2024,93.145
+NLD,nld,Netherlands,informal,2019,2.939
+NLD,nld,Netherlands,informal,2020,3.115
+NLD,nld,Netherlands,informal,2021,2.454
+NLD,nld,Netherlands,informal,2022,2.445
+NLD,nld,Netherlands,informal,2023,2.467
+NLD,nld,Netherlands,informal,2024,2.632
+NOR,nor,Norway,informal,2019,2.166
+NOR,nor,Norway,informal,2020,1.969
+NOR,nor,Norway,informal,2021,1.854
+NOR,nor,Norway,informal,2022,1.715
+NOR,nor,Norway,informal,2023,1.233
+NOR,nor,Norway,informal,2024,1.433
+NRU,nru,Nauru,informal,2021,47.944
+PAK,pak,Pakistan,informal,2019,82.404
+PAK,pak,Pakistan,informal,2021,84.34
+PAN,pan,Panama,informal,2019,52.8
+PAN,pan,Panama,informal,2020,56.14
+PAN,pan,Panama,informal,2021,55.673
+PAN,pan,Panama,informal,2023,56.127
+PAN,pan,Panama,informal,2024,58.686
+PER,per,Peru,informal,2019,68.362
+PER,per,Peru,informal,2020,70.141
+PER,per,Peru,informal,2021,68.396
+PER,per,Peru,informal,2022,74.36
+PER,per,Peru,informal,2023,76.818
+PER,per,Peru,informal,2024,71.373
+PLW,plw,Palau,informal,2023,7.265
+POL,pol,Poland,informal,2019,9.213
+POL,pol,Poland,informal,2020,9.373
+POL,pol,Poland,informal,2021,10.569
+POL,pol,Poland,informal,2022,9.778
+POL,pol,Poland,informal,2023,7.672
+POL,pol,Poland,informal,2024,8.616
+PRT,prt,Portugal,informal,2019,4.996
+PRT,prt,Portugal,informal,2020,4.761
+PRT,prt,Portugal,informal,2021,6.972
+PRT,prt,Portugal,informal,2022,4.585
+PRT,prt,Portugal,informal,2023,4.526
+PRT,prt,Portugal,informal,2024,4.734
+PRY,pry,Paraguay,informal,2019,68.919
+PRY,pry,Paraguay,informal,2021,69.389
+PRY,pry,Paraguay,informal,2022,67.994
+PRY,pry,Paraguay,informal,2023,66.908
+PRY,pry,Paraguay,informal,2024,67.369
+PSE,pse,Palestine (State of),informal,2019,53.259
+PSE,pse,Palestine (State of),informal,2020,49.256
+PSE,pse,Palestine (State of),informal,2021,50.982
+PSE,pse,Palestine (State of),informal,2022,53.865
+PSE,pse,Palestine (State of),informal,2024,48.475
+ROU,rou,Romania,informal,2023,2.55
+ROU,rou,Romania,informal,2024,2.206
+RUS,rus,Russian Federation,informal,2019,19.278
+RUS,rus,Russian Federation,informal,2020,18.75
+RUS,rus,Russian Federation,informal,2021,19.161
+RUS,rus,Russian Federation,informal,2022,17.489
+RUS,rus,Russian Federation,informal,2023,17.184
+RUS,rus,Russian Federation,informal,2024,19.327
+RWA,rwa,Rwanda,informal,2019,83.239
+RWA,rwa,Rwanda,informal,2020,85.85
+RWA,rwa,Rwanda,informal,2021,87.137
+RWA,rwa,Rwanda,informal,2022,86.774
+RWA,rwa,Rwanda,informal,2023,86.777
+RWA,rwa,Rwanda,informal,2024,84.269
+SDN,sdn,Sudan,informal,2022,94.225
+SEN,sen,Senegal,informal,2019,90.177
+SEN,sen,Senegal,informal,2022,89.957
+SEN,sen,Senegal,informal,2023,92.725
+SEN,sen,Senegal,informal,2024,89.215
+SLV,slv,El Salvador,informal,2019,69.11
+SLV,slv,El Salvador,informal,2020,68.688
+SLV,slv,El Salvador,informal,2021,68.98
+SLV,slv,El Salvador,informal,2022,67.439
+SLV,slv,El Salvador,informal,2023,66.462
+SLV,slv,El Salvador,informal,2024,63.946
+SOM,som,Somalia,informal,2019,81.935
+SRB,srb,Serbia,informal,2019,18.68
+SRB,srb,Serbia,informal,2020,16.986
+SRB,srb,Serbia,informal,2021,17.985
+SRB,srb,Serbia,informal,2022,17.878
+SRB,srb,Serbia,informal,2023,17.837
+SRB,srb,Serbia,informal,2024,17.808
+SVK,svk,Slovakia,informal,2019,1.941
+SVK,svk,Slovakia,informal,2020,1.492
+SVK,svk,Slovakia,informal,2021,2.115
+SVK,svk,Slovakia,informal,2022,3.893
+SVK,svk,Slovakia,informal,2023,5.059
+SVK,svk,Slovakia,informal,2024,4.368
+SVN,svn,Slovenia,informal,2019,1.213
+SVN,svn,Slovenia,informal,2020,0.871
+SVN,svn,Slovenia,informal,2021,0.857
+SVN,svn,Slovenia,informal,2022,0.995
+SVN,svn,Slovenia,informal,2023,0.833
+SVN,svn,Slovenia,informal,2024,0.696
+SWE,swe,Sweden,informal,2019,3.302
+SWE,swe,Sweden,informal,2020,2.816
+SWE,swe,Sweden,informal,2021,2.55
+SWE,swe,Sweden,informal,2022,3.266
+SWE,swe,Sweden,informal,2023,2.944
+SWE,swe,Sweden,informal,2024,2.826
+SWZ,swz,Eswatini,informal,2021,51.483
+SWZ,swz,Eswatini,informal,2023,53.297
+SYC,syc,Seychelles,informal,2019,15.062
+SYC,syc,Seychelles,informal,2020,16.965
+SYC,syc,Seychelles,informal,2023,16.552
+SYC,syc,Seychelles,informal,2024,14.222
+TGO,tgo,Togo,informal,2022,92.343
+THA,tha,Thailand,informal,2020,62.964
+THA,tha,Thailand,informal,2021,63.315
+THA,tha,Thailand,informal,2022,63.631
+THA,tha,Thailand,informal,2023,62.581
+THA,tha,Thailand,informal,2024,63.168
+TLS,tls,Timor-Leste,informal,2021,80.572
+TON,ton,Tonga,informal,2021,97.228
+TON,ton,Tonga,informal,2023,59.206
+TUN,tun,Tunisia,informal,2019,36.899
+TUR,tur,Türkiye,informal,2019,35.242
+TUR,tur,Türkiye,informal,2020,31.419
+TUR,tur,Türkiye,informal,2021,29.887
+TUR,tur,Türkiye,informal,2022,28.099
+TUR,tur,Türkiye,informal,2023,27.307
+TUR,tur,Türkiye,informal,2024,27.71
+TUV,tuv,Tuvalu,informal,2022,20.095
+TZA,tza,"Tanzania, United Republic of",informal,2020,93.297
+TZA,tza,"Tanzania, United Republic of",informal,2024,90.777
+UGA,uga,Uganda,informal,2019,92.398
+UGA,uga,Uganda,informal,2021,94.479
+URY,ury,Uruguay,informal,2019,24.128
+URY,ury,Uruguay,informal,2020,21.585
+URY,ury,Uruguay,informal,2021,21.413
+URY,ury,Uruguay,informal,2022,22.128
+URY,ury,Uruguay,informal,2023,31.756
+URY,ury,Uruguay,informal,2024,28.541
+VNM,vnm,Viet Nam,informal,2019,69.676
+VNM,vnm,Viet Nam,informal,2020,69.231
+VNM,vnm,Viet Nam,informal,2021,70.363
+VNM,vnm,Viet Nam,informal,2022,68.546
+VNM,vnm,Viet Nam,informal,2023,67.661
+VNM,vnm,Viet Nam,informal,2024,67.032
+VUT,vut,Vanuatu,informal,2019,72.364
+WLF,wlf,Wallis and Futuna,informal,2019,35.992
+WSM,wsm,Samoa,informal,2022,51.515
+ZAF,zaf,South Africa,informal,2019,34.561
+ZAF,zaf,South Africa,informal,2020,31.349
+ZAF,zaf,South Africa,informal,2021,32.385
+ZAF,zaf,South Africa,informal,2022,34.501
+ZAF,zaf,South Africa,informal,2023,34.006
+ZAF,zaf,South Africa,informal,2024,34.815
+ZMB,zmb,Zambia,informal,2019,83.768
+ZMB,zmb,Zambia,informal,2020,84.28
+ZMB,zmb,Zambia,informal,2021,85.466
+ZMB,zmb,Zambia,informal,2022,85.066
+ZMB,zmb,Zambia,informal,2023,82.774
+ZMB,zmb,Zambia,informal,2024,82.732
+ZWE,zwe,Zimbabwe,informal,2019,88.018
+ZWE,zwe,Zimbabwe,informal,2021,88.426
+ZWE,zwe,Zimbabwe,informal,2022,88.163
+ZWE,zwe,Zimbabwe,informal,2023,87.998
+ZWE,zwe,Zimbabwe,informal,2024,85.003

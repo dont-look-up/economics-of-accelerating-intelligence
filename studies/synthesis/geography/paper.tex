@@ -1,0 +1,787 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={Who disappears when studies are linked?},
+  pdfsubject={SYN-G. Informal work, data coverage and the reach of income protection}}
+\captionsetup{hypcap=false}
+\paperhead{SYN \enspace / \enspace G}{Who disappears when studies are linked?}
+\renewcommand{\draftdate}{15 December 2026}
+\newcommand{\mt}[2]{\par\smallskip\noindent\begin{minipage}{\linewidth}\small
+  \setlength{\tabcolsep}{2pt}\captionof{table}{#1}\input{tables/#2.tex}\end{minipage}\par\smallskip}
+\newcommand{\heading}[1]{\par\smallskip\noindent\textbf{\color{sea}#1}\enspace}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\Smain}{S}
+\newcommand{\Snew}{R}
+\newcommand{\diff}{\mathcal D}
+\newcommand{\fn}[1]{{\small\sffamily\color{slate}#1}}
+\newcommand{\pct}{\%}
+\newcommand{\refs}[2]{\par\noindent\hangindent=1.3em\hangafter=1\textbf{#1}\enspace#2\par}
+\linespread{1.087}
+\begin{document}
+\opening{SYNTHESIS \quad G}{\fontsize{27}{30}\selectfont Who disappears when studies are linked?}
+{Informal work, data coverage and the reach of income protection}
+{Exploratory draft 0.2 \enspace / \enspace \draftdate}
+
+\noindent Germany and India both have a record for unemployment benefits in
+2022. The United States and Brazil have one for 2021. A rule that admits only
+recent benefit records keeps the first two countries and loses the other two.
+Can that editorial decision change which income support system looks better
+in a study of labor displacement?
+
+We link four sets of economies with data on artificial intelligence (AI) use,
+occupational exposure, electronics production and unemployment protection.
+The 47 economies in common account for 52\% of world employment and 69\% of
+world GDP. No economy classified as low income qualifies. A stricter screen retains 27.
+A benefit record's date alone accounts for the difference.
+
+\begin{center}
+\input{tables/intervals.tex}
+\captionof{figure}{Share of a unit income loss restored in month one, formal
+delivery minus portable delivery, in percentage points. The first row uses 26
+aggregate restrictions. The other rows use 84, including overlapping groups.
+Intervals cover feasible allocations under each reconstruction.}
+\end{center}
+
+\noindent At equal displacement risk and a fixed budget, the basic population
+margins leave the ordering open. Adding compatible labor aggregates makes
+formal delivery restore more income in the 47 economies and less in the 27.
+The 20 removed economies have more formal work. The advantage reverses
+even though every worker faces the same hypothetical loss in both calculations.
+Portable payments still reach more people in both groups. Even the
+sign of a supply-chain calculation changes when reporting results for the
+same 47 economies.
+
+\statement{Why the distinction matters}{The signs require assumptions about
+how the aggregate groups were constructed, who loses work and how payments
+are financed. We show which margins suffice, how far they can move and why
+some national rates cannot be imposed at the same time. The exercise does
+not identify the effects of AI or the effectiveness of existing benefits.}
+
+\minor{\statusline\quad Source records, exact certificates and an interactive
+comparison accompany the manuscript.}
+
+\newpage
+\section{Where can we ask all four questions?}
+\label{sec:gates}
+\noindent A reader may want to know where a technology is being used,
+which workers might be affected, how production transmits a price change
+across borders and how income losses might be covered. Each question has
+its own natural population. Requiring all four records in one place changes
+that population. The resulting intersection is useful for designing fieldwork.
+Its prevalence alone cannot justify reporting a joint effect.
+
+\mt{What remains after each requirement? Direct sums of available 2024
+levels as percentages of published world totals. Both worker columns refer
+to employed people. The fourth weight uses an earlier model issue.}{gates}
+
+\heading{What counts as a record?}
+A denotes an economy in Microsoft's second-quarter 2026 use series in
+WP01-G. X requires the primary occupational exposure measure in WP01-X,
+with medium or high reliability. T requires 2022 employment coefficients
+for all three sectors in the production accounts of WP05-I. U requires a
+national entry in ILOSTAT for unemployed people receiving unemployment
+benefits, SDG 1.3.1, in 2019--24. A reported zero qualifies. We take the
+latest recorded year within that window. Historical comparison H requires
+a common five-year window for personal computers and farm tractors in
+SYN-H. Joined letters mean intersection. A is a reporting flag here. The
+series' autonomous task share $A_{rt}=\sum_j w_{rj0}a_{rjt}$ and its rate of
+change are unobserved in these comparisons.
+
+\heading{Why use these restrictions?}
+The four-way overlap $S$ allows each contemporary question to be raised.
+The recent set $R$ also excludes A labels sharing earlier estimates, requires X
+dated 2019--25, and shortens U to 2022--24. Neither of the first two rules
+removes any member of $S$. H drops only Myanmar from $S$. A matching
+year, industry, person, shock or entitlement does not follow from a matching
+country name. Table~1 gives the cost of asking more questions, with no
+requirement that all studies use the most restrictive sample.
+
+\minor{The 107-place AX comparison was known from WP01-X. All 32
+subsets of A, X, T, U and H are in \file{coverage.csv}. The pre-join correction
+in \file{clarification.md} identifies the historical devices and excludes six
+low-reliability occupational records.}
+
+\newpage
+\section{Who is missing?}
+\noindent The unit is a publisher's reporting area. We take the union of the
+WP01-G frame, the labor model's 189 areas and named labels in X, T and H.
+Six additions bring the frame to 225. Separate entries for mainland China,
+Hong Kong, Macao and Taiwan remain distinct. We join the Channel Islands
+and Kosovo code variants by name and scope. Totals and the production
+system's residual region never become countries. Ambiguous and unmatched
+labels stay visible in the record.
+
+\mt{Geographic distribution of $S$ and $R$. Work and GDP give percentages
+of known levels within the row. The last column shows the largest measured
+workforce missing from $S$. The last three rows overlap the first thirteen.}{regions}
+
+\noindent China, South Korea and Canada have AI use, supply and benefit
+records but lack primary X. Bangladesh has X and appears in the production
+system but lacks a complete employment outcome there. Ethiopia and Kenya
+are outside that system. Nigeria and Senegal have production records and
+low-reliability X values. Relaxing only that quality rule admits both, the
+only additions to $S$. In Latin America and the Caribbean six places carry
+three quarters of known employment. Costa Rica is the one economy lost
+when adding U to AXT.
+
+The Middle East row combines ILO Arab States, Iran and Israel. Only Israel
+qualifies. Adding Türkiye and Northern Africa raises the count to four.
+World Bank regions define Latin America and the Caribbean and
+sub-Saharan Africa. The ILO's eleven-place group defines South-Eastern Asia.
+Only Indonesia survives the date restriction there. No sums in the paper
+combine the three overlapping groups with the partition above them.
+
+\minor{Area-by-area reasons are in \file{frame.csv}. Largest covered and
+omitted cases were selected by known employment within each group, before
+using the outcomes. Missing national weights limit those comparisons.}
+
+\newpage
+\section{Selection along eight economic dimensions}
+\noindent How many places qualify and how much employment do they
+represent? The two answers need not move together. India accounts for
+much of the weight in several groups that retain few countries. Other
+evidence on AI exposure already suggests that digital access can separate
+occupational potential from actual use (Gmyrek, Winkler and Garganta,
+2024). Here missing production and income protection records add further
+selection.
+
+\mt{Coverage of the 47 within each stratum. Counts show kept / available.
+Work is the percent of each group's measured employment kept. A named
+condition goes first, the remainder with data second. Unknowns stay separate.}{strata}
+
+\noindent The age split compares places with at least 25\% below age 15 to
+those with at least 15\% aged 65 and above. No place satisfies both. Thirteen
+of the 56 meeting neither condition qualify. Youth employment instead
+uses the share aged 15--24 among employed people. Its contrast is smaller.
+Only Pakistan qualifies among 41 places where at least half the surveyed
+firms report outages. Household access says little about power reliability
+or the capacity available to a data center.
+
+Service exports are relative to goods and services exports. ICT services are
+relative to all services. A net payer for intellectual property (IP) may pay
+for trademarks and franchises. Comparing inward with outward foreign
+direct investment (FDI) stocks also captures intra-group debt and financial
+centers. Neither proxy locates the owners of AI profits. The final six rows
+use alternative quantities, denominators or populations. Injury protection
+and survey-based social insurance cannot substitute for U.
+
+\statement{The price of complete profiles}{Requiring all eight primary
+dimensions leaves 37 of the 47 places, with 77.1\% of their employment
+and 46.9\% of their GDP. The United States lacks a national informal rate
+in the chosen file. Requiring 2024 entries throughout leaves no case, since
+U has no observation for that year in this release.}
+
+\newpage
+\section{Whose world is in the denominator?}
+\noindent Relative to published world totals, the linked sample appears much
+more complete in value than in employment. This is particularly sensitive
+to the United States. Table~1 uses the same denominator after a record
+disappears. Replacing that denominator changes the question.
+
+\heading{Remove a record, or remove an economy?}
+Removing only the US record from $S$ leaves 43.09\% of world GDP against
+47.39\% of world employment. The usual ordering reverses. If we instead
+ask about the rest of the world, the very same numerator covers 58.41\%
+of non-US GDP and 49.75\% of non-US employment. China is already absent.
+Simply erasing its weight from the denominator raises the employment
+fraction from 52.14\% to 65.73\%. With the world held fixed, losing India
+reduces that fraction to 35.85\%. Losing all G7 members leaves 41.85\% of
+employment but just 26.86\% of output. The places outside the G7 remain
+economically heterogeneous. Equal weight per label gives just $47/225$.
+
+\heading{Keep unassigned weight visible.}
+The 217 measured populations sum to 8.117 billion. The World Bank world
+total is 8.141 billion. Two hundred current-dollar GDP entries sum to
+USD~110.62 trillion against USD~111.67 trillion. The corresponding 175
+ILO estimates of employment sum to 3.501 billion against 3.571 billion.
+These are differences between published accounts. In particular the gaps
+in residents and GDP do not identify a value for any particular omitted
+economy. Even when the whole benchmark changes to the sum of named
+values, $S$ still covers 69.98\% of GDP and 53.18\% of employment.
+
+For employment we can use separate regional totals. Where a row lacks
+countries, keep their residual workforce available to any missing member
+of that row. For A alone, this puts the later model's employment coverage
+between 98.31\% and 98.91\%, above its direct 97.42\%. With X added
+the range is 67.32--67.85\%. For $S$ all 47 national levels are present.
+Both endpoints then agree with direct coverage to five decimals.
+
+\heading{Assign losses without choosing the order.}
+For each restriction we average the known mass it removes over all 24
+orders of A, X, T and U. Equivalently, if a place fails $k$ restrictions, each
+is first to drop that place in $1/k$ of the orders. X accounts for 29.08
+percentage points of world employment, T for 16.23, U for 0.31 and A for
+0.28. The 1.96 points without a national weight stay unassigned. By count
+T removes the most, averaging 97.7 labels against 39.2 for X. The identity
+describes where records run out. It cannot value the research gained by
+collecting one more national series.
+
+\mt{Losses attributed to reporting requirements. Count is the mean number
+of labels lost, range gives the smallest and largest losses over the 24 orders.
+Masses are points of the corresponding published world total.}{loss}
+
+\minor{Sources are WP01-G's 2024 World Bank levels and its November 2026 ILO issue.
+The earlier model used below has 3.558 billion workers. Its coverage for
+$S$ is 51.89\%. The two vintages remain separate throughout.}
+
+\newpage
+\section{A fixed loss and two ways to respond}
+\label{sec:policy}
+\noindent Take an income shortfall of one unit per displaced worker for a
+month, with ten percent of employment displaced. Equal proportional risk
+gives the same mix of formal and informal work among displaced people as
+among all workers in the population under consideration. This experiment
+in WP06-C holds the displacement total fixed to isolate the delivery problem.
+It cannot say whether faster adoption would produce that total.
+
+Let $x$ be the formal share among displaced workers. A system paying
+through formal employment reaches 80\% of formal workers by the end of
+month one and none of the informal workers. A portable system reaches
+half of both groups. These numbers are assumptions. The difference in
+timely reach, per displaced person, is
+\begin{equation}
+ D_{\mathrm{reach}}(x)=0.80x-0.50 .
+\end{equation}
+Formal delivery reaches more people only above $x=5/8$. Income restored
+can rank the two systems differently. Give each a budget $B$ per displaced
+person, financed from rents outside the affected group and unchanged by
+the experiment. Including administration, delivering one unit costs 1.05
+through formal employment and 1.20 through portable support. Cap each
+person's payment at the loss, reduce it equally among those reached when
+funds bind, and return unused funds. The difference in total relief divided
+by the aggregate shortfall is
+\begin{equation}
+ \diff(x,B)=\min(0.80x,B/1.05)-\min(0.50,B/1.20).
+ \label{eq:relief}
+\end{equation}
+
+\heading{Two thresholds, two criteria.}
+At $B=0.40$, portable support always restores a third of the loss. Formal
+delivery restores more if $x>5/12$, with an upper advantage of $1/21$.
+At $x=0.45$, for example, formal delivery can pay 36 people out of 100 in
+full. Portable delivery pays 50 people two thirds each. If a policymaker
+cares about the number receiving any payment, the second ranks first.
+If the criterion is total income replaced, the first ranks first. A welfare
+ordering would also require needs, consumption responses, timing,
+incidence of the financing and who receives the transfers.
+
+\heading{A benchmark requiring no link.}
+The November 2024 ILO world model puts informal employment near 2.056
+billion of 3.558 billion. With $x=42.2084\%$, portable support reaches
+16.23 percentage points more people, while formal delivery replaces 0.43
+points more income. The latter falls below the one-point material contrast
+specified here. The missing information is the division of that workforce
+across the places studied jointly.
+
+\statement{What U can do}{The benefit series selects reporting places.
+Its denominator is unemployed people. It supplies no estimate of the
+probability that a newly displaced worker receives money within a month.
+Neither 0.80 nor 0.50 is inferred from it.}
+
+\newpage
+\section{How much composition follows from geography?}
+\label{sec:geometry}
+\noindent Let $E_j$ denote modeled employment in economy $j$, $I_j$ informal
+work and $F_j=E_j-I_j$ the remainder. We use the 2024 reference year of
+the ILO model labeled November 2024, with age 15 and over, total sex.
+This issue supplies compatible aggregate informal totals and employment
+weights. Some inputs were projections. The country entries give 184
+employment levels for 189 members. Lebanon, the occupied Palestinian
+territory, Sudan, South Sudan and Ukraine account for the five absences.
+None belongs to $S$. No country-level informal vector is required.
+
+\heading{Auditing the rows.}
+We first use 20 disjoint subregions. Published employment, youth employment
+and unemployment reconcile with the proposed membership up to rounding
+or a nonnegative balance for missing levels. Printed informal rates for all
+87 aggregates agree with their levels within 0.0005 percentage point.
+Subtracting paired income groups that include and exclude China and India
+isolates these two economies. Their employment levels agree to one person.
+The independent-looking world group excluding both differs in informal
+employment by one person from the same subtraction. It is another view of
+the same model. Split the two Asian subregions accordingly to obtain 22
+disjoint rows. Normalize complete rows' country levels proportionally to the
+row total. Retain unnamed mass within incomplete rows.
+
+\heading{A sharp interval.}
+In a row of size $E=F+I$, suppose the selected places can contain any total
+between $a$ and $b$. Its limits include, respectively, none or all of a missing
+balance when both assignments are possible. For the selected part of the
+row the following pairs are feasible at once within each line.
+\begin{align}
+ (F_{\min},I_{\max})&=(\max(0,a-I),\ \min(b,I)),\\
+ (F_{\max},I_{\min})&=(\min(b,F),\ \max(0,a-F)).
+\end{align}
+To attain the first line, choose the selected mass closest to $I$ in $[a,b]$,
+fill it with informal workers first and assign the residual to the rest of the
+row. Exchange roles for the second line. No allocation can improve either
+component because neither status can exceed its row total. Across disjoint
+rows the constructions coexist. Sum each line, then divide its formal count
+by its own total. The complementary population receives the remaining
+counts under that same allocation.
+
+For example, seven selected South-Eastern Asian economies account for
+314.035 million of the row's 342.305 million workers. With 240.823 million
+informal workers in that row, the selected places must have at least
+73.212 million formal workers. At most they can account for the row's
+101.482 million formal workers. No employment data are missing there.
+
+\heading{The first result.}
+With the world margin alone, the formal share in $S$ can range from zero
+to 81.35\%. Twenty rows narrow this to 34.64--53.01\%. Splitting China
+and India raises the floor to 40.55\%. The sample may contain 49.85--65.16\%
+of the world's formal workers and 42.19--53.37\% of its informal workers.
+Portable delivery leads on reach, but the funded gap still ranges from
+$-0.89$ to $+4.76$ points. In $R$ the formal share ranges from 23.29 to
+45.90\%. Neither funded ordering follows yet.
+
+\newpage
+\section{What the overlapping totals add}
+\label{sec:lp}
+\noindent The first result leaves out information. An economy can appear
+in a continent, an income group and a trade grouping simultaneously.
+Insisting on a single vector of country totals across those rows changes the
+answer. We developed this extension after seeing the ambiguity.
+
+For each group $g$ with a maintained set of members, impose
+\begin{equation}
+ \left|\sum_{j\in g} E_j-\bar E_g\right|\leq\tfrac12,\qquad
+ \left|\sum_{j\in g} I_j-\bar I_g\right|\leq\tfrac12,\qquad 0\leq I_j\leq E_j .
+\end{equation}
+Bars denote printed levels converted to people. Also impose a half-person
+interval for each of 184 national employment levels. The five missing
+employment levels are free subject to these constraints. Half ties are
+included. The underlying estimates are continuous. For sample $K$ with
+positive total employment, optimize $x_K=1-I_K/E_K$. To check a proposed
+upper bound $p/q$, maximize $(q-p)E_K-qI_K$. Reverse the sign to check
+a lower bound. A feasible vector and a nonnegative weighted sum of the
+constraints certifying a maximum of zero establish each endpoint exactly.
+
+\mt{Formal shares $x$ in percent and funded differences $D$ in points at
+$B=0.40$. Rows count aggregate pairs of employment and informal totals.
+The 43 and 76 specifications each extend the core in a different way.}{bounds}
+
+\noindent The 26 core pairs comprise the 20 regions, world, world excluding
+both large Asian economies and four income rows identifying the two
+subtractions. They admit rounding at the source. The 43 add broader
+geographies and international groups, omitting most income splits. The
+76 retain location and income restrictions without political groupings.
+The 84 use both. The two signs already differ with 76. The one-point
+criterion in both samples holds with 84 rows. The 43 and 76 variants each fail
+that stronger test.
+
+In the 84 reconstruction, every feasible allocation puts $S$ above
+$5/12$ and $R$ below. The other 142 areas in the labor model have
+$x$ between 33.13 and 41.24\%, also below the threshold. Their funded gap
+is $-6.83$ to $-0.34$ points. These are marginal intervals. One cannot
+combine arbitrary endpoints for nested or complementary sets. The sign
+statement holds simultaneously because it is true for every feasible vector
+in the same system.
+
+\minor{The 84-pair model uses 378 nonnegative variables and 709
+inequalities after translating known employment by its lower bound.
+Independent substitution checks of all four endpoints are in \file{review/dual.md}.}
+
+\newpage
+\section{How credible are the proposed memberships?}
+\label{sec:rosters}
+\noindent A numerically exact bound can describe the wrong population.
+We did not find an immutable list assigning every economy to each group
+in the historical model. Instead we make the reconstruction testable.
+Membership must be consistent with published totals for employment,
+unemployment and employed people aged 15--24. A joint optimization
+also checks all candidate restrictions for each quantity. Empirical
+agreement with these totals cannot rule out other assignments or common
+errors in the release.
+
+\heading{An income classification with a date.}
+Applying the ILO website's income groups to the November 2024 issue passes
+all three individual checks for 52 of 87 labels. The contemporary World Bank
+frame, assigning Taiwan to high income and Western Sahara to lower
+middle, passes 59. Reversing the two subsequent annual reclassifications
+to approximate July 2024 raises that number to 76. The ILO web group's
+upper-middle assignment for Venezuela, in place of the contemporary
+lower-middle one, raises it to 84. We retain that hypothesis for the extended
+calculation. These choices were checked after the first comparisons. They
+do not change the current-income splits used in Table~3. They are important even for the
+hand calculation below. Moving Venezuela into the lower-middle group,
+for example, would make the proposed membership of row 28 inconsistent
+with its printed employment by about 10.5 million.
+
+\heading{International groups.}
+The proposed memberships include the 27 EU members and the former 28,
+G7, ten ASEAN countries, APEC, the Arab League, CARICOM and the
+original five BRICS members. We intersect each list with the labor model's
+universe. The five-member BRICS specification fits the published levels
+while a nine-member alternative fails. A current membership list could thus
+change the accounting even with perfectly transcribed labor totals.
+
+\heading{Three rows stay outside.}
+The G20 aggregate exceeds the employment of its 19 individual countries
+plus the rest of the EU by about 537 million. A group also including the
+African Union, omitting Western Sahara, fits. The MENA row fits the
+Arab States and Northern Africa with Iran added and Western Sahara
+removed. Both are statistical hypotheses investigated after inspecting the
+gaps. They imply nothing about political status.
+
+The third discrepancy resists a substantive explanation. World employment
+minus the five-country BRICS total minus the reported world excluding
+BRICS leaves 1,882,174 people in 2024. The residuals for unemployment and
+youth employment are 117,989 and 661,633. All three coincide with the
+Central African Republic's levels. Each difference stays within one person
+in every year from 2004 through 2026. These are years of the same issue,
+including projections. Neither the coincidence nor a feasible subtraction
+identifies the reason. We keep this row only as the final algebraic stress.
+
+\statement{An audit trail for the conjectures}{The dated notes distinguish
+the preselected tests from membership searches prompted by discrepancies.
+The 86 and 87 variants leave the central signs unchanged. Dropping all
+supplementary margins restores the ambiguity.}
+
+\newpage
+\section{A short proof without an optimizer}
+\label{sec:short}
+\noindent How much of the answer depends on geography reconstructed
+after the first comparison? We tried each of the 58 supplementary pairs
+alone with the core 26. None forces a positive gap in $S$. One suffices for
+a negative gap in $R$. A carefully chosen pair suffices for $S$, so two is
+its minimum. Here are inequalities a reader can check from a few printed
+rows. Subscripts on aggregate quantities abbreviate ILO row codes, so
+$I_{44}$ means informal employment in X44.
+
+\heading{An upper bound on informal workers in $S$.}
+India contributes $I_{03}-I_{99}$. Add Central, South and Northern America,
+South-Eastern Asia, the four European subregions and Western Asia.
+Include high-income Asia and the Pacific (44) to cover Japan and Australia.
+Subtract lower-middle Latin America and the Caribbean (28). Bolivia,
+Honduras and Nicaragua are outside $S$ and are already counted. Haiti,
+also outside, needs its employment added back as an upper bound. Use total
+employment for Egypt, Tunisia and Pakistan as well. Thus
+\begin{align*}
+ I_S\ \leq\ & I_{03}-I_{99}+I_{32}+I_{33}+I_{34}+I_{54}
+                    +I_{67}+I_{68}+I_{69}+I_{70}\\
+ & + I_{79}+I_{44}-I_{28}
+       + E_{\rm EGY}+ E_{\rm TUN}+ E_{\rm PAK}+ E_{\rm HTI}.
+\end{align*}
+For each country replace its employment term on the right by its informal
+count. The coefficient of that count then weakly exceeds the country's
+selection indicator. This proves the bound, including overlaps.
+The right side is at most $1{,}068{,}261{,}606+8.5$. Employment is at
+least $1{,}845{,}950{,}036-23.5$. Hence $x_S\geq42.1294\%$.
+
+\heading{A lower bound on informal workers in $R$.}
+For five disjoint rows use every worker outside $R$ as potential informal
+capacity. The remainder must be in $R$. This gives
+\begin{equation}
+ I_R \ \geq\! \sum_{g\in\{10,32,52,56,79\}}\!(I_g-E_g+E_{g\cap R})
+       \ \geq\ 671{,}961{,}470-8.5 .
+\end{equation}
+The selected places in those rows are Egypt, Mexico, Indonesia, India and
+Pakistan, and Israel and Türkiye, respectively. Row 52 contains Fiji,
+Indonesia, Malaysia, Thailand and Tonga. With $E_R$ at most
+$1{,}148{,}491{,}324+13.5$, the formal share is at most 41.4919\%.
+
+\statement{What the short proof buys}{These inequalities put the two samples
+on opposite sides of $41\tfrac{2}{3}\%$ without international clubs or the
+three disputed groups. They guarantee gaps of only 0.37 and 0.13 points
+in the indicated directions. The larger lower bounds in Figure~1 require
+the additional restrictions.}
+
+\minor{All terms, signs and rounding budgets appear in \file{signed_terms.csv}.
+The pair was chosen after the results. See \file{single.csv} for all 58 trials
+and \file{small.csv} for the later selected combinations.}
+
+\newpage
+\section{A date is a selection rule}
+\noindent We specified the comparison of 2019--24 with 2022--24 before
+the first join. The intermediate dates and the decision to exclude zeros
+below are follow-ups. Every row changes who enters an otherwise identical
+exercise. No entry estimates the effect of a reform over time.
+
+\mt{Requiring later benefit records, discarding reported zeros or changing
+the data requirement. All rows use the same 84 proposed memberships.
+Shares in percent and gaps in percentage points.}{dates}
+
+\noindent The date cutoff removes 20 economies with at least 62.64\%
+formal employment between them. It leaves Germany and India in, while
+dropping, among others, the United States, Brazil, Japan and the Philippines.
+Just one place, Greece, has a 2023 record among the 47. Excluding India
+from the recent sample restores the formal advantage on funded relief.
+Accepting all occupational quality categories in the original window adds
+Nigeria and Senegal. The formal advantage in $S$ then becomes uncertain.
+Requiring a national informal rate also leaves both signs possible.
+
+\heading{What does a zero measure?}
+Seven of the 47 report zero for U. India, Indonesia, Pakistan, Egypt,
+Myanmar, Peru and Singapore together account for 884.91 million workers,
+47.53\% of employment within $S$ in the later model. Deleting them changes
+the reach comparison itself. Under the maintained margins, formal delivery
+now reaches at least 5.20 points more people. This selects on a benefit
+statistic, a different question from requiring a record.
+
+In 2022 the reported U ratio is zero in India and 100\% in Germany. Neither
+implies a probability for a new claim. WP06-C documents payments under an
+Indian scheme in fiscal 2023--24. Admitted claims in a later period do not
+contradict a printed zero in the earlier ratio. Differences in denominator,
+timing, scope and rounding matter. A data rule equating zero to missing
+would conceal precisely this distinction.
+
+\newpage
+\section{When the comparison breaks}
+\label{sec:stress}
+\noindent Shift risk toward formal workers by a common factor $k$, holding
+expected worldwide displacement at 10\%. If $f$ is the formal share in a
+population, the formal fraction among its displaced workers becomes
+\[
+ x(f,k)=\frac{kf}{kf+1-f}.
+\]
+The common scale of both risks cancels within each sample. With world
+share $f_W$ the informal risk is $0.10/(1-f_W+kf_W)$. Both risks are
+feasible throughout $k\in[1/3,3]$. Crossing a threshold $t$ requires
+$k=t(1-f)/(f(1-t))$. The order changes first where the observed bound
+lies closest to the threshold.
+
+\heading{A narrow range for a large effect.}
+Use the lowest possible share in $S$ and the highest in $R$ to guarantee
+opposite signs throughout. At $B=0.40$ this requires $k$ between 0.94267
+and 1.12075. For gaps of at least one point the range narrows to
+0.99221--1.06432. Varying $B$ alone at equal risk gives a sign interval of
+0.37368--0.41384 and a one-point interval of 0.38568--0.40184.
+The bounds are rounded. Sign intervals exclude ties. At their exact
+one-point limits the materiality test holds weakly. With free targeting
+of the same ten percent loss, either status alone could absorb all losses
+in either sample. No ranking survives that freedom.
+
+\heading{Which aggregate counts must be trusted?}
+In an additional stress, allow each movable informal count to differ from
+its printed value by half a person plus $d\bar E_g/100$. Keep membership
+and the employment constraints fixed. Minimize $d$ subject to an adverse
+gap, separately for each sample. A tie requires $x_S\le5/12$ or
+$x_R\ge5/12$, respectively. For the one-point boundary shift the first
+threshold up by $0.01/0.80$ and the second down by the same amount.
+
+\mt{Smallest common allowance $d$, in points of each row's informal rate,
+at which the indicated boundary becomes attainable.}{slack}
+
+\noindent Holding the core counts fixed is a strong restriction. When they
+can move too, just 0.0415 point of coordinated error can take the formal
+advantage below one point in $S$. A tie still takes 0.677 point. These are
+adversarial distances in a specific model of error. Their probabilities are
+unknown. They do not cover a reassignment of countries.
+
+\minor{In the initial 22 rows, doubling risk outside the 47 for both statuses
+puts the worldwide gap between $-2.59$ and $+0.90$ points. Halving it
+gives $-0.02$ to $+3.39$. Worldwide expected displacement stays at 10\%.}
+
+\newpage
+\section{Why filling in national rates fails}
+\label{sec:mismatch}
+\noindent A natural objection is that many countries publish the fraction of
+employment that is informal. Could the observed rates pin down the model's
+country composition? Let $r_j$ be a national SDG 8.3.1 share. For a common
+allowance $h$ in points impose
+\begin{equation}
+ \max(0,r_j-h/100)E_j\le I_j \le\min(1,r_j+h/100)E_j
+\end{equation}
+where the country has measured employment and a rate in the chosen
+window. Other countries retain their original capacities. We test every
+country available to the model, including countries outside $S$.
+
+\heading{How far apart are the two accounts?}
+The minimum compatible allowance on a 0.001-point grid is 1.190 points
+for latest 2019--24 records and 0.546 for 2024 alone under the basic 22
+rows. With 84 aggregate pairs, both minima rise to 14.773 points. Even
+ten points fail. With twenty points the 47-country formal share is
+44.09--50.12\% using latest records and 43.92--50.28\% using 2024 alone.
+These are conditional restrictions on comparability. A successful fit does
+not certify any country's modeled share.
+
+\heading{A contradiction concentrated in one place.}
+In the proposed reconstruction the upper-middle group of Eastern Asia
+(47) comprises China and Mongolia. The world excluding both China
+and India (98) and the India subtraction imply
+\begin{equation}
+ I_{\rm MNG}=I_{47}-I_{01}+I_{98}+I_{03}-I_{99}
+         \quad\text{within } 2.5 \text{ people of }566{,}569 .
+\end{equation}
+Group employment less China's lower bound caps Mongolian employment
+at 1,351,356. The inferred informal share is at least 41.92577\%.
+The later national file reports 27.153\% in 2024, down from 41.892\%
+in 2023. The agricultural series moves from 92.832\% to 60.073\%.
+Mongolia's statistics office also reports a weight revision for earlier years.
+These facts cannot apportion the discrepancy among a survey change,
+revisions, composition, economic change and projection error.
+
+\heading{Change the release.}
+Removing Mongolia from the national-rate restrictions lowers both minima
+to 2.005 points. In an earlier archive whose Mongolian total ends in 2023,
+the two minima are 2.003 and 1.896. Only 22 national entries for 2024
+appear in that archive, against 70 in the later one. Within $S$ the count
+rises from nine to 32. All 445 year-by-place U entries coincide across the
+two extracts. The date experiment survives that check. The disagreement
+in informal work is acutely dependent on the release.
+
+The SDG metadata describe imputation for regional informal employment
+using statistical relationships across countries. The national series can
+differ in reporting standards and reference periods. Treating every national
+number as an exact constraint on the older projections fails in an economy
+outside the 47. The conflict enters through overlapping aggregate totals.
+
+\minor{The two extracts are transformations of ILOSTAT. They cannot
+independently validate the labor model. Exact contradictions and feasible
+vectors appear in \file{certificates/}, with the vintage tests reported separately.}
+
+\newpage
+\section{The same production network, two signs}
+\label{sec:chain}
+\noindent The benefit calculation turns on population composition. A second
+test uses signed changes along a supply chain. WP05-I traces a representative
+USD~1 million basket of computers, electronic and optical products in US
+fixed investment through 243 production nodes. Suppose US production
+of these goods uses one fifth less direct labor at unchanged wages, with
+full pass-through and fixed intermediate input coefficients. Final buyers
+can switch origins with elasticity $\sigma$. Expenditure on the basket stays
+fixed. Every price, order and supply link is identical across reporting sets.
+With initial spending shares $b_j$ and relative prices $p_j$, the new share
+is $b_j p_j^{1-\sigma}/\sum_h b_h p_h^{1-\sigma}$. Production responds
+through the unchanged input matrix.
+
+\mt{Change in persons engaged and employee compensation (thousand
+current USD) per initial USD~1 million, by base year and origin elasticity.
+Each 47 column reports $S$. The other totals cover all producers with the
+respective labor record. Asterisks mark differences in sign at $\sigma=1,8,12$.}{chain}
+
+\noindent In 2022 at $\sigma=1$, fixed origin expenditure shares buy more
+physical output at lower prices. The US requirement falls by 0.12419 person.
+Across 68 origins the increase elsewhere offsets that fall. Among the 47 it
+does not. Adding China's 0.05183 alone changes the sum from $-0.05075$
+to $+0.00108$. Restoring every omitted origin except China leaves
+$-0.03293$. In 2019 both totals fall. At $\sigma=8,12$ in both years,
+employee compensation rises within $S$ and falls across 80 origins.
+
+\heading{Is one location decisive?}
+For each of the five sign changes, add all omitted contributions opposing
+the wider result, together with China's contribution. This still recovers
+the wider sign. Conversely even the best subset of the other omissions
+cannot recover it alone. Thus for every reporting set containing $S$ inside
+the measured universe, the wider sign occurs exactly when China enters
+in those five cases. China fails X alone. Dropping Morocco leaves all five
+contrasts. The restriction to supersets matters. Dropping the United States
+from both reporting sets removes the 2022 employment reversal at one.
+
+\minor{The numbers are modeled requirements at specific elasticities.
+The counterfactual changes production once. Reporting a subset neither
+severs links nor establishes worldwide net employment or observed AI effects.}
+
+\newpage
+\section{Which conclusions can travel?}
+\noindent A strict common sample can be defensible. Comparing the same
+set of countries avoids attributing an aggregate difference to an economic
+mechanism when the two sides cover different places. Requiring recent
+records may reduce the error from obsolete institutions. Admitting unreliable
+occupation data to gain coverage could make the exposure measure worse.
+Nothing here shows that wider always means better.
+
+\heading{The cost of that defense.}
+A comparison within the recent sample can be internally consistent even
+as it selects only 27\% of output and excludes every low-income economy.
+Two distinct problems then arise. The delivery exercise loses part of the
+formal workforce when earlier records are discarded. The production
+exercise loses one large signed contribution when an unrelated occupational
+record is required. Better estimates inside the selected sample alone cannot
+settle either issue.
+
+Das and coauthors (2013) study how the geography of published research
+varies across countries. Allcott (2015) treats the choice of where a program
+runs as a threat to generalization. Pritchett and Sandefur (2015) emphasize
+the role of local context in transporting experimental results. Here the
+selection is observable as an editorial operation across data products. The
+accounting follows the logic of bounds for ecological inference
+(Duncan and Davis, 1953). Overlapping counts restrict feasible allocations.
+We do not recover missing individual associations.
+
+\heading{Why a causal reading fails.}
+Before a shock, occupational structure, administrative capacity and
+infrastructure can jointly determine measurement and exposure.
+Anticipated change can already affect recorded use and hiring. Afterwards,
+employment losses affect registration for benefits and future reporting.
+Cross-border sourcing affects income outside adopting economies, feeding
+back into orders. Restricting attention to economies observed at all stages
+can induce dependence through reporting itself. Country fixed effects or
+a common income control cannot recover absent groups. With no observed
+joint treatment and response, sampling intervals, power calculations and
+significance tests would describe a different exercise.
+
+\heading{What would change the assessment?}
+A dated membership file and matched revisions could overturn the
+84-group reconstruction. Comparable information on who loses work and
+when cash arrives could move the risk ratio or the program parameters far
+outside the sign interval. Linked firm and worker data covering supplier
+origins could test the assumed response to prices. The most informative
+next measurements depend on the question. For the payment calculation
+they include first-month losses by status in India. For the production
+comparison they include employment at Chinese suppliers and better
+occupation data in the missing origins.
+
+\statement{Implication for this series}{Keep the countries needed for each
+mechanism in its own account. Show the shared set as a second estimate
+with a labeled denominator. Carry only the conclusions that survive the
+intended population, the defensible measurement assumptions and a
+specified incidence model.}
+
+\newpage
+\section{Sources and reproducibility}
+\noindent The companion register \file{sources.md} gives precise versions,
+coverage, rights, corrections and access limits. Data and methods were
+reviewed on 15 December 2026 UTC. The archive stores calculations,
+selections and source identifiers. It does not contain individual records.
+
+\subsection{Statistical record}
+\refs{Labor model.}{International Labour Organization, ILOSTAT,
+November 2024 modeled estimates. Employment and unemployment by sex
+and age, informal employment by sex, level and rate. Older release labels
+dated May 2025. The ILO country-grouping table and World Bank fiscal
+years 2025--27 classification notices inform the membership tests.
+See \file{inputs/releases.csv}, \file{roster_trials.csv} and \file{hypotheses.csv}.}
+\refs{National rates.}{UN Statistics Division, SDG metadata for indicators
+1.3.1 and 8.3.1, sections 2 and 4. ILOSTAT country series in the July 2025
+and February 2026 Open Numbers archives. National Statistics Office of
+Mongolia, informal employment table and note on 2019--23 weighting.}
+\refs{Other profiles.}{World Bank, World Development Indicators, including
+Enterprise Surveys, ASPIRE, UN demographic and IMF balance-of-payments
+inputs. IMF, \emph{Balance of Payments and International Investment Position
+Manual}, sixth edition, paragraph 10.137 and accompanying direct investment
+guidance. UNCTAD, \emph{World Investment Report 2025}, annex table 2.
+Only derived directional categories of inward and outward stocks are used.}
+\refs{Series evidence.}{WP01-G and WP01-X supply use and occupational
+flags. SYN-H supplies historical windows. WP05-I supplies counterfactual
+responses derived from OECD ICIO and labor accounts. WP06-C supplies the
+conditional experiment and the Indian claims audit. Employment and
+occupational inputs share ILO sources. Repetition across chapters does not
+constitute independent replication.}
+
+\subsection{Selected methods and comparisons}
+\begingroup\small
+\refs{Allcott, H. (2015).}{Site selection bias in program evaluation.
+\emph{Quarterly Journal of Economics}. Working version,
+\href{https://www.nber.org/papers/w18373}{NBER 18373}.}
+\refs{Das, J., Q.-T. Do, K. Shaines and S. Srikant (2013).}{U.S. and them.
+The geography of academic research. \emph{Journal of Development Economics} 105.
+\href{https://doi.org/10.1016/j.jdeveco.2013.07.010}{Published record}.}
+\refs{Dinkelbach, W. (1967).}{On nonlinear fractional programming.
+\emph{Management Science} 13. \href{https://doi.org/10.1287/mnsc.13.7.492}{Publisher}.}
+\refs{Duncan, O. D. and B. Davis (1953).}{An alternative to ecological
+correlation. \emph{American Sociological Review} 18, 665--666.
+See also King, Rosen and Tanner, eds. (2004), \emph{Ecological Inference}, pp.~3--5.}
+\refs{Gmyrek, P., H. Winkler and S. Garganta (2024).}{Buffer or bottleneck?
+\href{https://doi.org/10.54394/TFZY7681}{ILO Working Paper 121}, figure 11.}
+\refs{Pritchett, L. and J. Sandefur (2015).}{Learning from experiments
+when context matters. \href{https://doi.org/10.1257/aer.p20151016}{\emph{AER} 105, 471--475}.}
+\endgroup
+
+\minor{Run \file{python3 -B verify.py} from the study directory. All figures
+and numerical tables regenerate from the distributed inputs and exact
+certificates. \file{scenarios.html} compares assumptions locally. Separate code
+checks the intersections and four optimization certificates. Human review
+remains open.}
+\end{document}

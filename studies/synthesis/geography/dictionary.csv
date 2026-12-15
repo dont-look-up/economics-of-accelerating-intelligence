@@ -1,0 +1,511 @@
+file,field,unit,definition,nonempty
+inputs/annual.csv,year,year,Reference year or first admissible year,6329
+inputs/annual.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",6329
+inputs/annual.csv,E,persons,Employed aged 15+,6329
+inputs/annual.csv,youthE,persons,Employed aged 15–24,6329
+inputs/annual.csv,Unemployed,persons,Unemployed aged 15+,6329
+inputs/areas.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",220
+inputs/areas.csv,wdi,label,WDI economy name,218
+inputs/areas.csv,label,label,Alternate source label if present,147
+inputs/areas.csv,region,label,Published area grouping,217
+inputs/areas.csv,wdi_income_group,label,World Bank FY27 classification in the contemporary frame,217
+inputs/areas.csv,population,persons,2024 residents,218
+inputs/areas.csv,employment,persons,2024 employment from later model,176
+inputs/areas.csv,gdp,current USD,GDP in 2024 at current exchange rates,201
+inputs/areas.csv,A,flag,Microsoft Q2 2026 entry,220
+inputs/areas.csv,shared_earlier,flag,Shared value in earlier use series,220
+inputs/bank.csv,item,label,Indicator or profile dimension,1866
+inputs/bank.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",1866
+inputs/bank.csv,raw,label,Unmodified source code,1866
+inputs/bank.csv,year,year,Reference year or first admissible year,1866
+inputs/bank.csv,value,indicator unit,WDI quantity as in indicators.csv,1866
+inputs/benefits.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",779
+inputs/benefits.csv,raw,label,Unmodified source code,779
+inputs/benefits.csv,name,label,Published area or group name,779
+inputs/benefits.csv,item,label,Indicator or profile dimension,779
+inputs/benefits.csv,year,year,Reference year or first admissible year,779
+inputs/benefits.csv,pct,percent,Published rate,779
+inputs/exposure.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",147
+inputs/exposure.csv,raw,label,Unmodified source code,147
+inputs/exposure.csv,year,year,Reference year or first admissible year,147
+inputs/exposure.csv,quality,label,WP01-X reliability category,147
+inputs/fdi.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",200
+inputs/fdi.csv,sheet,count,WIR annex table 2 sheet number,200
+inputs/fdi.csv,category,label,Partition based on record contents,200
+inputs/fdi.csv,inward_flags,label,"b asset/liability c estimate d directional conversion, blank unmarked",84
+inputs/fdi.csv,outward_flags,label,Same definitions on outward stock,67
+inputs/historical.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",154
+inputs/historical.csv,pc_starts,count,Eligible PC starts,154
+inputs/historical.csv,old_starts,count,Eligible tractor starts,154
+inputs/historical.csv,joint_starts,count,Common PC and tractor starts,154
+inputs/history.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",100
+inputs/history.csv,first,year,PC year in paired historical comparison,100
+inputs/informality.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",463
+inputs/informality.csv,raw,label,Unmodified source code,463
+inputs/informality.csv,name,label,Published area or group name,463
+inputs/informality.csv,item,label,Indicator or profile dimension,463
+inputs/informality.csv,year,year,Reference year or first admissible year,463
+inputs/informality.csv,pct,percent,Published rate,463
+inputs/live.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",189
+inputs/live.csv,income,label,Source income band,189
+inputs/model.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",271
+inputs/model.csv,raw,label,Unmodified source code,271
+inputs/model.csv,name,label,Published area or group name,271
+inputs/model.csv,E,persons,Employed aged 15+,271
+inputs/model.csv,youthE,persons,Employed aged 15–24,271
+inputs/model.csv,Unemployed,persons,Unemployed aged 15+,271
+inputs/model.csv,I,persons,Informal employment,87
+inputs/model.csv,pct,percent,Published rate,87
+inputs/modern.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",205
+inputs/modern.csv,persons,persons,Employment in named unit or group,205
+inputs/mongolia.csv,issue,label,Issue or named country-exclusion scenario,8
+inputs/mongolia.csv,year,year,Reference year or first admissible year,8
+inputs/mongolia.csv,indicator,label,Activity classification within informal employment,8
+inputs/mongolia.csv,pct,percent,Published rate,8
+inputs/origins.csv,year,year,Reference year or first admissible year,972
+inputs/origins.csv,sigma,elasticity,Substitution across final order origins,972
+inputs/origins.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",972
+inputs/origins.csv,emp,persons,Change per initial USD million of investment,816
+inputs/origins.csv,pay,USD million,Change in employee compensation per initial USD million,960
+inputs/previous.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",854
+inputs/previous.csv,year,year,Reference year or first admissible year,854
+inputs/previous.csv,item,label,Indicator or profile dimension,854
+inputs/previous.csv,pct,percent,Published rate,854
+inputs/releases.csv,concept,label,DDF series code,6
+inputs/releases.csv,concept_label,label,Concept title and recorded issue,6
+inputs/releases.csv,last_update,label,Timestamp from the archived concept file,6
+inputs/releases.csv,collection,label,ILO collection,6
+inputs/roster.csv,region,label,Published area grouping,20
+inputs/roster.csv,area,label,Aggregate code or disjoint row after separating China and India,20
+inputs/roster.csv,members,label,Space-separated area codes,20
+inputs/world.csv,mass,label,Denominator type,3
+inputs/world.csv,world,weight unit,Published benchmark,3
+results/agreement.csv,version,label,Latest 2019–24 rate or 2024 only (strict),16
+results/agreement.csv,grid_pp,percentage points,Tested common slack in national rates,16
+results/agreement.csv,point,label,Lower or upper end,16
+results/agreement.csv,formal,percent,Selected formal share,16
+results/agreement.csv,reach_pp,percentage points,Formal minus portable reach,16
+results/agreement.csv,relief_pp,percentage points,Formal minus portable relief,16
+results/annual_trials.csv,year,year,Reference year or first admissible year,207
+results/annual_trials.csv,trial,label,Membership alternative,207
+results/annual_trials.csv,area,label,Aggregate code or disjoint row after separating China and India,207
+results/annual_trials.csv,E_gap,persons,E aggregate less implied count,207
+results/annual_trials.csv,E_tol,persons,E allowed rounding radius,207
+results/annual_trials.csv,Unemployed_gap,persons,Unemployed aggregate less implied count,207
+results/annual_trials.csv,Unemployed_tol,persons,Unemployed allowed rounding radius,207
+results/annual_trials.csv,youthE_gap,persons,youthE aggregate less implied count,207
+results/annual_trials.csv,youthE_tol,persons,youthE allowed rounding radius,207
+results/annual_trials.csv,matched,flag,All three membership checks pass,207
+results/attribution.csv,mass,label,Denominator type,16
+results/attribution.csv,gate,label,One condition among A X T U,16
+results/attribution.csv,orders,count,Orders of restrictions,16
+results/attribution.csv,min_removed,weight unit,Smallest marginal deletion,16
+results/attribution.csv,avg_removed,weight unit,Mean marginal deletion,16
+results/attribution.csv,max_removed,weight unit,Largest marginal deletion,16
+results/attribution.csv,avg_pct_named,percent,Mean marginal loss relative to known total,16
+results/attribution.csv,avg_pct_world,percent,Mean marginal loss relative to published world,16
+results/balances.csv,area,label,Aggregate code or disjoint row after separating China and India,80
+results/balances.csv,field,label,Labor quantity tested,80
+results/balances.csv,aggregate,persons,Modeled labor total,80
+results/balances.csv,named,persons,Sum of printed member levels,80
+results/balances.csv,residual,persons,Aggregate less individual sum,80
+results/balances.csv,radius,persons,Half-person rounding envelope,80
+results/balances.csv,suppressed_or_absent,label,"Missing areas, empty if none",21
+results/cases.csv,axis,label,Context or reporting dimension,122
+results/cases.csv,level,label,Stratum or contextual screen,122
+results/cases.csv,side,label,"In or out for cases, low or high endpoint otherwise",122
+results/cases.csv,n,count,"Units in this sample, group or check",122
+results/cases.csv,employment_n,count,employment with weight,122
+results/cases.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",105
+results/cases.csv,name,label,Published area or group name,105
+results/cases.csv,employment,persons,2024 employment from later model,105
+results/cases.csv,missing,label,Missing requirements for the illustrative case,55
+results/certified.csv,method,label,Margin system or survey variant in methods.md,62
+results/certified.csv,n_rules,count,Inequalities excluding variable nonnegativity,62
+results/certified.csv,slack_pp,percentage points,"National rate allowance, minimum in compatibility.csv",16
+results/certified.csv,minimum_pp,percentage points,Smallest feasible common error,16
+results/certified.csv,status,label,Sharp solution or infeasible problem,62
+results/certified.csv,sample,label,Selected reporting group,54
+results/certified.csv,endpoint,label,Minimum or maximum formal share,54
+results/certified.csv,n_dual,count,Nonzero dual multipliers,62
+results/certified.csv,formal_share,percent,Formal share of selected employment,54
+results/certified.csv,reach_pp,percentage points,Formal minus portable reach,54
+results/certified.csv,relief_pp,percentage points,Formal minus portable relief,54
+results/certified.csv,exact,fraction,Exact formal share as integer ratio,54
+results/coded.csv,mask,label,Reporting requirements together or a specific relaxation,48
+results/coded.csv,item,label,Indicator or profile dimension,48
+results/coded.csv,category,label,Partition based on record contents,48
+results/coded.csv,n,count,"Units in this sample, group or check",48
+results/coded.csv,employment_n,count,employment with weight,48
+results/coded.csv,employment,persons,2024 employment from later model,48
+results/coded.csv,employment_pct,percent,employment retained of measured group,48
+results/compatibility.csv,version,label,Latest 2019–24 rate or 2024 only (strict),44
+results/compatibility.csv,area,label,Aggregate code or disjoint row after separating China and India,44
+results/compatibility.csv,n,count,"Units in this sample, group or check",44
+results/compatibility.csv,slack_pp,percentage points,"National rate allowance, minimum in compatibility.csv",44
+results/complements.csv,year,year,Reference year or first admissible year,23
+results/complements.csv,E_residual,persons,E world minus BRICS and its reported complement,23
+results/complements.csv,E_CAF_gap,persons,E same residual less Central African Republic,23
+results/complements.csv,Unemployed_residual,persons,Unemployed world minus BRICS and its reported complement,23
+results/complements.csv,Unemployed_CAF_gap,persons,Unemployed same residual less Central African Republic,23
+results/complements.csv,youthE_residual,persons,youthE world minus BRICS and its reported complement,23
+results/complements.csv,youthE_CAF_gap,persons,youthE same residual less Central African Republic,23
+results/complete.csv,axis,label,Context or reporting dimension,36
+results/complete.csv,level,label,Stratum or contextual screen,36
+results/complete.csv,mask,label,Reporting requirements together or a specific relaxation,36
+results/complete.csv,n,count,"Units in this sample, group or check",36
+results/complete.csv,selected,count,Units satisfying requirement within this subtotal,36
+results/complete.csv,pct_n,percent,Fraction of labels retained,36
+results/complete.csv,population_n,count,population with weight,36
+results/complete.csv,population_s,count,population selected with weight,36
+results/complete.csv,population_total,persons,population total within group,36
+results/complete.csv,population_keep,persons,population retained within group,36
+results/complete.csv,population_pct,percent,population retained of measured group,36
+results/complete.csv,employment_n,count,employment with weight,36
+results/complete.csv,employment_s,count,employment selected with weight,36
+results/complete.csv,employment_total,persons,employment total within group,36
+results/complete.csv,employment_keep,persons,employment retained within group,36
+results/complete.csv,employment_pct,percent,employment retained of measured group,36
+results/complete.csv,gdp_n,count,gdp with weight,36
+results/complete.csv,gdp_s,count,gdp selected with weight,36
+results/complete.csv,gdp_total,current USD,gdp total within group,36
+results/complete.csv,gdp_keep,current USD,gdp retained within group,36
+results/complete.csv,gdp_pct,percent,gdp retained of measured group,36
+results/complete.csv,largest_in,label,Largest retained workforce by later employment,33
+results/complete.csv,largest_out,label,Largest omitted workforce by later employment,22
+results/coverage.csv,mask,label,Reporting requirements together or a specific relaxation,48
+results/coverage.csv,labels,count,Members of the reporting set,48
+results/coverage.csv,population_n,count,population with weight,48
+results/coverage.csv,population,persons,2024 residents,48
+results/coverage.csv,population_world,percent,population covered versus published world,48
+results/coverage.csv,population_named,percent,population covered versus measured named total,48
+results/coverage.csv,employment_n,count,employment with weight,48
+results/coverage.csv,employment,persons,2024 employment from later model,48
+results/coverage.csv,employment_world,percent,employment covered versus published world,48
+results/coverage.csv,employment_named,percent,employment covered versus measured named total,48
+results/coverage.csv,gdp_n,count,gdp with weight,48
+results/coverage.csv,gdp,current USD,GDP in 2024 at current exchange rates,48
+results/coverage.csv,gdp_world,percent,gdp covered versus published world,48
+results/coverage.csv,gdp_named,percent,gdp covered versus measured named total,48
+results/coverage.csv,old_n,count,Selected countries with older measured employment,48
+results/coverage.csv,old_direct,persons,Older employment with printed national levels,48
+results/coverage.csv,old_world,percent,Direct earlier employment versus published world,48
+results/coverage.csv,old_lo,persons,Lower supported employment in earlier model,48
+results/coverage.csv,old_hi,persons,Upper supported employment in earlier model,48
+results/coverage.csv,modern_lo,persons,Lower supported employment in later model,48
+results/coverage.csv,modern_hi,persons,Upper supported employment in later model,48
+results/dates.csv,method,label,Margin system or survey variant in methods.md,36
+results/dates.csv,sample,label,Selected reporting group,36
+results/dates.csv,n,count,"Units in this sample, group or check",36
+results/dates.csv,endpoint,label,Minimum or maximum formal share,36
+results/dates.csv,formal_share,percent,Formal share of selected employment,34
+results/dates.csv,reach_pp,percentage points,Formal minus portable reach,34
+results/dates.csv,relief_pp,percentage points,Formal minus portable relief,34
+results/dominance.csv,omission,label,Removed reporting set,72
+results/dominance.csv,mask,label,Reporting requirements together or a specific relaxation,72
+results/dominance.csv,mass,label,Denominator type,72
+results/dominance.csv,old_weight,weight unit,Weight of omitted set,72
+results/dominance.csv,fixed,percent,Coverage versus original world,72
+results/dominance.csv,rest_world,percent,Coverage versus world less deleted set,72
+results/dominance.csv,rest_named,percent,Coverage versus named total less deleted set,72
+results/endpoints.csv,mask,label,Reporting requirements together or a specific relaxation,88
+results/endpoints.csv,area,label,Aggregate code or disjoint row after separating China and India,88
+results/endpoints.csv,E,persons,Employed aged 15+,88
+results/endpoints.csv,I,persons,Informal employment,88
+results/endpoints.csv,selected,label,Codes selected within the region,60
+results/endpoints.csv,unknown,label,Codes with missing labor levels,16
+results/endpoints.csv,E_lo,persons,Minimum selected employment,88
+results/endpoints.csv,E_hi,persons,Maximum selected employment,88
+results/endpoints.csv,F_min,persons,Smallest selected formal count,88
+results/endpoints.csv,I_max,persons,Largest selected informal count,88
+results/endpoints.csv,F_max,persons,Largest selected formal count,88
+results/endpoints.csv,I_min,persons,Smallest selected informal count,88
+results/frame.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",225
+results/frame.csv,name,label,Published area or group name,225
+results/frame.csv,group,label,Unique reporting group,225
+results/frame.csv,region,label,Published area grouping,217
+results/frame.csv,model_group,label,ILO detail area,189
+results/frame.csv,prior_model,flag,Country observed in older labor file,225
+results/frame.csv,measured,label,"Direct levels available, P population E employment G GDP",218
+results/frame.csv,gates,label,"A X T U H present, concatenated in that order",211
+results/frame.csv,main,flag,In AXTU,225
+results/frame.csv,strict,flag,Recent AXTU,225
+results/frame.csv,earlier_pool,flag,Earlier shared value flag,219
+results/frame.csv,X_quality,label,Occupational reliability,147
+results/frame.csv,X_year,year,Year of occupational observation,147
+results/frame.csv,T,label,"Outcome present, missing coefficients or outside the chain",225
+results/frame.csv,U_year,year,Latest unemployment ratio in window,197
+results/frame.csv,U_pct,percent,Most recent unemployment benefit ratio,197
+results/frame.csv,H,label,Paired window or historical exclusion,225
+results/frame.csv,informal_year,year,Latest national informal rate in window,121
+results/frame.csv,informal_pct,percent,Most recent national informal rate,121
+results/gaps.csv,mass,label,Denominator type,3
+results/gaps.csv,n,count,"Units in this sample, group or check",3
+results/gaps.csv,missing,count,Named areas lacking the weight,3
+results/gaps.csv,known,weight unit,Sum of named records,3
+results/gaps.csv,published,weight unit,Published world level,3
+results/gaps.csv,difference,weight unit,World less known sum,3
+results/gaps.csv,pct_missing,percent,World gap versus world total,3
+results/gaps.csv,without_level,label,Labels without this weight,3
+results/geography_checks.csv,check,label,Additivity or subtraction check,15
+results/geography_checks.csv,field,label,Labor quantity tested,15
+results/geography_checks.csv,gap,persons,Signed closure residual,15
+results/geography_checks.csv,radius,persons,Half-person rounding envelope,15
+results/groups.csv,axis,label,Context or reporting dimension,610
+results/groups.csv,level,label,Stratum or contextual screen,610
+results/groups.csv,mask,label,Reporting requirements together or a specific relaxation,610
+results/groups.csv,n,count,"Units in this sample, group or check",610
+results/groups.csv,selected,count,Units satisfying requirement within this subtotal,610
+results/groups.csv,pct_n,percent,Fraction of labels retained,610
+results/groups.csv,population_n,count,population with weight,610
+results/groups.csv,population_s,count,population selected with weight,610
+results/groups.csv,population_total,persons,population total within group,610
+results/groups.csv,population_keep,persons,population retained within group,610
+results/groups.csv,population_pct,percent,population retained of measured group,600
+results/groups.csv,employment_n,count,employment with weight,610
+results/groups.csv,employment_s,count,employment selected with weight,610
+results/groups.csv,employment_total,persons,employment total within group,610
+results/groups.csv,employment_keep,persons,employment retained within group,610
+results/groups.csv,employment_pct,percent,employment retained of measured group,600
+results/groups.csv,gdp_n,count,gdp with weight,610
+results/groups.csv,gdp_s,count,gdp selected with weight,610
+results/groups.csv,gdp_total,current USD,gdp total within group,610
+results/groups.csv,gdp_keep,current USD,gdp retained within group,610
+results/groups.csv,gdp_pct,percent,gdp retained of measured group,600
+results/groups.csv,largest_in,label,Largest retained workforce by later employment,538
+results/groups.csv,largest_out,label,Largest omitted workforce by later employment,522
+results/hypotheses.csv,area,label,Aggregate code or disjoint row after separating China and India,87
+results/hypotheses.csv,description,label,Published group label,87
+results/hypotheses.csv,hypothesis,label,"First of the nested 84, 86, 87 sets containing the proposed row",87
+results/hypotheses.csv,members,label,Space-separated area codes,87
+results/leaders.csv,mass,label,Denominator type,12
+results/leaders.csv,rank,count,"Rank by direct level, descending",12
+results/leaders.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",12
+results/leaders.csv,amount,weight unit,Measured country level,12
+results/leaders.csv,world_pct,percent,Named weight divided by world total,12
+results/leaders.csv,in_main,flag,AXTU member,12
+results/mongolia_gap.csv,reconstruction,label,Candidate income hypothesis,1
+results/mongolia_gap.csv,I_center,persons,Center of inferred Mongolian informal level,1
+results/mongolia_gap.csv,E_center,persons,Printed Mongolian employment,1
+results/mongolia_gap.csv,E_ceil,persons,Maximum from national and group bounds,1
+results/mongolia_gap.csv,lower_rate,percent,Outer lower bound on Mongolian informal share,1
+results/mongolia_gap.csv,upper_rate,percent,Outer upper bound on Mongolian informal share,1
+results/mongolia_gap.csv,national_pct,percent,Later Mongolian national rate,1
+results/mongolia_gap.csv,outside_tolerance_pp,percentage points,Lower bound for Mongolia less national rate,1
+results/mongolia_gap.csv,first_feasible_pp,percentage points,First feasible national slack,1
+results/network.csv,year,year,Reference year or first admissible year,24
+results/network.csv,sigma,elasticity,Substitution across final order origins,24
+results/network.csv,outcome,label,emp persons or pay employee compensation,24
+results/network.csv,n_all,count,Origins with the outcome,24
+results/network.csv,all_change,outcome unit,Sum for all measured origins,24
+results/network.csv,US,outcome unit,US component alone,24
+results/network.csv,n_main,count,AXTU origins with the outcome,24
+results/network.csv,selected_change,outcome unit,AXTU components summed,24
+results/network.csv,flip,flag,Opposite unambiguous signs,24
+results/network.csv,excluded_sum,outcome unit,Omitted origins taken together,24
+results/network.csv,add_CHN,outcome unit,AXTU with only China restored,24
+results/network.csv,least_with_CHN,outcome unit,Minimum superset sum containing AXTU and China,24
+results/network.csv,most_with_CHN,outcome unit,Maximum superset sum containing AXTU and China,24
+results/network.csv,no_CHN,outcome unit,All measured except China,24
+results/network.csv,no_MAR,outcome unit,All measured except Morocco,24
+results/network.csv,remove_any,label,"Fewest origins to drop to reverse full sign, or impossible",24
+results/network.csv,remove_outside,label,"Fewest non-AXTU origins to drop to reverse full sign, or impossible",24
+results/network.csv,restore,label,Fewest omissions to restore the wider sign,5
+results/network.csv,required,label,Omitted origins necessary individually to recover wider sign,5
+results/network.csv,sufficient,label,Omitted origins sufficient individually to recover wider sign,5
+results/network.csv,robust,label,Omitted origins sufficient even with arbitrary other restorations,5
+results/network_drops.csv,year,year,Reference year or first admissible year,216
+results/network_drops.csv,sigma,elasticity,Substitution across final order origins,216
+results/network_drops.csv,outcome,label,emp persons or pay employee compensation,216
+results/network_drops.csv,omit,label,Removed origin(s),216
+results/network_drops.csv,broader,outcome unit,Remaining measured origins after common deletion,216
+results/network_drops.csv,main,outcome unit,Remaining AXTU origins after common deletion,216
+results/network_drops.csv,flip,flag,Opposite unambiguous signs,216
+results/network_omissions.csv,year,year,Reference year or first admissible year,648
+results/network_omissions.csv,sigma,elasticity,Substitution across final order origins,648
+results/network_omissions.csv,outcome,label,emp persons or pay employee compensation,648
+results/network_omissions.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",648
+results/network_omissions.csv,change,outcome unit,Individual origin contribution,648
+results/network_omissions.csv,failing,label,Absent requirements among A X T U,648
+results/network_signs.csv,year,year,Reference year or first admissible year,1152
+results/network_signs.csv,sigma,elasticity,Substitution across final order origins,1152
+results/network_signs.csv,outcome,label,emp persons or pay employee compensation,1152
+results/network_signs.csv,mask,label,Reporting requirements together or a specific relaxation,1152
+results/network_signs.csv,US_in,flag,US outcome retained,1152
+results/network_signs.csv,n,count,"Units in this sample, group or check",1152
+results/network_signs.csv,sign,sign,"Minus one, zero or one with 1e-8 dead zone in outcome units",1152
+results/network_signs.csv,opposite,flag,Opposite sign to reference,1152
+results/omitted_risk.csv,mask,label,Reporting requirements together or a specific relaxation,288
+results/omitted_risk.csv,selected_endpoint,label,Included composition with complementary remainder fixed,288
+results/omitted_risk.csv,omission_risk,relative risk,Risk outside versus inside,288
+results/omitted_risk.csv,included_pct,percent,Displacement risk inside selected set,288
+results/omitted_risk.csv,omitted_pct,percent,Displacement risk outside,288
+results/omitted_risk.csv,world_F,percent,Total formal share among the displaced,288
+results/omitted_risk.csv,world_reach_pp,percentage points,World gap in reach,288
+results/omitted_risk.csv,world_relief_pp,percentage points,World gap in relief,288
+results/partitions.csv,scheme,label,"World total, 20 regions or 22 split groups",48
+results/partitions.csv,mask,label,Reporting requirements together or a specific relaxation,48
+results/partitions.csv,endpoint,label,Minimum or maximum formal share,48
+results/partitions.csv,F,persons,Employment less informal employment,48
+results/partitions.csv,I,persons,Informal employment,48
+results/partitions.csv,formal_share,percent,Formal share of selected employment,48
+results/partitions.csv,reach_pp,percentage points,Formal minus portable reach,48
+results/partitions.csv,relief_pp,percentage points,Formal minus portable relief,48
+results/profile.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",225
+results/profile.csv,income,stratum,FY27 income group or unknown,225
+results/profile.csv,informal,stratum,Informal employment at least half,225
+results/profile.csv,age,stratum,Under-15 share at least 25% and age 65+ at least 15% as joint flags,225
+results/profile.csv,services,stratum,Service exports at least one quarter of goods and services exports,225
+results/profile.csv,ip,stratum,IP charges paid greater than received,225
+results/profile.csv,stocks,stratum,Inward or outward position larger by more than USD million,225
+results/profile.csv,power,stratum,Electricity access at least 99%,225
+results/profile.csv,benefits,stratum,Unemployment ratio at least 10%,225
+results/profile.csv,ict,stratum,ICT exports at least 10% of services,225
+results/profile.csv,flow,stratum,Positive net direct investment inflow relative to GDP,225
+results/profile.csv,outages,stratum,At least half the surveyed firms report outages,225
+results/profile.csv,injury,stratum,Injury protection ratio at least half,225
+results/profile.csv,insurance,stratum,ASPIRE social insurance at least a quarter,225
+results/profile.csv,youthE,stratum,Youth employment share at least the model world benchmark,225
+results/profile.csv,young_pct,percent,Persons under 15 among residents,215
+results/profile.csv,older_pct,percent,Persons aged 65+ among residents,215
+results/profile.csv,services_pct,percent,Service exports among exports of goods and services,169
+results/profile.csv,ict_pct,percent,ICT service exports among services exports,162
+results/profile.csv,stock_raw,label,"Direction of FDI stock imbalance, tie or incomplete",199
+results/profile.csv,access_pct,percent,Electricity access among residents,213
+results/profile.csv,outage_year,year,Latest outage survey in window,120
+results/profile.csv,outage_pct,percent,Responding firms experiencing outages,120
+results/profile.csv,injury_year,year,Latest injury rate in window,191
+results/profile.csv,injury_pct,percent,Injury protection ratio,191
+results/profile.csv,insurance_year,year,Latest ASPIRE measure in window,51
+results/profile.csv,insurance_pct,percent,Social insurance coverage in ASPIRE,51
+results/profile.csv,youth_emp_pct,percent,Youth among employed persons in earlier model,184
+results/rates.csv,area,label,Aggregate code or disjoint row after separating China and India,87
+results/rates.csv,rate_minus_level_pct,percentage points,Published rate minus ratio of printed levels times 100,87
+results/reconciled.csv,mask,label,Reporting requirements together or a specific relaxation,96
+results/reconciled.csv,issue,label,Issue or named country-exclusion scenario,96
+results/reconciled.csv,mass,persons,Sum of disjoint labor margins in this issue,96
+results/reconciled.csv,lower,persons,Smallest selected employment,96
+results/reconciled.csv,upper,persons,Largest selected employment,96
+results/reconciled.csv,lower_pct,percent,Minimum selected share of reconciled employment,96
+results/reconciled.csv,upper_pct,percent,Maximum selected share of reconciled employment,96
+results/rejections.csv,version,label,Latest 2019–24 rate or 2024 only (strict),6
+results/rejections.csv,grid_pp,percentage points,Tested common slack in national rates,6
+results/rejections.csv,area,label,Aggregate code or disjoint row after separating China and India,6
+results/rejections.csv,excess_F,persons,Forced formal count exceeding row capacity,6
+results/rejections.csv,excess_I,persons,Forced informal count exceeding row capacity,6
+results/reporting.csv,mask,label,Reporting requirements together or a specific relaxation,576
+results/reporting.csv,year,year,Reference year or first admissible year,576
+results/reporting.csv,sigma,elasticity,Substitution across final order origins,576
+results/reporting.csv,n_emp,count,Retained employment origins,576
+results/reporting.csv,emp,persons,Change per initial USD million of investment,576
+results/reporting.csv,n_pay,count,Retained compensation origins,576
+results/reporting.csv,pay,USD million,Change in employee compensation per initial USD million,576
+results/reversions.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",189
+results/reversions.csv,live,label,Retrieved ILO income group,189
+results/reversions.csv,modern,label,Contemporary frame plus Taiwan and Western Sahara assumptions,189
+results/reversions.csv,FY25,label,Reverse subsequent World Bank reclassifications,189
+results/reversions.csv,FY25V,label,FY25 with ILO website value for Venezuela,189
+results/revision.csv,item,label,Indicator or profile dimension,12
+results/revision.csv,year,year,Reference year or first admissible year,12
+results/revision.csv,old,count,Records in earlier issue,12
+results/revision.csv,new,count,Records in later issue,12
+results/revision.csv,shared,count,Records in both,12
+results/revision.csv,old_only,count,Records unique to earlier,12
+results/revision.csv,new_only,count,Records unique to later,12
+results/revision.csv,changed,count,Pairs with distinct values,12
+results/revision.csv,largest_pp,percentage points,Largest absolute revision among common entries,11
+results/risk.csv,case,label,Selected set and 84-row endpoint,48
+results/risk.csv,risk,relative risk,Formal versus informal risk,48
+results/risk.csv,formal_pct,percent,"Formal share at this endpoint, among displaced persons under risk changes",48
+results/risk.csv,reach_pp,percentage points,Formal minus portable reach,48
+results/risk.csv,relief_pp,percentage points,Formal minus portable relief,48
+results/risk.csv,pay_cross,relative risk,Formal relative risk at reach equality,48
+results/risk.csv,relief_cross,relative risk,Formal relative risk at funded equality,48
+results/robust.csv,lower_group,label,Sample required to achieve the positive gap,4
+results/robust.csv,other,label,Sample required to achieve the opposite gap,4
+results/robust.csv,gap_pp,percentage points,Required advantage in each direction,4
+results/robust.csv,risk_lo,relative risk,Lower boundary for uniform opposite rankings,4
+results/robust.csv,risk_hi,relative risk,Upper boundary for uniform opposite rankings,4
+results/robust.csv,risk_possible,flag,Uniform risk interval nonempty,4
+results/robust.csv,budget_lo,per unit shortfall,Lower common budget boundary,4
+results/robust.csv,budget_hi,per unit shortfall,Upper common budget boundary,4
+results/robust.csv,budget_possible,flag,Uniform budget interval nonempty,4
+results/roster_trials.csv,variant,label,"Candidate roster, larger expands G20 and BRICS tests",351
+results/roster_trials.csv,area,label,Aggregate code or disjoint row after separating China and India,351
+results/roster_trials.csv,n,count,"Units in this sample, group or check",351
+results/roster_trials.csv,E_gap,persons,E aggregate less implied count,351
+results/roster_trials.csv,E_tolerance,persons,E allowed rounding radius,351
+results/roster_trials.csv,Unemployed_gap,persons,Unemployed aggregate less implied count,351
+results/roster_trials.csv,Unemployed_tolerance,persons,Unemployed allowed rounding radius,351
+results/roster_trials.csv,youthE_gap,persons,youthE aggregate less implied count,351
+results/roster_trials.csv,youthE_tolerance,persons,youthE allowed rounding radius,351
+results/roster_trials.csv,matched,flag,All three membership checks pass,351
+results/signatures.csv,gates,label,"A X T U H present, concatenated in that order",23
+results/signatures.csv,n,count,"Units in this sample, group or check",23
+results/signatures.csv,members,label,Space-separated area codes,23
+results/signatures.csv,population,persons,2024 residents,23
+results/signatures.csv,employment,persons,2024 employment from later model,23
+results/signatures.csv,gdp,current USD,GDP in 2024 at current exchange rates,23
+results/signed.csv,sample,label,Selected reporting group,2
+results/signed.csv,workers,persons,Sum of printed selected employment,2
+results/signed.csv,radius_E,persons,Rounding allowance on employment,2
+results/signed.csv,informal_bound,persons,Informal bound before rounding,2
+results/signed.csv,radius_I,persons,Rounding allowance on informal bound,2
+results/signed.csv,formal_side,label,Direction of bound on the formal share,2
+results/signed.csv,formal_pct,percent,"Formal share at this endpoint, among displaced persons under risk changes",2
+results/signed.csv,relief_pp,percentage points,Formal minus portable relief,2
+results/signed_terms.csv,mask,label,Reporting requirements together or a specific relaxation,22
+results/signed_terms.csv,label,label,Row or country whose quantity enters the proof,22
+results/signed_terms.csv,coefficient,integer,Sign of the term,22
+results/signed_terms.csv,term,label,Count or difference in the hand proof,22
+results/signed_terms.csv,value,persons,Count before applying sign,22
+results/signed_terms.csv,radius,persons,Half-person rounding envelope,22
+results/signed_terms.csv,selected,label,Codes selected within the region,5
+results/single.csv,extra,label,Extra aggregate pair,58
+results/single.csv,name,label,Published area or group name,58
+results/single.csv,core_lower,percent,Minimum formal share in AXTU,58
+results/single.csv,core_relief_pp,percentage points,Minimum funded difference in AXTU,58
+results/single.csv,core_positive,flag,Gap in 47 strictly positive at lower endpoint,58
+results/single.csv,strict_upper,percent,Maximum formal share under recent screen,58
+results/single.csv,strict_relief_pp,percentage points,Maximum funded difference under the recent screen,58
+results/single.csv,strict_negative,flag,Gap in 27 strictly negative at upper endpoint,58
+results/slack.csv,movable,label,Informal entries allowed to vary beyond rounding,8
+results/slack.csv,areas,count,Movable informal margins,8
+results/slack.csv,sample,label,Selected reporting group,8
+results/slack.csv,target_pp,percentage points,Size of the favored advantage at the boundary,8
+results/slack.csv,status,label,Sharp solution or infeasible problem,8
+results/slack.csv,minimum_pp,percentage points,Smallest feasible common error,8
+results/slack.csv,exact_pp,percentage points,Exact rational error threshold in points,8
+results/slack.csv,binding,label,"Movable bounds tight at this witness, + upper and − lower",8
+results/slack.csv,used,label,Movable constraints with positive dual weight,8
+results/small.csv,rows,label,Extra rows joined to the core,34
+results/small.csv,sample,label,Selected reporting group,34
+results/small.csv,side,label,"In or out for cases, low or high endpoint otherwise",34
+results/small.csv,formal_share,percent,Formal share of selected employment,34
+results/small.csv,relief_pp,percentage points,Formal minus portable relief,34
+results/small.csv,core_gain_or_strict_loss,flag,Sign in the tested direction,34
+results/status.csv,mask,label,Reporting requirements together or a specific relaxation,96
+results/status.csv,endpoint,label,Minimum or maximum formal share,96
+results/status.csv,F,persons,Employment less informal employment,96
+results/status.csv,I,persons,Informal employment,96
+results/status.csv,formal_retained,percent,Share of world formal count included,96
+results/status.csv,informal_retained,percent,Share of world informal count included,96
+results/status.csv,formal_share,percent,Formal share of selected employment,96
+results/status.csv,reach_pp,percentage points,Formal minus portable reach,96
+results/status.csv,relief_pp,percentage points,Formal minus portable relief,96
+results/status.csv,reach_risk,relative risk,Formal to informal risk at reach equality,96
+results/status.csv,relief_risk,relative risk,Formal to informal risk at relief equality,96
+results/unmatched.csv,code,label,"Canonical reporting code, aggregate also allowed in source tables",11
+results/unmatched.csv,file,label,Source classification,11
+results/unmatched.csv,reason,label,Exclusion from named frame,11
+results/vintage_radius.csv,issue,label,Issue or named country-exclusion scenario,4
+results/vintage_radius.csv,window,label,Latest 2019–24 or strictly 2024,4
+results/vintage_radius.csv,named,count,Named national constraints,4
+results/vintage_radius.csv,minimum_pp,percentage points,Smallest feasible common error,4
+results/vintage_support.csv,item,label,Indicator or profile dimension,18
+results/vintage_support.csv,sign,label,All entries or positive entries only,18
+results/vintage_support.csv,year,year,Reference year or first admissible year,18
+results/vintage_support.csv,earlier,count,Selected in earlier mirror,18
+results/vintage_support.csv,later,count,Selected in later mirror,18
+results/vintage_support.csv,lost,label,Selected labels only in earlier issue,0
+results/vintage_support.csv,added,label,Selected labels only in later issue,3

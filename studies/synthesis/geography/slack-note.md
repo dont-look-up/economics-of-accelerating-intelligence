@@ -1,0 +1,7 @@
+# How much margin error can erase a sign?
+
+Exploratory sensitivity analysis. Vary aggregate rates beyond ordinary rounding intervals. Compare the resulting tolerances to measured vintage discrepancies, preserving the same accounting identities.
+
+Use the 84 membership hypotheses held fixed. Keep all individual employment and aggregate employment capacities and their half-person intervals. For each selected informal count I_r allow absolute error at most 0.5 person plus a common number d of percentage points times E_r/100, where E_r is its published employment. Minimize d exactly subject to achieving parity or worse for the 47 and, separately, for their 27-place subset, under the fixed .40 envelope and equal risk. Also test parity minus a material one-point advantage for each favored instrument. These are one-sided tests of losing the stated advantage. Check two cases. Let the 58 supplemental informal margins move with the 26 core counts fixed to rounding. Then let every informal margin, even the world, move. Report witnesses, exact linear certificates and which relaxed inequalities bind, or an infeasibility certificate if needed. Preserve eligibility, proportional risks and all known employment bounds.
+
+Use this as a tolerance test only. A common allowance for a rate error permits coordinated changes. It supplies no distribution over errors or prior credibility for a membership. It leaves employment and subset mistakes outside the experiment. No further search for a preferred roster will follow.

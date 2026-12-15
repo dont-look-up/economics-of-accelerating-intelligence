@@ -1,0 +1,66 @@
+file,rows,key,script,meaning,sha256
+inputs/annual.csv,6329,year+code,attributes.py,"Labor model, 2004–26 including projections",b045125b38c23ed6b3ffa9f07321c7c8fc9ed46f9f5cb3f611c05dae310b7a09
+inputs/areas.csv,220,code,extract.py,WP01-G frame including world denominators,70ddec68d3a221f7eb35d2028c62602ab4c4f88da62932e19b6f2ea45eba52a3
+inputs/bank.csv,1866,item+code+year,attributes.py,"WDI auxiliary series, see indicators.csv for units",5ed45976a23b206b56c1c64ffa8f688b71a06f879e0b8814006b59105f131f82
+inputs/benefits.csv,779,code+item+year,extract.py,ILO SDG 1.3.1 unemployment and injury,735b4f4ad2d21c7da06de5c6ff149a1072666cc39ba21e3158a99be940a6949b
+inputs/exposure.csv,147,code,extract.py,WP01-X occupation record year and quality,246cd9add1c99e5348081d2a2807a9fe4d099616e6f535b5ece9f74257f5ec79
+inputs/fdi.csv,200,code,attributes.py,UNCTAD WIR 2025 annex table 2 comparison,074c46b687b057e12a86c176951d76fa4c184c7d66d04e8505a0016eb3fd5849
+inputs/historical.csv,154,code,attributes.py,SYN-H eligible PC and tractor window counts,38bcbf13c1f71d4b7d581b0dd844d87a442711480bf85dae4ac692888332cea6
+inputs/history.csv,100,code,extract.py,SYN-H first common PC and tractor comparison,6deda173bd1d82c5956564e818bfbf982ced84d56e50173d0a5ee4a397213e91
+inputs/informality.csv,463,code+year,extract.py,National SDG 8.3.1 informal share,cbc46cdccd3f63223c548c7bba65cc60e08832dad9cf1d1446f81ceddc37549a
+inputs/live.csv,189,code,attributes.py,Labor model roster on ILO web page at retrieval,739eaa1ea04514bd3e2e00fef6ea5ad2b3ce034c37896e2ce8a7f7eed75a8c59
+inputs/model.csv,271,code,extract.py,"ILO model 2024 levels, November 2024",ca0184caa8973f1708d8dcc230b0ae1ae39627d461a7946e53e4abc5c496cc33
+inputs/modern.csv,205,code,extract.py,"ILO model 2024 employment, November 2026",69d66b8c1fa941d2c9b47c52b44f5928ebd18c10f346535a0092abf2ac8b0b05
+inputs/mongolia.csv,8,issue+year+indicator,vintage.py,Sectoral and total informal rates in Mongolia,a5f37ccc95905f3d7b9b3ba87d93b5dee4be4de78ac09166f123188ed9467756
+inputs/origins.csv,972,year+sigma+code,extract.py,WP05-I changes by producer across three sectors,3eefe7b9097634d4911b1606e12c05ab03c95954af24c77cc97f723fcef80b9b
+inputs/previous.csv,854,code+year+item,vintage.py,Earlier SDG mirror of unemployment and informal rates,0aeb403ff9990f04ccc5575df99713319dfcc7264111a8ec68ed6095894d96a9
+inputs/releases.csv,6,concept,extract.py,Pinned DDF concept metadata,b79bcebbd873beb31b7e685abfca9d48e3c68268251f262f6ef37acf221148cc
+inputs/roster.csv,20,area,extract.py,ILO subregion rosters inherited from WP01-G,2e6fa457b13c725901f1483d5dd63bdaae73914ebd040f70032f8f76afec9b29
+inputs/world.csv,3,mass,extract.py,Published WP01-G world totals,6515af120e0d87e4e74a2d5895c53ce92056267d085f9664fb614ad88aef4f4b
+results/agreement.csv,16,version+grid_pp+point,diagnostics.py,22-row policy bounds imposing national rates,b503ebb03f21343510164bcdd755dd48571ae9f5de6d3c2b0a0e139358179c0c
+results/annual_trials.csv,207,year+trial,overlap.py,Three consistency checks within one historical release,af79fd58ec8a6d9005ab756bd04e337c7fda68258987e35e61997492d033b45f
+results/attribution.csv,16,mass+gate,descriptive.py,Average loss over all gate orders,10c037ec684248521cca11dcf196bfcd37dcf220cd6fce14a217ca5583b72384
+results/balances.csv,80,area+field,diagnostics.py,Reconciliation within 20 subregions,1589944ccfc0a6c414556535cbd811c48d720c0f749bd1b57ef5ed9471f99289
+results/cases.csv,122,axis+level+side,descriptive.py,Largest known workforce by selection,10d6455a9600fa3810e2301f1a1b0e26bc8d0993816fb27bbfb45d73c3530590
+results/certified.csv,62,method+slack_pp+sample+endpoint,certify.py,Exact overlapping bounds and failures,810077d0c44451c8a95ae4c7be96df6e217e73c8b235e47cfe4820077cb01b76
+results/coded.csv,48,mask+item+category,weights.py,"Missing, zero, interior or 100 percent",7e7095a1708aac4a111568685870e61a76d08d58454c46690c91ebd998ceb738
+results/compatibility.csv,44,version+area,primary.py,Minimum national rate band in a disjoint row,0430dcafc6d0bcf7a34f5d1606b31346c2b268fae6f84eb673ea6365857b9ed1
+results/complements.csv,23,year,overlap.py,World less BRICS 5 and their stated complement,623f38ea6c3e9451e1508c0051d274d21016cea6e8dc013ec65e53586cbcfa66
+results/complete.csv,36,axis+level+mask,descriptive.py,Profile completion within reporting sets,7dca8bc045e4c456cd06ea112c889cc3dccebb29f01a848b7c0786628a0a50f3
+results/coverage.csv,48,mask,primary.py,Modern direct coverage and two employment ranges,96d2e5d966d65bf4c89b78a50370a24d12771ebac3c5fa0fa0c42662b453438b
+results/dates.csv,36,method+sample+endpoint,pivotal.py,Alternative screens and recent set under other systems,3201083cd15d4aa250d44e8d66fc3be421af58e6fd959632404cd22104f748fd
+results/dominance.csv,72,omission+mask+mass,weights.py,Fixed and rebased coverage,117ccec29c159a3720d95b80b927294fc37d9f148a5291a1947ba51cb78b9808
+results/endpoints.csv,88,mask+area,diagnostics.py,Jointly attainable counts in 22 disjoint rows,2eae360d962790472a62c0673feca3f48e079772523aed15574b9ba92e2a72b5
+results/frame.csv,225,code,descriptive.py,Named areas and missing layers,cc2a950230f18b0bb11a6ce9dc274432b5a091f4f05c82565eed5b04c65c55d2
+results/gaps.csv,3,mass,weights.py,Direct and published world levels,f5539ae06b6d66926f0d69d42ee4793d99dfcae32c937d9a03d60cd1de2ca657
+results/geography_checks.csv,15,check+field,diagnostics.py,Subtraction and additivity,c68ba6a484244adf219d1f01ff407582add9ac78df35ecd75965c36233e2fc40
+results/groups.csv,610,axis+level+mask,descriptive.py,Coverage within each stratum and weight type,de295ca82d9fe66de9d6399d6d20551e34101f47c27d2096b84de9456cfa2696
+results/hypotheses.csv,87,area,overlap.py,Aggregate membership hypotheses,cd41894c9a0e390dccca1a580125ff9c23fc2a5532ee0cd95da1c0e8a7147a70
+results/leaders.csv,12,mass+rank,descriptive.py,Four largest areas by denominator,af98308a98a30a0ea9ec9827718830376fba21a920ce8a60a76aadbaf1c0b639
+results/mongolia_gap.csv,1,reconstruction,diagnostics.py,Inferred informal share versus national release,b95bbe0b7b61bdbadfec913c0efccd4e72c9d157a0c61410487ceb309c6a4a99
+results/network.csv,24,year+sigma+outcome,incidence.py,Changes by producer set under the same order,6bf4b5ca8dea789d03f7068e1b7d3fa2f4ea3ea7b56b466586ef39dd88d62f5c
+results/network_drops.csv,216,year+sigma+outcome+omit,incidence.py,Removing origins from both reports,33e5e703f300c5ba46ca45a36717413213c7fb58dd859de75103724de77e3df6
+results/network_omissions.csv,648,year+sigma+outcome+code,incidence.py,Omitted origin and failing requirements,cd6da55c13634ec62830b7e4f4d3aa7214c3802a81543ad95d0f897a7eccaf62
+results/network_signs.csv,1152,year+sigma+outcome+mask,incidence.py,Signs in all masks with measured outcomes,da5dede8caeb775ee1bd2c5cbc1906d0206237e582ccc8093fd33140c88152d4
+results/omitted_risk.csv,288,mask+selected_endpoint+omission_risk,diagnostics.py,22-row risks with coupled complements,9fa8df22bca0daaca99a8f7633a1962dfc1eabe850db309005c26c776314617f
+results/partitions.csv,48,scheme+mask+endpoint,primary.py,Regional experiments,cf00a5878ee9baf771aa6420c239396f1badbc46e6eeadd29cf8400d09b44fc6
+results/profile.csv,225,code,descriptive.py,Main and alternative stratifiers,9a4368a44f9d816fbe674369e9bdcde6730876af2ae72f82ffdb6a5206333d16
+results/rates.csv,87,area,diagnostics.py,Aggregate rate test,f0cb5e05ee9489c8d9ebce35a4fee7be4261e802096225110519c9bda5fead35
+results/reconciled.csv,96,mask+issue,weights.py,Regionally reconciled employment,986f23f84138a554f9e472ae5cfc0ab8c55751706cf213359f0e944912f0f88a
+results/rejections.csv,6,version+grid_pp+area,diagnostics.py,Failing disjoint restrictions,ec0b77eeb944f3146225f47ab2446e163bd4957c9994ba690ea764da1bb9909d
+results/reporting.csv,576,mask+year+sigma,primary.py,Sum of available WP05-I outcomes,afe90ae6a4c07f4de6701b8efe3bfdf74f3cf761fdc156ceb27ffef35d4d2b2b
+results/reversions.csv,189,code,overlap.py,Candidate model income assignments,ceb29d3045dccccc1446a185023b28b1d8faa02cc81488f03865cd6e72204d2a
+results/revision.csv,12,item+year,vintage.py,Differences between SDG mirrors,3d613ca1d891660cf7ae6c5b54086d4f2708c96f0e37968f722f22de89c17203
+results/risk.csv,48,case+risk,diagnostics.py,Incidence sensitivity at 84-row endpoints,07762126abc9dc23425789f1b96b95ab7f81a5cbbed597d6341433b76a400cb4
+results/robust.csv,4,lower_group+other+gap_pp,diagnostics.py,Uniform opposite-sign conditions,2c1565476a1eac900c94380b0aa3b0181183dfc35ed18d127c396a073b1a3ab9
+results/roster_trials.csv,351,variant+area,overlap.py,Alternative membership audits,1e48d9b1a4f765b784c071578edfe1ad6c2e627aab8bde973e0ef2dbc314619a
+results/signatures.csv,23,gates,descriptive.py,Exact disjoint membership patterns,104ad147027f9f825dd4b893d5dc80e16c64f8a5a63bfa46fc2c1e26af70151a
+results/signed.csv,2,sample,short_proof.py,Two sufficient arithmetic inequalities,4d7582b1dffef0f18a1322d390ee43c31c630887c77c45c8b4e3bfd11709407a
+results/signed_terms.csv,22,mask+label,short_proof.py,Terms of each arithmetic proof,df8877ef642b0b0335f62668ac89eec0c76088d426e0837aa4ae0ebb38d50586
+results/single.csv,58,extra,pivotal.py,Core plus each extra margin alone,02e153208d3369bad92813128d07c75ecc5ff26a5c2745327f9a1405ce1d2ae4
+results/slack.csv,8,movable+sample+target_pp,slack.py,Minimum margin tolerance at policy boundary,721b4f2d0d271cb6650046c814b44cdae34e2734ee320773d0bcbcd17a78b99f
+results/small.csv,34,rows+sample,small_sets.py,Selected pairs and triples of extra rows,606f5753dd6699df47a4006a20800fe657a5c38fabd565a3cfc32bcbc3b82a95
+results/status.csv,96,mask+endpoint,primary.py,22-row feasible formal composition and payment results,ff1fbf99b81b1e86636228d759efe5a4095c15ff340b4b131195ef489e032fea
+results/unmatched.csv,11,code+file,descriptive.py,Auxiliary records outside the roster,5d8eae933276d4f421c4caf1ec3b9d7b59a626446d0af05b004cf24512f79664
+results/vintage_radius.csv,4,issue+window,vintage.py,National-rate feasibility under alternative vintages,d57ac85e5b65e5e1d9581b4de07120862b886d32f2f89adc573a8d14f1538663
+results/vintage_support.csv,18,item+sign+year,vintage.py,Earlier and later sample composition,c71edfc6d109497778bd47eaaf1fa85d9903378e674c728aca080e8821cfd47b

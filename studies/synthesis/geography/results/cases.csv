@@ -1,0 +1,123 @@
+axis,level,side,n,employment_n,code,name,employment,missing
+region,USA,in,1,1,USA,United States,169828947,
+region,USA,out,0,0,,,,
+region,CHN,in,0,0,,,,
+region,CHN,out,1,1,CHN,China,738286813,X
+region,DEU,in,1,1,DEU,Germany,43092292,
+region,DEU,out,0,0,,,,
+region,EU_other,in,20,20,FRA,France,29556723,
+region,EU_other,out,6,6,SVK,Slovak Republic,2679691,X
+region,GBR,in,1,1,GBR,United Kingdom,33707906,
+region,GBR,out,0,0,,,,
+region,JPN,in,1,1,JPN,Japan,67190588,
+region,JPN,out,0,0,,,,
+region,KOR,in,0,0,,,,
+region,KOR,out,1,1,KOR,"Korea, Rep.",28986207,X
+region,IND,in,1,1,IND,India,581823152,
+region,IND,out,0,0,,,,
+region,SEA,in,7,7,IDN,Indonesia,139632243,
+region,SEA,out,4,4,MYS,Malaysia,17325115,X
+region,LAC,in,6,6,BRA,Brazil,100536104,
+region,LAC,out,36,24,VEN,"Venezuela, RB",11977482,XTU
+region,SSA,in,0,0,,,,
+region,SSA,out,48,42,NGA,Nigeria,108353537,X
+region,ME,in,1,1,ISR,Israel,4237320,
+region,ME,out,13,10,IRN,"Iran, Islamic Rep.",27144915,T
+region,rest,in,8,8,PAK,Pakistan,81920969,
+region,rest,out,69,40,BGD,Bangladesh,70390789,T
+overlap,EU27,in,21,21,DEU,Germany,43092292,
+overlap,EU27,out,6,6,SVK,Slovak Republic,2679691,X
+overlap,G7,in,6,6,USA,United States,169828947,
+overlap,G7,out,1,1,CAN,Canada,20445455,X
+overlap,ME_wide,in,4,4,EGY,"Egypt, Arab Rep.",35745992,
+overlap,ME_wide,out,18,13,IRN,"Iran, Islamic Rep.",27144915,T
+income,?,in,0,0,,,,
+income,?,out,8,1,TWN,Taiwan,11700161,X
+income,High income,in,31,31,USA,United States,169828947,
+income,High income,out,55,30,KOR,"Korea, Rep.",28986207,X
+income,Low income,in,0,0,,,,
+income,Low income,out,25,18,ETH,Ethiopia,52596217,T
+income,Lower middle income,in,6,6,IND,India,581823152,
+income,Lower middle income,out,41,38,NGA,Nigeria,108353537,X
+income,Upper middle income,in,10,10,IDN,Indonesia,139632243,
+income,Upper middle income,out,49,41,CHN,China,738286813,X
+informal,?,in,7,7,USA,United States,169828947,
+informal,?,out,97,60,CHN,China,738286813,X
+informal,half_or_more,in,12,12,IND,India,581823152,
+informal,half_or_more,out,51,47,NGA,Nigeria,108353537,X
+informal,under_half,in,28,28,BRA,Brazil,100536104,
+informal,under_half,out,30,21,KOR,"Korea, Rep.",28986207,X
+age,?,in,0,0,,,,
+age,?,out,10,2,TWN,Taiwan,11700161,X
+age,neither,in,13,13,IND,India,581823152,
+age,neither,out,43,29,CHN,China,738286813,X
+age,older,in,29,29,USA,United States,169828947,
+age,older,out,34,21,KOR,"Korea, Rep.",28986207,X
+age,young,in,5,5,PAK,Pakistan,81920969,
+age,young,out,91,76,NGA,Nigeria,108353537,X
+services,?,in,1,1,MMR,Myanmar,24341372,
+services,?,out,55,21,IRN,"Iran, Islamic Rep.",27144915,T
+services,quarter_or_more,in,27,27,IND,India,581823152,
+services,quarter_or_more,out,67,54,ETH,Ethiopia,52596217,T
+services,under_quarter,in,19,19,IDN,Indonesia,139632243,
+services,under_quarter,out,56,53,CHN,China,738286813,X
+ip,?,in,3,3,VNM,Viet Nam,56014470,
+ip,?,out,99,56,NGA,Nigeria,108353537,X
+ip,other,in,13,13,USA,United States,169828947,
+ip,other,out,6,6,TZA,Tanzania,32698125,T
+ip,payer,in,31,31,IND,India,581823152,
+ip,payer,out,73,66,CHN,China,738286813,X
+stocks,?,in,1,1,MMR,Myanmar,24341372,
+stocks,?,out,53,20,ETH,Ethiopia,52596217,T
+stocks,inward,in,33,33,IND,India,581823152,
+stocks,inward,out,112,95,CHN,China,738286813,X
+stocks,outward,in,13,13,RUS,Russian Federation,72737128,
+stocks,outward,out,13,13,KOR,"Korea, Rep.",28986207,X
+power,?,in,0,0,,,,
+power,?,out,12,2,TWN,Taiwan,11700161,X
+power,below_99,in,7,7,PAK,Pakistan,81920969,
+power,below_99,out,72,60,NGA,Nigeria,108353537,X
+power,near_universal,in,40,40,IND,India,581823152,
+power,near_universal,out,94,66,CHN,China,738286813,X
+benefits,?,in,0,0,,,,
+benefits,?,out,28,8,VEN,"Venezuela, RB",11977482,XTU
+benefits,below_ten,in,13,13,IND,India,581823152,
+benefits,below_ten,out,119,94,NGA,Nigeria,108353537,X
+benefits,ten_or_more,in,34,34,USA,United States,169828947,
+benefits,ten_or_more,out,31,26,CHN,China,738286813,X
+ict,?,in,2,2,VNM,Viet Nam,56014470,
+ict,?,out,61,24,IRN,"Iran, Islamic Rep.",27144915,T
+ict,below_ten,in,24,24,USA,United States,169828947,
+ict,below_ten,out,82,72,NGA,Nigeria,108353537,X
+ict,ten_or_more,in,21,21,IND,India,581823152,
+ict,ten_or_more,out,35,32,CHN,China,738286813,X
+flow,?,in,0,0,,,,
+flow,?,out,31,5,TWN,Taiwan,11700161,X
+flow,nonpositive,in,7,7,RUS,Russian Federation,72737128,
+flow,nonpositive,out,12,11,AGO,Angola,13664208,T
+flow,positive,in,40,40,IND,India,581823152,
+flow,positive,out,135,112,CHN,China,738286813,X
+outages,?,in,9,9,BRA,Brazil,100536104,
+outages,?,out,96,54,NGA,Nigeria,108353537,X
+outages,half_or_more,in,1,1,PAK,Pakistan,81920969,
+outages,half_or_more,out,40,37,BGD,Bangladesh,70390789,T
+outages,under_half,in,37,37,IND,India,581823152,
+outages,under_half,out,42,37,CHN,China,738286813,X
+injury,?,in,0,0,,,,
+injury,?,out,34,12,AGO,Angola,13664208,T
+injury,half_or_more,in,34,34,USA,United States,169828947,
+injury,half_or_more,out,54,36,KOR,"Korea, Rep.",28986207,X
+injury,under_half,in,13,13,IND,India,581823152,
+injury,under_half,out,90,80,CHN,China,738286813,X
+insurance,?,in,35,35,IND,India,581823152,
+insurance,?,out,139,92,CHN,China,738286813,X
+insurance,quarter_or_more,in,6,6,BRA,Brazil,100536104,
+insurance,quarter_or_more,out,11,8,KAZ,Kazakhstan,9430535,X
+insurance,under_quarter,in,6,6,IDN,Indonesia,139632243,
+insurance,under_quarter,out,28,28,BGD,Bangladesh,70390789,T
+youthE,?,in,0,0,,,,
+youthE,?,out,41,0,,,,
+youthE,below_world,in,34,34,IND,India,581823152,
+youthE,below_world,out,71,67,CHN,China,738286813,X
+youthE,world_or_more,in,13,13,BRA,Brazil,100536104,
+youthE,world_or_more,out,66,61,NGA,Nigeria,108353537,X

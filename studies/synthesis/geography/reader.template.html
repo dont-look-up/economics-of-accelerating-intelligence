@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Who disappears when studies are linked? · SYN-G</title>
+<style>
+:root{--ink:#182e40;--blue:#224d78;--sea:#006961;--rust:#a13b1f;--slate:#465e70;--edge:#bacdd3;--fog:#e7f2f1;--mist:#f5f8fa;background:#fff;color:var(--ink);font:17px/1.44 "Source Sans 3","Source Sans Pro","Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:1.4rem 1.6rem 3rem;max-width:72rem}
+header{border-top:3px solid var(--sea);padding-top:.75rem}
+.top{display:flex;gap:.4rem 1rem;align-items:baseline;justify-content:space-between;flex-wrap:wrap}
+h1,h2,h3,p{margin:0}
+h1{margin:.6rem 0 .45rem;letter-spacing:-.035em;line-height:1.12;font-size:clamp(2rem,4vw,3.1rem)}
+h2{font-size:1.38rem;letter-spacing:-.015em;line-height:1.22}
+h3{font-size:1.03rem}
+a{color:var(--blue);text-decoration-thickness:.07em;text-underline-offset:.16em}
+.tag{color:var(--sea);font-weight:750;text-transform:uppercase;letter-spacing:.075em;font-size:.8rem}
+.sub{font-size:.9rem;color:var(--slate)}
+.lede{max-width:61rem;font-family:"Palatino Linotype",Palatino,Georgia,serif;font-size:1.16rem;line-height:1.4}
+section{margin-top:1.3rem}
+.twins,.controls{display:grid;gap:1rem}
+.twins{grid-template-columns:1fr 1fr;margin:.65rem 0}
+article{padding:1rem 1.2rem;border:1px solid var(--edge);border-top:3px solid var(--sea);min-width:0}
+article+article{border-top-color:var(--blue)}
+.fact{background:var(--mist);padding:.72rem 1rem}
+.fact h3{display:flex;gap:.4rem;justify-content:space-between;flex-wrap:wrap}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin:.5rem 0 0}
+.metrics strong{display:block;color:var(--blue);font-size:1.32rem;font-weight:650;line-height:1.22}
+.controls{grid-template-columns:1.15fr 1fr 1fr;align-items:start}
+.box{border-block:1px solid var(--edge);padding:.84rem 0}
+label{display:block;font-weight:650}
+input,select,button{font:inherit;accent-color:var(--sea)}
+input,select{width:100%;min-width:0;margin:.32rem 0 .18rem}
+input{height:1.7rem}
+select,button{background:#fff;border:1px solid #8fa6af;border-radius:4px;color:var(--ink);padding:.38rem .6rem}
+button{font-size:.93rem;cursor:pointer}
+button:hover{background:var(--fog);border-color:var(--sea)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+output{color:var(--sea);font-weight:700}
+.actions{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.65rem}
+#rule-note{margin-top:.38rem}
+#live{padding:.6rem .9rem;background:var(--fog);font-weight:650;font-size:1.04rem;color:#00564f}
+.result{color:var(--sea);font-size:1.5rem;line-height:1.24;font-weight:700;padding-top:.3rem}
+article+article .result{color:var(--blue)}
+.gap{font-size:1.35rem;font-weight:600}
+.track{position:relative;height:1.7rem;margin:.65rem .4rem 0}
+.track:before,.track:after{content:"";position:absolute;background:#8ba2ac}
+.track:before{left:0;right:0;top:calc(50% - 1px);height:2px}
+.track:after{left:calc(50% - 1px);top:0;bottom:0;width:2px;background:var(--ink)}
+.interval{background:currentColor;color:var(--sea);position:absolute;top:calc(50% - 3px);height:6px;z-index:1}
+article+article .interval{color:var(--blue)}
+.interval:before,.interval:after{content:"";position:absolute;top:-3px;background:currentColor;border-radius:50%;height:12px;width:12px}
+.interval:before{left:-6px}.interval:after{right:-6px}
+.axis{display:grid;grid-template-columns:1fr 1fr 1fr;color:var(--slate);font-size:.83rem}
+.axis span:nth-child(2){text-align:center}.axis span:last-child{text-align:right}
+dl{margin:.7rem 0 0}
+dl div{display:flex;flex-wrap:wrap;gap:.1rem .5rem;justify-content:space-between;border-top:1px solid #dde5e9;padding:.38rem 0}
+dt{color:var(--slate);font-size:.94rem}dd{margin:0;font-weight:600}
+details{margin:.7rem 0}summary{cursor:pointer;font-weight:650;color:var(--blue)}
+details p{margin:.45rem 0}
+.wrap{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;margin:.65rem 0 .25rem}
+th,td{border-bottom:1px solid #dde5e9;padding:.43rem .58rem;text-align:right}
+th:first-child,td:first-child,td:last-child,th:last-child{text-align:left}
+thead{color:var(--ink);background:var(--fog)}
+tbody th{font-weight:500}
+footer{margin-top:1.35rem;border-top:2px solid var(--sea);padding-top:.75rem}
+.ref{overflow-wrap:anywhere;max-width:62rem}
+.ref p{margin-top:.42rem}
+@media(max-width:780px){body{padding:.85rem 1rem 2rem}.twins,.controls{grid-template-columns:1fr}.metrics strong{font-size:1.17rem}.fact{padding:.7rem}.twins{gap:.7rem}article{padding:.8rem}.controls{gap:.7rem}.metrics .sub{font-size:.82rem}h1{font-size:2.05rem}}
+@media print{button,input{display:none}.twins,article,table,section{break-inside:avoid}body{font-size:10pt}}
+</style>
+</head>
+<body>
+<header>
+<div class="top"><div class="tag">The Economics of Accelerating Intelligence</div><div class="sub">SYN-G · Research draft 0.2 · 15 December 2026</div></div>
+<h1>Who disappears when studies are linked?</h1>
+<p class="lede">Tighten one date requirement. Twenty economies disappear. With the same loss and payment rules, can that change which system replaces more income?</p>
+</header>
+<main>
+<section aria-labelledby="facts">
+<div class="top"><h2 id="facts">Which places have all four records?</h2><span class="tag">Observed availability</span></div>
+<div class="twins">@@FACTS@@</div>
+<p class="sub">Shares of published 2024 world totals, with employment from the later ILO model and GDP at current exchange rates. Counts require records on AI use, occupational exposure, production and unemployment protection. The benefit year alone accounts for the difference.</p>
+<details><summary>Which places are included?</summary>@@NAMES@@</details>
+</section>
+<section class="box" aria-labelledby="choice">
+<div class="top"><h2 id="choice">Set the assumptions</h2><span class="tag">Hypothetical first month</span></div>
+<p class="sub">Ten percent of world employment is displaced. Each lost income equals one unit. Formal delivery reaches 80% of displaced formal workers. Portable delivery reaches half of each group.</p>
+<div class="controls">
+<div><label for="rule">Labor aggregates</label><select id="rule">@@OPTIONS@@</select></div>
+<div><div class="top"><label for="risk">Formal risk</label><output id="risk-show" for="risk"></output></div><input id="risk" type="range" min="100" max="900" step="1" value="300"><p class="sub">⅓ to 3 times the informal risk</p></div>
+<div><div class="top"><label for="budget">Payment budget</label><output id="budget-show" for="budget"></output></div><input id="budget" type="range" min="0" max="1000" step="1" value="400"><p class="sub">0 to 1 unit per displaced worker</p></div>
+</div>
+<p class="sub" id="rule-note"></p>
+<div class="actions"><button type="button" id="baseline">Reset to paper</button><button type="button" id="core">Use only core margins</button><button type="button" id="shift">Lower formal risk by 25%</button></div>
+</section>
+<section aria-labelledby="outcomes">
+<div class="top"><h2 id="outcomes">Which system restores more income?</h2><span class="tag">Conditional bounds</span></div>
+<p class="sub">Each gap is formal minus portable in percentage points (pp). Left of zero favors portable delivery, right favors formal delivery. The intervals span feasible worker allocations. A sign beside a rounded zero preserves the direction of a tiny difference.</p>
+<div class="twins">@@RESULTS@@</div>
+<p id="live" role="status" aria-live="polite"></p>
+<noscript><p>JavaScript is needed for calculations. See Tables 5 and 6 of the paper for the baseline results.</p></noscript>
+<details><summary>How the two measures differ</summary>
+<p>Reach counts displaced people paid on time. Income relief counts the share of their shortfall restored. The cost of delivering a unit is 1.05 through formal work and 1.20 through portable support. Payments are reduced equally among those reached when the budget binds. At zero budget, reach describes the capacity to contact recipients before funding, and no income is restored.</p>
+<p>At a formal worker share <var>f</var> and risk ratio <var>k</var>, the formal share of those displaced is <var>kf</var> / (1 − <var>f</var> + <var>kf</var>). Multiply this by 0.80 to obtain formal reach. Formal relief is the smaller of that reach and the budget divided by 1.05. Portable relief is the smaller of 0.50 and the budget divided by 1.20.</p>
+<p>All intervals use the 2024 reference year of the November 2024 labor model. They describe uncertainty about worker composition given geographic memberships and printed margins. They are not confidence intervals. Endpoints for different populations need not occur together. Neither the risk nor delivery probabilities are estimated effects of AI.</p>
+</details>
+</section>
+<section aria-labelledby="date-view">
+<div class="top"><h2 id="date-view">Move the date or drop the zeros</h2><span class="tag">Fixed at 84 aggregates</span></div>
+<p class="sub">This supplementary table always uses the full reconstruction. It shares the risk and budget controls above. All windows end in 2024. Zero values qualify as records unless explicitly excluded.</p>
+<div class="wrap" tabindex="0" role="region" aria-label="Sensitivity table, horizontally scrollable on small screens">
+<table>
+<thead><tr><th scope="col">Benefit reporting</th><th scope="col">Places</th><th scope="col">Reach gap, pp</th><th scope="col">Relief gap, pp</th><th scope="col">More relief</th></tr></thead>
+<tbody>@@DATES@@</tbody>
+</table>
+</div>
+<p class="sub">Only Greece remains at the 2023 cutoff. A zero need not mean no payment to any claimant. A dash means no eligible population.</p>
+</section>
+</main>
+<footer class="ref sub">
+<h2>Evidence and limits</h2>
+<p>Records come from WP01-G and WP01-X, WP05-I and ILOSTAT SDG 1.3.1. The experiment follows WP06-C. Worker composition is bounded using ILO model estimates for 2024 and proposed geographic memberships. With all informal totals allowed to move, coordinated discrepancies of 0.677 percentage point can erase the 47-place ranking at the paper settings. No assumption here establishes delivered benefits or a welfare ranking.</p>
+<p><a href="README.md">Study guide</a> · <a href="sources.md">Source record</a> · <a href="results/coverage.csv">Coverage data</a> · <a href="results/certified.csv">Bound checks</a> · <a href="results/dates.csv">Date tests</a> · <a href="results/slack.csv">Error thresholds</a></p>
+<p>AI-assisted draft. Human review pending. This page works offline. Relative links require the companion files.</p>
+</footer>
+<script id="inputs" type="application/json">@@DATA@@</script>
+<script>@@SCRIPT@@</script>
+</body>
+</html>

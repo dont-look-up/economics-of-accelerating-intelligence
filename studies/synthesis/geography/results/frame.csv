@@ -1,0 +1,226 @@
+code,name,group,region,model_group,prior_model,measured,gates,main,strict,earlier_pool,X_quality,X_year,T,U_year,U_pct,H,informal_year,informal_pct
+ABW,Aruba,LAC,Latin America & Caribbean,,0,PG,U,0,0,0,,,outside,2019,15.700,unmapped,,
+AFG,Afghanistan,rest,Middle East & North Africa,X56,1,PG,AXU,0,0,1,medium,2021,outside,2019,1.700,no_PC,2021,86.125
+AGO,Angola,SSA,Sub-Saharan Africa,X17,1,PEG,AXU,0,0,1,high,2025,no_coefficient,2022,0.000,disjoint,2024,95.276
+ALB,Albania,rest,Europe & Central Asia,X68,1,PEG,AXUH,0,0,0,high,2024,outside,2021,2.600,paired,,
+AND,Andorra,rest,Europe & Central Asia,,0,PG,U,0,0,0,,,outside,2022,8.400,unmapped,,
+ARE,United Arab Emirates,ME,Middle East & North Africa,X36,1,PEG,AXUH,0,0,0,high,2022,no_coefficient,2022,0.400,paired,,
+ARG,Argentina,LAC,Latin America & Caribbean,X33,1,PEG,AXTUH,1,0,0,high,2024,observed,2021,14.300,paired,2024,51.576
+ARM,Armenia,rest,Europe & Central Asia,X79,1,PEG,AU,0,0,0,,,outside,2022,0.000,disjoint,,
+ASM,American Samoa,rest,East Asia & Pacific,,0,P,,0,0,0,,,outside,,,unmapped,,
+ATG,Antigua and Barbuda,LAC,Latin America & Caribbean,,0,PG,U,0,0,0,,,outside,2020,0.000,unmapped,,
+AUS,Australia,rest,East Asia & Pacific,X55,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,100.000,paired,,
+AUT,Austria,EU_other,Europe & Central Asia,X69,1,PEG,AXTUH,1,0,0,high,2025,observed,2021,99.000,paired,2024,1.325
+AZE,Azerbaijan,rest,Europe & Central Asia,X79,1,PEG,A,0,0,0,,,outside,,,no_PC,,
+BDI,Burundi,SSA,Sub-Saharan Africa,X18,1,PEG,AXU,0,0,1,high,2020,outside,2022,0.000,no_PC,,
+BEL,Belgium,EU_other,Europe & Central Asia,X69,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,100.000,paired,2024,1.369
+BEN,Benin,SSA,Sub-Saharan Africa,X20,1,PEG,AXUH,0,0,1,high,2022,outside,2022,0.000,paired,2022,96.347
+BFA,Burkina Faso,SSA,Sub-Saharan Africa,X20,1,PEG,AXUH,0,0,1,high,2024,outside,2022,0.000,paired,2023,95.093
+BGD,Bangladesh,rest,South Asia,X56,1,PEG,AXU,0,0,0,high,2024,no_coefficient,2022,0.000,disjoint,2024,84.037
+BGR,Bulgaria,EU_other,Europe & Central Asia,X70,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,39.400,paired,2024,1.200
+BHR,Bahrain,ME,Middle East & North Africa,X36,1,PEG,U,0,0,0,,,outside,2019,46.600,unmapped,,
+BHS,"Bahamas, The",LAC,Latin America & Caribbean,X31,1,PEG,XU,0,0,0,high,2019,outside,2020,26.900,unmapped,2019,18.252
+BIH,Bosnia and Herzegovina,rest,Europe & Central Asia,X68,1,PEG,AXU,0,0,0,high,2024,outside,2019,5.300,no_PC,2024,16.567
+BLR,Belarus,rest,Europe & Central Asia,X70,1,PEG,AX,0,0,0,high,2024,no_coefficient,,,no_PC,,
+BLZ,Belize,LAC,Latin America & Caribbean,X32,1,PEG,XU,0,0,0,high,2016,outside,2022,0.000,neither,,
+BMU,Bermuda,rest,North America,,0,PG,U,0,0,0,,,outside,2020,0.000,unmapped,,
+BOL,Bolivia,LAC,Latin America & Caribbean,X33,1,PEG,AXUH,0,0,0,high,2024,outside,2022,0.000,paired,2024,83.875
+BRA,Brazil,LAC,Latin America & Caribbean,X33,1,PEG,AXTUH,1,0,0,high,2025,observed,2021,13.900,paired,2024,36.504
+BRB,Barbados,LAC,Latin America & Caribbean,X31,1,PEG,XU,0,0,0,high,2023,outside,2020,88.000,unmapped,,
+BRN,Brunei Darussalam,SEA,East Asia & Pacific,X54,1,PEG,XU,0,0,0,high,2024,no_coefficient,2022,0.000,unmapped,2024,21.392
+BTN,Bhutan,rest,South Asia,X56,1,PEG,XU,0,0,0,high,2024,outside,2022,0.000,unmapped,,
+BWA,Botswana,SSA,Sub-Saharan Africa,X19,1,PEG,AXUH,0,0,0,high,2024,outside,2022,0.000,paired,2024,75.582
+CAF,Central African Republic,SSA,Sub-Saharan Africa,X17,1,PG,A,0,0,1,,,outside,,,no_PC,,
+CAN,Canada,rest,North America,X34,1,PEG,ATUH,0,0,0,,,observed,2022,47.400,paired,,
+CHE,Switzerland,rest,Europe & Central Asia,X69,1,PEG,AXTUH,1,0,0,high,2024,observed,2021,55.400,paired,2024,1.476
+CHI,Channel Islands,rest,Europe & Central Asia,X67,1,P,,0,0,0,,,outside,,,unmapped,,
+CHL,Chile,LAC,Latin America & Caribbean,X33,1,PEG,AXTUH,1,1,0,high,2022,observed,2022,24.600,paired,2024,27.458
+CHN,China,CHN,East Asia & Pacific,X45,1,PEG,ATUH,0,0,0,,,observed,2021,21.900,paired,,
+CIV,Cote d'Ivoire,SSA,Sub-Saharan Africa,X20,1,PEG,AXUH,0,0,0,high,2019,no_coefficient,2022,0.000,paired,2022,92.125
+CMR,Cameroon,SSA,Sub-Saharan Africa,X17,1,PEG,AUH,0,0,1,,,no_coefficient,2022,0.000,paired,,
+COD,"Congo, Dem. Rep.",SSA,Sub-Saharan Africa,X17,1,PEG,AXU,0,0,1,high,2020,no_coefficient,2022,0.000,no_PC,,
+COG,"Congo, Rep.",SSA,Sub-Saharan Africa,X17,1,PEG,AU,0,0,1,,,outside,2020,0.000,no_PC,,
+COK,Cook Islands,rest,,,0,,XU,0,0,,high,2023,outside,2022,0.000,unmapped,2023,40.178
+COL,Colombia,LAC,Latin America & Caribbean,X33,1,PEG,AXTUH,1,0,0,high,2025,observed,2021,2.700,paired,2024,56.143
+COM,Comoros,SSA,Sub-Saharan Africa,X18,1,PEG,U,0,0,0,,,outside,2022,0.000,unmapped,2021,88.809
+CPV,Cabo Verde,SSA,Sub-Saharan Africa,X20,1,PEG,XU,0,0,0,high,2009,outside,2023,6.000,unmapped,,
+CRI,Costa Rica,LAC,Latin America & Caribbean,X32,1,PEG,AXT,0,0,0,high,2025,observed,,,disjoint,2024,37.376
+CUB,Cuba,LAC,Latin America & Caribbean,X31,1,PE,AXU,0,0,0,high,2012,outside,2022,0.000,disjoint,,
+CUW,Curacao,LAC,Latin America & Caribbean,,0,PG,U,0,0,0,,,outside,2022,0.000,unmapped,,
+CYM,Cayman Islands,LAC,Latin America & Caribbean,,0,PG,U,0,0,0,,,outside,2020,0.000,unmapped,,
+CYP,Cyprus,EU_other,Europe & Central Asia,X79,1,PEG,XTU,0,0,0,high,2024,observed,2022,21.600,unmapped,2024,1.684
+CZE,Czechia,EU_other,Europe & Central Asia,X70,1,PEG,AXTUH,1,0,0,high,2024,observed,2021,56.600,paired,2024,2.264
+DEU,Germany,DEU,Europe & Central Asia,X69,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,100.000,paired,2022,2.490
+DJI,Djibouti,rest,Middle East & North Africa,X18,1,PEG,U,0,0,0,,,outside,2020,0.000,unmapped,,
+DMA,Dominica,LAC,Latin America & Caribbean,,0,PG,U,0,0,0,,,outside,2019,0.000,unmapped,,
+DNK,Denmark,EU_other,Europe & Central Asia,X67,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,95.600,paired,2019,2.815
+DOM,Dominican Republic,LAC,Latin America & Caribbean,X31,1,PEG,AXU,0,0,0,high,2025,outside,2022,0.000,no_PC,2024,54.704
+DZA,Algeria,rest,Middle East & North Africa,X10,1,PEG,AUH,0,0,0,,,outside,2020,13.100,paired,,
+ECU,Ecuador,LAC,Latin America & Caribbean,X33,1,PEG,AXUH,0,0,0,high,2025,outside,2021,3.800,paired,2024,68.633
+EGY,"Egypt, Arab Rep.",rest,Middle East & North Africa,X10,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,0.000,paired,2024,68.613
+ERI,Eritrea,SSA,Sub-Saharan Africa,X18,1,P,A,0,0,1,,,outside,,,neither,,
+ESH,Western Sahara,rest,,X10,1,,,0,0,,,,outside,,,unmapped,,
+ESP,Spain,EU_other,Europe & Central Asia,X68,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,57.200,paired,2024,2.203
+EST,Estonia,EU_other,Europe & Central Asia,X67,1,PEG,XTUH,0,0,0,high,2024,observed,2022,44.000,paired,2024,2.404
+ETH,Ethiopia,SSA,Sub-Saharan Africa,X18,1,PEG,AXU,0,0,1,high,2021,outside,2022,0.000,no_PC,2021,77.654
+FIN,Finland,EU_other,Europe & Central Asia,X67,1,PEG,AXTUH,1,0,0,high,2024,observed,2021,100.000,paired,2024,2.186
+FJI,Fiji,rest,East Asia & Pacific,X55,1,PEG,XU,0,0,0,high,2024,outside,2022,0.000,unmapped,2024,45.702
+FRA,France,EU_other,Europe & Central Asia,X69,1,PEG,AXTUH,1,0,0,high,2024,observed,2021,100.000,paired,2024,3.149
+FRO,Faroe Islands,rest,Europe & Central Asia,,0,PG,,0,0,0,,,outside,,,unmapped,,
+FSM,"Micronesia, Fed. Sts.",rest,East Asia & Pacific,,0,PG,XU,0,0,0,medium,2014,outside,2020,0.000,unmapped,,
+GAB,Gabon,SSA,Sub-Saharan Africa,X17,1,PEG,AUH,0,0,0,,,outside,2020,0.000,paired,,
+GBR,United Kingdom,GBR,Europe & Central Asia,X67,1,PEG,AXTUH,1,1,0,high,2025,observed,2022,94.100,paired,,
+GEO,Georgia,rest,Europe & Central Asia,X79,1,PEG,AXU,0,0,0,high,2024,outside,2022,0.000,no_PC,2024,51.460
+GHA,Ghana,SSA,Sub-Saharan Africa,X20,1,PEG,AXUH,0,0,1,high,2017,outside,2023,0.000,paired,,
+GIB,Gibraltar,rest,Europe & Central Asia,,0,P,,0,0,0,,,outside,,,unmapped,,
+GIN,Guinea,SSA,Sub-Saharan Africa,X20,1,PEG,AXUH,0,0,1,high,2019,outside,2021,0.000,paired,,
+GMB,"Gambia, The",SSA,Sub-Saharan Africa,X20,1,PEG,AXUH,0,0,0,high,2023,outside,2022,0.000,paired,2023,83.882
+GNB,Guinea-Bissau,SSA,Sub-Saharan Africa,X20,1,PEG,AXU,0,0,1,high,2022,outside,2022,0.000,no_PC,2022,94.774
+GNQ,Equatorial Guinea,SSA,Sub-Saharan Africa,X17,1,PG,U,0,0,0,,,outside,2022,0.000,no_PC,,
+GRC,Greece,EU_other,Europe & Central Asia,X68,1,PEG,AXTUH,1,1,0,high,2025,observed,2023,22.300,paired,2024,3.576
+GRD,Grenada,LAC,Latin America & Caribbean,,0,PG,U,0,0,0,low,2023,outside,2022,0.000,unmapped,2023,48.048
+GRL,Greenland,rest,Europe & Central Asia,,0,P,U,0,0,0,,,outside,2022,95.600,unmapped,,
+GTM,Guatemala,LAC,Latin America & Caribbean,X32,1,PEG,AXUH,0,0,0,high,2024,outside,2022,0.000,paired,2024,75.932
+GUF,French Guiana,rest,,,0,,AU,0,0,1,,,outside,2021,50.000,unmapped,,
+GUM,Guam,rest,East Asia & Pacific,X55,1,PE,,0,0,0,,,outside,,,unmapped,,
+GUY,Guyana,LAC,Latin America & Caribbean,X33,1,PEG,AXU,0,0,1,high,2019,outside,2020,0.000,no_PC,2019,50.966
+HKG,"Hong Kong SAR, China",rest,East Asia & Pacific,X45,1,PEG,U,0,0,0,,,no_coefficient,2023,9.600,no_tractor,,
+HND,Honduras,LAC,Latin America & Caribbean,X32,1,PEG,AXU,0,0,0,high,2025,outside,2022,0.000,disjoint,,
+HRV,Croatia,EU_other,Europe & Central Asia,X68,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,19.300,paired,2024,1.167
+HTI,Haiti,LAC,Latin America & Caribbean,X31,1,PEG,AU,0,0,0,,,outside,2022,0.000,no_PC,,
+HUN,Hungary,EU_other,Europe & Central Asia,X70,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,21.400,paired,2020,1.306
+IDN,Indonesia,SEA,East Asia & Pacific,X54,1,PEG,AXTUH,1,1,0,high,2023,observed,2022,0.000,paired,2023,80.975
+IMN,Isle of Man,rest,Europe & Central Asia,,0,P,,0,0,0,,,outside,,,unmapped,,
+IND,India,IND,South Asia,X56,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,0.000,paired,2024,88.127
+IRL,Ireland,EU_other,Europe & Central Asia,X67,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,100.000,paired,2024,1.900
+IRN,"Iran, Islamic Rep.",ME,Middle East & North Africa,X56,1,PEG,AXUH,0,0,0,high,2024,outside,2023,5.300,paired,,
+IRQ,Iraq,ME,Middle East & North Africa,X36,1,PEG,AXU,0,0,0,high,2021,outside,2022,0.000,no_PC,2021,67.639
+ISL,Iceland,rest,Europe & Central Asia,X67,1,PEG,T,0,0,0,,,observed,,,neither,2020,1.968
+ISR,Israel,ME,Middle East & North Africa,X79,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,42.800,paired,,
+ITA,Italy,EU_other,Europe & Central Asia,X68,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,51.500,paired,2024,3.422
+JAM,Jamaica,LAC,Latin America & Caribbean,X31,1,PEG,AXU,0,0,0,high,2014,outside,2022,0.000,unmapped,2023,54.640
+JOR,Jordan,ME,Middle East & North Africa,X36,1,PEG,AXUH,0,0,0,high,2023,no_coefficient,2022,5.500,paired,2023,55.121
+JPN,Japan,JPN,East Asia & Pacific,X45,1,PEG,AXTUH,1,0,0,high,2023,observed,2020,24.900,paired,,
+KAZ,Kazakhstan,rest,Europe & Central Asia,X74,1,PEG,ATU,0,0,0,,,observed,2022,23.200,no_PC,,
+KEN,Kenya,SSA,Sub-Saharan Africa,X18,1,PEG,AXUH,0,0,0,medium,2022,outside,2022,0.000,paired,2019,86.489
+KGZ,Kyrgyz Republic,rest,Europe & Central Asia,X74,1,PEG,AXU,0,0,0,high,2023,outside,2021,0.300,no_PC,2023,57.548
+KHM,Cambodia,SEA,East Asia & Pacific,X54,1,PEG,AXUH,0,0,0,high,2023,no_coefficient,2022,0.000,paired,2019,89.392
+KIR,Kiribati,rest,East Asia & Pacific,,0,PG,XU,0,0,0,high,2023,outside,2020,0.000,unmapped,2023,61.523
+KNA,St. Kitts and Nevis,LAC,Latin America & Caribbean,,0,PG,U,0,0,0,,,outside,2020,0.000,unmapped,,
+KOR,"Korea, Rep.",KOR,East Asia & Pacific,X45,1,PEG,ATUH,0,0,0,,,observed,2021,100.000,paired,2019,29.122
+KWT,Kuwait,ME,Middle East & North Africa,X36,1,PEG,AUH,0,0,0,,,outside,2021,2.800,paired,,
+LAO,Lao PDR,SEA,East Asia & Pacific,X54,1,PEG,AXTUH,1,0,0,high,2022,observed,2021,30.800,paired,2022,90.489
+LBN,Lebanon,ME,Middle East & North Africa,X36,0,PG,AXUH,0,0,0,high,2019,outside,2022,0.000,paired,2019,55.448
+LBR,Liberia,SSA,Sub-Saharan Africa,X20,1,PEG,AU,0,0,1,low,2017,outside,2020,0.000,no_PC,,
+LBY,Libya,rest,Middle East & North Africa,X10,1,PEG,AU,0,0,0,,,outside,2022,0.000,no_PC,,
+LCA,St. Lucia,LAC,Latin America & Caribbean,X31,1,PEG,U,0,0,0,,,outside,2022,0.000,unmapped,2024,28.258
+LIE,Liechtenstein,rest,Europe & Central Asia,,0,PG,U,0,0,0,,,outside,2021,100.000,unmapped,,
+LKA,Sri Lanka,rest,South Asia,X56,1,PEG,AXUH,0,0,0,high,2024,outside,2022,0.000,paired,2023,67.568
+LSO,Lesotho,SSA,Sub-Saharan Africa,X19,1,PEG,AXU,0,0,0,high,2024,outside,2020,0.000,no_PC,2024,89.134
+LTU,Lithuania,EU_other,Europe & Central Asia,X67,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,88.200,paired,2024,3.198
+LUX,Luxembourg,EU_other,Europe & Central Asia,X69,1,PEG,XTU,0,0,0,high,2024,observed,2022,57.400,neither,2024,1.928
+LVA,Latvia,EU_other,Europe & Central Asia,X67,1,PEG,XTUH,0,0,0,high,2024,observed,2022,46.100,paired,2024,2.168
+MAC,"Macao SAR, China",rest,East Asia & Pacific,X45,1,PEG,U,0,0,0,,,outside,2022,6.800,unmapped,,
+MAF,St. Martin (French part),LAC,Latin America & Caribbean,,0,P,,0,0,0,,,outside,,,unmapped,,
+MAR,Morocco,rest,Middle East & North Africa,X10,1,PEG,ATUH,0,0,0,,,observed,2021,1.400,paired,,
+MCO,Monaco,rest,Europe & Central Asia,,0,PG,,0,0,0,,,outside,,,unmapped,,
+MDA,Moldova,rest,Europe & Central Asia,X70,1,PEG,AUH,0,0,0,,,outside,2022,25.600,paired,2024,52.222
+MDG,Madagascar,SSA,Sub-Saharan Africa,X18,1,PEG,AXU,0,0,1,high,2022,outside,2022,0.000,disjoint,2022,96.081
+MDV,Maldives,rest,South Asia,X56,1,PEG,XU,0,0,0,high,2019,outside,2022,0.000,unmapped,2019,47.329
+MEX,Mexico,LAC,Latin America & Caribbean,X32,1,PEG,AXTUH,1,1,0,high,2025,observed,2022,8.300,paired,2024,56.407
+MHL,Marshall Islands,rest,East Asia & Pacific,,0,PG,XU,0,0,0,high,2021,outside,2022,0.000,unmapped,2021,32.575
+MKD,North Macedonia,rest,Europe & Central Asia,X68,1,PEG,XU,0,0,0,high,2025,outside,2022,4.000,no_PC,2024,11.089
+MLI,Mali,SSA,Sub-Saharan Africa,X20,1,PEG,AXUH,0,0,1,high,2022,outside,2022,0.000,paired,2023,94.423
+MLT,Malta,EU_other,Middle East & North Africa,X68,1,PEG,TU,0,0,0,,,observed,2021,61.600,unmapped,2020,0.629
+MMR,Myanmar,SEA,East Asia & Pacific,X54,1,PEG,AXTU,1,0,0,high,2020,observed,2020,0.000,no_PC,2020,80.710
+MNE,Montenegro,rest,Europe & Central Asia,X68,1,PEG,XU,0,0,0,high,2024,outside,2022,23.300,neither,,
+MNG,Mongolia,rest,East Asia & Pacific,X45,1,PEG,AXUH,0,0,0,high,2024,outside,2021,26.700,paired,2024,27.153
+MNP,Northern Mariana Islands,rest,East Asia & Pacific,,0,P,,0,0,0,,,outside,,,unmapped,,
+MOZ,Mozambique,SSA,Sub-Saharan Africa,X18,1,PEG,AXUH,0,0,1,high,2022,outside,2022,0.000,paired,,
+MRT,Mauritania,SSA,Sub-Saharan Africa,X20,1,PEG,AUH,0,0,1,,,outside,2022,0.000,paired,2019,89.310
+MSR,Montserrat,rest,,,0,,X,0,0,,medium,2020,outside,,,unmapped,,
+MUS,Mauritius,SSA,Sub-Saharan Africa,X18,1,PEG,XUH,0,0,0,high,2024,outside,2021,1.200,paired,2024,23.451
+MWI,Malawi,SSA,Sub-Saharan Africa,X18,1,PEG,AXU,0,0,1,high,2024,outside,2022,0.000,neither,2024,92.649
+MYS,Malaysia,SEA,East Asia & Pacific,X54,1,PEG,ATUH,0,0,0,,,observed,2019,10.400,paired,,
+NAM,Namibia,SSA,Sub-Saharan Africa,X19,1,PEG,AUH,0,0,0,,,outside,2022,0.000,paired,,
+NCL,New Caledonia,rest,East Asia & Pacific,X55,1,PEG,U,0,0,0,,,outside,2020,14.600,unmapped,,
+NER,Niger,SSA,Sub-Saharan Africa,X20,1,PEG,AXU,0,0,1,high,2017,outside,2020,0.000,disjoint,2022,98.490
+NGA,Nigeria,SSA,Sub-Saharan Africa,X20,1,PEG,ATUH,0,0,1,low,2024,observed,2022,0.000,paired,2024,93.145
+NIC,Nicaragua,LAC,Latin America & Caribbean,X32,1,PEG,AUH,0,0,0,,,outside,2022,0.000,paired,,
+NIU,Niue,rest,,,0,,X,0,0,,medium,2022,outside,,,unmapped,,
+NLD,Netherlands,EU_other,Europe & Central Asia,X69,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,56.700,paired,2024,2.632
+NOR,Norway,rest,Europe & Central Asia,X67,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,43.300,paired,2024,1.433
+NPL,Nepal,rest,South Asia,X56,1,PEG,AXUH,0,0,0,high,2017,outside,2022,0.000,paired,,
+NRU,Naoero,rest,East Asia & Pacific,,0,PG,U,0,0,0,low,2021,outside,2022,0.000,unmapped,2021,47.944
+NZL,New Zealand,rest,East Asia & Pacific,X55,1,PEG,ATUH,0,0,0,,,observed,2023,100.000,paired,,
+OMN,Oman,ME,Middle East & North Africa,X36,1,PEG,AUH,0,0,0,,,outside,2022,25.800,paired,,
+PAK,Pakistan,rest,Middle East & North Africa,X56,1,PEG,AXTUH,1,1,0,high,2025,observed,2022,0.000,paired,2021,84.340
+PAN,Panama,LAC,Latin America & Caribbean,X32,1,PEG,AXU,0,0,0,high,2024,outside,2022,0.000,no_PC,2024,58.686
+PER,Peru,LAC,Latin America & Caribbean,X33,1,PEG,AXTUH,1,1,0,high,2025,observed,2022,0.000,paired,2024,71.373
+PHL,Philippines,SEA,East Asia & Pacific,X54,1,PEG,AXTUH,1,0,0,high,2023,observed,2021,5.600,paired,,
+PLW,Palau,rest,East Asia & Pacific,,0,PG,XU,0,0,0,high,2020,outside,2020,0.000,unmapped,2023,7.265
+PNG,Papua New Guinea,rest,East Asia & Pacific,X55,1,PEG,AXU,0,0,0,high,2022,outside,2020,0.000,no_PC,,
+POL,Poland,EU_other,Europe & Central Asia,X70,1,PEG,AXTUH,1,0,0,high,2024,observed,2020,31.200,paired,2024,8.616
+PRI,Puerto Rico (US),LAC,Latin America & Caribbean,X31,1,PEG,U,0,0,0,,,outside,2022,12.700,unmapped,,
+PRK,"Korea, Dem. People's Rep.",rest,East Asia & Pacific,X45,1,P,,0,0,0,,,outside,,,unmapped,,
+PRT,Portugal,EU_other,Europe & Central Asia,X68,1,PEG,AXTUH,1,1,0,high,2025,observed,2022,62.300,paired,2024,4.734
+PRY,Paraguay,LAC,Latin America & Caribbean,X33,1,PEG,AU,0,0,0,,,outside,2022,0.000,no_PC,2024,67.369
+PSE,West Bank and Gaza,ME,Middle East & North Africa,X36,0,PG,XU,0,0,0,high,2025,outside,2022,0.000,unmapped,2024,48.475
+PYF,French Polynesia,rest,East Asia & Pacific,X55,1,PEG,,0,0,0,,,outside,,,unmapped,,
+QAT,Qatar,ME,Middle East & North Africa,X36,1,PEG,AU,0,0,0,,,outside,2019,1.000,unmapped,,
+ROU,Romania,EU_other,Europe & Central Asia,X70,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,9.900,paired,2024,2.206
+RUS,Russian Federation,rest,Europe & Central Asia,X70,1,PEG,AXTUH,1,0,0,high,2025,observed,2021,61.900,paired,2024,19.327
+RWA,Rwanda,SSA,Sub-Saharan Africa,X18,1,PEG,AXU,0,0,0,high,2024,outside,2023,0.000,no_PC,2024,84.269
+SAU,Saudi Arabia,ME,Middle East & North Africa,X36,1,PEG,ATUH,0,0,0,,,observed,2022,3.000,paired,,
+SDN,Sudan,SSA,Sub-Saharan Africa,X10,0,PG,AXUH,0,0,1,high,2022,outside,2022,0.000,paired,2022,94.225
+SEN,Senegal,SSA,Sub-Saharan Africa,X20,1,PEG,ATUH,0,0,0,low,2024,observed,2022,0.000,paired,2024,89.215
+SGP,Singapore,SEA,East Asia & Pacific,X54,1,PEG,AXTUH,1,0,0,high,2024,observed,2020,0.000,paired,,
+SLB,Solomon Islands,rest,East Asia & Pacific,X55,1,PEG,XU,0,0,0,medium,2013,outside,2022,0.000,unmapped,,
+SLE,Sierra Leone,SSA,Sub-Saharan Africa,X20,1,PEG,AXU,0,0,1,high,2018,outside,2020,0.000,no_PC,,
+SLV,El Salvador,LAC,Latin America & Caribbean,X32,1,PEG,AXU,0,0,0,high,2024,outside,2022,0.000,no_PC,2024,63.946
+SMR,San Marino,rest,Europe & Central Asia,,0,P,,0,0,0,,,outside,,,unmapped,,
+SOM,"Somalia, Fed. Rep.",SSA,Sub-Saharan Africa,X18,1,PEG,AXU,0,0,1,high,2019,outside,2023,0.000,no_PC,2019,81.935
+SRB,Serbia,rest,Europe & Central Asia,X68,1,PEG,AXU,0,0,0,high,2025,outside,2021,10.000,neither,2024,17.808
+SSD,South Sudan,SSA,Sub-Saharan Africa,X18,0,P,AU,0,0,1,,,outside,2023,0.000,unmapped,,
+STP,Sao Tome and Principe,SSA,Sub-Saharan Africa,X17,1,PEG,XU,0,0,0,medium,2017,no_coefficient,2022,0.000,unmapped,,
+SUR,Suriname,LAC,Latin America & Caribbean,X33,1,PEG,AXU,0,0,1,high,2016,outside,2021,0.000,neither,,
+SVK,Slovak Republic,EU_other,Europe & Central Asia,X70,1,PEG,ATUH,0,0,0,,,observed,2022,19.800,paired,2024,4.368
+SVN,Slovenia,EU_other,Europe & Central Asia,X68,1,PEG,AXTUH,1,0,0,high,2024,observed,2021,39.100,paired,2024,0.696
+SWE,Sweden,EU_other,Europe & Central Asia,X67,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,59.600,paired,2024,2.826
+SWZ,Eswatini,SSA,Sub-Saharan Africa,X19,1,PEG,XU,0,0,0,high,2023,outside,2022,0.000,no_PC,2023,53.297
+SXM,Sint Maarten (Dutch part),LAC,Latin America & Caribbean,,0,PG,,0,0,0,,,outside,,,unmapped,,
+SYC,Seychelles,SSA,Sub-Saharan Africa,,0,PG,U,0,0,0,low,2024,outside,2019,18.000,unmapped,2024,14.222
+SYR,Syrian Arab Republic,ME,Middle East & North Africa,X36,1,P,AH,0,0,0,,,outside,,,paired,,
+TCA,Turks and Caicos Islands,LAC,Latin America & Caribbean,,0,PG,U,0,0,0,,,outside,2020,0.000,unmapped,,
+TCD,Chad,SSA,Sub-Saharan Africa,X17,1,PEG,AU,0,0,1,,,outside,2022,0.000,no_PC,,
+TGO,Togo,SSA,Sub-Saharan Africa,X20,1,PEG,AXUH,0,0,1,high,2022,outside,2022,0.000,paired,2022,92.343
+THA,Thailand,SEA,East Asia & Pacific,X54,1,PEG,AXTUH,1,0,0,high,2024,observed,2019,62.800,paired,2024,63.168
+TJK,Tajikistan,rest,Europe & Central Asia,X74,1,PEG,AXU,0,0,1,high,2016,outside,2021,6.500,no_PC,,
+TKL,Tokelau,rest,,,0,,X,0,0,,medium,2022,outside,,,unmapped,,
+TKM,Turkmenistan,rest,Europe & Central Asia,X74,1,PEG,A,0,0,1,,,outside,,,no_PC,,
+TLS,Timor-Leste,SEA,East Asia & Pacific,X54,1,PEG,XU,0,0,0,medium,2022,outside,2023,0.000,unmapped,2021,80.572
+TON,Tonga,rest,East Asia & Pacific,X55,1,PEG,XU,0,0,0,high,2023,outside,2022,0.000,unmapped,2023,59.206
+TTO,Trinidad and Tobago,LAC,Latin America & Caribbean,X31,1,PEG,U,0,0,0,,,outside,2022,0.000,unmapped,,
+TUN,Tunisia,rest,Middle East & North Africa,X10,1,PEG,AXTUH,1,0,0,high,2021,observed,2019,3.000,paired,2019,36.899
+TUR,Turkiye,rest,Europe & Central Asia,X79,1,PEG,AXTUH,1,1,0,high,2024,observed,2022,2.500,paired,2024,27.710
+TUV,Tuvalu,rest,East Asia & Pacific,,0,PG,XU,0,0,0,high,2022,outside,2020,0.000,unmapped,2022,20.095
+TWN,Taiwan,rest,,X45,1,E,ATU,0,0,0,,,observed,2023,6.900,unmapped,,
+TZA,Tanzania,SSA,Sub-Saharan Africa,X18,1,PEG,AXU,0,0,1,high,2024,outside,2021,10.700,disjoint,2024,90.777
+UGA,Uganda,SSA,Sub-Saharan Africa,X18,1,PEG,AXUH,0,0,1,high,2021,outside,2022,0.000,paired,2021,94.479
+UKR,Ukraine,rest,Europe & Central Asia,X70,0,PG,ATH,0,0,0,,,observed,,,paired,,
+URY,Uruguay,LAC,Latin America & Caribbean,X33,1,PEG,AXUH,0,0,0,high,2024,outside,2021,31.400,paired,2024,28.541
+USA,United States,USA,North America,X34,1,PEG,AXTUH,1,0,0,high,2025,observed,2021,50.500,paired,,
+UZB,Uzbekistan,rest,Europe & Central Asia,X74,1,PEG,AU,0,0,0,,,outside,2022,6.000,no_PC,,
+VCT,St. Vincent and the Grenadines,LAC,Latin America & Caribbean,X31,1,PEG,U,0,0,0,,,outside,2019,0.000,unmapped,,
+VEN,"Venezuela, RB",LAC,Latin America & Caribbean,X33,1,PEG,AH,0,0,1,,,outside,,,paired,,
+VGB,British Virgin Islands,LAC,Latin America & Caribbean,,0,P,U,0,0,0,,,outside,2020,0.000,unmapped,,
+VIR,Virgin Islands (U.S.),LAC,Latin America & Caribbean,X31,1,P,U,0,0,0,,,outside,2022,3.400,unmapped,,
+VNM,Viet Nam,SEA,East Asia & Pacific,X54,1,PEG,AXTUH,1,0,0,high,2024,observed,2021,59.200,paired,2024,67.032
+VUT,Vanuatu,rest,East Asia & Pacific,X55,1,PEG,XU,0,0,0,high,2020,outside,2022,0.000,unmapped,2019,72.364
+WLF,Wallis and Futuna,rest,,,0,,X,0,0,,medium,2019,outside,,,unmapped,2019,35.992
+WSM,Samoa,rest,East Asia & Pacific,X55,1,PEG,XU,0,0,0,high,2022,outside,2023,0.000,unmapped,2022,51.515
+XKX,Kosovo,rest,Europe & Central Asia,,0,PG,XU,0,0,0,high,2024,outside,2021,0.000,unmapped,,
+YEM,"Yemen, Rep.",ME,Middle East & North Africa,X36,1,PE,UH,0,0,0,,,outside,2022,0.000,paired,,
+ZAF,South Africa,SSA,Sub-Saharan Africa,X19,1,PEG,ATUH,0,0,0,,,observed,2020,14.100,paired,2024,34.815
+ZMB,Zambia,SSA,Sub-Saharan Africa,X18,1,PEG,AXU,0,0,0,high,2024,outside,2022,0.000,no_PC,2024,82.732
+ZWE,Zimbabwe,SSA,Sub-Saharan Africa,X18,1,PEG,AXUH,0,0,0,high,2024,outside,2022,0.000,paired,2024,85.003

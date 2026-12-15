@@ -1,0 +1,16 @@
+check,field,gap,radius
+world,E,0,10.5
+CHN,E,0,1.5
+IND,E,-1,1.5
+both,E,0,3.0
+world,Unemployed,1,10.5
+CHN,Unemployed,0,1.5
+IND,Unemployed,-1,1.5
+both,Unemployed,1,3.0
+world,youthE,2,10.5
+CHN,youthE,1,1.5
+IND,youthE,0,1.5
+both,youthE,-1,3.0
+world,I,1,10.5
+both,I,-1,3.0
+world,modern,1,10.5

@@ -1,0 +1,1579 @@
+pp,sample,law,chain,length,dates
+1,all,order,1,1,2009-08
+1,all,order,2,1,2009-11
+1,all,order,3,1,2009-09
+1,all,order,4,1,2009-12
+1,all,order,5,1,2009-05
+1,all,order,6,1,2009-10
+1,all,order,7,1,2010-01
+1,all,order,8,1,2009-07
+1,all,order,9,2,2009-06 2010-06
+1,all,order,10,2,2010-04 2010-09
+1,all,order,11,1,2010-03
+1,all,order,12,1,2010-02
+1,all,order,13,2,2009-04 2011-02
+1,all,order,14,1,2010-07
+1,all,order,15,2,2020-05 2010-10
+1,all,order,16,1,2010-05
+1,all,order,17,1,2010-08
+1,all,order,18,1,2010-12
+1,all,order,19,1,2011-01
+1,all,order,20,1,2009-03
+1,all,order,21,1,2010-11
+1,all,order,22,2,2009-02 2011-05
+1,all,order,23,1,2011-06
+1,all,order,24,1,2011-03
+1,all,order,25,1,2011-04
+1,all,order,26,1,2011-09
+1,all,order,27,1,2011-07
+1,all,order,28,1,2011-08
+1,all,order,29,1,2011-11
+1,all,order,30,2,2020-06 2011-12
+1,all,order,31,1,2011-10
+1,all,order,32,2,2009-01 2012-08
+1,all,order,33,1,2012-03
+1,all,order,34,1,2012-01
+1,all,order,35,1,2012-05
+1,all,order,36,1,2012-06
+1,all,order,37,1,2012-09
+1,all,order,38,2,2008-12 2012-04
+1,all,order,39,1,2012-02
+1,all,order,40,1,2012-07
+1,all,order,41,1,2012-11
+1,all,order,42,1,2013-02
+1,all,order,43,1,2012-10
+1,all,order,44,1,2013-01
+1,all,order,45,1,2012-12
+1,all,order,46,2,2003-08 2013-03
+1,all,order,47,2,2008-11 2013-04
+1,all,order,48,1,2013-05
+1,all,order,49,2,2008-10 2013-08
+1,all,order,50,2,2003-10 2013-07
+1,all,order,51,3,2020-07 2003-05 2013-06
+1,all,order,52,2,2003-09 2013-10
+1,all,order,53,2,2003-04 2013-09
+1,all,order,54,3,2003-07 2013-12 2020-04
+1,all,order,55,3,2003-01 2003-03 2013-11
+1,all,order,56,2,2003-06 2014-01
+1,all,order,57,2,2003-11 2014-02
+1,all,order,58,3,2003-12 2002-07 2014-06
+1,all,order,59,2,2008-09 2016-02
+1,all,order,60,3,2020-08 2002-10 2021-06
+1,all,order,61,3,2002-08 2004-02 2024-11
+1,all,order,62,3,2004-07 2003-02 2026-11
+1,all,order,63,2,2002-05 2021-03
+1,all,order,64,2,2004-01 2014-03
+1,all,order,65,2,2002-06 2014-07
+1,all,order,66,2,2002-12 2014-05
+1,all,order,67,2,2004-04 2015-05
+1,all,order,68,3,2002-03 2002-11 2014-04
+1,all,order,69,1,2008-08
+1,all,order,70,2,2002-09 2004-03
+1,all,order,71,2,2004-05 2026-02
+1,all,order,72,2,2002-04 2015-07
+1,all,order,73,3,2004-12 2008-07 2015-01
+1,all,order,74,3,2004-09 2004-06 2016-04
+1,all,order,75,2,2002-01 2015-02
+1,all,order,76,3,2002-02 2004-08 2020-12
+1,all,order,77,2,2001-12 2020-03
+1,all,order,78,2,2020-09 2014-11
+1,all,order,79,3,2004-10 2008-05 2014-09
+1,all,order,80,2,2001-11 2025-02
+1,all,order,81,2,2005-02 2014-10
+1,all,order,82,3,2004-11 2008-06 2014-08
+1,all,order,83,2,2005-03 2014-12
+1,all,order,84,2,2005-06 2021-05
+1,all,order,85,2,2005-01 2026-07
+1,all,order,86,3,2020-10 2005-07 2015-04
+1,all,order,87,2,2005-04 2016-07
+1,all,order,88,2,2008-04 2016-01
+1,all,order,89,2,2005-05 2016-08
+1,all,order,90,2,2005-11 2005-09
+1,all,order,91,2,2005-12 2021-01
+1,all,order,92,2,2001-10 2015-06
+1,all,order,93,2,2008-03 2024-10
+1,all,order,94,3,2001-09 2008-01 2021-09
+1,all,order,95,3,2005-08 2005-10 2020-11
+1,all,order,96,2,2006-01 2008-02
+1,all,order,97,2,2006-03 2021-02
+1,all,order,98,3,2006-08 2006-02 2015-03
+1,all,order,99,3,2006-06 2007-12 2026-08
+1,all,order,100,2,2007-11 2015-10
+1,all,order,101,2,2007-08 2017-03
+1,all,order,102,2,2007-09 2016-05
+1,all,order,103,2,2007-10 2015-09
+1,all,order,104,3,2006-07 2015-12 2026-04
+1,all,order,105,3,2006-09 2017-02 2016-12
+1,all,order,106,3,2007-02 2017-06 2021-07
+1,all,order,107,2,2006-04 2016-10
+1,all,order,108,2,2006-05 2025-03
+1,all,order,109,3,2001-07 2007-07 2015-11
+1,all,order,110,3,2001-08 2017-04 2025-09
+1,all,order,111,3,2006-12 2017-01 2026-03
+1,all,order,112,3,2007-03 2006-10 2016-06
+1,all,order,113,2,2007-01 2016-09
+1,all,order,114,3,2006-11 2016-11 2021-04
+1,all,order,115,3,2007-05 2007-06 2016-03
+1,all,order,116,3,2001-06 2007-04 2015-08
+1,all,order,117,4,2001-05 2001-04 2017-05 2026-01
+1,all,order,118,3,2001-03 2017-09 2025-04
+1,all,order,119,2,2001-02 2017-08
+1,all,order,120,4,2001-01 2017-07 2017-12 2025-05
+1,all,order,121,2,2017-10 2023-05
+1,all,order,122,2,2018-01 2025-08
+1,all,order,123,2,2017-11 2024-07
+1,all,order,124,2,2018-03 2024-12
+1,all,order,125,2,2025-06 2026-05
+1,all,order,126,2,2025-07 2026-06
+1,all,order,127,2,2018-02 2019-11
+1,all,order,128,1,2026-09
+1,all,order,129,1,2024-08
+1,all,order,130,1,2018-04
+1,all,order,131,1,2025-01
+1,all,order,132,1,2026-10
+1,all,order,133,1,2018-05
+1,all,order,134,2,2024-09 2024-02
+1,all,order,135,1,2018-07
+1,all,order,136,1,2018-06
+1,all,order,137,3,2020-01 2019-03 2024-06
+1,all,order,138,1,2019-02
+1,all,order,139,2,2018-08 2019-04
+1,all,order,140,1,2024-05
+1,all,order,141,1,2019-08
+1,all,order,142,2,2019-01 2021-08
+1,all,order,143,1,2018-09
+1,all,order,144,2,2019-12 2018-12
+1,all,order,145,2,2018-11 2024-03
+1,all,order,146,2,2019-09 2023-06
+1,all,order,147,2,2019-07 2019-05
+1,all,order,148,1,2020-02
+1,all,order,149,2,2018-10 2023-12
+1,all,order,150,2,2019-06 2019-10
+1,all,order,151,1,2024-04
+1,all,order,152,2,2023-11 2024-01
+1,all,order,153,1,2021-10
+1,all,order,154,1,2023-08
+1,all,order,155,1,2023-09
+1,all,order,156,1,2023-10
+1,all,order,157,2,2023-07 2023-03
+1,all,order,158,1,2021-11
+1,all,order,159,1,2023-04
+1,all,order,160,1,2021-12
+1,all,order,161,1,2022-09
+1,all,order,162,3,2022-02 2022-11 2023-01
+1,all,order,163,2,2022-12 2022-10
+1,all,order,164,1,2023-02
+1,all,order,165,1,2022-01
+1,all,order,166,1,2022-03
+1,all,order,167,2,2022-07 2022-04
+1,all,order,168,1,2022-06
+1,all,order,169,1,2022-05
+1,all,order,170,1,2022-08
+1,all,ratio,1,1,2009-09
+1,all,ratio,2,1,2009-12
+1,all,ratio,3,1,2009-05
+1,all,ratio,4,1,2009-10
+1,all,ratio,5,1,2010-01
+1,all,ratio,6,1,2009-07
+1,all,ratio,7,2,2009-06 2010-06
+1,all,ratio,8,2,2010-04 2010-09
+1,all,ratio,9,1,2010-03
+1,all,ratio,10,2,2009-04 2010-02
+1,all,ratio,11,1,2010-07
+1,all,ratio,12,2,2020-05 2009-11
+1,all,ratio,13,1,2010-10
+1,all,ratio,14,1,2010-05
+1,all,ratio,15,1,2010-08
+1,all,ratio,16,1,2010-12
+1,all,ratio,17,1,2011-01
+1,all,ratio,18,1,2009-03
+1,all,ratio,19,1,2010-11
+1,all,ratio,20,2,2009-02 2011-02
+1,all,ratio,21,1,2011-06
+1,all,ratio,22,1,2011-05
+1,all,ratio,23,1,2011-04
+1,all,ratio,24,1,2011-09
+1,all,ratio,25,1,2011-07
+1,all,ratio,26,1,2011-08
+1,all,ratio,27,1,2011-11
+1,all,ratio,28,2,2020-06 2009-08
+1,all,ratio,29,1,2011-12
+1,all,ratio,30,1,2011-10
+1,all,ratio,31,2,2009-01 2012-08
+1,all,ratio,32,1,2012-03
+1,all,ratio,33,2,2003-08 2012-01
+1,all,ratio,34,2,2008-10 2013-02
+1,all,ratio,35,2,2003-10 2012-10
+1,all,ratio,36,2,2020-07 2011-03
+1,all,ratio,37,2,2003-05 2012-02
+1,all,ratio,38,2,2003-09 2013-01
+1,all,ratio,39,2,2003-04 2012-05
+1,all,ratio,40,2,2003-07 2013-07
+1,all,ratio,41,2,2003-01 2012-09
+1,all,ratio,42,2,2003-06 2013-05
+1,all,ratio,43,2,2003-03 2013-08
+1,all,ratio,44,2,2003-11 2012-07
+1,all,ratio,45,3,2003-12 2008-11 2013-03
+1,all,ratio,46,2,2008-09 2013-06
+1,all,ratio,47,3,2020-08 2008-12 2012-04
+1,all,ratio,48,2,2002-10 2014-03
+1,all,ratio,49,2,2002-08 2012-06
+1,all,ratio,50,3,2004-07 2004-02 2014-04
+1,all,ratio,51,2,2002-05 2012-12
+1,all,ratio,52,2,2002-07 2014-01
+1,all,ratio,53,2,2004-01 2013-04
+1,all,ratio,54,2,2002-06 2024-11
+1,all,ratio,55,3,2004-04 2014-02 2013-10
+1,all,ratio,56,2,2002-03 2012-11
+1,all,ratio,57,2,2002-11 2013-09
+1,all,ratio,58,3,2002-09 2002-12 2026-11
+1,all,ratio,59,3,2004-05 2013-12 2020-04
+1,all,ratio,60,2,2002-04 2026-02
+1,all,ratio,61,3,2004-12 2004-03 2014-05
+1,all,ratio,62,3,2004-09 2008-08 2014-07
+1,all,ratio,63,2,2002-01 2015-05
+1,all,ratio,64,2,2008-07 2015-01
+1,all,ratio,65,2,2004-06 2020-12
+1,all,ratio,66,3,2002-02 2003-02 2013-11
+1,all,ratio,67,3,2001-12 2014-10 2015-07
+1,all,ratio,68,3,2004-10 2020-09 2014-09
+1,all,ratio,69,3,2001-11 2004-08 2014-06
+1,all,ratio,70,2,2005-02 2020-03
+1,all,ratio,71,3,2004-11 2008-06 2014-08
+1,all,ratio,72,2,2005-03 2014-12
+1,all,ratio,73,2,2005-06 2021-05
+1,all,ratio,74,3,2020-10 2005-01 2026-07
+1,all,ratio,75,3,2005-04 2021-02 2021-06
+1,all,ratio,76,2,2005-07 2015-04
+1,all,ratio,77,2,2008-04 2026-08
+1,all,ratio,78,2,2005-05 2016-08
+1,all,ratio,79,3,2005-11 2005-09 2014-11
+1,all,ratio,80,3,2001-10 2015-06 2021-03
+1,all,ratio,81,2,2008-03 2015-10
+1,all,ratio,82,3,2001-09 2008-05 2016-04
+1,all,ratio,83,3,2005-08 2005-12 2021-01
+1,all,ratio,84,2,2005-10 2020-11
+1,all,ratio,85,2,2006-01 2017-08
+1,all,ratio,86,2,2008-01 2021-09
+1,all,ratio,87,2,2006-03 2015-11
+1,all,ratio,88,3,2006-08 2008-02 2015-02
+1,all,ratio,89,3,2006-06 2007-12 2026-05
+1,all,ratio,90,2,2007-11 2016-05
+1,all,ratio,91,2,2007-08 2015-08
+1,all,ratio,92,3,2007-09 2015-09 2016-02
+1,all,ratio,93,3,2006-07 2018-01 2025-08
+1,all,ratio,94,3,2006-09 2007-07 2016-12
+1,all,ratio,95,3,2007-02 2006-02 2015-03
+1,all,ratio,96,2,2006-04 2016-09
+1,all,ratio,97,2,2006-05 2025-03
+1,all,ratio,98,3,2001-07 2007-10 2016-07
+1,all,ratio,99,3,2001-08 2016-11 2021-04
+1,all,ratio,100,3,2006-12 2015-12 2026-04
+1,all,ratio,101,3,2007-03 2017-02 2016-01
+1,all,ratio,102,3,2007-01 2007-06 2016-03
+1,all,ratio,103,2,2006-11 2016-10
+1,all,ratio,104,3,2007-05 2017-04 2025-09
+1,all,ratio,105,3,2001-06 2007-04 2017-03
+1,all,ratio,106,3,2001-05 2006-10 2016-06
+1,all,ratio,107,3,2001-04 2017-01 2026-03
+1,all,ratio,108,3,2001-03 2017-06 2021-07
+1,all,ratio,109,3,2001-02 2017-09 2025-04
+1,all,ratio,110,3,2001-01 2017-05 2026-01
+1,all,ratio,111,3,2017-07 2017-12 2025-05
+1,all,ratio,112,2,2017-10 2023-05
+1,all,ratio,113,2,2017-11 2024-07
+1,all,ratio,114,2,2018-03 2025-02
+1,all,ratio,115,2,2025-06 2024-12
+1,all,ratio,116,2,2025-07 2024-10
+1,all,ratio,117,2,2018-02 2019-11
+1,all,ratio,118,2,2026-09 2026-06
+1,all,ratio,119,1,2024-08
+1,all,ratio,120,1,2018-04
+1,all,ratio,121,1,2025-01
+1,all,ratio,122,1,2018-05
+1,all,ratio,123,2,2024-09 2024-02
+1,all,ratio,124,1,2018-07
+1,all,ratio,125,2,2020-01 2026-10
+1,all,ratio,126,2,2019-03 2024-06
+1,all,ratio,127,1,2019-02
+1,all,ratio,128,2,2018-08 2019-04
+1,all,ratio,129,1,2024-05
+1,all,ratio,130,1,2019-08
+1,all,ratio,131,2,2019-01 2021-08
+1,all,ratio,132,1,2018-09
+1,all,ratio,133,2,2019-12 2018-06
+1,all,ratio,134,2,2018-11 2024-03
+1,all,ratio,135,2,2019-09 2023-06
+1,all,ratio,136,2,2019-07 2019-05
+1,all,ratio,137,1,2020-02
+1,all,ratio,138,2,2018-10 2023-12
+1,all,ratio,139,2,2019-06 2019-10
+1,all,ratio,140,1,2018-12
+1,all,ratio,141,1,2024-04
+1,all,ratio,142,2,2023-11 2024-01
+1,all,ratio,143,1,2021-10
+1,all,ratio,144,1,2023-09
+1,all,ratio,145,1,2023-10
+1,all,ratio,146,2,2023-07 2023-08
+1,all,ratio,147,1,2021-11
+1,all,ratio,148,1,2023-04
+1,all,ratio,149,1,2021-12
+1,all,ratio,150,1,2022-09
+1,all,ratio,151,2,2022-02 2023-03
+1,all,ratio,152,2,2022-11 2023-01
+1,all,ratio,153,2,2022-12 2022-04
+1,all,ratio,154,1,2023-02
+1,all,ratio,155,1,2022-01
+1,all,ratio,156,1,2022-03
+1,all,ratio,157,2,2022-07 2022-10
+1,all,ratio,158,1,2022-06
+1,all,ratio,159,1,2022-05
+1,all,ratio,160,1,2022-08
+1,ordinary,order,1,1,2009-08
+1,ordinary,order,2,1,2009-11
+1,ordinary,order,3,1,2009-09
+1,ordinary,order,4,1,2009-12
+1,ordinary,order,5,1,2009-05
+1,ordinary,order,6,1,2009-10
+1,ordinary,order,7,1,2010-01
+1,ordinary,order,8,1,2009-07
+1,ordinary,order,9,2,2009-06 2010-06
+1,ordinary,order,10,2,2010-04 2010-09
+1,ordinary,order,11,1,2010-03
+1,ordinary,order,12,1,2010-02
+1,ordinary,order,13,2,2009-04 2011-02
+1,ordinary,order,14,1,2010-07
+1,ordinary,order,15,1,2010-10
+1,ordinary,order,16,1,2010-05
+1,ordinary,order,17,1,2010-08
+1,ordinary,order,18,1,2010-12
+1,ordinary,order,19,1,2011-01
+1,ordinary,order,20,1,2009-03
+1,ordinary,order,21,1,2010-11
+1,ordinary,order,22,2,2009-02 2011-05
+1,ordinary,order,23,1,2011-06
+1,ordinary,order,24,1,2011-03
+1,ordinary,order,25,1,2011-04
+1,ordinary,order,26,1,2011-09
+1,ordinary,order,27,1,2011-07
+1,ordinary,order,28,1,2011-08
+1,ordinary,order,29,1,2011-11
+1,ordinary,order,30,1,2011-12
+1,ordinary,order,31,1,2011-10
+1,ordinary,order,32,2,2009-01 2012-08
+1,ordinary,order,33,1,2012-03
+1,ordinary,order,34,1,2012-01
+1,ordinary,order,35,1,2012-05
+1,ordinary,order,36,1,2012-06
+1,ordinary,order,37,1,2012-09
+1,ordinary,order,38,2,2008-12 2012-04
+1,ordinary,order,39,1,2012-02
+1,ordinary,order,40,1,2012-07
+1,ordinary,order,41,1,2012-11
+1,ordinary,order,42,1,2013-02
+1,ordinary,order,43,1,2012-10
+1,ordinary,order,44,1,2013-01
+1,ordinary,order,45,1,2012-12
+1,ordinary,order,46,2,2003-08 2013-03
+1,ordinary,order,47,2,2008-11 2013-04
+1,ordinary,order,48,1,2013-05
+1,ordinary,order,49,2,2008-10 2013-08
+1,ordinary,order,50,2,2003-10 2013-07
+1,ordinary,order,51,2,2003-05 2013-06
+1,ordinary,order,52,2,2003-09 2013-10
+1,ordinary,order,53,2,2003-04 2013-09
+1,ordinary,order,54,2,2003-07 2013-12
+1,ordinary,order,55,3,2003-01 2003-03 2013-11
+1,ordinary,order,56,2,2003-06 2014-01
+1,ordinary,order,57,2,2003-11 2014-02
+1,ordinary,order,58,3,2003-12 2002-07 2014-08
+1,ordinary,order,59,2,2008-09 2016-02
+1,ordinary,order,60,2,2002-10 2016-04
+1,ordinary,order,61,3,2002-08 2004-02 2024-11
+1,ordinary,order,62,3,2004-07 2003-02 2026-11
+1,ordinary,order,63,2,2002-05 2015-07
+1,ordinary,order,64,2,2004-01 2014-03
+1,ordinary,order,65,2,2002-06 2014-07
+1,ordinary,order,66,2,2002-12 2014-05
+1,ordinary,order,67,2,2004-04 2026-02
+1,ordinary,order,68,3,2002-03 2002-11 2014-04
+1,ordinary,order,69,1,2008-08
+1,ordinary,order,70,2,2002-09 2004-03
+1,ordinary,order,71,2,2004-05 2015-05
+1,ordinary,order,72,2,2002-04 2015-02
+1,ordinary,order,73,3,2004-12 2008-07 2015-01
+1,ordinary,order,74,3,2004-09 2004-06 2014-09
+1,ordinary,order,75,2,2002-01 2014-11
+1,ordinary,order,76,3,2002-02 2004-08 2014-06
+1,ordinary,order,77,2,2001-12 2014-10
+1,ordinary,order,78,2,2004-10 2008-05
+1,ordinary,order,79,2,2001-11 2025-02
+1,ordinary,order,80,2,2005-02 2008-06
+1,ordinary,order,81,2,2004-11 2015-06
+1,ordinary,order,82,2,2005-03 2014-12
+1,ordinary,order,83,2,2005-06 2016-08
+1,ordinary,order,84,2,2005-01 2026-07
+1,ordinary,order,85,2,2005-04 2016-07
+1,ordinary,order,86,2,2005-07 2015-03
+1,ordinary,order,87,2,2008-04 2026-08
+1,ordinary,order,88,2,2005-05 2016-03
+1,ordinary,order,89,2,2005-11 2005-09
+1,ordinary,order,90,2,2005-12 2026-04
+1,ordinary,order,91,2,2001-10 2025-05
+1,ordinary,order,92,2,2008-03 2024-10
+1,ordinary,order,93,3,2001-09 2008-01 2025-08
+1,ordinary,order,94,3,2005-08 2005-10 2015-04
+1,ordinary,order,95,2,2006-01 2008-02
+1,ordinary,order,96,2,2006-03 2016-05
+1,ordinary,order,97,2,2006-08 2006-02
+1,ordinary,order,98,3,2006-06 2007-12 2016-01
+1,ordinary,order,99,2,2007-11 2026-05
+1,ordinary,order,100,2,2007-08 2015-08
+1,ordinary,order,101,2,2007-09 2015-09
+1,ordinary,order,102,2,2007-10 2015-10
+1,ordinary,order,103,3,2006-07 2017-05 2026-01
+1,ordinary,order,104,2,2006-09 2015-12
+1,ordinary,order,105,3,2007-02 2017-02 2016-12
+1,ordinary,order,106,2,2006-04 2016-09
+1,ordinary,order,107,2,2006-05 2017-08
+1,ordinary,order,108,3,2001-07 2017-04 2025-09
+1,ordinary,order,109,3,2001-08 2017-01 2026-03
+1,ordinary,order,110,3,2006-12 2006-10 2016-06
+1,ordinary,order,111,3,2007-03 2007-07 2015-11
+1,ordinary,order,112,2,2007-01 2016-11
+1,ordinary,order,113,2,2006-11 2016-10
+1,ordinary,order,114,2,2007-05 2007-06
+1,ordinary,order,115,3,2001-06 2007-04 2017-03
+1,ordinary,order,116,4,2001-05 2001-04 2017-06 2026-06
+1,ordinary,order,117,3,2001-03 2017-09 2025-04
+1,ordinary,order,118,3,2001-02 2017-10 2023-05
+1,ordinary,order,119,3,2001-01 2017-07 2017-12
+1,ordinary,order,120,1,2018-01
+1,ordinary,order,121,2,2017-11 2024-07
+1,ordinary,order,122,2,2018-03 2024-12
+1,ordinary,order,123,1,2025-06
+1,ordinary,order,124,1,2025-03
+1,ordinary,order,125,1,2025-07
+1,ordinary,order,126,2,2018-02 2019-11
+1,ordinary,order,127,1,2026-09
+1,ordinary,order,128,1,2024-08
+1,ordinary,order,129,1,2018-04
+1,ordinary,order,130,1,2025-01
+1,ordinary,order,131,1,2026-10
+1,ordinary,order,132,1,2018-05
+1,ordinary,order,133,2,2024-09 2024-02
+1,ordinary,order,134,1,2018-07
+1,ordinary,order,135,1,2018-06
+1,ordinary,order,136,2,2019-03 2024-06
+1,ordinary,order,137,1,2019-02
+1,ordinary,order,138,2,2018-08 2019-04
+1,ordinary,order,139,1,2024-05
+1,ordinary,order,140,1,2019-08
+1,ordinary,order,141,1,2019-01
+1,ordinary,order,142,1,2018-09
+1,ordinary,order,143,2,2019-12 2018-12
+1,ordinary,order,144,2,2018-11 2024-03
+1,ordinary,order,145,2,2019-09 2023-06
+1,ordinary,order,146,2,2019-07 2019-05
+1,ordinary,order,147,2,2018-10 2023-12
+1,ordinary,order,148,2,2019-06 2019-10
+1,ordinary,order,149,1,2024-04
+1,ordinary,order,150,2,2023-11 2024-01
+1,ordinary,order,151,1,2023-08
+1,ordinary,order,152,1,2023-09
+1,ordinary,order,153,1,2023-10
+1,ordinary,order,154,2,2023-07 2023-03
+1,ordinary,order,155,1,2023-04
+1,ordinary,order,156,1,2022-09
+1,ordinary,order,157,3,2022-02 2022-11 2023-01
+1,ordinary,order,158,2,2022-12 2022-10
+1,ordinary,order,159,1,2023-02
+1,ordinary,order,160,1,2022-01
+1,ordinary,order,161,1,2022-03
+1,ordinary,order,162,2,2022-07 2022-04
+1,ordinary,order,163,1,2022-06
+1,ordinary,order,164,1,2022-05
+1,ordinary,order,165,1,2022-08
+1,ordinary,ratio,1,1,2009-08
+1,ordinary,ratio,2,1,2009-11
+1,ordinary,ratio,3,1,2009-09
+1,ordinary,ratio,4,1,2009-12
+1,ordinary,ratio,5,1,2009-05
+1,ordinary,ratio,6,1,2009-10
+1,ordinary,ratio,7,1,2010-01
+1,ordinary,ratio,8,1,2009-07
+1,ordinary,ratio,9,2,2009-06 2010-06
+1,ordinary,ratio,10,2,2010-04 2010-09
+1,ordinary,ratio,11,1,2010-03
+1,ordinary,ratio,12,2,2009-04 2010-02
+1,ordinary,ratio,13,1,2010-07
+1,ordinary,ratio,14,1,2010-10
+1,ordinary,ratio,15,1,2010-05
+1,ordinary,ratio,16,1,2010-08
+1,ordinary,ratio,17,1,2010-12
+1,ordinary,ratio,18,1,2011-01
+1,ordinary,ratio,19,1,2009-03
+1,ordinary,ratio,20,1,2010-11
+1,ordinary,ratio,21,2,2009-02 2011-02
+1,ordinary,ratio,22,1,2011-06
+1,ordinary,ratio,23,1,2011-03
+1,ordinary,ratio,24,1,2011-05
+1,ordinary,ratio,25,1,2011-04
+1,ordinary,ratio,26,1,2011-09
+1,ordinary,ratio,27,1,2011-07
+1,ordinary,ratio,28,1,2011-08
+1,ordinary,ratio,29,1,2011-11
+1,ordinary,ratio,30,1,2011-12
+1,ordinary,ratio,31,1,2011-10
+1,ordinary,ratio,32,2,2009-01 2012-08
+1,ordinary,ratio,33,1,2012-03
+1,ordinary,ratio,34,2,2008-12 2012-04
+1,ordinary,ratio,35,2,2003-08 2012-01
+1,ordinary,ratio,36,2,2008-10 2012-02
+1,ordinary,ratio,37,2,2003-10 2012-05
+1,ordinary,ratio,38,2,2003-05 2013-02
+1,ordinary,ratio,39,2,2003-09 2012-07
+1,ordinary,ratio,40,2,2003-04 2012-10
+1,ordinary,ratio,41,2,2003-07 2013-12
+1,ordinary,ratio,42,2,2003-01 2012-09
+1,ordinary,ratio,43,2,2003-06 2012-11
+1,ordinary,ratio,44,2,2003-03 2013-06
+1,ordinary,ratio,45,2,2003-11 2013-05
+1,ordinary,ratio,46,3,2003-12 2008-11 2012-12
+1,ordinary,ratio,47,2,2008-09 2013-07
+1,ordinary,ratio,48,2,2002-10 2013-08
+1,ordinary,ratio,49,2,2002-08 2012-06
+1,ordinary,ratio,50,3,2004-07 2004-02 2013-11
+1,ordinary,ratio,51,3,2002-05 2014-02 2013-10
+1,ordinary,ratio,52,2,2002-07 2014-01
+1,ordinary,ratio,53,2,2004-01 2013-03
+1,ordinary,ratio,54,2,2002-06 2024-11
+1,ordinary,ratio,55,2,2004-04 2015-05
+1,ordinary,ratio,56,2,2002-03 2013-01
+1,ordinary,ratio,57,2,2002-11 2014-04
+1,ordinary,ratio,58,3,2002-09 2002-12 2026-11
+1,ordinary,ratio,59,2,2004-05 2013-04
+1,ordinary,ratio,60,2,2002-04 2014-03
+1,ordinary,ratio,61,3,2004-12 2004-03 2014-05
+1,ordinary,ratio,62,3,2004-09 2008-08 2014-07
+1,ordinary,ratio,63,2,2002-01 2026-02
+1,ordinary,ratio,64,2,2008-07 2015-01
+1,ordinary,ratio,65,2,2004-06 2016-04
+1,ordinary,ratio,66,3,2002-02 2003-02 2013-09
+1,ordinary,ratio,67,3,2001-12 2008-06 2014-08
+1,ordinary,ratio,68,3,2004-10 2008-05 2014-09
+1,ordinary,ratio,69,3,2001-11 2004-08 2014-06
+1,ordinary,ratio,70,2,2005-02 2015-10
+1,ordinary,ratio,71,2,2004-11 2025-08
+1,ordinary,ratio,72,2,2005-03 2014-12
+1,ordinary,ratio,73,2,2005-06 2026-07
+1,ordinary,ratio,74,2,2005-01 2015-03
+1,ordinary,ratio,75,3,2005-04 2014-10 2016-02
+1,ordinary,ratio,76,2,2005-07 2016-08
+1,ordinary,ratio,77,2,2008-04 2025-05
+1,ordinary,ratio,78,2,2005-05 2016-03
+1,ordinary,ratio,79,3,2005-11 2005-09 2014-11
+1,ordinary,ratio,80,2,2001-10 2016-05
+1,ordinary,ratio,81,3,2001-09 2008-03 2024-10
+1,ordinary,ratio,82,3,2005-08 2005-12 2026-04
+1,ordinary,ratio,83,2,2005-10 2015-04
+1,ordinary,ratio,84,3,2006-01 2008-02 2015-07
+1,ordinary,ratio,85,2,2008-01 2016-01
+1,ordinary,ratio,86,2,2006-03 2015-06
+1,ordinary,ratio,87,3,2006-08 2006-02 2015-02
+1,ordinary,ratio,88,3,2006-06 2007-12 2026-08
+1,ordinary,ratio,89,2,2007-11 2026-05
+1,ordinary,ratio,90,2,2007-08 2015-08
+1,ordinary,ratio,91,2,2007-09 2015-09
+1,ordinary,ratio,92,2,2006-07 2016-11
+1,ordinary,ratio,93,3,2006-09 2017-04 2025-09
+1,ordinary,ratio,94,3,2007-02 2017-01 2026-03
+1,ordinary,ratio,95,2,2006-04 2007-06
+1,ordinary,ratio,96,2,2006-05 2025-03
+1,ordinary,ratio,97,2,2001-07 2016-10
+1,ordinary,ratio,98,3,2001-08 2017-05 2026-01
+1,ordinary,ratio,99,3,2006-12 2007-10 2016-07
+1,ordinary,ratio,100,3,2007-03 2007-04 2016-06
+1,ordinary,ratio,101,2,2007-01 2015-12
+1,ordinary,ratio,102,3,2006-11 2017-06 2026-06
+1,ordinary,ratio,103,2,2007-05 2016-09
+1,ordinary,ratio,104,3,2001-06 2007-07 2015-11
+1,ordinary,ratio,105,3,2001-05 2006-10 2017-03
+1,ordinary,ratio,106,3,2001-04 2017-02 2016-12
+1,ordinary,ratio,107,2,2001-03 2017-08
+1,ordinary,ratio,108,3,2001-02 2017-10 2023-05
+1,ordinary,ratio,109,3,2001-01 2017-09 2025-04
+1,ordinary,ratio,110,2,2017-07 2017-12
+1,ordinary,ratio,111,1,2018-01
+1,ordinary,ratio,112,2,2017-11 2024-07
+1,ordinary,ratio,113,2,2018-03 2025-02
+1,ordinary,ratio,114,2,2025-06 2024-12
+1,ordinary,ratio,115,1,2025-07
+1,ordinary,ratio,116,2,2018-02 2019-11
+1,ordinary,ratio,117,1,2026-09
+1,ordinary,ratio,118,1,2024-08
+1,ordinary,ratio,119,1,2018-04
+1,ordinary,ratio,120,1,2025-01
+1,ordinary,ratio,121,1,2026-10
+1,ordinary,ratio,122,1,2018-05
+1,ordinary,ratio,123,2,2024-09 2024-02
+1,ordinary,ratio,124,1,2018-07
+1,ordinary,ratio,125,2,2019-03 2024-06
+1,ordinary,ratio,126,1,2019-02
+1,ordinary,ratio,127,2,2018-08 2019-04
+1,ordinary,ratio,128,1,2024-05
+1,ordinary,ratio,129,1,2019-08
+1,ordinary,ratio,130,1,2019-01
+1,ordinary,ratio,131,1,2018-09
+1,ordinary,ratio,132,2,2019-12 2018-06
+1,ordinary,ratio,133,2,2018-11 2024-03
+1,ordinary,ratio,134,2,2019-09 2023-06
+1,ordinary,ratio,135,2,2019-07 2019-05
+1,ordinary,ratio,136,2,2018-10 2023-12
+1,ordinary,ratio,137,2,2019-06 2019-10
+1,ordinary,ratio,138,1,2018-12
+1,ordinary,ratio,139,1,2024-04
+1,ordinary,ratio,140,2,2023-11 2024-01
+1,ordinary,ratio,141,1,2023-09
+1,ordinary,ratio,142,1,2023-10
+1,ordinary,ratio,143,2,2023-07 2023-08
+1,ordinary,ratio,144,1,2023-04
+1,ordinary,ratio,145,1,2022-09
+1,ordinary,ratio,146,2,2022-02 2023-03
+1,ordinary,ratio,147,2,2022-11 2023-01
+1,ordinary,ratio,148,2,2022-12 2022-04
+1,ordinary,ratio,149,1,2023-02
+1,ordinary,ratio,150,1,2022-01
+1,ordinary,ratio,151,1,2022-03
+1,ordinary,ratio,152,2,2022-07 2022-10
+1,ordinary,ratio,153,1,2022-06
+1,ordinary,ratio,154,1,2022-05
+1,ordinary,ratio,155,1,2022-08
+2,all,order,1,1,2009-08
+2,all,order,2,1,2009-11
+2,all,order,3,1,2009-09
+2,all,order,4,1,2009-12
+2,all,order,5,1,2009-05
+2,all,order,6,1,2009-10
+2,all,order,7,1,2010-01
+2,all,order,8,1,2009-07
+2,all,order,9,1,2009-06
+2,all,order,10,1,2010-04
+2,all,order,11,1,2010-03
+2,all,order,12,1,2010-02
+2,all,order,13,1,2009-04
+2,all,order,14,1,2010-07
+2,all,order,15,2,2020-05 2010-10
+2,all,order,16,1,2010-06
+2,all,order,17,1,2010-09
+2,all,order,18,1,2010-05
+2,all,order,19,1,2010-08
+2,all,order,20,1,2010-12
+2,all,order,21,1,2011-01
+2,all,order,22,1,2011-02
+2,all,order,23,1,2009-03
+2,all,order,24,1,2010-11
+2,all,order,25,1,2009-02
+2,all,order,26,1,2011-06
+2,all,order,27,1,2011-03
+2,all,order,28,1,2011-05
+2,all,order,29,1,2011-04
+2,all,order,30,1,2011-09
+2,all,order,31,1,2011-07
+2,all,order,32,1,2011-08
+2,all,order,33,1,2011-11
+2,all,order,34,2,2020-06 2011-12
+2,all,order,35,1,2011-10
+2,all,order,36,1,2009-01
+2,all,order,37,1,2012-03
+2,all,order,38,1,2012-01
+2,all,order,39,1,2012-08
+2,all,order,40,1,2012-05
+2,all,order,41,1,2012-06
+2,all,order,42,1,2012-09
+2,all,order,43,1,2008-12
+2,all,order,44,1,2012-02
+2,all,order,45,1,2012-07
+2,all,order,46,1,2012-11
+2,all,order,47,1,2012-04
+2,all,order,48,1,2013-02
+2,all,order,49,1,2012-10
+2,all,order,50,1,2013-01
+2,all,order,51,1,2012-12
+2,all,order,52,2,2003-08 2013-03
+2,all,order,53,1,2008-11
+2,all,order,54,1,2013-05
+2,all,order,55,2,2008-10 2020-04
+2,all,order,56,1,2013-08
+2,all,order,57,2,2003-10 2013-04
+2,all,order,58,3,2020-07 2003-05 2013-10
+2,all,order,59,1,2013-07
+2,all,order,60,1,2013-06
+2,all,order,61,2,2003-09 2013-09
+2,all,order,62,2,2003-04 2013-11
+2,all,order,63,1,2003-07
+2,all,order,64,2,2003-01 2013-12
+2,all,order,65,1,2003-06
+2,all,order,66,1,2003-03
+2,all,order,67,1,2003-11
+2,all,order,68,2,2003-12 2014-01
+2,all,order,69,1,2008-09
+2,all,order,70,2,2020-08 2014-02
+2,all,order,71,1,2002-10
+2,all,order,72,2,2002-08 2014-08
+2,all,order,73,2,2004-07 2014-04
+2,all,order,74,1,2002-05
+2,all,order,75,1,2002-07
+2,all,order,76,1,2003-02
+2,all,order,77,1,2004-02
+2,all,order,78,1,2004-01
+2,all,order,79,1,2002-06
+2,all,order,80,1,2002-12
+2,all,order,81,2,2004-04 2026-11
+2,all,order,82,2,2002-03 2014-03
+2,all,order,83,1,2002-11
+2,all,order,84,1,2008-08
+2,all,order,85,2,2002-09 2016-02
+2,all,order,86,2,2004-05 2014-07
+2,all,order,87,1,2004-03
+2,all,order,88,2,2002-04 2014-05
+2,all,order,89,2,2004-12 2015-07
+2,all,order,90,2,2004-09 2016-04
+2,all,order,91,1,2002-01
+2,all,order,92,1,2008-07
+2,all,order,93,1,2004-06
+2,all,order,94,2,2002-02 2008-06
+2,all,order,95,1,2004-08
+2,all,order,96,2,2001-12 2014-06
+2,all,order,97,1,2020-09
+2,all,order,98,2,2004-10 2014-11
+2,all,order,99,2,2001-11 2014-12
+2,all,order,100,2,2005-02 2015-01
+2,all,order,101,2,2004-11 2014-09
+2,all,order,102,2,2005-03 2024-11
+2,all,order,103,1,2005-06
+2,all,order,104,1,2005-01
+2,all,order,105,2,2020-10 2015-04
+2,all,order,106,2,2005-04 2021-06
+2,all,order,107,1,2008-05
+2,all,order,108,1,2014-10
+2,all,order,109,1,2005-07
+2,all,order,110,2,2008-04 2026-02
+2,all,order,111,1,2005-05
+2,all,order,112,2,2005-11 2015-05
+2,all,order,113,1,2005-12
+2,all,order,114,1,2005-09
+2,all,order,115,2,2001-10 2015-02
+2,all,order,116,2,2008-03 2021-03
+2,all,order,117,2,2001-09 2020-11
+2,all,order,118,2,2005-08 2021-01
+2,all,order,119,1,2005-10
+2,all,order,120,2,2006-01 2015-03
+2,all,order,121,2,2008-01 2020-12
+2,all,order,122,1,2006-03
+2,all,order,123,1,2008-02
+2,all,order,124,2,2006-08 2015-06
+2,all,order,125,1,2006-02
+2,all,order,126,2,2006-06 2015-10
+2,all,order,127,1,2007-11
+2,all,order,128,1,2007-12
+2,all,order,129,1,2007-08
+2,all,order,130,1,2007-09
+2,all,order,131,1,2007-10
+2,all,order,132,2,2006-07 2016-07
+2,all,order,133,2,2006-09 2021-02
+2,all,order,134,2,2007-02 2016-09
+2,all,order,135,2,2006-04 2016-03
+2,all,order,136,2,2006-05 2021-04
+2,all,order,137,2,2001-07 2015-11
+2,all,order,138,2,2001-08 2015-09
+2,all,order,139,2,2006-12 2015-12
+2,all,order,140,2,2007-03 2007-06
+2,all,order,141,2,2007-01 2016-05
+2,all,order,142,2,2006-11 2016-08
+2,all,order,143,2,2007-05 2016-01
+2,all,order,144,1,2006-10
+2,all,order,145,1,2007-07
+2,all,order,146,2,2001-06 2016-11
+2,all,order,147,1,2016-10
+2,all,order,148,2,2001-05 2007-04
+2,all,order,149,1,2015-08
+2,all,order,150,1,2017-02
+2,all,order,151,1,2016-06
+2,all,order,152,2,2001-04 2016-12
+2,all,order,153,1,2017-01
+2,all,order,154,1,2017-03
+2,all,order,155,1,2017-04
+2,all,order,156,1,2017-06
+2,all,order,157,2,2001-03 2017-05
+2,all,order,158,2,2001-02 2026-01
+2,all,order,159,2,2017-09 2026-04
+2,all,order,160,1,2017-08
+2,all,order,161,2,2001-01 2026-03
+2,all,order,162,2,2017-07 2025-09
+2,all,order,163,2,2017-10 2026-07
+2,all,order,164,1,2017-12
+2,all,order,165,1,2018-01
+2,all,order,166,2,2017-11 2021-05
+2,all,order,167,1,2025-08
+2,all,order,168,1,2025-04
+2,all,order,169,1,2025-05
+2,all,order,170,1,2018-03
+2,all,order,171,1,2025-06
+2,all,order,172,1,2024-10
+2,all,order,173,1,2025-03
+2,all,order,174,1,2025-07
+2,all,order,175,1,2018-02
+2,all,order,176,1,2026-09
+2,all,order,177,1,2026-05
+2,all,order,178,1,2026-06
+2,all,order,179,1,2024-08
+2,all,order,180,1,2018-04
+2,all,order,181,1,2025-01
+2,all,order,182,1,2026-10
+2,all,order,183,1,2026-08
+2,all,order,184,1,2018-05
+2,all,order,185,1,2024-12
+2,all,order,186,1,2024-09
+2,all,order,187,1,2024-07
+2,all,order,188,1,2021-07
+2,all,order,189,1,2025-02
+2,all,order,190,1,2018-07
+2,all,order,191,1,2018-06
+2,all,order,192,2,2020-01 2024-06
+2,all,order,193,1,2019-03
+2,all,order,194,1,2019-02
+2,all,order,195,2,2018-08 2021-09
+2,all,order,196,1,2024-05
+2,all,order,197,1,2019-08
+2,all,order,198,1,2019-01
+2,all,order,199,1,2018-09
+2,all,order,200,2,2019-12 2021-08
+2,all,order,201,2,2018-11 2020-03
+2,all,order,202,1,2019-04
+2,all,order,203,1,2019-09
+2,all,order,204,1,2019-07
+2,all,order,205,1,2020-02
+2,all,order,206,1,2019-05
+2,all,order,207,1,2018-10
+2,all,order,208,1,2019-06
+2,all,order,209,1,2019-10
+2,all,order,210,1,2019-11
+2,all,order,211,1,2018-12
+2,all,order,212,1,2024-04
+2,all,order,213,1,2024-03
+2,all,order,214,1,2023-11
+2,all,order,215,1,2024-01
+2,all,order,216,1,2024-02
+2,all,order,217,1,2023-12
+2,all,order,218,1,2021-10
+2,all,order,219,1,2023-08
+2,all,order,220,1,2023-09
+2,all,order,221,1,2023-10
+2,all,order,222,2,2023-07 2023-05
+2,all,order,223,1,2023-06
+2,all,order,224,1,2021-11
+2,all,order,225,1,2023-03
+2,all,order,226,1,2023-04
+2,all,order,227,1,2021-12
+2,all,order,228,1,2022-09
+2,all,order,229,2,2022-02 2023-01
+2,all,order,230,1,2022-11
+2,all,order,231,1,2022-12
+2,all,order,232,1,2023-02
+2,all,order,233,1,2022-01
+2,all,order,234,1,2022-03
+2,all,order,235,1,2022-10
+2,all,order,236,1,2022-07
+2,all,order,237,1,2022-06
+2,all,order,238,1,2022-05
+2,all,order,239,2,2022-08 2022-04
+2,all,ratio,1,1,2009-09
+2,all,ratio,2,1,2009-12
+2,all,ratio,3,1,2009-05
+2,all,ratio,4,1,2009-10
+2,all,ratio,5,1,2010-01
+2,all,ratio,6,1,2009-07
+2,all,ratio,7,1,2009-06
+2,all,ratio,8,1,2010-04
+2,all,ratio,9,1,2010-03
+2,all,ratio,10,1,2010-02
+2,all,ratio,11,1,2009-04
+2,all,ratio,12,1,2010-07
+2,all,ratio,13,2,2020-05 2009-11
+2,all,ratio,14,1,2010-10
+2,all,ratio,15,1,2010-06
+2,all,ratio,16,1,2010-09
+2,all,ratio,17,1,2010-05
+2,all,ratio,18,1,2010-08
+2,all,ratio,19,1,2010-12
+2,all,ratio,20,1,2011-01
+2,all,ratio,21,1,2011-02
+2,all,ratio,22,1,2009-03
+2,all,ratio,23,1,2010-11
+2,all,ratio,24,1,2009-02
+2,all,ratio,25,1,2011-06
+2,all,ratio,26,1,2011-03
+2,all,ratio,27,1,2011-05
+2,all,ratio,28,1,2011-04
+2,all,ratio,29,1,2011-09
+2,all,ratio,30,1,2011-07
+2,all,ratio,31,1,2011-11
+2,all,ratio,32,2,2020-06 2009-08
+2,all,ratio,33,1,2011-12
+2,all,ratio,34,1,2011-10
+2,all,ratio,35,1,2009-01
+2,all,ratio,36,1,2012-03
+2,all,ratio,37,1,2012-01
+2,all,ratio,38,1,2012-08
+2,all,ratio,39,1,2012-05
+2,all,ratio,40,1,2012-09
+2,all,ratio,41,1,2008-12
+2,all,ratio,42,1,2012-02
+2,all,ratio,43,1,2012-11
+2,all,ratio,44,1,2013-02
+2,all,ratio,45,1,2012-10
+2,all,ratio,46,1,2013-01
+2,all,ratio,47,2,2003-08 2012-07
+2,all,ratio,48,1,2008-11
+2,all,ratio,49,1,2013-05
+2,all,ratio,50,2,2008-10 2020-04
+2,all,ratio,51,2,2003-10 2013-03
+2,all,ratio,52,2,2020-07 2011-08
+2,all,ratio,53,2,2003-05 2013-04
+2,all,ratio,54,1,2013-07
+2,all,ratio,55,1,2013-06
+2,all,ratio,56,2,2003-09 2013-10
+2,all,ratio,57,2,2003-04 2013-08
+2,all,ratio,58,2,2003-07 2013-09
+2,all,ratio,59,2,2003-01 2012-04
+2,all,ratio,60,2,2003-06 2013-11
+2,all,ratio,61,1,2003-03
+2,all,ratio,62,1,2003-11
+2,all,ratio,63,2,2003-12 2012-12
+2,all,ratio,64,1,2008-09
+2,all,ratio,65,2,2020-08 2012-06
+2,all,ratio,66,1,2002-10
+2,all,ratio,67,2,2002-08 2014-04
+2,all,ratio,68,2,2004-07 2014-01
+2,all,ratio,69,1,2014-02
+2,all,ratio,70,1,2002-05
+2,all,ratio,71,1,2002-07
+2,all,ratio,72,1,2003-02
+2,all,ratio,73,1,2004-02
+2,all,ratio,74,1,2004-01
+2,all,ratio,75,1,2002-06
+2,all,ratio,76,1,2002-12
+2,all,ratio,77,2,2004-04 2026-11
+2,all,ratio,78,2,2002-03 2013-12
+2,all,ratio,79,1,2002-11
+2,all,ratio,80,1,2008-08
+2,all,ratio,81,2,2002-09 2014-03
+2,all,ratio,82,2,2004-05 2014-07
+2,all,ratio,83,1,2004-03
+2,all,ratio,84,2,2002-04 2014-05
+2,all,ratio,85,2,2004-12 2016-02
+2,all,ratio,86,2,2004-09 2021-06
+2,all,ratio,87,1,2002-01
+2,all,ratio,88,1,2004-06
+2,all,ratio,89,2,2002-02 2008-07
+2,all,ratio,90,1,2004-08
+2,all,ratio,91,2,2001-12 2014-06
+2,all,ratio,92,1,2020-09
+2,all,ratio,93,2,2004-10 2016-04
+2,all,ratio,94,2,2001-11 2014-12
+2,all,ratio,95,2,2005-02 2014-08
+2,all,ratio,96,2,2004-11 2021-03
+2,all,ratio,97,2,2005-03 2024-11
+2,all,ratio,98,1,2005-06
+2,all,ratio,99,1,2008-06
+2,all,ratio,100,1,2005-01
+2,all,ratio,101,2,2020-10 2016-08
+2,all,ratio,102,2,2005-04 2014-09
+2,all,ratio,103,1,2008-05
+2,all,ratio,104,1,2014-10
+2,all,ratio,105,1,2005-07
+2,all,ratio,106,2,2008-04 2026-02
+2,all,ratio,107,1,2005-05
+2,all,ratio,108,2,2005-11 2015-05
+2,all,ratio,109,2,2005-12 2015-01
+2,all,ratio,110,1,2005-09
+2,all,ratio,111,2,2001-10 2014-11
+2,all,ratio,112,2,2008-03 2020-12
+2,all,ratio,113,2,2001-09 2015-06
+2,all,ratio,114,2,2005-08 2021-01
+2,all,ratio,115,1,2005-10
+2,all,ratio,116,2,2006-01 2020-11
+2,all,ratio,117,2,2008-01 2015-07
+2,all,ratio,118,2,2006-03 2015-02
+2,all,ratio,119,1,2008-02
+2,all,ratio,120,2,2006-08 2015-04
+2,all,ratio,121,1,2006-02
+2,all,ratio,122,2,2006-06 2015-03
+2,all,ratio,123,1,2007-11
+2,all,ratio,124,1,2007-12
+2,all,ratio,125,1,2007-08
+2,all,ratio,126,1,2007-09
+2,all,ratio,127,1,2007-10
+2,all,ratio,128,2,2006-07 2016-05
+2,all,ratio,129,2,2006-09 2015-08
+2,all,ratio,130,2,2007-02 2015-10
+2,all,ratio,131,2,2006-04 2016-03
+2,all,ratio,132,2,2006-05 2021-04
+2,all,ratio,133,2,2001-07 2016-09
+2,all,ratio,134,2,2001-08 2015-11
+2,all,ratio,135,2,2006-12 2015-12
+2,all,ratio,136,2,2007-03 2007-06
+2,all,ratio,137,2,2007-01 2016-01
+2,all,ratio,138,2,2006-11 2015-09
+2,all,ratio,139,2,2007-05 2016-07
+2,all,ratio,140,1,2006-10
+2,all,ratio,141,1,2007-07
+2,all,ratio,142,2,2001-06 2016-11
+2,all,ratio,143,1,2016-10
+2,all,ratio,144,2,2001-05 2021-02
+2,all,ratio,145,1,2007-04
+2,all,ratio,146,1,2017-02
+2,all,ratio,147,2,2001-04 2016-06
+2,all,ratio,148,1,2017-01
+2,all,ratio,149,1,2017-03
+2,all,ratio,150,1,2017-04
+2,all,ratio,151,1,2017-06
+2,all,ratio,152,2,2001-03 2016-12
+2,all,ratio,153,1,2017-05
+2,all,ratio,154,2,2001-02 2017-08
+2,all,ratio,155,2,2017-09 2026-04
+2,all,ratio,156,2,2001-01 2026-01
+2,all,ratio,157,2,2017-07 2026-03
+2,all,ratio,158,2,2017-10 2026-07
+2,all,ratio,159,1,2017-12
+2,all,ratio,160,1,2025-09
+2,all,ratio,161,1,2018-01
+2,all,ratio,162,2,2017-11 2021-05
+2,all,ratio,163,1,2025-08
+2,all,ratio,164,1,2025-04
+2,all,ratio,165,1,2025-05
+2,all,ratio,166,1,2018-03
+2,all,ratio,167,1,2025-06
+2,all,ratio,168,1,2024-10
+2,all,ratio,169,1,2025-03
+2,all,ratio,170,1,2025-07
+2,all,ratio,171,1,2018-02
+2,all,ratio,172,1,2026-09
+2,all,ratio,173,1,2026-05
+2,all,ratio,174,1,2026-06
+2,all,ratio,175,1,2024-08
+2,all,ratio,176,1,2018-04
+2,all,ratio,177,1,2025-01
+2,all,ratio,178,1,2026-10
+2,all,ratio,179,1,2018-05
+2,all,ratio,180,1,2024-12
+2,all,ratio,181,1,2024-09
+2,all,ratio,182,1,2024-07
+2,all,ratio,183,1,2021-07
+2,all,ratio,184,1,2025-02
+2,all,ratio,185,1,2018-07
+2,all,ratio,186,1,2018-06
+2,all,ratio,187,2,2020-01 2026-08
+2,all,ratio,188,1,2019-03
+2,all,ratio,189,1,2019-02
+2,all,ratio,190,2,2018-08 2021-09
+2,all,ratio,191,1,2024-05
+2,all,ratio,192,1,2019-08
+2,all,ratio,193,1,2019-01
+2,all,ratio,194,1,2018-09
+2,all,ratio,195,2,2019-12 2021-08
+2,all,ratio,196,1,2024-06
+2,all,ratio,197,2,2018-11 2020-03
+2,all,ratio,198,1,2019-04
+2,all,ratio,199,1,2019-09
+2,all,ratio,200,1,2019-07
+2,all,ratio,201,1,2020-02
+2,all,ratio,202,1,2019-05
+2,all,ratio,203,1,2018-10
+2,all,ratio,204,1,2019-06
+2,all,ratio,205,1,2019-10
+2,all,ratio,206,1,2019-11
+2,all,ratio,207,1,2018-12
+2,all,ratio,208,1,2024-04
+2,all,ratio,209,1,2024-03
+2,all,ratio,210,1,2023-11
+2,all,ratio,211,1,2024-01
+2,all,ratio,212,1,2024-02
+2,all,ratio,213,1,2023-12
+2,all,ratio,214,1,2021-10
+2,all,ratio,215,1,2023-08
+2,all,ratio,216,1,2023-09
+2,all,ratio,217,1,2023-10
+2,all,ratio,218,2,2023-07 2023-05
+2,all,ratio,219,1,2023-06
+2,all,ratio,220,1,2021-11
+2,all,ratio,221,1,2023-03
+2,all,ratio,222,1,2023-04
+2,all,ratio,223,1,2021-12
+2,all,ratio,224,1,2022-09
+2,all,ratio,225,2,2022-02 2023-01
+2,all,ratio,226,1,2022-11
+2,all,ratio,227,1,2022-12
+2,all,ratio,228,1,2023-02
+2,all,ratio,229,1,2022-01
+2,all,ratio,230,1,2022-03
+2,all,ratio,231,1,2022-10
+2,all,ratio,232,1,2022-07
+2,all,ratio,233,1,2022-06
+2,all,ratio,234,1,2022-05
+2,all,ratio,235,2,2022-08 2022-04
+2,ordinary,order,1,1,2009-08
+2,ordinary,order,2,1,2009-11
+2,ordinary,order,3,1,2009-09
+2,ordinary,order,4,1,2009-12
+2,ordinary,order,5,1,2009-05
+2,ordinary,order,6,1,2009-10
+2,ordinary,order,7,1,2010-01
+2,ordinary,order,8,1,2009-07
+2,ordinary,order,9,1,2009-06
+2,ordinary,order,10,1,2010-04
+2,ordinary,order,11,1,2010-03
+2,ordinary,order,12,1,2010-02
+2,ordinary,order,13,1,2009-04
+2,ordinary,order,14,1,2010-07
+2,ordinary,order,15,1,2010-10
+2,ordinary,order,16,1,2010-06
+2,ordinary,order,17,1,2010-09
+2,ordinary,order,18,1,2010-05
+2,ordinary,order,19,1,2010-08
+2,ordinary,order,20,1,2010-12
+2,ordinary,order,21,1,2011-01
+2,ordinary,order,22,1,2011-02
+2,ordinary,order,23,1,2009-03
+2,ordinary,order,24,1,2010-11
+2,ordinary,order,25,1,2009-02
+2,ordinary,order,26,1,2011-06
+2,ordinary,order,27,1,2011-03
+2,ordinary,order,28,1,2011-05
+2,ordinary,order,29,1,2011-04
+2,ordinary,order,30,1,2011-09
+2,ordinary,order,31,1,2011-07
+2,ordinary,order,32,1,2011-08
+2,ordinary,order,33,1,2011-11
+2,ordinary,order,34,1,2011-12
+2,ordinary,order,35,1,2011-10
+2,ordinary,order,36,1,2009-01
+2,ordinary,order,37,1,2012-03
+2,ordinary,order,38,1,2012-01
+2,ordinary,order,39,1,2012-08
+2,ordinary,order,40,1,2012-05
+2,ordinary,order,41,1,2012-06
+2,ordinary,order,42,1,2012-09
+2,ordinary,order,43,1,2008-12
+2,ordinary,order,44,1,2012-02
+2,ordinary,order,45,1,2012-07
+2,ordinary,order,46,1,2012-11
+2,ordinary,order,47,1,2012-04
+2,ordinary,order,48,1,2013-02
+2,ordinary,order,49,1,2012-10
+2,ordinary,order,50,1,2013-01
+2,ordinary,order,51,1,2012-12
+2,ordinary,order,52,2,2003-08 2013-03
+2,ordinary,order,53,1,2008-11
+2,ordinary,order,54,1,2013-05
+2,ordinary,order,55,2,2008-10 2013-10
+2,ordinary,order,56,1,2013-08
+2,ordinary,order,57,2,2003-10 2013-04
+2,ordinary,order,58,2,2003-05 2013-09
+2,ordinary,order,59,1,2013-07
+2,ordinary,order,60,1,2013-06
+2,ordinary,order,61,1,2003-09
+2,ordinary,order,62,2,2003-04 2013-11
+2,ordinary,order,63,1,2003-07
+2,ordinary,order,64,2,2003-01 2013-12
+2,ordinary,order,65,1,2003-06
+2,ordinary,order,66,1,2003-03
+2,ordinary,order,67,1,2003-11
+2,ordinary,order,68,2,2003-12 2014-01
+2,ordinary,order,69,1,2008-09
+2,ordinary,order,70,1,2002-10
+2,ordinary,order,71,2,2002-08 2014-08
+2,ordinary,order,72,2,2004-07 2014-04
+2,ordinary,order,73,1,2014-02
+2,ordinary,order,74,1,2002-05
+2,ordinary,order,75,1,2002-07
+2,ordinary,order,76,1,2003-02
+2,ordinary,order,77,1,2004-02
+2,ordinary,order,78,1,2004-01
+2,ordinary,order,79,1,2002-06
+2,ordinary,order,80,1,2002-12
+2,ordinary,order,81,2,2004-04 2026-11
+2,ordinary,order,82,2,2002-03 2014-03
+2,ordinary,order,83,1,2002-11
+2,ordinary,order,84,1,2008-08
+2,ordinary,order,85,2,2002-09 2016-02
+2,ordinary,order,86,2,2004-05 2014-07
+2,ordinary,order,87,1,2004-03
+2,ordinary,order,88,2,2002-04 2014-05
+2,ordinary,order,89,2,2004-12 2015-07
+2,ordinary,order,90,2,2004-09 2016-04
+2,ordinary,order,91,1,2002-01
+2,ordinary,order,92,1,2008-07
+2,ordinary,order,93,1,2004-06
+2,ordinary,order,94,2,2002-02 2008-06
+2,ordinary,order,95,1,2004-08
+2,ordinary,order,96,2,2001-12 2014-06
+2,ordinary,order,97,2,2004-10 2015-02
+2,ordinary,order,98,2,2001-11 2014-12
+2,ordinary,order,99,2,2005-02 2015-01
+2,ordinary,order,100,2,2004-11 2014-11
+2,ordinary,order,101,2,2005-03 2024-11
+2,ordinary,order,102,1,2005-06
+2,ordinary,order,103,1,2005-01
+2,ordinary,order,104,2,2005-04 2014-09
+2,ordinary,order,105,1,2008-05
+2,ordinary,order,106,1,2014-10
+2,ordinary,order,107,1,2005-07
+2,ordinary,order,108,2,2008-04 2026-02
+2,ordinary,order,109,1,2005-05
+2,ordinary,order,110,2,2005-11 2015-05
+2,ordinary,order,111,1,2005-12
+2,ordinary,order,112,1,2005-09
+2,ordinary,order,113,1,2001-10
+2,ordinary,order,114,1,2008-03
+2,ordinary,order,115,2,2001-09 2015-06
+2,ordinary,order,116,2,2005-08 2015-09
+2,ordinary,order,117,1,2005-10
+2,ordinary,order,118,2,2006-01 2015-04
+2,ordinary,order,119,1,2008-01
+2,ordinary,order,120,1,2006-03
+2,ordinary,order,121,1,2008-02
+2,ordinary,order,122,2,2006-08 2015-03
+2,ordinary,order,123,1,2006-02
+2,ordinary,order,124,2,2006-06 2015-10
+2,ordinary,order,125,1,2007-11
+2,ordinary,order,126,1,2007-12
+2,ordinary,order,127,1,2007-08
+2,ordinary,order,128,1,2007-09
+2,ordinary,order,129,1,2007-10
+2,ordinary,order,130,2,2006-07 2016-05
+2,ordinary,order,131,2,2006-09 2015-08
+2,ordinary,order,132,2,2007-02 2016-10
+2,ordinary,order,133,2,2006-04 2016-03
+2,ordinary,order,134,2,2006-05 2016-08
+2,ordinary,order,135,2,2001-07 2007-06
+2,ordinary,order,136,2,2001-08 2015-11
+2,ordinary,order,137,2,2006-12 2016-09
+2,ordinary,order,138,2,2007-03 2016-11
+2,ordinary,order,139,2,2007-01 2016-07
+2,ordinary,order,140,2,2006-11 2016-01
+2,ordinary,order,141,2,2007-05 2026-01
+2,ordinary,order,142,1,2006-10
+2,ordinary,order,143,1,2007-07
+2,ordinary,order,144,2,2001-06 2015-12
+2,ordinary,order,145,2,2001-05 2007-04
+2,ordinary,order,146,1,2017-02
+2,ordinary,order,147,1,2016-06
+2,ordinary,order,148,2,2001-04 2016-12
+2,ordinary,order,149,1,2017-01
+2,ordinary,order,150,1,2017-03
+2,ordinary,order,151,1,2017-04
+2,ordinary,order,152,1,2017-06
+2,ordinary,order,153,2,2001-03 2017-05
+2,ordinary,order,154,2,2001-02 2017-08
+2,ordinary,order,155,2,2017-09 2026-04
+2,ordinary,order,156,2,2001-01 2026-03
+2,ordinary,order,157,2,2017-07 2025-09
+2,ordinary,order,158,2,2017-10 2026-07
+2,ordinary,order,159,1,2017-12
+2,ordinary,order,160,1,2018-01
+2,ordinary,order,161,1,2017-11
+2,ordinary,order,162,1,2025-08
+2,ordinary,order,163,1,2025-04
+2,ordinary,order,164,1,2025-05
+2,ordinary,order,165,1,2018-03
+2,ordinary,order,166,1,2025-06
+2,ordinary,order,167,1,2024-10
+2,ordinary,order,168,1,2025-03
+2,ordinary,order,169,1,2025-07
+2,ordinary,order,170,1,2018-02
+2,ordinary,order,171,1,2026-09
+2,ordinary,order,172,1,2026-05
+2,ordinary,order,173,1,2026-06
+2,ordinary,order,174,1,2024-08
+2,ordinary,order,175,1,2018-04
+2,ordinary,order,176,1,2025-01
+2,ordinary,order,177,1,2026-10
+2,ordinary,order,178,1,2026-08
+2,ordinary,order,179,1,2018-05
+2,ordinary,order,180,1,2024-12
+2,ordinary,order,181,1,2024-09
+2,ordinary,order,182,1,2024-07
+2,ordinary,order,183,1,2025-02
+2,ordinary,order,184,1,2018-07
+2,ordinary,order,185,1,2018-06
+2,ordinary,order,186,1,2019-03
+2,ordinary,order,187,1,2019-02
+2,ordinary,order,188,1,2018-08
+2,ordinary,order,189,1,2024-05
+2,ordinary,order,190,1,2019-08
+2,ordinary,order,191,1,2019-01
+2,ordinary,order,192,1,2018-09
+2,ordinary,order,193,2,2019-12 2023-05
+2,ordinary,order,194,1,2024-06
+2,ordinary,order,195,1,2018-11
+2,ordinary,order,196,1,2019-04
+2,ordinary,order,197,1,2019-09
+2,ordinary,order,198,1,2019-07
+2,ordinary,order,199,1,2019-05
+2,ordinary,order,200,1,2018-10
+2,ordinary,order,201,1,2019-06
+2,ordinary,order,202,1,2019-10
+2,ordinary,order,203,1,2019-11
+2,ordinary,order,204,1,2018-12
+2,ordinary,order,205,1,2024-04
+2,ordinary,order,206,1,2024-03
+2,ordinary,order,207,1,2023-11
+2,ordinary,order,208,1,2024-01
+2,ordinary,order,209,1,2024-02
+2,ordinary,order,210,1,2023-12
+2,ordinary,order,211,1,2023-08
+2,ordinary,order,212,1,2023-09
+2,ordinary,order,213,1,2023-10
+2,ordinary,order,214,1,2023-07
+2,ordinary,order,215,1,2023-06
+2,ordinary,order,216,1,2023-03
+2,ordinary,order,217,1,2023-04
+2,ordinary,order,218,1,2022-09
+2,ordinary,order,219,2,2022-02 2023-01
+2,ordinary,order,220,1,2022-11
+2,ordinary,order,221,1,2022-12
+2,ordinary,order,222,1,2023-02
+2,ordinary,order,223,1,2022-01
+2,ordinary,order,224,1,2022-03
+2,ordinary,order,225,1,2022-10
+2,ordinary,order,226,1,2022-07
+2,ordinary,order,227,1,2022-06
+2,ordinary,order,228,1,2022-05
+2,ordinary,order,229,2,2022-08 2022-04
+2,ordinary,ratio,1,1,2009-08
+2,ordinary,ratio,2,1,2009-11
+2,ordinary,ratio,3,1,2009-09
+2,ordinary,ratio,4,1,2009-12
+2,ordinary,ratio,5,1,2009-05
+2,ordinary,ratio,6,1,2009-10
+2,ordinary,ratio,7,1,2010-01
+2,ordinary,ratio,8,1,2009-07
+2,ordinary,ratio,9,1,2009-06
+2,ordinary,ratio,10,1,2010-04
+2,ordinary,ratio,11,1,2010-03
+2,ordinary,ratio,12,1,2010-02
+2,ordinary,ratio,13,1,2009-04
+2,ordinary,ratio,14,1,2010-07
+2,ordinary,ratio,15,1,2010-10
+2,ordinary,ratio,16,1,2010-06
+2,ordinary,ratio,17,1,2010-09
+2,ordinary,ratio,18,1,2010-05
+2,ordinary,ratio,19,1,2010-08
+2,ordinary,ratio,20,1,2010-12
+2,ordinary,ratio,21,1,2011-01
+2,ordinary,ratio,22,1,2011-02
+2,ordinary,ratio,23,1,2009-03
+2,ordinary,ratio,24,1,2010-11
+2,ordinary,ratio,25,1,2009-02
+2,ordinary,ratio,26,1,2011-06
+2,ordinary,ratio,27,1,2011-03
+2,ordinary,ratio,28,1,2011-05
+2,ordinary,ratio,29,1,2011-04
+2,ordinary,ratio,30,1,2011-09
+2,ordinary,ratio,31,1,2011-07
+2,ordinary,ratio,32,1,2011-08
+2,ordinary,ratio,33,1,2011-11
+2,ordinary,ratio,34,1,2011-12
+2,ordinary,ratio,35,1,2011-10
+2,ordinary,ratio,36,1,2009-01
+2,ordinary,ratio,37,1,2012-03
+2,ordinary,ratio,38,1,2012-01
+2,ordinary,ratio,39,1,2012-08
+2,ordinary,ratio,40,1,2012-05
+2,ordinary,ratio,41,1,2012-06
+2,ordinary,ratio,42,1,2012-09
+2,ordinary,ratio,43,1,2008-12
+2,ordinary,ratio,44,1,2012-02
+2,ordinary,ratio,45,1,2012-11
+2,ordinary,ratio,46,1,2013-02
+2,ordinary,ratio,47,1,2012-10
+2,ordinary,ratio,48,1,2013-01
+2,ordinary,ratio,49,2,2003-08 2012-07
+2,ordinary,ratio,50,1,2008-11
+2,ordinary,ratio,51,1,2013-05
+2,ordinary,ratio,52,2,2008-10 2013-03
+2,ordinary,ratio,53,2,2003-10 2013-10
+2,ordinary,ratio,54,2,2003-05 2013-04
+2,ordinary,ratio,55,1,2013-07
+2,ordinary,ratio,56,1,2013-06
+2,ordinary,ratio,57,2,2003-09 2013-09
+2,ordinary,ratio,58,2,2003-04 2013-08
+2,ordinary,ratio,59,1,2003-07
+2,ordinary,ratio,60,2,2003-01 2012-04
+2,ordinary,ratio,61,2,2003-06 2013-11
+2,ordinary,ratio,62,1,2003-03
+2,ordinary,ratio,63,1,2003-11
+2,ordinary,ratio,64,2,2003-12 2012-12
+2,ordinary,ratio,65,1,2008-09
+2,ordinary,ratio,66,1,2002-10
+2,ordinary,ratio,67,2,2002-08 2014-01
+2,ordinary,ratio,68,2,2004-07 2013-12
+2,ordinary,ratio,69,1,2014-02
+2,ordinary,ratio,70,1,2002-05
+2,ordinary,ratio,71,1,2002-07
+2,ordinary,ratio,72,1,2003-02
+2,ordinary,ratio,73,1,2004-02
+2,ordinary,ratio,74,1,2004-01
+2,ordinary,ratio,75,1,2002-06
+2,ordinary,ratio,76,1,2002-12
+2,ordinary,ratio,77,2,2004-04 2026-11
+2,ordinary,ratio,78,2,2002-03 2014-03
+2,ordinary,ratio,79,1,2002-11
+2,ordinary,ratio,80,1,2008-08
+2,ordinary,ratio,81,2,2002-09 2014-04
+2,ordinary,ratio,82,2,2004-05 2014-07
+2,ordinary,ratio,83,1,2004-03
+2,ordinary,ratio,84,2,2002-04 2014-05
+2,ordinary,ratio,85,2,2004-12 2016-02
+2,ordinary,ratio,86,2,2004-09 2014-06
+2,ordinary,ratio,87,1,2002-01
+2,ordinary,ratio,88,1,2004-06
+2,ordinary,ratio,89,2,2002-02 2008-07
+2,ordinary,ratio,90,1,2004-08
+2,ordinary,ratio,91,2,2001-12 2015-07
+2,ordinary,ratio,92,2,2004-10 2015-02
+2,ordinary,ratio,93,2,2001-11 2014-12
+2,ordinary,ratio,94,2,2005-02 2014-08
+2,ordinary,ratio,95,2,2004-11 2016-04
+2,ordinary,ratio,96,2,2005-03 2024-11
+2,ordinary,ratio,97,1,2005-06
+2,ordinary,ratio,98,1,2008-06
+2,ordinary,ratio,99,1,2005-01
+2,ordinary,ratio,100,2,2005-04 2014-09
+2,ordinary,ratio,101,1,2008-05
+2,ordinary,ratio,102,1,2014-10
+2,ordinary,ratio,103,1,2005-07
+2,ordinary,ratio,104,2,2008-04 2026-02
+2,ordinary,ratio,105,1,2005-05
+2,ordinary,ratio,106,2,2005-11 2015-05
+2,ordinary,ratio,107,2,2005-12 2015-01
+2,ordinary,ratio,108,1,2005-09
+2,ordinary,ratio,109,2,2001-10 2014-11
+2,ordinary,ratio,110,1,2008-03
+2,ordinary,ratio,111,2,2001-09 2015-06
+2,ordinary,ratio,112,2,2005-08 2024-10
+2,ordinary,ratio,113,1,2005-10
+2,ordinary,ratio,114,2,2006-01 2015-04
+2,ordinary,ratio,115,1,2008-01
+2,ordinary,ratio,116,1,2006-03
+2,ordinary,ratio,117,1,2008-02
+2,ordinary,ratio,118,2,2006-08 2015-03
+2,ordinary,ratio,119,1,2006-02
+2,ordinary,ratio,120,2,2006-06 2015-09
+2,ordinary,ratio,121,1,2007-11
+2,ordinary,ratio,122,1,2007-12
+2,ordinary,ratio,123,1,2007-08
+2,ordinary,ratio,124,1,2007-09
+2,ordinary,ratio,125,1,2007-10
+2,ordinary,ratio,126,2,2006-07 2016-05
+2,ordinary,ratio,127,2,2006-09 2015-10
+2,ordinary,ratio,128,2,2007-02 2015-08
+2,ordinary,ratio,129,2,2006-04 2016-03
+2,ordinary,ratio,130,2,2006-05 2016-08
+2,ordinary,ratio,131,2,2001-07 2016-11
+2,ordinary,ratio,132,2,2001-08 2015-11
+2,ordinary,ratio,133,2,2006-12 2015-12
+2,ordinary,ratio,134,2,2007-03 2016-09
+2,ordinary,ratio,135,2,2007-01 2026-01
+2,ordinary,ratio,136,2,2006-11 2025-08
+2,ordinary,ratio,137,2,2007-05 2016-01
+2,ordinary,ratio,138,1,2006-10
+2,ordinary,ratio,139,1,2007-07
+2,ordinary,ratio,140,2,2001-06 2016-10
+2,ordinary,ratio,141,2,2001-05 2007-06
+2,ordinary,ratio,142,1,2007-04
+2,ordinary,ratio,143,1,2017-02
+2,ordinary,ratio,144,1,2016-06
+2,ordinary,ratio,145,2,2001-04 2016-07
+2,ordinary,ratio,146,1,2017-01
+2,ordinary,ratio,147,1,2017-03
+2,ordinary,ratio,148,1,2017-04
+2,ordinary,ratio,149,1,2017-06
+2,ordinary,ratio,150,2,2001-03 2016-12
+2,ordinary,ratio,151,1,2017-05
+2,ordinary,ratio,152,2,2001-02 2025-09
+2,ordinary,ratio,153,2,2017-09 2026-04
+2,ordinary,ratio,154,2,2001-01 2017-08
+2,ordinary,ratio,155,2,2017-07 2026-03
+2,ordinary,ratio,156,2,2017-10 2026-07
+2,ordinary,ratio,157,1,2017-12
+2,ordinary,ratio,158,1,2018-01
+2,ordinary,ratio,159,1,2017-11
+2,ordinary,ratio,160,1,2025-04
+2,ordinary,ratio,161,1,2025-05
+2,ordinary,ratio,162,1,2018-03
+2,ordinary,ratio,163,1,2025-06
+2,ordinary,ratio,164,1,2025-03
+2,ordinary,ratio,165,1,2025-07
+2,ordinary,ratio,166,1,2018-02
+2,ordinary,ratio,167,1,2026-09
+2,ordinary,ratio,168,1,2026-05
+2,ordinary,ratio,169,1,2026-06
+2,ordinary,ratio,170,1,2024-08
+2,ordinary,ratio,171,1,2018-04
+2,ordinary,ratio,172,1,2025-01
+2,ordinary,ratio,173,1,2026-10
+2,ordinary,ratio,174,1,2026-08
+2,ordinary,ratio,175,1,2018-05
+2,ordinary,ratio,176,1,2024-12
+2,ordinary,ratio,177,1,2024-09
+2,ordinary,ratio,178,1,2024-07
+2,ordinary,ratio,179,1,2025-02
+2,ordinary,ratio,180,1,2018-07
+2,ordinary,ratio,181,1,2018-06
+2,ordinary,ratio,182,1,2019-03
+2,ordinary,ratio,183,1,2019-02
+2,ordinary,ratio,184,1,2018-08
+2,ordinary,ratio,185,1,2024-05
+2,ordinary,ratio,186,1,2019-08
+2,ordinary,ratio,187,1,2019-01
+2,ordinary,ratio,188,1,2018-09
+2,ordinary,ratio,189,2,2019-12 2023-05
+2,ordinary,ratio,190,1,2024-06
+2,ordinary,ratio,191,1,2018-11
+2,ordinary,ratio,192,1,2019-04
+2,ordinary,ratio,193,1,2019-09
+2,ordinary,ratio,194,1,2019-07
+2,ordinary,ratio,195,1,2019-05
+2,ordinary,ratio,196,1,2018-10
+2,ordinary,ratio,197,1,2019-06
+2,ordinary,ratio,198,1,2019-10
+2,ordinary,ratio,199,1,2019-11
+2,ordinary,ratio,200,1,2018-12
+2,ordinary,ratio,201,1,2024-04
+2,ordinary,ratio,202,1,2024-03
+2,ordinary,ratio,203,1,2023-11
+2,ordinary,ratio,204,1,2024-01
+2,ordinary,ratio,205,1,2024-02
+2,ordinary,ratio,206,1,2023-12
+2,ordinary,ratio,207,1,2023-08
+2,ordinary,ratio,208,1,2023-09
+2,ordinary,ratio,209,1,2023-10
+2,ordinary,ratio,210,1,2023-07
+2,ordinary,ratio,211,1,2023-06
+2,ordinary,ratio,212,1,2023-03
+2,ordinary,ratio,213,1,2023-04
+2,ordinary,ratio,214,1,2022-09
+2,ordinary,ratio,215,2,2022-02 2023-01
+2,ordinary,ratio,216,1,2022-11
+2,ordinary,ratio,217,1,2022-12
+2,ordinary,ratio,218,1,2023-02
+2,ordinary,ratio,219,1,2022-01
+2,ordinary,ratio,220,1,2022-03
+2,ordinary,ratio,221,1,2022-10
+2,ordinary,ratio,222,1,2022-07
+2,ordinary,ratio,223,1,2022-06
+2,ordinary,ratio,224,1,2022-05
+2,ordinary,ratio,225,2,2022-08 2022-04

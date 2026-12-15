@@ -32,3 +32,5 @@ studies/wp01-measurement/business/review/other_compare.py whitespace=-blank-at-e
 studies/wp06-fiscal/banks/*.py whitespace=-blank-at-eof
 studies/wp06-fiscal/banks/*.md whitespace=-blank-at-eof
 studies/wp06-fiscal/banks/paper.tex whitespace=-blank-at-eof
+# Preserve the initial scope digest issued before the WP07-R search.
+studies/wp07-innovation/research/scope.md whitespace=-blank-at-eof

@@ -1,0 +1,4 @@
+source,target,service,median_usd,mean_usd,min_usd,max_usd,responses
+ALC65,ara,TP,0.24,0.22,0.09,0.27,8
+ALC65,vie,TP,0.25,0.24,0.22,0.26,7
+ALC62,ara,TEP,0.24,0.23,0.10,0.31,26

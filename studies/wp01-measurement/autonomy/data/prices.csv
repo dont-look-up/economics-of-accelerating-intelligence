@@ -1,0 +1,9 @@
+source,parameter,value,unit
+OEWS,p10,16.13,USD_2022_per_hour
+OEWS,p25,19.92,USD_2022_per_hour
+OEWS,p50,25.79,USD_2022_per_hour
+OEWS,p75,35.30,USD_2022_per_hour
+OEWS,p90,44.78,USD_2022_per_hour
+Cloud,nmt,20.00,USD_per_million_input_characters
+Cloud,credit,500000,input_characters_per_month
+WMT22,nmt,20.00,USD_per_million_characters

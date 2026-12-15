@@ -1,0 +1,7 @@
+source,target,ht_wpm,pe1_wpm,pe2_wpm,pe1_gain_pct,pe2_gain_pct
+EMNLP4,ara,13.1,21.7,16.3,84,10
+EMNLP4,nld,13.6,28.7,21.7,119,61
+EMNLP4,ita,8.8,18.6,15.6,96,95
+EMNLP4,tur,17.9,25.5,21.0,34,12
+EMNLP4,ukr,8.0,12.3,9.8,71,14
+EMNLP4,vie,10.2,13.0,11.1,32,23

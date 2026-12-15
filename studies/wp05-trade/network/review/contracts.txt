@@ -1,0 +1,21 @@
+Pattern B, fee 8, passive stakes, common mix, Q if adopted everywhere
+0.54089809, 0.15370662, 0.30539529, 0.91767492
+Theta 0 changes in exporter profit, wages, resident income
+Bundled  2.11862208, -21.45765350, -19.33903143
+Separate 6.04013324, -3.77028590, 2.26984734
+Theta 1 changes in exporter profit, wages, resident income
+Bundled  2.11862208, -21.45765350, -14.93419183
+Separate 6.04013324, -3.77028590, 4.98708490
+Private gain from permitting separate adoption 3.92151117
+Order perturbations +/-0.01 and theta in [0,1], separate False -20.10903143, -14.11619183
+Order perturbations +/-0.01 and theta in [0,1], separate True 1.91633887, 5.36263026
+Theta 1, no cap, separate, lower, upper, US share cutoff, UK factor at zero
+-0.01215555, 16.34000000, 0.39147859, 1.10024450
+Theta 1, no cap, bundled, infimum excluded, maximum included
+-19.88571429, 16.34000000
+US 24%, UK 0%, rest 76%, Q, fee 8 actual, fee 20 conditional, fee 20 actual
+1.14400000, 3.57920000, -1.91200000, 0.00000000
+High-fee concentration in rest, break-even Q, proportional increase from 1.30 (%)
+1.30434783, 0.33444816
+High fee in pattern A, 30% internalized, private profit range, resident range at theta .30
+0.59000000, 3.25000000, -11.11000000, -4.25000000

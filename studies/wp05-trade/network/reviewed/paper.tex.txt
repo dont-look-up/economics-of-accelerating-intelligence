@@ -1,0 +1,466 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={Who buys India's software services and who receives the income?},
+  pdfsubject={WP05 T3. Destination bounds and a conditional ownership experiment}}
+\captionsetup{hypcap=false}
+\paperhead{WP05 \enspace / \enspace T3}{India's software exports and the distribution of income}
+\newcommand{\unit}{\textsc{inr} crore}
+\linespread{1.07}
+\begin{document}
+\opening{WP05 / WP04 \quad T3}{Who buys India's software services\\and who receives the income?}
+{What export statistics reveal about international exposure to AI}
+{Exploratory draft 0.2 \enspace / \enspace \draftdate}
+
+\noindent India's software exports rose by 8.2\% in current dollars in fiscal 2025--26.
+Could the value of outsourced business processes sold to the United States have fallen
+at the same time? Yes. The Reserve Bank of India (RBI) publishes totals by activity
+and destination separately. Even the direction of that bilateral change remains open.
+One broader question has a firmer answer.
+
+\statement{A lower bound in rupees}{For the United States and the United Kingdom
+combined, the value of cross-border supply of software services rose by at least
+INR 8,300 crore (83 billion rupees) between fiscal 2024--25 and 2025--26, conditional
+on the published final margins. The comparable bounds in current US dollars span
+both signs. Neither calculation measures service volume.}
+
+\section{The decision behind the missing cell}
+Suppose an Indian exporter uses a foreign AI service. Its US buyers could bring
+routine work in-house while other buyers expand orders. A lower unit wage bill
+might then coexist with larger export receipts. To assess income accruing to
+Indian residents we need to know where the affected contracts are, which invoices
+pay for the technology and who owns the resulting profits.
+
+We separate these questions in two steps. First we construct all allocations
+consistent with selected RBI totals. We then ask which of those allocations
+permit an income gain in a hypothetical business process outsourcing (BPO)
+supply chain. Only the starting destination capacities and national BPO total
+come from the survey. Fees, prices, wage costs, volumes and ownership are
+assumptions. No estimate of AI adoption enters either exercise.
+
+\subsection{Which statistic would change the decision?}
+In the stress with a large US order contraction, even full Indian ownership of
+the technology supplier cannot produce a gain if the US buys more than
+20.18\% of India's BPO exports. Below about 1.48\%, a gain follows
+under the same assumptions for every feasible split elsewhere. Both cases fit
+the published export totals. The US share of \emph{all} software exports, 54.1\%,
+cannot distinguish them.
+
+The distinction matters for measurement priorities. A single destination
+breakdown can rule out an entire class of outcomes in a specified stress.
+Additional detail on aggregate exports alone can leave the same ambiguity.
+Different demand or cost assumptions change the thresholds.
+\statement{Would firms accept the contract?}{The high fee fails a simple participation
+test if the old business remains available. The lower fee still allows an income
+reversal even when adoption raises exporter profit.}
+\minor{\statusline}
+
+\newpage
+\section{What the survey counts}
+\noindent\textbf{T3.1 \enspace Observations.} The two annual RBI releases [1,2] cover
+April through March. We use the 2026 release for both years' final export
+margins, cross-check the earlier year against its own release and take
+respondent totals from the respective years. One crore is ten million rupees.
+The survey includes billings to related entities abroad [3]. The destination
+may be an intermediary within a group. Ultimate demand can be elsewhere.
+
+\begin{center}
+\captionof{table}{Software services exported from India, excluding overseas commercial presence}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{\unit}&\multicolumn{2}{c}{USD billion}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+&2024--25&2025--26&2024--25&2025--26\\
+\midrule
+All activities&1,731,471&1,955,947&204.7&221.4\\
+\quad US destination&916,010&1,057,968&108.3&119.7\\
+\quad UK destination&268,868&300,642&31.8&34.0\\
+\quad Remaining destinations&546,593&597,337&64.6&67.7\\
+\midrule
+BPO, final estimate&471,690&494,658&55.8&56.0\\
+BPO, reporting companies&410,605&422,882&48.5&47.9\\
+Computer services&1,168,299&1,355,634&138.1&153.4\\
+\midrule
+Off-site delivery&1,570,702&1,792,966&185.7&203.0\\
+Cross-border supply (Mode 1)&1,568,256&1,790,515&185.4&202.7\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Source \enspace Reserve Bank of India [1,2], Tables 1, 2, 5, 7 and 8. Remaining destinations
+are calculated by subtraction. Activity and delivery rows overlap with the destination rows.}
+
+The US and UK together account for 77.39\% of the INR 224,476 crore increase.
+We split the UK out of Europe and count it once. BPO contributes INR 22,968 crore, or
+10.23\% of the rise. Computer services contribute 83.45\%. Engineering services
+account for the balance. The residual BPO category alone represents 75.40\%
+of BPO in 2025--26 [1, Table 3]. Treating the whole category as a single task
+would conceal substantial uncertainty about its composition.
+
+\subsection{How much of BPO growth comes from reporting firms?}
+Of 6,766 companies contacted in the first year, 2,206 responded. The second
+year had 2,363 responses to 7,569 contacts. Respondents covered 89.62\% and
+88.96\% of estimated export value. For BPO the corresponding shares were
+87.05\% and 85.49\%. The RBI estimates exports of smaller nonrespondents [1,2,
+note 3]. The older methodology [4] describes activity groups and medians.
+
+Reported BPO rose by INR 12,277 crore. The difference between final and
+reported BPO increased by 10,691 crore, accounting arithmetically for 46.55\%
+of the final increase. In dollars the two components changed by $-0.6$ and
+$+0.8$ billion. Their sum is $+0.2$ billion. Respondent populations can change.
+The calculation identifies neither within-firm growth nor imputation bias.
+
+\newpage
+\section{A sign that depends on the unit of account}
+\noindent\textbf{T3.2 \enspace Mathematical implication.} Let $T$ be export value from
+India, $D$ a destination total and $M$ a delivery total. All must describe
+the same year, currency and population. If $X$ is their overlap, the other
+three cells equal $D-X$, $M-X$ and $T-D-M+X$. Nonnegativity gives
+\begin{equation}
+ L=\max(0,D+M-T)\ \leq X\leq\ U=\min(D,M),\qquad
+ \Delta X\in[L_1-U_0,\ U_1-L_0]. \label{eq:bounds}
+\end{equation}
+Each endpoint is attainable. Substitution fills every cell, and the years
+are unrestricted relative to each other. With $k$ margins $a_i$ the lower
+endpoint is $\max(0,\sum_i a_i-(k-1)T)$ and the upper is $\min_i a_i$.
+For the lower endpoint place complements consecutively around a circle of
+length $T$ until they cover the circle or run out. For the upper, nest the
+sets. These are classical Fréchet bounds [5]. Sharpness concerns each
+question separately given its margins. Different endpoints can require
+incompatible joint tables.
+
+\begin{center}
+\captionof{table}{Possible changes from 2024--25 to 2025--26}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{\unit}&\multicolumn{2}{c}{USD billion}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Destination and classification&Low&High&Low&High\\
+\midrule
+US, Mode 1&$-23{,}474$&305,173&$-7.3$&30.7\\
+UK, Mode 1&$-133{,}658$&194,989&$-16.2$&21.2\\
+\textbf{US + UK, Mode 1}&8,300&336,947&$-5.1$&32.9\\
+US + UK, off-site&10,751&334,501&$-4.8$&32.6\\
+US + UK, computer and off-site&$-572{,}983$&894,697&$-70.8$&98.9\\
+US + UK, BPO&$-471{,}690$&494,658&$-55.8$&56.0\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Calculation from Table 1 and (1), treating displayed margins in each currency separately.
+Dollar amounts are rounded by the source. The intervals are logical ranges, without probability weights.}
+
+For US and UK software services, $D$ rises by 173,732 crore. At most 165,432
+crore in the second year can be outside Mode 1. Even if every prior sale to
+these destinations was Mode 1, at least $173{,}732-165{,}432=8{,}300$ crore
+of the increase must be Mode 1. The new minimum is 1,193,178 crore against
+an old maximum of 1,184,878. Either country alone can decline. Either the US
+or all remaining markets outside the pair can absorb the entire BPO total in
+each year. This makes even the sign of US BPO growth unrestricted.
+
+\subsection{Translation into current dollars}
+Let $e_t$ be rupees per dollar. A positive lower bound survives conversion
+exactly when $e_1/e_0<L_1/U_0=1.007005$ for the combined Mode 1 cell.
+RBI uses annual average exchange rates [1, Table 1]. The two currency totals
+imply an approximate increase of 4.44\% in rupees per dollar. Converting the
+rupee endpoints at those implied rates gives a floor of $-5.02$ billion dollars.
+Direct arithmetic on the published dollar columns gives $-5.1$ billion.
+A negative floor permits a fall and supplies no evidence that a fall occurred.
+
+\newpage
+\section{Three checks before interpreting a trade link}
+\subsection{Rounding, revisions and classification}
+\noindent\textbf{T3.3 \enspace Diagnostics.} The combined Mode 1 floor uses six
+displayed amounts, two destination totals in each year and the latest $M,T$.
+Allowing independent half-unit rounding moves that floor by at most three
+crore, or 0.3 billion in the one-decimal dollar columns. This check addresses
+display precision only. A reallocation of 8,300 crore from the two markets
+to other destinations in the latest year would erase the positive floor at
+fixed total and delivery margins. That is 0.61\% of combined exports or
+3.84\% of the current final-minus-reported gap for all software exports.
+If both years shift adversely by the same fraction of their respective gaps,
+2.10\% suffices. These denominators provide a scale for hypothetical revisions.
+The RBI does not report such reassignments.
+
+A separate consistency check asks whether one annual conversion rate and
+nearest-tenth rounding can produce all selected dollar cells from the displayed
+rupee cells. In 2025--26 reported total exports require at least 88.3484 rupees
+per dollar while off-site exports allow at most 88.3452. Rounding of components
+before aggregation could matter. The precise processing order is unknown.
+The four fields for Mode 1 and the combined destination admit common rates in
+each year. Every rate in those intervals leaves the dollar floor negative.
+
+In 2024--25 the reported activity total exceeds the sum of reported Modes 1,
+2 and 4 by 1,643 crore [2, Table 1]. We leave this discrepancy unresolved.
+The final amounts reconcile in both years. Off-site equals Modes 1 and 2
+together, and on-site equals Mode 4. We remove Mode 3 from the denominator
+before applying (1). Using the RBI's printed Mode 1 percentage directly
+would retain overseas commercial presence in the denominator.
+
+\subsection{An affiliate's location gives a different exposure}
+\noindent\textbf{T3.4 \enspace Observation.} Foreign affiliates of Indian companies
+sold locally and back to India in markedly different proportions.
+\begin{center}
+\captionof{table}{Host share of affiliate sales in each direction, percent}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Sold locally (Mode 3)}&\multicolumn{2}{c}{Sold to India}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Host&2024--25&2025--26&2024--25&2025--26\\
+\midrule
+US&33.33&42.67&39.48&70.60\\
+UK&14.23&11.09&51.72&1.42\\
+All hosts, \unit&117,339&158,092&63,772&33,012\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Calculated from RBI [1,2], Tables 9 and 10. Each column has its own denominator.}
+
+US affiliates' sales back to India \emph{fell} from 25,175 to 23,305 crore even
+as their share rose sharply. The UK decline of 32,517 crore exceeds the
+all-host decline of 30,760. Coverage changes and composition remain possible.
+These gross sales reveal neither AI imports nor profit recipients. Adding
+them to exports from India could count intermediate transactions again.
+
+\newpage
+\section{A conditional account of buyer and supplier income}
+\noindent\textbf{T3.5 \enspace Scenario assumptions.} Take 2025--26 as a reference
+allocation. Let $B=494{,}658$ crore and $D_j$ denote total software exports
+to $j\in\{U,K,R\}$, the United States, United Kingdom and remaining markets.
+The unknown fraction of national BPO going to $j$ is $s_j$. Impose, only
+for sensitivity, a maximum BPO fraction $c$ within each destination.
+\begin{equation}
+  \sum_j s_j=1,\qquad 0\le Bs_j\le cD_j,\qquad c\in[B/T,1].
+  \label{eq:cap}
+\end{equation}
+A cap below $B/T\simeq25.29\%$ cannot accommodate all orders. At equality every
+market has the same BPO intensity and $s_j=D_j/T$. We call this the common
+mix. At $c=1$ only the observed margins constrain assignment. Nothing in the
+RBI tables selects a point between these assumptions.
+
+A standardized BPO bundle initially sells for 100, with 60 paid to workers
+in India, 10 to existing foreign suppliers and 30 in exporter profit.
+After hypothetical AI adoption it sells for 95. The unit wage bill becomes
+42, the existing import still costs 10 and a new foreign AI service costs
+$f\in\{8,20\}$. Exporter profit is $43-f$. Each market has the same initial
+price, so value shares weight quantity changes. For volume factors $q_j$,
+let $Q=\sum_j s_j q_j$.
+\begin{center}
+\captionof{table}{Exogenous order factors at the new price, each crossed with both fees}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Order pattern&US&UK&Rest&Common mix $Q$\\
+\midrule
+A \quad Expansion in all markets&1.25&1.20&1.15&1.2118\\
+B \quad US contraction and growth elsewhere&0.65&1.10&1.30&0.9177\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The foreign AI provider earns profit share $\mu$ of its fee. Indian residents
+own fractions $\alpha$ of exporter profit and $\theta$ of AI provider profit.
+Claims are pre-existing, paid in full and constant across the comparison.
+US owners receive the balance. Existing suppliers and AI production workers
+receive income in the residual region. These closures isolate one chain and
+hold other activity fixed. The order shocks may include customer insourcing,
+new demand or upgrading. We impose no response of demand to ownership.
+
+\begin{equation}
+ Y_0=60+30\alpha,\qquad
+ Y_1=Q[42+\alpha(43-f)+\theta\mu f],\qquad
+ \Delta W=42Q-60 . \label{eq:income}
+\end{equation}
+Here $Y$ is factor income accruing to Indian residents per 100 of baseline
+BPO sales and $W$ is their wage bill. Indian production contributes
+$(85-f)Q$ in value added after adoption. A fee counts once as an input.
+Only the resident share of foreign profit returns. With no taxes, depreciation
+or saving, the balance of the 95 per delivered unit goes to nonresident
+factors. No change in consumer welfare, employment or aggregate national
+income follows without additional accounts.
+
+\subsection{Would the exporter adopt?}
+\noindent\textbf{T3.9 \enspace Additional participation test.} Let $Q_m$ denote
+available manual orders at the old unit profit of 30. A separate exporter
+maximizing operating profit adopts only if $(43-f)Q>30Q_m$, breaking ties
+in favor of manual work. At $f=20$ even the largest possible profit is
+$23(1.30)=29.90$. No high-fee contract passes if $Q_m=1$. At the common
+mix adoption would require $Q_m<0.9290$ in A or $Q_m<0.7036$ in B.
+Equation (3) compares with the original business, even if that business
+could no longer be retained. The high-fee cases are conditional stresses.
+
+\newpage
+\section{When can ownership offset a larger fee?}
+\noindent\textbf{T3.6 \enspace Conditional result.} For $Q\mu f>0$, a gain requires
+$\theta>\theta^*$. Equivalently the fee must satisfy the right inequality.
+\begin{equation}
+ \theta^*=\frac{Y_0/Q-42-\alpha(43-f)}{\mu f},
+ \qquad (\alpha-\theta\mu)f<42+43\alpha-Y_0/Q . \label{eq:ownership}
+\end{equation}
+When $\mu f=0$, upstream ownership has no effect. A threshold above one
+rules out a gain through ownership. If $\alpha<\theta\mu$, a higher fee at
+fixed orders raises resident receipts by redirecting profit toward the more
+domestically owned claim. The direction reverses for $\alpha>\theta\mu$.
+
+\begin{center}
+\captionof{table}{Changes per 100 of initial BPO sales at the common mix}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Orders&Fee&Sales&Wages&$\Delta Y(0)$&$\Delta Y(1)$&$\theta^*$\\
+\midrule
+A&8&15.12&$-9.11$&3.31&9.12&$-0.568$\\
+\textbf{A}&\textbf{20}&15.12&$-9.11$&$-11.23$&3.31&0.773\\
+B&8&$-12.82$&$-21.46$&$-19.34$&$-14.93$&4.390\\
+B&20&$-12.82$&$-21.46$&$-30.35$&$-19.34$&2.756\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Illustrative allocation $s_j=D_j/T$ with $\alpha=1$, $\mu=0.60$. Arguments of $\Delta Y$
+are Indian ownership fractions of the AI provider. Break-even shares are left unclipped.}
+
+Under expansion with the high fee, buyers spend 115.12. Indian workers
+receive 50.89 and exporter profit is 27.87. Legacy suppliers receive 12.12.
+The new fee of 24.24 comprises 9.69 of foreign labor and 14.54 of profit
+(rounding separately). With no Indian claim on that profit, resident income
+falls from 90 to 78.77. Full ownership raises it to 93.31 at unchanged trade,
+output and wages. The break-even ownership share is 77.26\%. Equivalent
+break-even fees are 10.73 with no stake and 26.82 at full ownership.
+
+The wage bill necessarily falls in both patterns because $Q\le1.30<60/42$.
+This is an implication of the selected range. Under A, raising the AI
+profit margin from 0.30 to 0.90 lowers the high-fee break-even share from
+154.52\% to 51.51\%. At $\mu=0.60$ and $\alpha=0.50$ it is 69.94\%.
+These comparisons use each ownership structure's own initial income.
+
+The reversal survives voluntary adoption in another allocation. Under A
+put all BPO in the residual market, feasible since $D_R>B$. With $f=8$
+and $Q=1.15$, exporter profit rises from 30 to 40.25. Resident income falls
+to 88.55 without an upstream claim and rises to 94.07 at full ownership.
+The switch occurs at 26.27\% ownership. This allocation is an endpoint
+consistent with the margins, with no claim about its likelihood.
+
+\subsection{What closes the accounts?}
+US, UK and residual buyers pay $95s_jq_j$ each. US residents earn
+$Q[(1-\alpha)(43-f)+(1-\theta)\mu f]$, and residual residents receive
+$Q[10+(1-\mu)f]$. Together with $Y_1$ these receipts exhaust $95Q$.
+The UK has only a buyer role in this example. Buyer spending is a payment
+for a service and cannot measure a welfare loss. The account omits the
+value of that service, alternative jobs, equity acquisition costs, taxes,
+investment and external financing. It describes one period, with no
+equilibrium or speed-of-adjustment claim.
+
+\newpage
+\section{How much geography is needed to sign the change?}
+\noindent\textbf{T3.7 \enspace Sharp conditional ranges.} For fixed positive income
+per unit, minimizing or maximizing $Y_1$ is equivalent to doing so for $Q$.
+Fill the lowest or highest order factor first to capacity in (2), then the
+next. If a lower-return market receives positive orders while a higher-return
+one has slack, moving a small amount raises the objective. Iteration proves
+optimality. Every allocation leaves $D_j-Bs_j\ge0$ for other activities,
+which can be split proportionally to match their national totals.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=9mm},
+  journal,width=.49\linewidth,height=5.25cm,
+  xmin=25,xmax=100,xtick={25,50,75,100},xlabel={BPO cap within market (\%)},
+  tick label style={font=\sffamily\scriptsize,color=slate},
+  label style={font=\sffamily\footnotesize,color=slate}]
+\nextgroupplot[title={A \quad Expansion},ymin=-2.3,ymax=7.5,ytick={-2,0,2,4,6}]
+\addplot[a,name path=au] table[x=cap_pct,y=A_high,col sep=comma]{frontier.csv};
+\addplot[a,name path=al] table[x=cap_pct,y=A_low,col sep=comma]{frontier.csv};
+\addplot[sea!14] fill between[of=au and al];
+\addplot[slate,thin] coordinates {(25,0)(100,0)};
+\addplot[only marks,mark=*,coral,mark size=1.8pt] coordinates {(53.70210937,0)};
+\node[anchor=south west,font=\sffamily\scriptsize,color=coral] at (axis cs:54,0){53.70\%};
+\nextgroupplot[title={B \quad US contraction},ymin=-44,ymax=14,ytick={-40,-30,-20,-10,0,10}]
+\addplot[a,name path=bu] table[x=cap_pct,y=B_high,col sep=comma]{frontier.csv};
+\addplot[a,name path=bl] table[x=cap_pct,y=B_low,col sep=comma]{frontier.csv};
+\addplot[sea!14] fill between[of=bu and bl];
+\addplot[slate,thin] coordinates {(25,0)(100,0)};
+\addplot[only marks,mark=*,coral,mark size=1.8pt] coordinates {(49.01921331,0)};
+\node[anchor=north west,font=\sffamily\scriptsize,color=coral] at (axis cs:49,0){49.02\%};
+\end{groupplot}
+\end{tikzpicture}
+\captionof{figure}{Range of resident income changes per 100 of initial sales. Scales differ.
+A uses $f=8,\theta=0$. B uses $f=20,\theta=1$. Both have $\alpha=1$, $\mu=0.60$
+and thus $\Delta Y=77Q-90$. Shading covers feasible allocations, without probabilities.}
+\end{center}
+
+At the two crossings, the residual and UK markets reach capacity first,
+so the US takes the balance. Write $D_R=597{,}337$, $D_K=300{,}642$ and
+$Q^*=90/77$. The critical caps solve
+\begin{align}
+ Q_{\min}^{A}&=1.25-c(0.10D_R+0.05D_K)/B=Q^*
+       &&\Rightarrow c=0.53702,\\
+ Q_{\max}^{B}&=0.65+c(0.65D_R+0.45D_K)/B=Q^*
+       &&\Rightarrow c=0.49019.
+\end{align}
+Both roots lie below $B/(D_R+D_K)=0.55086$, validating the active constraints.
+With any feasible cap below 49.019\%, B cannot gain even at full upstream
+ownership. Below 53.702\%, A gains even at zero ownership. Removing the cap
+gives $[-1.45,6.25]$ for A and $[-39.95,10.10]$ for B at the figure's stakes.
+
+\subsection{A single useful cross-tabulation}
+For B with full ownership and no added cap, suppose only the US share $u$
+of national BPO becomes known. The UK can take at most
+$\min(1-u,D_K/B)$. The residual region can absorb the entire remainder.
+\begin{equation}
+ 1.30-0.65u-0.20\min(1-u,D_K/B)\ \le Q\le\ 1.30-0.65u.
+\end{equation}
+Equating each endpoint to $Q^*$ gives 1.479\% and 20.180\%. Between these
+values the UK allocation can decide the sign. Above the upper value even
+the best assignment loses. This is a different denominator from the cap
+in Figure 1. The first number to request is US-destination BPO divided by
+national BPO.
+
+\newpage
+\section{What the evidence can distinguish}
+\noindent\textbf{T3.8 \enspace Competing mechanisms.} A customer support study reports
+productivity gains from assistance, while leaving room for more contacts when
+service improves [6]. The World Bank relates greater foreign buyer exposure
+to weaker vacancy growth among some South Asian suppliers [7, Figure B2.1.5].
+Its evidence concerns job postings. It does not observe the volume factors in
+Table 4. Upgrading, buyer insourcing, a switch between affiliates and outside
+vendors, or shifting prices and exchange rates could coexist with the same
+export totals. Neither study identifies how much of India's BPO revenue can
+be automated or the profit share accruing to residents.
+
+\subsection{A test that could change the conclusion}
+A useful release would give destination by activity and mode for both reported
+and final sales. An observed US BPO share above the upper boundary in (7)
+would rule out a gain within that stress. Direct destination-by-mode cells
+would replace the broad intervals in Table 2. To distinguish mechanisms,
+follow initial buyer--supplier pairs including terminations, observe quality-
+adjusted output, contract prices, related-party status and redeployment, and
+measure new and retired technology bills together with ultimate profit claims.
+
+For example, check whether buyers shift tasks to their own operations
+when outside orders fall at unchanged prices. Simultaneous expansion of orders and
+replacement of existing imported services would weaken the high-fee loss
+mechanism. A fee that displaces legacy imports raises the resident surplus
+relative to (3). Falling recorded sales within a cost-plus group might instead
+reflect lower billed costs. A causal design would also need credible adoption
+variation, pre-trends and explicit treatment of supplier switching and
+spillovers. No such design is implemented here.
+
+\subsection{Sources and reproducibility}
+\small
+\record{[1]}{Reserve Bank of India. \href{https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63625}{Software and IT-enabled services export survey, 2025--26}.
+18 September 2026, 2026-2027/1147, Tables 1--3, 5, 7--10 and notes.}
+\record{[2]}{Reserve Bank of India. \href{https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=61562}{Prior survey, 2024--25}.
+4 November 2025, 2025-2026/1446, Tables 1--3, 5, 7--10 and notes.}
+\record{[3]}{Reserve Bank of India. \href{https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=142}{Survey FAQ}, updated 1 June 2026.
+Questions 4, 5, 11--15 and 22.}
+\record{[4]}{Reserve Bank of India. \href{https://www.rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=17425}{2016--17 survey methodology}, Bulletin, 10 March 2018, annex.}
+\record{[5]}{Rüschendorf, L. (1981). \href{https://doi.org/10.1007/BF00535495}{Sharpness of Fréchet-Bounds}, 57, 293--302. General mathematical background.}
+\record{[6]}{Brynjolfsson, E., D. Li and L. Raymond (2025). \href{https://doi.org/10.1093/qje/qjae044}{Generative AI at Work}.
+\emph{Quarterly Journal of Economics} 140, 889--942, abstract and concluding discussion.}
+\record{[7]}{World Bank (April 2026). \href{https://thedocs.worldbank.org/en/doc/3eba06287709efbfb29bd02c5df93370-0310012026/related/SAEU-April-2026-Box-2-1.pdf}{South Asia Economic Update}, Box 2.1, pp. 50--58, especially Figures B2.1.1 and B2.1.5.}
+\minor{Sources checked 14 December 2026. Reproduction files under
+\texttt{studies/wp05-trade/network} include the design history, source audit, mathematical
+witnesses, ledger, figure inputs and offline tests. This case was chosen after inspecting the published
+figures. No external registration, human review or RBI endorsement is implied.}
+\end{document}

@@ -1,0 +1,27 @@
+# Wer kauft Indiens Softwaredienste und wer erhält die Erträge?
+
+**WP05 / WP04 · T3 · Forschungsentwurf vom 14. Dezember 2026**
+
+Indiens Softwareexporte stiegen im Geschäftsjahr 2025/26 auf 221,4 Milliarden US-Dollar. Ob US-Kunden zugleich weniger ausgelagerte Geschäftsprozesse in Indien einkauften, bleibt offen. Die Reserve Bank of India (RBI) veröffentlicht Umsätze nach Zielland und nach Tätigkeit getrennt. Der US-Anteil von 54,1 Prozent an allen Softwareexporten lässt sich daher nicht einfach auf das sogenannte Business Process Outsourcing (BPO) übertragen.
+
+## Was die veröffentlichten Summen belegen
+
+Für die USA und das Vereinigte Königreich zusammen ergibt sich eine positive Untergrenze. Beide Märkte kauften 2025/26 für 173.732 Crore Rupien mehr Softwaredienste aus Indien als im Vorjahr. Höchstens 165.432 Crore des neuen Umsatzes konnten auf andere Lieferformen als die grenzüberschreitende Erbringung aus Indien entfallen. Selbst unter der ungünstigsten Verteilung stieg der Wert dieser als „Mode 1“ erfassten Lieferungen somit **um mindestens 8.300 Crore oder 83 Milliarden Rupien**.
+
+Die Aussage gilt für die nominalen Endschätzungen. In den veröffentlichten Dollarbeträgen reicht die mögliche Veränderung von −5,1 bis +32,9 Milliarden US-Dollar. In jedem der beiden Länder für sich ist selbst in Rupien ein Rückgang möglich. Auch die Entwicklung der tatsächlich gelieferten Menge bleibt unbekannt.
+
+Die BPO-Endschätzung stieg um 22.968 Crore Rupien. Die meldenden Unternehmen verzeichneten zusammen einen Anstieg von 12.277 Crore. Der Rest von 10.691 Crore entfällt rechnerisch auf die Zunahme der Differenz zwischen gemeldeten und geschätzten Werten. Die Gruppen der meldenden Unternehmen können sich zwischen den Jahren unterscheiden. In Dollar sanken die gemeldeten BPO-Umsätze um 0,6 Milliarden, während die Endschätzung um 0,2 Milliarden stieg.
+
+Bei den Auslandstöchtern ist die Richtung der Leistung entscheidend. Der US-Anteil an ihren Verkäufen zurück nach Indien stieg von 39,48 auf 70,60 Prozent, obwohl der US-Betrag sank. Der Rückgang im Vereinigten Königreich allein übertraf den gesamten Rückgang. Aus solchen Umsätzen lässt sich kein Gewinntransfer ablesen.
+
+## Was ein vereinfachtes KI-Szenario zeigt
+
+Im Rechenbeispiel verlagert ein indischer Exporteur einen Teil der Arbeit auf einen ausländischen KI-Dienst. Bei niedriger Gebühr und 15 Prozent mehr Aufträgen steigt der Gewinn des Exporteurs je 100 Einheiten ursprünglichen Umsatzes von 30 auf 40,25. Gleichzeitig sinkt die Lohnsumme von 60 auf 48,30. Ohne indische Beteiligung am KI-Anbieter fällt das im Inland ansässigen Personen und Unternehmen zufließende Einkommen von 90 auf 88,55. Bei voller Beteiligung steigt es auf 94,07. Der Wechsel liegt bei rund **26,27 Prozent Gewinnbeteiligung**. Preise, Kosten, Absatz und Eigentumsverhältnisse sind in diesem Beispiel frei gesetzt.
+
+Im Szenario mit hoher Gebühr und stark sinkender US-Nachfrage würde bereits ein US-Anteil von über 20,18 Prozent am indischen BPO-Umsatz einen Einkommensgewinn ausschließen, selbst bei vollständigem indischem Eigentum am KI-Anbieter. Das gilt nur unter den gewählten Annahmen. Könnte das Unternehmen seine bisherigen Aufträge zum bisherigen Gewinn behalten, würde es die hohe Gebühr in keinem der untersuchten Fälle akzeptieren.
+
+## Welche Daten den Befund verbessern würden
+
+An erster Stelle steht der tatsächliche Umsatz mit US-Kunden im BPO-Geschäft. Hinzukommen müssen Vertragsverlängerungen, vergleichbare Preise und Mengen, ersetzte Vorleistungen, Lohnsummen und die wirtschaftlichen Eigentümer der beteiligten Unternehmen. Erst dann lässt sich beurteilen, welche Modellfälle zur beobachteten Entwicklung passen. Die Berechnungen messen keine kausale Wirkung von KI auf Arbeitsplätze oder Wohlstand.
+
+[Englisches Manuskript](paper.tex) · [Quellen und Prüfvermerke](sources.md) · [Replikation](README.md)

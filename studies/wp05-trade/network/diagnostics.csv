@@ -1,0 +1,3 @@
+item,floor_INR_crore,floor_USD_bn,rounded_INR_lower,rounded_INR_upper,rounded_USD_lower,rounded_USD_upper,fx_break_pct,implied_fx_change_pct,at_total_rates_USD_bn,reassign_current_gap_pct,reassign_both_gaps_pct,reassign_current_combined_pct
+mode1,8300.00000000,-5.10000000,8297.00000000,8303.00000000,-5.40000000,-4.80000000,0.70049406,4.44366105,-5.02034279,3.84392729,2.09748504,0.61091851
+offsite,10751.00000000,-4.80000000,10748.00000000,10754.00000000,-5.10000000,-4.50000000,0.90735080,4.44366105,-4.74290613,4.97904365,2.71687490,0.79132349

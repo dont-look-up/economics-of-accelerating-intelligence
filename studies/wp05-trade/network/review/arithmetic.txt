@@ -1,0 +1,43 @@
+2024-25 report discrepancy, Mode 4 residual, respondent % of contacts, respondent % of total, BPO respondent % of final
+1643.00000000, 16846.00000000, 32.60419746, 89.61651682, 87.04975726
+FX intersection test respondent_total offsite 84.58345598, 84.60557501 True
+2025-26 report discrepancy, Mode 4 residual, respondent % of contacts, respondent % of total, BPO respondent % of final
+0.00000000, 17992.00000000, 31.21944775, 88.96059045, 85.48977273
+FX intersection test respondent_total offsite 88.34838792, 88.34523282 False
+INR_crore US-BPO -471690.00000000, 494658.00000000
+INR_crore UK-BPO -268868.00000000, 300642.00000000
+INR_crore rest-BPO -471690.00000000, 494658.00000000
+INR_crore both-BPO -471690.00000000, 494658.00000000
+INR_crore US-offsite -21023.00000000, 302727.00000000
+INR_crore both-offsite 10751.00000000, 334501.00000000
+INR_crore both-computer-offsite -572983.00000000, 894697.00000000
+INR_crore both-M1 8300.00000000, 336947.00000000
+INR_crore US-M1 -23474.00000000, 305173.00000000
+INR_crore both-computer -410002.00000000, 733928.00000000
+USD_bn US-BPO -55.80000000, 56.00000000
+USD_bn UK-BPO -31.80000000, 34.00000000
+USD_bn rest-BPO -55.80000000, 56.00000000
+USD_bn both-BPO -55.80000000, 56.00000000
+USD_bn US-offsite -7.00000000, 30.40000000
+USD_bn both-offsite -4.80000000, 32.60000000
+USD_bn both-computer-offsite -70.80000000, 98.90000000
+USD_bn both-M1 -5.10000000, 32.90000000
+USD_bn US-M1 -7.30000000, 30.70000000
+USD_bn both-computer -52.40000000, 79.90000000
+INR nominal extremal growth % and break-even deflator ratio 0.70049406, 1.00700494
+Annual FX sensitivity, floor and upper in USD bn, over rounded annual rates -5.08805250, 33.25752499
+Related-party increment needed to erase lower bound, in % of new joint lower bound 0.69562127
+Quantity expansion 3/10 1.20465607, 1.22328027
+Quantity diversion 3/10 0.84646992, 0.96752723
+Quantity expansion 2/5 1.18954142, 1.24277574
+Quantity diversion 2/5 0.71501838, 1.07336964
+Quantity expansion 3/5 1.16377273, 1.25000000
+Quantity diversion 3/5 0.65000000, 1.24490909
+Quantity expansion 1 1.15000000, 1.25000000
+Quantity diversion 1 0.65000000, 1.30000000
+Internalization test all-expansion resident change for 30% shared margin -11.11000000, -4.25000000
+Internalization test all-expansion consolidated incremental profit for 30% shared margin 0.59000000, 3.25000000
+Proportional, expansion Q, joint break-even stake, resident change under full domestic license ownership 1.21177514, 0.14642236, 3.30668579
+Central low fee, expansion, domestic ownership threshold -0.56849893
+Buyer exposure 95% normal interval in log postings per index unit -0.14001200, -0.02358800
+Complementarity subgroup contrast, 95% interval at zero covariance, minimum SE, maximum SE, critical correlation -0.05600000, -0.18377637, 0.07177637, 0.02000000, 0.09000000, 0.89186324

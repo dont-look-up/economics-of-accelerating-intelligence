@@ -1,0 +1,7 @@
+scope,period,lower_INR_per_USD,lower_field,upper_INR_per_USD,upper_field,feasible
+selected,2024-25,84.58348324,respondent_total,84.60554807,offsite,1
+selected,2025-26,88.34841330,respondent_total,88.34520818,offsite,0
+mode1,2024-25,84.56512821,total,84.60645004,total,1
+mode1,2025-26,88.34805846,US,88.35504565,mode1,1
+offsite,2024-25,84.56512821,total,84.60554807,offsite,1
+offsite,2025-26,88.34805846,US,88.34520818,offsite,0

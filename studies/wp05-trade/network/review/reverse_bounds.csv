@@ -1,0 +1,9 @@
+activity,host_group,old_lo,old_hi,new_lo,new_hi,min_change,max_change,all_activity_change
+other_services,UK,31288,32985,0,468,-32985,-30820,-32517
+other_services,US,23478,25175,20510,23305,-4665,-173,-1870
+other_services,combined,56463,58160,20978,23773,-37182,-32690,-34387
+other_services,rest,3915,5612,6444,9239,832,5324,3627
+BPO,UK,0,76,0,128,-76,128,-32517
+BPO,US,0,76,0,128,-76,128,-1870
+BPO,combined,0,76,0,128,-76,128,-34387
+BPO,rest,0,76,0,128,-76,128,3627

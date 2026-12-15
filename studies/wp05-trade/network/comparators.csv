@@ -1,0 +1,15 @@
+source,item,value,unit,locator
+O26,india_computer_domestic,18.7,pct_national_gross_exports,Figure 3c text p2
+O26,india_computer_foreign,1.2,pct_national_gross_exports,Figure 3c text p2
+O26,india_us_all,21.2,pct_national_gross_exports,International flows p4
+J25,issues_per_hour_gain,15,pct,Abstract
+FX26,average_2024_25,84.6,INR_per_USD,VI.4a Average
+FX26,average_2025_26,88.3,INR_per_USD,VI.4a Average
+WB26,linked_suppliers,1824,companies,Figure B2.1.5 note A
+WB26,buyer_effect,-0.0818,log_postings_per_index_unit,B2.1.7 col 6
+WB26,buyer_se,0.0297,log_postings_per_index_unit,B2.1.7 col 6
+WB26,buyer_n,32612,observations,B2.1.7 col 6
+WB26,low_effect,-0.097,log_postings_per_index_unit,B2.1.8 col 1
+WB26,low_se,0.035,log_postings_per_index_unit,B2.1.8 col 1
+WB26,high_effect,-0.041,log_postings_per_index_unit,B2.1.8 col 2
+WB26,high_se,0.055,log_postings_per_index_unit,B2.1.8 col 2

@@ -1,0 +1,10 @@
+claim_id,status,paper_locator,evidence,implementation,reproduction,condition
+T3.1,observation,Section 2 Table 1,R25 R26 F26 M18,network.py audit.py,growth.csv coverage.csv,Annual reporting populations can differ
+T3.2,mathematical implication,Section 3 equation 1 Table 2,R26 tables 2 5 7 8 F81,network.py audit.py,bounds.csv witnesses.csv,Sharp for the selected displayed margins taken separately
+T3.3,diagnostic,Section 4.1,R25 R26 tables 1 5 7 8,audit.py,coverage.csv diagnostics.csv currency_check.csv,Fixed cells and hypothetical precision or reassignment only
+T3.4,observation,Section 4.2 Table 3,R25 R26 tables 9 10,network.py audit.py,affiliate_derived.csv affiliate_comparison.csv,Host shares depend on flow direction and year
+T3.5,scenario assumption,Section 5 equations 2 3 Table 4,R26 tables 2 5 and design.md,network.py,ledger.csv,Only starting market capacities and BPO totals are observed
+T3.6,conditional result,Section 6 equation 4 Table 5,design.md,network.py audit.py,ledger.csv sensitivity.csv fee_limits.csv,Fixed demand and preexisting profit shares
+T3.7,conditional result,Section 7 equations 5 to 7 Figure 1,design.md,network.py audit.py,frontier.csv us_share.csv,Cap on BPO in market differs from market share in BPO
+T3.8,interpretation,Section 8,J25 WB26,sources.md,searches.csv,Support productivity and recruiting do not identify BPO order responses
+T3.9,post hoc counterexample,Section 5.1,design.md,audit.py,adoption.csv,Profit maximization at old manual margin with no fixed costs

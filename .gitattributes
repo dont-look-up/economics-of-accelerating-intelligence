@@ -1,0 +1,11 @@
+# Freeze the exact bytes used for replication, including source line endings.
+* -text
+*.pdf binary
+*.xz binary
+*.gz binary
+*.zip binary
+*.png binary
+*.csv whitespace=cr-at-eol
+# Superseded review artifacts retain their original Markdown line breaks.
+studies/wp05-trade/network/reviewed/** -whitespace
+studies/wp01-measurement/field/design.md whitespace=-blank-at-eof

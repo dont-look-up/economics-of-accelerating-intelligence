@@ -1,0 +1,2 @@
+unit,final_low,final_high,restricted_report_low,restricted_report_high,omitted_old_for_zero,omitted_old_pct,both_reassigned_pct_of_annual_totals,common_cell_at_equality,new_related_increment_pct_of_lower,annual_rate_low_USD_bn,annual_rate_high_USD_bn
+INR_crore,8300.00000000,336947.00000000,-189362.00000000,501275.00000000,8300.00000000,0.47936119,0.22508975,1188775.36376511,0.69562127,-5.08805250,33.25752499

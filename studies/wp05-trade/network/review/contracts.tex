@@ -1,0 +1,62 @@
+% Optional, unnumbered insert for the T3 paper. Uses the series preamble.
+\section*{Who can choose to keep the manual contract?}
+\noindent\textbf{Additional test from the internal review.}
+An exporter might offer every buyer the same production method. Alternatively,
+it could retain the manual contract in one market and adopt elsewhere.
+These options give opposite signs for Indian resident income even at
+the same prices, order schedule, market shares and ownership.
+
+Take pattern B in Table 4, a fee of 8, domestic exporter ownership
+$\alpha=1$ and provider margin $\mu=0.60$. A manual contract preserves
+the initial price, unit costs and order volume in its market. Adoption
+changes only that market's orders. Ignore shared setup costs and spillovers.
+The exporter maximizes its own operating profit. Residents' upstream
+holdings are passive. With $a_j=1$ for an adopting market and zero otherwise,
+\begin{align*}
+ \Delta\Pi&=\sum_j s_j a_j(35q_j-30),&
+ \Delta W&=\sum_j s_j a_j(42q_j-60),\\
+ \Delta Y&=\sum_j s_j a_j[(77+4.8\theta)q_j-90].
+\end{align*}
+If choices must coincide, the exporter adopts when $Q>6/7$.
+At the common mix $Q=0.9177$, so it adopts everywhere. With separate
+choices the same test applies to each $q_j$. The US order factor of
+0.65 fails. Both other markets pass. Preserving US orders adds 3.92
+to exporter profit per 100 in initial sales.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Adoption at the common mix&$\Delta\Pi$&$\Delta W$&$\Delta Y(0)$&$\Delta Y(1)$\\
+\midrule
+All three markets&$+2.12$&$-21.46$&$-19.34$&$-14.93$\\
+UK and remaining markets only&$+6.04$&$-3.77$&$+2.27$&$+4.99$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+The signs persist at every $\theta\in[0,1]$ even if each order factor moves
+independently by up to 0.01. The decisions remain unchanged throughout that
+box. Evaluating the corners gives $[-20.11,-14.12]$ for the bundled
+choice and $[1.92,5.36]$ for separate choices.
+
+\subsection*{If market shares remain unknown}
+At the original factors and $\theta=1$, separate choices yield
+$\Delta Y=-0.02s_K+16.34s_R$. The greatest possible UK fraction is
+$\bar k=300{,}642/494{,}658$. With no extra cap either the US or the
+residual region can absorb all BPO exports. Holding the US fraction $u$
+fixed therefore gives the sharp interval
+\[
+ \big[16.34(1-u)-16.36\min\{\bar k,1-u\},\quad 16.34(1-u)\big].
+\]
+Its lower end is positive below a US share of 39.15\%. Without observing
+$u$, the range is $[-0.0122,16.34]$ up to rounding. The small loss at
+one end disappears if the UK order factor exceeds $90/81.8\simeq1.10024$.
+These thresholds depend on the contract and order assumptions.
+
+\statement{A discriminating observation}{Can the same exporter keep US orders on the
+old terms while adopting elsewhere? A contract panel linking the choice of
+production method, retained orders and shared costs by buyer could distinguish
+the two cases. Aggregate destination totals leave that question open.}
+\minor{Post hoc sensitivity. Common-mix shares use the RBI totals in Table 1.
+Calculations and decision checks are in the review's \texttt{contracts.py}.}

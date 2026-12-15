@@ -1,0 +1,15 @@
+growth                    28 rows,  7 fields
+bounds                    32 rows,  9 fields
+witnesses                 12 rows,  7 fields
+coverage                   2 rows,  7 fields
+affiliate_comparison      12 rows,  5 fields
+affiliate_derived          3 rows,  3 fields
+currency_check             6 rows,  7 fields
+diagnostics                2 rows, 13 fields
+sensitivity              288 rows, 12 fields
+adoption                  12 rows,  8 fields
+ledger                    36 rows, 26 fields
+fee_limits                24 rows,  8 fields
+frontier                   8 rows,  5 fields
+us_share                   6 rows,  4 fields
+471 computed rows matched. 128 marginal endpoint constructions verified.

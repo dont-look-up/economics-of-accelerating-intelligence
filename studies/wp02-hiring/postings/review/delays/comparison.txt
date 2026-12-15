@@ -1,0 +1,5 @@
+P2 519 target rows checked
+P3 2520 target rows checked
+P4A 202 target rows checked
+P4B 1826 target rows checked
+Total 5067 rows in 17 files

@@ -1,0 +1,7 @@
+Exhaustive assignment cases 64
+Discontinuity example. Relative growth factors with TV equal to 0.005 or 0.0000000005.
+2.7567018433 0.1722938652
+q=.077254 critical delta 0.999992132187 0.999992370605
+Explicit market-level threshold witnesses 294
+All-q conservative bound main 6 9 1 6 -0.126850618371 -11.91347521%
+All-q conservative bound main 6 9 1 6 DE -0.117671906664 -11.10123243%

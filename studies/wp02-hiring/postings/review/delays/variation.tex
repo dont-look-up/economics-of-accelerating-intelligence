@@ -1,0 +1,60 @@
+% Optional, unnumbered insert for WP02-P. Uses the series preamble.
+\section*{How differently must the two occupations move?}
+\noindent\textbf{Additional test from the internal review.}
+The quarter's 7.73\% flexibility threshold allows software and installation
+to move in opposite directions. Keep the window totals and the two separate
+stationary distributions. For the flexible fraction $q$ of each advertising
+cohort, cap the total variation distance between its two occupational
+delay distributions at $\delta$. Zero requires the same flexible timing.
+One permits fully separate decisions. These restrictions apply to every
+origin month and market.
+
+\begin{center}
+\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Window length & $q=0.10$ & $q=0.25$ & $q=0.50$ & $q=1$\\
+\midrule
+3 months  & 75.34\% & 25.10\% & 8.36\% & Any positive\\
+6 months  & --- & 71.48\% & 31.53\% & 11.51\%\\
+12 months & --- & --- & 83.44\% & 38.89\%\\
+24 months & --- & --- & --- & ---\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\minor{Minimum $\delta$ admitting zero change in the relative growth of the two
+indices. Equal index months, six markets, windows ending September 2022 and
+September 2026, delays up to three months. A dash means even $\delta=1$ fails.
+Percentages are distances between conditional distributions.}
+
+At $q=0.077254$, just above the quarter's crossing, equality requires
+$\delta>0.999992$. With $q=0.10$ and $\delta=0.50$ the quarterly sign
+still survives. The threshold in $q$ alone conceals how different the two
+schedules must be.
+
+\subsection*{Why the calculation is sharp}
+For an origin that can enter or miss the end window, write $x,y$ for its two
+flexible admission probabilities. They differ by at most $\delta$. A larger
+$x$ and smaller $y$ raise the software-to-installation ratio. It therefore
+suffices to examine
+\[
+         x=\delta+(1-\delta)h,\qquad y=(1-\delta)h,\qquad 0\le h\le1.
+\]
+A common admissible date inside and another outside the window realize
+this pair exactly. For a candidate ratio $R$, admitting the shared part
+improves the numerator minus $R$ times the denominator exactly when that
+cohort's software-to-installation ratio exceeds $R$. Check all prefixes in
+descending order, including the empty one. Required cohorts always enter.
+Swap the occupations at baseline. The origin sets are disjoint. At fixed
+admissions each stationary growth ratio is a denominator-weighted mean of
+pure-lag ratios, so one lag per occupation suffices. Bisection in $\delta$
+brackets the crossings to less than $0.000001$.
+
+\statement{Why any positive distance can matter}{At $q=1$ every cohort can miss a
+three-month window. Admit a fraction $\varepsilon$ for software and
+$\varepsilon/2$ for installation at the end, and reverse them at baseline.
+Interchanging the occupations throughout gives the opposite result. Both
+schedules keep positive totals while their within-cohort distances tend to zero.
+A lower bound on the mass entering each window would rule out this construction.}
+\minor{Post hoc calculations using the same Indeed Hiring Lab indices.
+See \texttt{review/delays/variation.py} and \texttt{stress.py} for the routing checks.}

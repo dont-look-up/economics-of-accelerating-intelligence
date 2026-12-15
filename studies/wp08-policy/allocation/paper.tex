@@ -1,0 +1,1196 @@
+\documentclass[11pt,a4paper]{article}
+\input{../../../publications/v02/preamble.tex}
+\linespread{1.06}
+\renewcommand{\draftdate}{15 December 2026}
+\hypersetup{pdftitle={When a care place replaces a payment},
+  pdfsubject={WP08-A. Fiscal timing, household incidence and robust allocation}}
+\captionsetup{hypcap=false}
+\paperhead{WP08-A \enspace / \enspace Allocation}{When a care place replaces a payment}
+\newcommand{\id}[1]{\textsf{\small\bfseries\color{sea}A#1}\enspace}
+\newcommand{\Ex}{\mathbb{E}}
+\newcommand{\RR}{\mathcal{R}}
+\newcommand{\gap}{\mathcal{G}}
+\newcommand{\repo}{\gitroot/tree/main/studies/wp08-policy/allocation}
+\newcommand{\archive}[2]{\href{\repo/#1}{#2}}
+\newcommand{\src}[2]{\href{https://doi.org/#1}{#2}}
+\begin{document}
+\opening{WP08-A \enspace / \enspace Policy}{When a care place replaces a payment}
+{Income insurance, access and the costs of waiting}
+{Research draft 0.2 \enspace / \enspace \draftdate}
+
+\noindent A household that usually pays for childcare can use a fee waiver to buy groceries today.
+Another household receiving the same place may save no money at all. A third can lose a place
+it previously used for free. Which of these effects should determine how much of a fixed
+emergency budget goes to care while income claims await verification?
+
+We solve a one-year allocation problem with no probabilities on government receipts,
+payment delays, attendance, prior fees, displacement or overlap with cash insurance.
+A late transfer can exceed the remaining monthly shortfall. Immediate fee substitution
+then has value even if an extra month of access receives zero social weight.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.97\linewidth,height=6.7cm,xmin=0,xmax=1,ymin=.994,ymax=1.423,
+ xtick={0,.13949275,.4,.6,.8,1},xticklabels={Cash,14\%,40\%,60\%,80\%,Care},
+ ytick={1,1.1,1.2,1.3,1.4},xlabel={Share of receipts committed to care},
+ ylabel={Annual gap relief},legend pos=south east]
+\addplot[a,very thick] table[x=u,y=early]{figures/curves.dat};
+\addlegendentry{Cash paid immediately}
+\addplot[b,very thick] table[x=u,y=late]{figures/curves.dat};
+\addlegendentry{Cash starts in month seven}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{The same annual budget, two payment calendars. Relief per household in a
+synthetic high-fee case with no value attached to new access. The lines coincide from the
+14\% mark onward. The monthly ceiling binds earlier along the delayed path. See Section~\ref{sec:kink}.}
+\end{center}
+
+\statement{Decision result}{When a net place-month is valued like one unit of income relief,
+the best uniform protection against missed opportunities assigns 13.95\% to care.
+Maximizing the minimum \emph{level} of relief selects cash alone. A rule using a credible
+forecast of attendance and displacement can outperform both fixed shares in regret.}
+
+\noindent The percentages are properties of a specified model. No observed AI shock,
+tax base or preference distribution enters their calculation. A reconstruction of published
+evidence from Uganda and Kenya shows how conclusions depend on the family member,
+outcome and denominator observed.
+
+\minor{\statusline}
+
+\newpage
+\section{Who can buy time?}
+
+\noindent \id{01} A service exporter can lose contracts faster than its income insurance system
+can verify claims. The technology supplier can earn the corresponding rent in a different
+jurisdiction. The loss of local demand, the location of taxable profits and the status of
+workers in domestic registers then have to be measured separately. In this paper a
+jurisdiction already faces an income shortfall. It decides how to use whatever it actually
+collects. Low collection can also reflect domestic enforcement. A low receipt alone cannot
+distinguish the two explanations.
+
+For example, if a jointly taxable rent unit is split equally across a supplier and a
+customer economy and both collect the full levy on their own halves, world receipts
+can stay fixed while the customer economy has only $.075$ per month available.
+With the whole unit there it has $.15$. The first local cash budget is then too small to
+saturate even six payment months. A transfer of tax rights or revenue could change that
+conclusion. This example treats the two shares as substitutes for the model's local
+collection fraction. It does not add foreign tax receipts to a domestic shortfall.
+
+The exercise starts after displacement. It holds the annual shortfall fixed to isolate a
+race between payment and need. It does not infer the pace of AI adoption or the fraction
+of job losses it caused. A synchronized surge of applications matters here to the extent
+that it changes payment dates, effective coverage, available places or receipts. If the
+register is already current, private credit works well or household losses are brief,
+the case for immediate substitution can disappear.
+
+\subsection{What other research resolves}
+
+\src{10.1111/j.1468-2354.2009.00558.x}{Manski (2009)} explains why a planner minimizing
+maximum regret may give different treatments to otherwise identical people, and why that
+choice raises a question about equal treatment. \href{https://samuelhigbee.github.io/assets/papers/policy_learning_new.pdf}{Higbee (2025)}
+studies the assignment of new treatments using restrictions on response functions and
+experimental data. Our state set is stipulated. Learning a response function from
+experiments would require additional restrictions linking treatment intensity to behavior.
+
+In \href{https://www.ssb.no/en/inntekt-og-forbruk/inntekt-og-formue/artikler/reducing-child-poverty-through-cash-or-care}{Thoresen, Vattø and Zachrisson (2026)},
+Norwegian parents can respond to fee changes in a structural model. Their comparison of
+lower fees with cash turns in part on whether the horizon includes longer-run gains for
+children. \src{10.1787/5k92vxbgpmnt-en}{The OECD comparison by Förster and Verbist (2012)}
+also shows why valuing services changes a distributional account. This exercise keeps
+employment and child outcomes outside the income identity. It makes the administrative
+calendar, forgone use and the overlap of two benefits explicit.
+
+\subsection{Three comparisons}
+
+First, we compare every fixed spending share with the best share the same treasury could
+have chosen with advance knowledge. Second, we ask which combinations of missing
+information can change that loss. Third, we let districts implement different shares and
+impose a ceiling on the disadvantage any district can face. A national average, a local
+guarantee and a household floor answer different questions.
+
+\statement{Scope}{The unit is a family of fixed composition. Districts have equal exposure
+unless stated otherwise. The analysis has no country weights, exchange rates or implied
+world average. The global relevance of a local mechanism depends on whether its fiscal
+and administrative conditions hold across jurisdictions.}
+
+\minor{The \archive{design.md}{initial design} predates the first synthetic calculations.
+The district extension, new proofs, information rules and published-cell checks are
+exploratory. The \archive{review/response.md}{review record} separates their timing.}
+
+\newpage
+\section{Money and timing}\label{sec:finance}
+
+\noindent \id{02} The population has unit mass. A fraction $Q=.25$ faces one unit of unmet
+spending each month for $H=12$ months. The gap is measured after existing benefits and
+any current childcare expenditure. The remaining families start and stay above the floor.
+A relief unit is one such monthly gap closed for one family. Results average over
+\emph{all} families. The initial shortfall is $HQ=3$ units per population household.
+
+\subsection{Who pays}
+
+One unit of domestic incumbent rents per household per month is subject to a levy of .15.
+The treasury collects a fraction $c$ of this liability, so monthly revenue is $r=.15c$.
+Owners outside the affected group retain $1-r$ per population household. Uncollected
+amounts remain private. There are no arrears, public debt, interest, or baseline wage and
+price responses. Owners bear the same charge under every spending plan in a given state.
+Their loss above the floor has zero marginal weight. Section~\ref{sec:tax} moves part of
+this burden onto the affected group.
+
+Before the state is known, choose one share $u\in[0,1]$ of each month's receipts for care.
+A tenth of $ur$ pays for administration. The treasury signs $.90ur$ place-month contracts
+at unit price. It places $(1-u)r$ in a cash reserve. Screening and payments use existing
+systems billed proportionally when money is released.
+
+\subsection{When cash arrives}
+
+No cash goes out during $d$ verification months. The treasury disburses the full balance
+over $n=H-d$ months at gross monthly rate $(1-u)rH/n$, including current receipts.
+The end-of-month reserve satisfies
+\begin{equation}
+ R_t=(1-u)r
+ \begin{cases}
+ t & t\le d,\\
+ d(H-t)/(H-d)&t>d.
+ \end{cases}\label{eq:reserve}
+\end{equation}
+Thus $R_0=R_H=0$ and $R_t\ge0$. Upfront setup costs or supplier credit limits could
+make these contracts infeasible. Cash administration takes 8\% of disbursements.
+The approved masses are $A=sQ$ among those with a gap and $M-A=f(1-Q)$ among
+everyone else. With $s=.80$ and $f=.05$, $A=.20$ and $M=.2375$.
+Define $\alpha=.92/M$ and $\phi=\alpha r$. An approved family receives
+$(1-u)\phi H/n$ each payment month. Approval combines application, acceptance
+and delivery. It is independent of the spending share.
+
+\begin{center}
+\captionof{table}{One balanced year at full collection and $u=.5$. Units per population household.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Channel & Administration & Contracts & Paid to affected & Paid to others & Total\\
+\midrule
+Care & .090 & .810 & 0 & 0 & .900\\
+Cash & .072 & 0 & .69726 & .13074 & .900\\
+\midrule
+Total & .162 & .810 & .69726 & .13074 & 1.800\\
+\bottomrule
+\end{tabular*}
+\end{center}
+\noindent At 65\% attendance, .2835 of the contract expenditure buys unused places.
+That amount is already included in .810. The table records financial flows. Household
+benefits require a separate calculation.
+
+\newpage
+\section{Which family benefits?}\label{sec:ledger}
+
+\noindent \id{03} Each contract is for a distinct affected family on a roster that can be used
+immediately. A fraction $v$ attend. A share $h$ of attendees already pay one unit for
+identical care. Their fees disappear. The rest newly attend. At full care spending, write
+\[
+ O=.90rvh,\qquad J=.90rv(1-h),\qquad e=\rho O.
+\]
+At share $u$, the two groups have masses $uO$ and $uJ$. Of the former, a fraction $\rho$
+is also approved for insurance. Rosters expand by adding families of the same mix and
+retain their members through the year. Thus $\rho O\le A$, $(1-\rho)O\le Q-A$ and
+$.90r\le Q$ must all hold. A proposed lower overlap of .50 failed the second test
+before the initial calculations, since $.5(.135)(.75)=.050625>.05$. We use .55.
+
+For each new use, $\delta$ users on average lose a previously free place. They are outside
+the target group and can be chosen outside the cash rolls. No offset is paid. There are
+enough such users for the largest stipulated displacement. Existing core funding remains
+unchanged. Providers keep the extra payment for a reassigned place, receive payment on
+idle capacity, and face unchanged quality costs. Fee substitution changes the payer.
+This market closure rules out new prices, re-entry and queues of displaced families.
+
+\begin{center}
+\captionof{table}{Separate a fee waiver from a new use. The last column is monthly income
+relief when an approved family receives $T$. During verification $T=0$.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lllr@{}}
+\toprule
+Affected group & Approval & Mass & Income relief each\\
+\midrule
+Fee waived & Yes & $ue$ & $1$\\
+Fee waived & No & $u(O-e)$ & $1$\\
+No waiver & Yes & $A-ue$ & $\min(1,T)$\\
+No waiver & No & $Q-A-u(O-e)$ & $0$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\noindent A new user may be in either of the last two rows. No employment benefit is
+imputed. Let $\lambda$ value one additional place-month in relief units, $\psi$ scale a lost
+place relative to a new one, and $\pi$ weight relief for affected insurance rejects. The
+benchmark sets $\pi=\psi=1$. The fraction of months available to cover a gap is
+$m=n/H$. For perfect household smoothing set $m=1$ even when $d>0$ and leave
+the treasury unchanged. With $D=O[\rho+\pi(1-\rho)]+\lambda J(1-\psi\delta)$,
+annual value in state $z$ is
+\begin{equation}
+ G_z(u)=H\left[uD+(A-ue)\min\{m,\phi(1-u)\}\right].
+ \label{eq:gain}
+\end{equation}
+
+\noindent The first term combines fee relief and net use. For a family with a remaining gap, the cash contribution per year is
+$n\min(1,(1-u)\phi H/n)=H\min(m,(1-u)\phi)$. Under smoothing, the household
+can instead cover gaps across months up to the total received. Paying cash to a family whose full gap is already closed still costs the
+treasury. A positive score can coexist with losses to former users. An extra unit above
+the floor, a child outcome and a change in informal caregiving receive no independent
+income credit.
+
+\newpage
+\section{When the monthly ceiling binds}\label{sec:kink}
+
+\noindent \id{04} With positive receipts, define the saturation share
+\begin{equation}
+ k_z=\max\{0,1-m/\phi\}.
+ \label{eq:k}
+\end{equation}
+For $u<k_z$ the remaining cash is enough to cover a full shortfall in every payment
+month. Spending less on cash first reduces payments above the ceiling. For $u>k_z$
+each additional diversion reduces relief for approved families without a waiver.
+
+\begin{prop}[The informed choice]\label{p:oracle}
+At least one best share belongs to $\{0,k_z,1\}$. If $k_z>0$,
+$D>me$ and $D<m(A-k_ze)/(1-k_z)$, the unique best share is $k_z$.
+\end{prop}
+
+\begin{proof}
+The slope of $G/H$ to the left is $D-me$. On the right the second derivative is
+$2e\phi\ge0$. Each branch has a maximum at an endpoint. The first strict inequality
+puts the kink above cash. The second follows by subtracting $G(1)$ from $G(k_z)$.
+\end{proof}
+
+\noindent A mixture can also be worse than both pure plans. With no delay the curvature
+is positive whenever insurance overlaps waivers. If the endpoints tie, every interior
+share then produces strictly less relief. The loss comes from paying for both forms of
+relief for some of the same families.
+
+\subsection{How much must access be worth?}
+
+At $\pi=\psi=1$ the two pure plans are equally valued at
+\begin{equation}
+ \lambda^*=\frac{A\min(m,\phi)-O}{J(1-\delta)}.
+ \label{eq:threshold}
+\end{equation}
+This requires a positive denominator. A negative threshold favors care at every
+nonnegative valuation. If all uses are replacements or all new users displace someone,
+compare the numerator with zero directly. An extra month of delay changes the
+threshold only to the extent that $m$ falls below $\phi$. The ranking of the two
+endpoints alone can miss the best feasible plan.
+
+\subsection{A numerical counterexample}
+
+Take $r=.15$, $v=1$, $h=.75$, $\rho=.55$ and $\lambda=0$, as in Figure~1. Then
+$\phi=.5810526$, $O=.10125$ and $e=.0556875$. Immediate cash delivers 1.394526
+and pure care 1.215. With a six-month wait the cash value falls to 1.200.
+At $K=77/552=.139493$, the delayed payment is exactly one per approved family
+per remaining month. The plan delivers 1.322876.
+
+A lottery paying for pure care with probability $K$ and pure cash otherwise has the
+same mean share. Its delayed value is 1.202092. It sacrifices .120783 relative to the
+common kink. This example will limit the case for varying policy across districts.
+
+\statement{Interpretation}{The switch comes from irrecoverable monthly losses and a
+pre-existing fee. It requires no employment response. If delays can be financed
+privately at no cost, the household comparison returns to the immediate-payment case.}
+
+\newpage
+\section{Uncertainty between the endpoints}\label{sec:rectangle}
+
+\noindent \id{05} Suppose all combinations of the following ranges are possible.
+\begin{center}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+ & Collection $c$ & Months $m$ & Use $v$ & Fees $h$ & Loss $\delta$ & Overlap $\rho$\\
+\midrule
+Minimum & .50 & .50 & .65 & .25 & 0 & .55\\
+Maximum & 1 & 1 & 1 & .75 & .75 & 1\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\noindent The initial grid uses the 64 endpoint combinations. Interpolation in $m$
+includes every integer wait up to six months and also a fractional effective horizon.
+Approval and false acceptance stay fixed. A policy $P$ specifies a distribution over
+shares, including a point mass for a uniform rule. Write $\Ex_P$ for averaging over the
+allocation alone. The worst missed opportunity is
+\begin{equation}
+ W(P)=\sup_z\left[G_z^*-\Ex_P G_z(u)\right],
+ \qquad G_z^*=\max_{t\in[0,1]} G_z(t).
+ \label{eq:regret}
+\end{equation}
+The benchmark knows the state before committing. It has the same fiscal options.
+No distribution on states is assumed.
+
+\begin{prop}[Corner reduction]\label{p:corners}
+For every fixed $P$, the worst regret on the continuous rectangle is attained at a
+corner. This holds for fixed nonnegative welfare weights and for an interval of common
+access weights with its endpoints included.
+\end{prop}
+
+\begin{proof}
+At fixed $r,m$ and comparator $t$, the difference is affine separately in
+$v,h,\delta,\rho$ and $\lambda$. Maximizing over these variables and $t$ in either
+order allows each coordinate to be set at an endpoint.
+
+Write $D=rB$, $e=rb$. For fixed $u$, $G/H$ is concave in $r$ since it is the minimum
+of an affine and a concave quadratic function. It is concave in $m$ as $A-ue\ge0$.
+For the cash comparator the difference rises weakly with $m$ until $m=\phi$ and is
+then constant. Its slope before that point is nonnegative because the slope of any
+chosen gain in $m$ is at most $A$. At $m=1$, $\phi<1$ and cash value is linear in $r$.
+Hence the difference is convex in $r$ and maximized at an endpoint. For care, take
+$m=.5$ by monotonicity and apply the same revenue argument.
+
+At a positive moving kink the comparator's gain divided by $H$ equals
+\[
+ rB-Bm/\alpha+mA-rbm+bm^2/\alpha .
+\]
+Subtracting the chosen gain preserves convexity in $m$. For each $r$ use $m=.5$
+or $m=\phi$. At $\phi$ the comparator is cash. With $m=.5$ fixed, the expression
+is affine in $r$ for $r\ge .5/\alpha$. The largest difference occurs at the high receipt
+or the lower feasible endpoint. An interior lower endpoint again has $m=\phi$.
+\end{proof}
+
+\noindent The proof needs a sufficiently fast payment state. Force $m=.5$ and set
+$v=.65$, $h=.25$, $\rho=1$, $\lambda=0$. Regret for pure care is .565638 and
+.955111 at the two revenues. At $r=.5/\alpha=.129076$ it reaches .973471.
+The middle of this restricted interval matters.
+
+\newpage
+\section{The best fixed share}\label{sec:uniform}
+
+\noindent \id{06} We minimize $W$ over a common deterministic $u$. Only one positive
+kink $K=77/552$ occurs at the original corners. Between successive kinks, each loss
+$R_z=G_z^*-G_z$ is concave. Splitting at pairwise intersections identifies intervals on
+which one polynomial is the maximum. It suffices to check interval ends. The calculation
+encloses all roots using integer square roots and verifies the bound with rational arithmetic.
+
+\begin{center}
+\captionof{table}{Synthetic annual regret and minimizing care shares. Fast payment also
+represents perfect household smoothing. Spare capacity fixes $\delta=0$.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Monthly, full uncertainty set}
+ & \multicolumn{2}{c}{Restricted shares}\\
+\cmidrule(lr){2-5}\cmidrule(l){6-7}
+$\lambda$ & Best $u$ & Regret & Cash regret & Care regret & Fast $u$ & Spare $u$\\
+\midrule
+0 & .0570 & .0727 & .1229 & 1.1313 & 0 & .0570\\
+.5 & .1099 & .1285 & .2175 & 1.0326 & 0 & .1293\\
+1 & .1395 & .2788 & .4200 & .9338 & 0 & .1395\\
+2 & .6701 & .5273 & 1.6350 & .7364 & .6701 & 1\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\noindent At unit weight, two states suffice even for averages over shares. Both have full
+collection and complete overlap. State 35 has prompt cash, $v=.65$, $h=.25$ and
+$\delta=.75$. State 61 has $m=.5$, $v=1$, $h=.75$ and $\delta=0$. Call their losses
+$X$ and $Y$. For every corner $i$ there is a constant $w_i\in[0,1]$ with
+\begin{equation}
+ R_i(u)\le w_iX(u)+(1-w_i)Y(u)\quad\text{for every }u.
+ \label{eq:dom}
+\end{equation}
+The \archive{results/dominance.csv}{64 rational witnesses} report the minima of the
+quadratic differences on both branches, checked at their endpoints and any interior
+minimum. Averaging preserves each inequality, so $W(P)=\max\{\Ex_P X,\Ex_P Y\}$.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.97\linewidth,height=6.65cm,
+ xmin=0,xmax=1,ymin=0,ymax=.98,xtick={0,.13949275,.4,.6,.8,1},
+ xticklabels={Cash,$K$,40\%,60\%,80\%,Care},ytick={0,.2,.4,.6,.8},
+ xlabel={Share committed to care},ylabel={Annual regret},legend pos=north west]
+\addplot[a,very thick] table[x=u,y=x]{figures/curves.dat};
+\addlegendentry{$X$ \enspace Low use, high displacement}
+\addplot[b,very thick] table[x=u,y=y]{figures/curves.dat};
+\addlegendentry{$Y$ \enspace High use, delayed cash}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{The higher curve gives the worst loss. Its minimum of .278764 occurs
+at $K$, before the curves cross. Other rows can tie there, including state 45.}
+\end{center}
+\noindent A faster payment system would change the benchmark as well as the plan.
+The difference between two regret values cannot by itself price administrative reform.
+
+\newpage
+\section{What would be worth measuring?}\label{sec:signal}
+
+\noindent \id{07} Suppose a signal arrives before commitment. A uniform rule may depend
+on its realization. Revealing any single coordinate perfectly still leaves the minimum
+worst regret at .278764. For each of the six coordinates, at least one of its two
+endpoint cells on the initial grid has this value even after reoptimization. This is a
+lower bound for the continuous problem. Ignoring the signal attains it.
+The policy can still improve in some states.
+
+The pair $(v,\delta)$ is different. On the initial grid, observing both reduces the
+worst regret to .065663. At $v=1$ with no displacement the conditional choice is care alone.
+The remaining three endpoint combinations use shares between .0519 and .0784.
+At intermediate values the hardest case is missed. Reapplying
+Proposition~\ref{p:corners} to a rule that changes with these observables would be an
+error. The following result uses the entire rectangle.
+
+\begin{prop}[A sufficient binary signal]\label{p:information}
+Let all welfare weights equal one. Given $v,\delta$, even a planner free to set any
+deterministic common share can do no better in worst regret than
+\begin{equation}
+ C=\frac{141813}{852400}=.166369\ldots .
+ \label{eq:C}
+\end{equation}
+It suffices to choose care alone if $x=v(1-.75\delta)>x_0=3683471/4858680
+=.758122\ldots$ and the share $K$ otherwise.
+\end{prop}
+
+\noindent Here .75 is the largest potential new-user fraction $1-h$.
+The statistic $x$ measures effective use under that adverse composition.
+The planner needs to distinguish two sides of a threshold, and still does not know the
+actual share of prior fee payers.
+
+\begin{proof}
+Set $w=v(1-\delta)$. The signal region is a trapezoid,
+$.65\le v\le1$ and $.25v\le w\le v$. For a fixed action and comparator, the gain
+difference is affine in $(v,w)$. Proposition~\ref{p:corners} applies to the remaining
+coordinates. Worst loss is therefore convex in $(v,w)$ on each fixed-action region.
+The dividing line $v+3w=4x_0$ meets the boundary at $(x_0,x_0)$ and
+$(1,(4x_0-1)/3)$. Evaluate the two policies at the vertices of their regions.
+The five losses for $K$ are .148624, .123908, .102723, .087452 and $C$.
+Those for care are $0,C,C$. The
+\archive{results/alarm_vertices.csv}{vertex table} gives exact fractions.
+
+For the matching lower bound choose $v=1$ and
+$\delta=4(1-x_0)/3=.322504\ldots$. Change only the two signal coordinates of
+states 61 and 41. In the first state, losses at $0,K,.72$ are .289386, $C$ and at
+least $C$, respectively. In the second, losses at $.72,1$ are at least $C$ and
+exactly $C$. Concavity within each covered interval puts the loss of every share
+at or above $C$ in at least one of these two observationally identical states.
+\end{proof}
+
+\noindent The fall from .278764 to .166369 measures protection against the largest
+avoidable loss with costless, timely information. It cannot measure an expected return
+to a survey. A study commissioned during a backlog could itself delay the response.
+
+The signal is a forecast of use and displacement under expansion. Observed
+enrollment after allocation could respond to the allocation itself. In that case the
+timing of this theorem would fail.
+
+\newpage
+\section{Imperfect information before rollout}\label{sec:error}
+
+\noindent \id{08} Suppose a pilot supplies $\hat x$ with a guaranteed absolute error at
+most $\varepsilon$. Restrict the rule to the two actions $K$ and $1$ and allow any
+deterministic mapping from the measurement. At the exact threshold, the high-use,
+high-replacement state penalizes overly cautious spending more slowly than the
+low-replacement state penalizes an erroneous move to care alone. Caution therefore
+raises the cutoff.
+
+Put $a=1.62$ and $b=.54(1-K)$. At $v=1$, the comparison of cash with all care
+in the prompt, low-fee case gives loss $C-a(x-x_0)$ for choosing care close to
+the switch. The comparison of care with $K$ in the delayed, high-fee case gives
+$C+b(x-x_0)$ for choosing $K$. Here $a$ is the annual maximum number of
+bookings. In the second comparison, effective use at $v=1$ is $(2+x)/3$.
+
+\begin{cor}[Two allowed actions]
+For $0\le\varepsilon\le\varepsilon_*=.155629\ldots$, use care alone above the measured
+cutoff $\hat x_*$ and $K$ below it. Either share works at equality. The sharp loss is
+\begin{equation}
+ \hat x_* = x_0+\frac{a-b}{a+b}\varepsilon,\quad
+ W_* = C+\frac{2ab}{a+b}\varepsilon,\quad
+ \varepsilon_*=\frac{(1-x_0)(a+b)}{2a}.
+ \label{eq:error}
+\end{equation}
+At greater error bounds, always using $K$ is optimal among these rules.
+\end{cor}
+
+\begin{proof}
+The largest true $x$ routed to $K$ is bounded by $\hat x_*+\varepsilon$ and the
+smallest routed to care by $\hat x_*-\varepsilon$. The fixed vertices from the previous
+proof remain or the moving boundary points shift affinely. For each policy the regret at
+each such point is convex in $\varepsilon$. Subtracting the claimed affine bound leaves
+a convex function. Checking the two endpoint error levels therefore suffices. The
+\archive{results/alarm_vertices.csv}{sixteen vertex evaluations} are all below or equal
+to that bound. Conversely, a measurement at the cutoff is compatible with either
+boundary state at $v=1$. Substitution into the two comparisons above gives $W_*$ for
+either decision. Larger error sets contain this ambiguity at $\varepsilon_*$, where
+$W_*=Y(K)$.
+\end{proof}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.97\linewidth,height=5.55cm,
+ xmin=0,xmax=.2,ymin=.15,ymax=.295,xtick={0,.05,.1,.15,.2},ytick={.16,.2,.24,.28},
+ xlabel={Maximum absolute error in effective use},ylabel={Worst regret}]
+\addplot[b,thick] table[x=error,y=common]{figures/alarm.dat};
+\addplot[a,very thick] table[x=error,y=regret]{figures/alarm.dat};
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{The measured rule meets the fixed-share benchmark at an error
+of .155629. The guarantee for positive errors allows only two actions. Intermediate
+shares or randomized policies could improve it.}
+\end{center}
+
+\noindent With an error bound of .10 the cutoff rises to .81354 and worst loss reaches
+.23859. A conventional sampling standard error would not supply this guarantee.
+Outcomes displaced outside the pilot catchment can create bias even with a large
+sample. Coverage of prior users and validation of the forecast matter as much as
+sampling precision.
+
+\newpage
+\section{The gains and costs of differing local policies}\label{sec:district}
+
+\noindent \id{09} Suppose the treasury can assign shares to a continuum of districts.
+Each has the same composition and receipts per resident in a common state. There is no
+cross-border travel for care, worker movement, congestion or fiscal pooling. Contracts
+and claims remain local. Choosing the fractions of districts before uncertainty resolves
+then gives exactly the average in equation~\eqref{eq:regret}.
+
+\begin{prop}[Reduction to three shares]
+For the benchmark rectangle, there exists a distribution supported on $0,K,1$ with
+the same mean share as any proposed assignment and weakly smaller worst regret.
+\end{prop}
+
+\begin{proof}
+At each of the 64 corners the gain is convex between consecutive vertices.
+Split each interior share between its two adjacent vertices preserving the mean.
+The chord inequality weakly raises each corner's mean gain. Apply
+Proposition~\ref{p:corners} to both original and split policies.
+\end{proof}
+
+\noindent The conclusion for all continuous states is about \emph{worst} regret. Only
+corner-by-corner dominance is asserted here. A state with an intermediate kink need
+not enjoy the same gain. Even at a corner, spreading across the kink can hurt, as
+Section~\ref{sec:kink} showed. The optimized uniform and district plans also have
+different mean care shares.
+
+\begin{center}
+\captionof{table}{At unit weights, two losses on three actions suffice. Values are
+missed annual relief relative to each state's best feasible plan.}
+\begin{tabular*}{.93\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Adverse state & Cash & $K$ & Care\\
+\midrule
+$X$ \enspace Prompt, high displacement & 0 & .148624 & .933839\\
+$Y$ \enspace Late, no displacement & .420000 & .278764 & 0\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\noindent Put $p=[Y(K)-X(K)]/[X(1)-X(K)+Y(K)]$. Assigning mass $p=.122314$
+to care alone and the rest to $K$ equalizes average $X$ and $Y$ at
+$.244666974$. Mean care spending is .244745 of receipts. For a lower bound, use
+weight $y=Y(K)/[X(1)-X(K)+Y(K)]=.262001$ on $X$ and the remainder on $Y$.
+The weighted loss at $K$ and $1$ equals the proposed value and the loss at zero exceeds
+it. By concavity on the two branches, no deterministic share can lower this weighted
+loss. The same holds after averaging. These weights certify a bound and carry no
+probabilistic interpretation.
+
+\subsection{A lottery changes the guarantee}
+
+A single national lottery over the two shares has the same expected score if the state
+is fixed before the draw and the criterion evaluates that expectation. Its realized loss
+can reach .933839 for the whole country. A continuum of districts realizes the fractions
+in each common state. Residents assigned to a care-only district still face a maximum
+local loss of .933839, more than three times the uniform guarantee. A planner concerned
+with the largest state-by-district loss can do no better than assigning $K$ everywhere,
+since the two maxima commute.
+
+\newpage
+\section{An enforceable local ceiling}\label{sec:ceiling}
+
+\noindent \id{10} Impose a local guarantee $L$. Every share in the support must satisfy
+$\max(X(u),Y(u))\le L$. We retain the unrestricted local comparator. Otherwise
+weakening local options would shrink the yardstick as well.
+
+Let $L_0=Y(K)=.278764$, let $d_0=.541130$ denote the second solution of
+$Y(d_0)=Y(K)$ on the right branch, and let $L_1=X(d_0)=.543310$.
+Here $X$ increases strictly. On $[0,K]$ the loss $Y$ falls to $L_0$, then rises and
+returns to $L_0$ at $d_0$. Thus $L_0$ is the smallest feasible ceiling.
+
+\begin{prop}[Sharp geographic trade-off]\label{p:cap}
+For $L_0\le L\le L_1$ the minimum national loss stays at $L_0$. Above $L_1$, let
+$t$ solve $X(t)=\min(L,X(1))$. The minimizing distribution assigns mass
+\[
+ p_t=\frac{Y(K)-X(K)}{X(t)-X(K)+Y(K)-Y(t)}
+\]
+to $t$, the remainder to $K$, and has value $Y(K)-p_t[Y(K)-Y(t)]$.
+\end{prop}
+
+\begin{proof}
+Before $L_1$ every admissible share is at most $d_0$, so $Y$ alone gives the bound.
+Above it, $K$ and $t$ are admissible and their proposed masses equalize losses.
+Give $X$ relative weight $[Y(K)-Y(t)]/[X(t)-X(K)]$ against unit weight on $Y$.
+This ratio increases in $t\in[d_0,1]$. Factoring the two quadratic differences cancels
+$t-K$, leaving a positive multiple of $(t-d_0)$ over a positive decreasing linear
+denominator. Even at $1$, it is smaller than $[Y(0)-Y(K)]/X(K)$.
+The normalized weighted loss therefore ties at $K,t$ and is at least as high at zero.
+By concavity between these points it bounds every allowed share from below, including
+when the admissible set is disconnected.
+\end{proof}
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.97\linewidth,height=6.45cm,xmin=.278763587,xmax=.933838816,
+ ymin=.24,ymax=.284,xtick={.278763587,.4,.543309868,.7,.8,.933838816},
+ xticklabels={.279,.40,.543,.70,.80,.934},ytick={.245,.255,.265,.275},
+ xlabel={Maximum permitted local regret},ylabel={Best national regret}]
+\addplot[a,very thick] table[x=limit,y=regret]{figures/ceiling.dat};
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{The flat segment is exact. At a ceiling of .60, 27.59\% of districts
+receive a care share of .60331, the rest $K$. Worst national regret is .27315.
+At .80 the high share reaches .83400, its mass falls to 16.37\% and loss to .25526.}
+\end{center}
+\noindent A modest relaxation of the local guarantee buys no aggregate improvement.
+In this example the planner has to permit almost twice the smallest local loss to
+gain anything from a differentiated plan.
+
+\newpage
+\section{Common and local shocks}\label{sec:local}
+
+\noindent \id{11} Averaging over identical districts is demanding. Suppose an equal
+fraction $\eta$ in each district can face a separate adverse state, chosen after local shares
+are assigned. The rest face one common state. Each slice funds and operates its own
+contracts and disbursements at that district's share. A state-aware benchmark may
+choose its own best share in each slice. The objective becomes
+\begin{equation}
+ W_\eta(P)=(1-\eta)\max\{\Ex_P X,\Ex_P Y\}
+                  +\eta\Ex_P\max\{X,Y\}.
+ \label{eq:local}
+\end{equation}
+This is a particular model of heterogeneity. $\eta$ measures the exposed fraction,
+without implying any empirical correlation between districts.
+
+\begin{prop}[A limit to the value of differing shares]
+Let $\eta_*=Y(K)/X(1)=.298514\ldots$. Up to $\eta_*$, the common-state district
+plan of Section~\ref{sec:district} is optimal. From $\eta_*$ onward, a uniform $K$
+is optimal. Both attain the bound at equality.
+\end{prop}
+
+\begin{proof}
+At $\eta_*$ use $Y$ as the common adverse state. For $u\le d_0$, $Y(u)\ge Y(K)$.
+For $u\ge d_0$, the loss is bounded below by
+$(1-\eta_*)Y(u)+\eta_* X(u)$. This concave function is at least $Y(K)$ at
+both endpoints of $[d_0,1]$. Thus no distribution can beat $Y(K)$ at $\eta_*$.
+The original mixture attains that value by substitution, as does uniform $K$.
+For every fixed distribution equation~\eqref{eq:local} is affine and nondecreasing
+in $\eta$. Comparison at $0$ and $\eta_*$ proves the first range. Monotonicity
+and the constant uniform value prove the second.
+\end{proof}
+
+\begin{center}
+\captionof{table}{Separate state choices in part of every district. The optimum switches
+once the common policy can no longer share enough risk.}
+\begin{tabular*}{.94\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Local fraction & Mass at $K$ & Mass at $1$ & Worst loss\\
+\midrule
+0 & .87769 & .12231 & .244667\\
+.10 & .87769 & .12231 & .256089\\
+.20 & .87769 & .12231 & .267511\\
+.30 & 1 & 0 & .278764\\
+1 & 1 & 0 & .278764\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\noindent With fully local states the adversary can select a bad outcome separately for
+every district. The value is again the uniform one. A design that permits only a few
+entire districts to deviate, or that ties receipts to residence, would require a different
+maximization. Nor does the calculation handle people switching districts in response
+to an entitlement, providers moving workers, or benefit offices competing to export
+their queues. Those responses would alter the payoff of one district when another
+changes its policy. Neither the averaging formula nor its sharp cutoff follows under
+such interference.
+
+\newpage
+\section{When districts cannot be divided}\label{sec:finite}
+
+\noindent \id{12} With $N$ equal-sized districts a distribution has masses that are
+multiples of $1/N$. Each district can still set any share. Restricting those shares to the
+three vertices and rounding the desired masses are distinct simplifications.
+
+\begin{prop}[One residual district]\label{p:finite}
+At unit weights, an optimal assignment exists with at most one district outside
+$\{0,K,1\}$. Its exceptional share can be on either side of $K$.
+\end{prop}
+
+\begin{proof}
+Since $X$ increases strictly, use $x=X(u)$ as a coordinate. On either branch
+$Y$ is concave in $x$. Indeed, for $X=a_1u^2+b_1u+c_1$ and
+$Y=a_2u^2+b_2u+c_2$, the second derivative is
+$2(a_2b_1-a_1b_2)/(X')^3$, negative on both branches by substitution.
+With two interior districts, hold the sum of their $x$ coordinates fixed and move
+them within their respective branches. Their total $Y$ is concave along this segment.
+At least one endpoint weakly improves $Y$, preserves aggregate $X$ and moves a
+district to a vertex. Iterate and apply equation~\eqref{eq:dom}.
+\end{proof}
+
+\noindent Enumerate counts of the three fixed shares summing to $N-1$. For the last
+district, add each state's fixed loss and check branch ends and intersections of the
+two quadratics. A second method holds the sum of raw shares fixed within each branch,
+leaves up to two interior districts and bounds both losses on rectangles. It confirms
+all 20 values within $10^{-8}$ from 11,262 boxes.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.97\linewidth,height=6.45cm,xmin=.75,xmax=20.25,
+ ymin=.241,ymax=.281,xtick={1,4,6,8,10,12,14,16,18,20},ytick={.245,.255,.265,.275},
+ xlabel={Number of equal-sized districts},ylabel={Worst regret},
+ legend style={at={(.5,1.03)},anchor=south,font=\sffamily\footnotesize,
+ draw=none,legend columns=3,/tikz/every even column/.append style={column sep=6pt}}]
+\addplot[coral,thick,dashed,mark=square*,mark size=1.45pt] table[x=n,y=vertex]{figures/districts.dat};
+\addlegendentry{Only $0,K,1$}
+\addplot[sea,very thick,mark=*,mark size=1.3pt] table[x=n,y=regret]{figures/districts.dat};
+\addlegendentry{Any share}
+\addplot[c,very thick] table[x=n,y=relaxed]{figures/districts.dat};
+\addlegendentry{Divisible districts}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{More districts can worsen the guarantee. Every point is an optimum
+for that count. Connecting segments guide the eye. The relaxation gives a lower bound.}
+\end{center}
+
+\noindent Four districts gain by assigning three to $K$ and one to .641024, with loss
+.269921 instead of .278764 at vertices alone. Eight districts use six at $K$, one at
+1 and one at .128384. Their .245324 beats nine districts' .247790. Multiples of a
+given count can reproduce its assignment exactly. Consecutive counts typically cannot.
+
+\newpage
+\section{Who is left without help?}\label{sec:people}
+
+\noindent \id{13} Local regret is an average over families. Even a district that meets the
+tightest feasible ceiling can leave some households with a full monthly shortfall.
+For $u<1$ and positive receipts, the mass receiving neither a cash payment over the
+year nor a waiver in the original model is
+\begin{equation}
+ D_0(u)=Q-A-uO(1-\rho).
+ \label{eq:exclusion}
+\end{equation}
+Its upper bound is .05 and its infimum is $.05-.0455625=.0044375$.
+At $u=1$ there is no cash, so the actual mass jumps to $Q-O$, between .14875 and
+.23903125. These are population shares. A household counted as reached can still be
+without money for the first six months. A household receiving only a tiny last payment
+also counts as reached.
+
+Consequently the minimum income relief for an affected household is zero for every
+policy. A strict worst-person income criterion applied to these family units cannot
+rank the policies. Individual food allocation, safety and unpaid work within a family
+are unobserved. A genuinely individual welfare guarantee would require those outcomes.
+
+\subsection{Can new access fill this gap?}
+
+The roster leaves the overlap of new users with insurance rejects unspecified.
+Take the fee-paying and new-user types to stay fixed as the roster expands. Reserve
+the full potential fee-waiver pool first. That leaves $a=A-\rho O$ approved families
+and $b=Q-A-(1-\rho)O$ rejects available for other uses. Among $uJ$ new users,
+the rejected mass $j$ must satisfy
+\[
+ \max(0,uJ-a)\ \le j\le\ \min(uJ,b).
+\]
+Both endpoints are attainable by assigning the eligible group first, then filling the
+remaining roster. There is room for all later additions because $O+J\le .90r\le Q$.
+Idle bookings can use the unassigned positions. Each bound is for the specified share.
+
+For $u<1$ the mass without cash, a waiver \emph{or} new use is $D_0(u)-j$.
+At $K$ in state 41 the interval is [.035876, .050000]. Both endpoints give exactly
+the same aggregate score. At $u=1$ that mass is $Q-O-J$.
+
+\subsection{When lost access is unacceptable}
+
+Under full collection, $v=1$, $h=.25$ and $\delta=.75$, a care-only plan buys 1.62
+place-months per population household per year. It replaces .405 in fees, creates
+1.215 new uses and removes .91125 existing uses. The symmetric score is .70875.
+Valuing a loss twice as highly as a gain gives $-.20250$. A positive net use count
+is compatible with substantial uncompensated losses.
+
+\statement{A strong right to continued care}{If the rule must exclude every involuntary
+loss of a free place in every allowed state, $u=0$ is the sole feasible fixed share here.
+Protecting existing users by adding staff or capacity would change the feasible set.}
+
+\newpage
+\section{Contested values and joint delivery failure}\label{sec:values}
+
+\noindent \id{14} The choice of whose dollar matters changes both the optimum and the
+comparator. At the immediate-payment example of Section~\ref{sec:kink}, give twice
+the value to income relief for rejected affected families. The value of pure care rises
+from 1.215 to 1.76175. Pure cash still delivers 1.394526. With zero value for new
+access, doubling this weight reverses the ranking.
+
+\begin{center}
+\captionof{table}{Exploratory changes. Each row minimizes regret using its own stated
+criterion. The last column allows divisible districts and no local loss ceiling.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+One change from unit weights & Fixed $u$ & Fixed loss & District loss\\
+\midrule
+Benchmark & .13949 & .27876 & .24467\\
+Perfect smoothing & 0 & .22547 & .18162\\
+Twice the weight for rejects & .48710 & .49308 & .44380\\
+Twice the weight for lost places & .13949 & .27876 & .27400\\
+Unknown common $\lambda\in[0,2]$ & .56797 & .68007 & .64520\\
+Idle-service cases added & .13949 & .27876 & .26288\\
+Joint failure cases added & .13949 & .27876 & .24467\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\noindent The unknown-weight row minimizes the largest regret across values and states,
+keeping the chosen share common. Only endpoint weights are needed because the
+difference for any two actions is affine in $\lambda$. This gives no democratic basis
+for either weight. Comparing losses in differently weighted relief units is a change
+of preferences as well as a change of policy.
+
+\subsection{Two ways to interpret a fragile institution}
+
+With no attendance, spending on care yields zero. Pure cash is then a best response.
+Adding these cases changes the cost of district variation. A more demanding test
+jointly sets $v=.20$, $s=.20$, $\rho=.20$ and $d=9$, leaving $f=.05$.
+We add the eight combinations of original endpoint collection, fees and displacement.
+The original 64 states remain. We make no claim for untested states between these
+two regimes. The additions introduce kinks at .68297 and .84149.
+
+At $\lambda=1$, the original fixed rule retains the same regret and yet the least value
+it delivers falls from .62754 to .15960. In a bad state the informed alternative can
+also be weak. At $\lambda=0$, the fixed rule changes materially from .05698 to
+.12992 and regret rises from .07268 to .16427.
+
+\statement{A different decision criterion}{Maximizing the minimum level of aggregate
+value at unit weights selects cash alone and guarantees .69726 in the original grid.
+With the joint failures it selects .68297 and guarantees only .19702. Each is also
+optimal among divisible districts. In each case one state has even its informed maximum
+at the reported guaranteed level, certifying the upper bound. A low opportunity loss need not imply good insurance.}
+
+\noindent Both level guarantees refer to all families together. Neither repairs the
+household exclusion in Section~\ref{sec:people}.
+
+\newpage
+\section{When the affected households pay}\label{sec:tax}
+
+\noindent \id{15} Let a fraction $\tau$ of the levy return to affected households as a
+higher cost of living, shared equally among them. Owners bear the rest. This
+illustrative price incidence leaves quantities, wages and approval unchanged.
+The monthly gap becomes $1+\ell$, where $\ell=\tau r/Q$.
+A fee waiver now leaves a residual shortfall $\ell$. With unit weights, monthly floors
+and $T=\phi(1-u)$ in annualized monthly units, the annual gain against the
+\emph{no-levy} baseline satisfies
+\begin{equation}
+ \frac{G_z^\tau(u)}{H} =
+ u[O+J(1-\delta)]-\tau r
+ +(A-ue)\min\{m(1+\ell),T\}+ue\min\{m\ell,T\}.
+ \label{eq:tax}
+\end{equation}
+
+\noindent In equation~\eqref{eq:tax}, the last term can absorb part of a payment that
+previously duplicated a waiver. In each state the levy itself cancels in a comparison
+between financed plans. Its effect on whether the floor binds remains. The two
+possible kinks solve $T=m(1+\ell)$ and $T=m\ell$. Between them the gain is convex.
+Outside them it is affine. Endpoints and feasible kinks therefore suffice for each
+informed optimum. We solve this stress test on the original finite grid.
+
+\begin{center}
+\captionof{table}{Forced spending under different incidence assumptions. The final
+column is the maximum gain any funded plan achieves in any of the 64 states.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+Burden $\tau$ & Best fixed $u$ & Worst regret & Minimum net gain & Best funded gain\\
+\midrule
+0 & .13949 & .27876 & .62754 & 1.62000\\
+.25 & .01042 & .22945 & .46706 & 1.17000\\
+.50 & 0 & .22547 & .24726 & .72000\\
+1 & .22221 & .21639 & $-.62187$ & $-.09000$\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\noindent At full incidence the optimizer can still rank a set of uniformly harmful
+plans. The smaller regret in the last row is a warning about the choice of menu.
+If declining to tax and spend is feasible, that action strictly dominates every funded
+share in the last row.
+
+\begin{proof}[Why the sign is decisive]
+The income and access contribution of care is at most $.90ur$ per month at unit
+weights. Cash relief cannot exceed its payment to affected families,
+$.92(A/M)(1-u)r$. Since $.92A/M=.77474\ldots<.90$, net annual value is at most
+$Hr(.90-\tau)$. At $\tau>.90$ this is strictly negative for every positive receipt.
+The bound holds between the original grid points as well.
+\end{proof}
+
+\noindent Incidence can vary across jurisdictions with market power, ownership and
+import dependence. Observing the location of a tax payment alone cannot establish
+who bore it. A levy passed on through lost earnings could also change eligibility,
+care demand and collection. The simple test holds all three fixed.
+
+\statement{An observable distinction}{A levy appearing in owners' accounts is compatible
+with several rows of the table. Local prices and wages, the consumption baskets of
+claimants and the timing of incidence would help distinguish them. A tax base generated
+abroad also requires an enforceable claim on the revenue.}
+
+\newpage
+\section{Which published comparison comes closest?}\label{sec:uganda}
+
+\noindent \id{16} In Uganda, \src{10.1257/app.20230227}{Bjorvatn et al.\ (2025)}
+randomized offers of childcare, a business-labeled cash grant, both, or neither.
+Transfers and payments to providers followed the same trimester calendar.
+The care subsidy covered a full day including meals. The grant was tied to average
+district fees. Reported annual costs were UGX 411,752 for care and UGX 424,322
+for cash, a 3.05\% premium over care. Both together meant receiving both offers.
+It did not hold the budget fixed while changing $u$.
+
+The study excluded children already in full-time care. Eligible families had a single
+child aged three to five and a female caregiver present, with further community
+selection. Individual assignment was blocked. At household follow-up, the paper
+reports attrition of 8\% in control and 4--5\% in the treatment arms. The authors
+examine attrition and heterogeneity. Average responses can differ from those of
+single mothers or families with another caregiver.
+
+\begin{center}
+\captionof{table}{Uganda. Selected intention-to-treat estimates against control.
+Parentheses contain reported robust standard errors. The last two columns give the difference
+of printed coefficients and the authors' equality-test probability.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Outcome & Care & Cash & Both & Cash $-$ care & $p$\\
+\midrule
+Mother's monthly hours & $-4.24$ & 31.31 & 20.39 & 35.55 & .003\\
+ & (10.93) & (11.44) & (11.42) & &\\
+Mother's monthly income & 3.37 & 2.51 & 7.65 & $-.86$ & .891\\
+ & (6.04) & (5.86) & (6.15) & &\\
+Household monthly income & 27.84 & 4.70 & 7.83 & $-23.14$ & .115\\
+ & (13.46) & (13.00) & (13.32) & &\\
+Household daily consumption & .93 & 1.29 & 1.63 & .36 & .524\\
+ & (.52) & (.53) & (.57) & &\\
+\bottomrule
+\end{tabular*}
+\end{center}
+
+\minor{Published article, p.~87, Table 3 columns 9 and 3, and p.~93, Table 5 columns
+1 and 2. Samples of 1,414, 1,414, 1,411 and 1,393 respectively. Monetary outcomes
+in thousands of nominal Ugandan shillings, upper tail winsorized by the authors.
+Arm comparisons share a control group. Separate errors do not determine contrast errors.}
+
+\noindent Cash raises mothers' observed hours more than the childcare offer. The point
+estimate for household income runs the other way. Its contrast is imprecise.
+For hours the combined estimate falls $6.68$ below the sum of the individual estimates
+with reported additivity-test $p=.684$. That is weak evidence about interaction.
+It cannot establish that offers are interchangeable, that there is no interaction,
+or that an intermediate split of a fixed appropriation would have the same return.
+
+These distinctions matter for the welfare comparison. Taking a mother's labor response as the household return could
+change the ranking. Taking the fee as cash saved by every attendee would also
+overstate the scope for substitution in this population.
+
+\newpage
+\section{A denominator check in Nairobi}\label{sec:kenya}
+
+\noindent \id{17} \src{10.1007/s13524-019-00793-3}{Clark et al.\ (2019)} randomized
+mothers who were outside eligible daycare at baseline. The two voucher arms, one
+with additional quality support, are pooled here. Among respondents, reported
+employment rates .574 and .489 differ by .085. Table 3 gives the same unadjusted
+offer coefficient, with robust standard error .040, and an adjusted .074 (.035).
+For weekly hours across \emph{all} mothers in Table 4 the estimates are 1.28 (2.20)
+and 1.31 (2.00). The approximate unadjusted normal interval for hours spans
+$[-3.03,5.59]$. A binary employment difference cannot identify an hours gain.
+
+\subsection{A failed reconciliation}
+
+The paper reports 849 eligible mothers, 738 follow-ups, and attrition of 16.6\% in
+control and 9.8\% in intervention. Applying those rates to the reported arm sizes
+gives $280(.166)+569(.098)=102.242$ missing interviews. Rounding both rates to
+the nearest tenth of a percentage point permits [101.8175, 102.6665]. The reported
+loss is 111. The denominators cannot all be the assigned analytic groups under
+that calculation. The cause remains unresolved.
+
+\subsection{A conditional reconstruction}
+
+The \href{https://aphrc.org/wp-content/uploads/2019/07/Mat-Employment_gwp-05-2017.pdf}{2017 working paper, Appendix A},
+reports composition within the interviewed and missing groups. Assume the same
+analytic population in both versions and ordinary unweighted rounding. A 31.3\%
+control share of 738 implies 231 controls. The 44.1\% share of 111 missing implies 49.
+The complementary counts for vouchers are 507 and 62. The rounded employment
+rates uniquely imply 113 and 291 employed respondents respectively.
+
+Hence $291/507-113/231=.084787$. Writing $p_g$ for each reconstructed rate,
+the square root of $\frac{738}{736}\sum_g p_g(1-p_g)/n_g$ is .039602.
+The squared coefficient-to-error ratio is 4.584. These reproduce the published
+coefficient, standard error and $F$ statistic at printed precision. This is an aggregate
+cross-check. We could not verify the original records or locate an author correction.
+
+\subsection{How much could missing employment matter?}
+
+Let $q_V,q_C$ denote fractions employed among those without endline observations.
+Completing the arm means gives
+\[
+ \frac{291+62q_V}{569}-\frac{113+49q_C}{280}
+ =.107852+.108963q_V-.175q_C .
+\]
+The attainable extremes under unrestricted binary completions are $-.067148$ and
+$.216815$. Under equal missing-group rates the lower endpoint becomes .041815.
+The first interval is a sensitivity range for a completed difference, with no sampling
+uncertainty added. The authors discuss attrition checks. Observed baseline balance
+or reweighting alone cannot reveal unobserved endline work. One death is recorded
+among the losses. The equal-rate example is an assumption on missing-group means.
+The bounds ignore the reason for missingness and do not define an effect among survivors. The calculation gives
+no grounds to impute these missing rates to insurance applicants.
+
+\newpage
+\section{Comparisons across institutions}\label{sec:transfer}
+
+\noindent \id{18} Other evidence separates parts of the delivery process. The following
+comparisons explain which quantities would have to be remeasured before applying
+the model. None supplies the joint distribution used for the policy exercise.
+
+\subsection{From an offer to an additional place}
+
+In Burkina Faso, \href{https://www.cgdev.org/sites/default/files/effects-childcare-women-and-children-evidence-randomized-evaluation-burkina-faso.pdf}{Ajayi, Dao and Koussoubé (2022, abstract)}
+study 1,990 participants at 36 urban public works sites, 18 randomly assigned centers.
+Roughly one in four women offered the service used it. The denominator is women
+offered care. For the model's $v$, the denominator is contracted place-months. A small
+share of eligible women might use a fully booked facility. Equally, a program with
+many registered users might pay for empty places.
+
+In Rio de Janeiro, the daycare lottery studied by
+\href{https://www.nber.org/system/files/working_papers/w30653/revisions/w30653.rev0.pdf}{Attanasio et al.\ (2022 version, abstract)}
+points to effects on grandparents and older siblings. In Quebec,
+\src{10.1086/591908}{Baker, Gruber and Milligan (2008, abstract)}
+report both changes in existing care arrangements and adverse outcomes in some
+dimensions of family well-being alongside increased maternal labor supply.
+Substitution away from existing arrangements within a family differs from taking
+a free place away from another family. Neither finding determines $\delta$.
+
+\subsection{Before verification begins}
+
+In Togo's Novissi program, \src{10.1038/s41586-022-04484-9}{Aiken et al.\ (2022,
+Methods, registration challenges)} report 176,517 successful registrations among
+245,454 subscribers who attempted registration. The ratio is 71.91\%. It leaves
+out anyone who never attempted to register and says nothing by itself about final
+payment. A classifier assessed only among reachable applicants cannot measure the
+effective coverage $s$ of all households with losses.
+
+\subsection{Does the payment date matter?}
+
+In Andhra Pradesh, \src{10.1257/aer.20141346}{Muralidharan, Niehaus and
+Sukhtankar (2016, Table 2)} find changes of $-5.8$ and $-10$ days in the lag
+between public employment and payment under a randomized delivery reform.
+Both clustered standard errors are 3.5 days. Columns 5 and 6 use 14,213 and
+7,201 individual-weeks. Infrastructure, payment security and other features changed
+together. These estimates do not isolate a pure change in verification time.
+
+For US unemployment insurance,
+\src{10.1016/j.jpubeco.2025.105523}{Gelman, Orlando and Patki (2025, abstract)}
+use transaction records and unexpected delays. Spending falls while households
+wait and the composition changes after catch-up. This is a reason to investigate
+monthly constraints. Purchases at a later date can still have value. The exercise
+credits no retrospectively repaired shortfall under monthly scoring, which is a
+stronger judgment than the empirical observation.
+
+\newpage
+\section{What would change the decision?}\label{sec:conclusion}
+
+\noindent \id{19} The most useful test would link an existing roster, a payment register
+and a capacity audit before scaling up. The data must retain people outside the register.
+Otherwise a fast delivery channel may look effective precisely because those hardest
+to reach are absent.
+
+\begin{center}
+\captionof{table}{Evidence that would discriminate among mechanisms. Each design
+requires its own consent, access, sampling and interference assessment.}
+\begin{tabularx}{\linewidth}{@{}L{.195\linewidth}YY@{}}
+\toprule
+Claim at risk & Observable comparison & Consequence for this model\\
+\midrule
+Late payment destroys relief &
+Trace fees, credit, arrears, skipped essentials and catch-up purchases around
+payment dates with plausibly exogenous variation in processing time. &
+Full, inexpensive smoothing would remove the payment kink here.
+Selection on hardship could otherwise make waiting appear costly.\\
+\addlinespace
+Waivers release spending &
+Measure pre-program prices and hours, then compare out-of-pocket fees with a
+credible untreated trajectory. Track applicants denied cash. &
+If grants replace informal free care, $O$ is smaller. If rejected households
+previously paid fees, a high $\rho$ is less plausible.\\
+\addlinespace
+A booking creates access &
+Measure paid capacity, attendance, age-specific quality, incumbent waiting lists,
+staff turnover and flows across catchment borders. &
+Displaced incumbent users or lower quality can reverse the welfare sign.
+An existing center alone cannot establish spare capacity.\\
+\addlinespace
+Revenue is available locally &
+Link ownership, taxable profits, collection and who bears the charge across
+supplier and customer jurisdictions. &
+Pass-through into local prices can erase relief. Mobile profits can make
+a levy in the importing economy infeasible.\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent A credible comparison of alternative shares would need a common cost envelope,
+including setup, verification and unfilled contracts. One prospective design would vary
+additional funding across comparable catchments with different shares, holding existing
+entitlements fixed. Predefined catchment boundaries, independent follow-up of incumbent
+users and shadow prices for staff are essential where one district draws resources from
+another. A holdout region could test the signal forecast before the spending rule is used.
+
+\subsection{Decision}
+
+The case for paying some fees immediately survives even with zero value on new access
+if fee substitution reaches households before a binding monthly ceiling. A particular
+share does not survive all choices of objective, tax incidence or coverage. Local
+variation requires tolerating large geographic disparities and a common source of
+uncertainty. A strong protection against losing existing care rules it out here.
+For a government without evidence on these margins, a benefit guarantee, actual
+capacity and the incidence of funding take priority over a numerical share.
+
+\newpage
+\section*{Research record and source guide}
+
+\noindent \id{20} This is a conditional theory paper. The numerical grid is deterministic.
+Error tolerances refer to optimization and accounting. The empirical exercises use
+selected published cells and named assumptions about rounding. They do not
+re-estimate regressions on original data. Search records, access limitations,
+conflicts and rights are detailed in the \archive{evidence.md}{evidence file}.
+
+\subsection*{Direct comparisons and reported cells}
+
+\record{Bjorvatn, Ferris, Gulesci, Nasgowitz, Somville and Vandewalle (2025).}{
+\src{10.1257/app.20230227}{Childcare, Labor Supply, and Business Development.}
+\emph{American Economic Journal: Applied Economics} 17(2), 75--101.
+\href{https://www.tara.tcd.ie/tara8/server/api/core/bitstreams/573b2fe7-98eb-494f-93bc-22dbec92abb6/content}{Published article}.
+Design pp.~79--81, attrition discussion before results, Tables 3 and 5.}
+
+\record{Clark, Kabiru, Laszlo and Muthuri (2019).}{
+\src{10.1007/s13524-019-00793-3}{The Impact of Childcare on Poor Urban Women's
+Economic Empowerment in Africa.} \emph{Demography} 56, 1247--1272.
+Sample and assignment pp.~1252--1253, Table 3 and Table 4.
+\href{https://aphrc.org/wp-content/uploads/2019/07/Mat-Employment_gwp-05-2017.pdf}{Clark, Laszlo, Kabiru and Muthuri (2017)},
+GrOW GWP-2017-05, Appendix A. Earlier version, same study family.}
+
+\subsection*{Decision theory and structural comparisons}
+
+\record{Manski (2009).}{ \src{10.1111/j.1468-2354.2009.00558.x}{Diversified
+Treatment under Ambiguity.} \emph{International Economic Review}.
+\href{https://cemmap.ac.uk/wp-content/legacy/resources/files/manski09_3.pdf}{Author manuscript}, 31 December 2008, Sections 1--4.}
+
+\record{Higbee (2025).}{ \href{https://samuelhigbee.github.io/assets/papers/policy_learning_new.pdf}{Policy Learning with New Treatments.}
+July manuscript, abstract and introduction. Assignment to untried treatments under
+shape restrictions.}
+
+\record{Thoresen, Vattø and Zachrisson (2026).}{
+\href{https://www.ssb.no/en/inntekt-og-forbruk/inntekt-og-formue/artikler/reducing-child-poverty-through-cash-or-care}{Reducing child poverty through cash or care.}
+Statistics Norway Discussion Paper 1038, April. Scenario comparisons, Tables 4.1--4.3.}
+
+\record{Förster and Verbist (2012).}{
+\src{10.1787/5k92vxbgpmnt-en}{Money or Kindergarten?} OECD Social, Employment
+and Migration Working Papers. Distributional accounting of cash and in-kind support.}
+
+\subsection*{Replication}
+
+\noindent Additional country comparisons are linked in Section~\ref{sec:transfer}.
+The \href{\repo}{chapter folder} contains the initial design and code, 512 archived
+state rows, the initial internal review, \archive{extension.md}{extension questions},
+\archive{claims.csv}{claim map}, new results and \archive{review/response.md}{responses}.
+The two district checks use different mathematical reductions. Their inputs and
+interpretation remain shared. Human review, original microdata replication and external
+validation remain open.
+
+\statement{Run offline}{From the chapter folder run \texttt{python3 -B replicate.py}.
+The script checks the source manifests, executes both sets of tests in a temporary
+directory and compares all added results and figure inputs with the archived files.}
+\end{document}

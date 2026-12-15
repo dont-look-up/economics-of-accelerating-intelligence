@@ -1,0 +1,6 @@
+# Before reading the WP08 paper, scripts or results
+14 December 2026. Design and sources only. Analytical countercheck, not preregistered.
+
+Let B=.9 r v h, N=.9 r v(1-h)(1-delta), A=.92 r/.2375 and m be the effective payout fraction. Per person per month utility appears to be (B+lambda N)u+(.2-rho B u)min(m,A(1-u)). All interval pieces are convex or linear, so a pure optimum always exists among 0,1 and positive k=1-m/A. For m=1 or r=.075 the endpoints suffice. Within a district mixture, averaging chord weights yields an upper envelope from a three-plan simplex, with equality achievable by splitting otherwise identical districts across vertices. This proof assumes cardinal interpersonal aggregation across districts.
+
+Counterexample to an unconditional claim of cash dominance at zero access weight: r=.15,v=1,h=.75,rho=.55,immediate. Uniform welfare compares .2*.138/.2375=.1162105263 against .10125. Weight gap relief for false negatives twice. Waivers now yield .10125*(1+.45)=.1468125. Cash remains .1162105263. Thus prioritizing rejected households reverses the plan and strictly convex segment keeps optimum pure. Conversely a strict worst-person floor cannot rank any plan: even maximal waivers leave at least .05-.10125*.45=.0044375 affected people without either instrument.

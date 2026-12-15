@@ -1,92 +1,578 @@
 {
-  "version": "0.1.0",
-  "status": "exploratory",
-  "publication": "publications/Research-0.1.pdf",
-  "studies": [
+  "version": "0.2.0-draft",
+  "as_of_utc": "2026-12-15",
+  "repository": "https://github.com/dont-look-up/economics-of-accelerating-intelligence",
+  "language": "en",
+  "summaries": "de",
+  "edition_01": "a2d4e177938db6bc924cb80f75a5b001b498e5e6",
+  "research_design": "series/design/RD-01.md",
+  "records": [
     {
-      "id": "WP01",
-      "title": "WP01 · Can more workers use AI while fewer hours receive assistance?",
-      "entry": "studies/wp01-measurement/README.md",
-      "depends_on": [],
-      "results": [
-        "studies/wp01-measurement/changes.csv",
-        "studies/wp01-measurement/selected.csv"
-      ]
-    },
-    {
-      "id": "WP02",
-      "title": "WP02 · Can employment growth reveal a hiring freeze?",
-      "entry": "studies/wp02-hiring/README.md",
-      "depends_on": [],
-      "results": [
-        "studies/wp02-hiring/data/coefficients.csv",
-        "studies/wp02-hiring/international/diagnostic.csv",
-        "studies/wp02-hiring/international/inputs.csv",
-        "studies/wp02-hiring/results/contrasts.csv",
-        "studies/wp02-hiring/results/intervals.csv"
-      ]
-    },
-    {
-      "id": "WP03",
-      "title": "WP03 · When does faster displacement increase total time out of work?",
-      "entry": "studies/wp03-speed/README.md",
-      "depends_on": [],
-      "results": [
-        "studies/wp03-speed/synthetic_calendar.csv",
-        "studies/wp03-speed/synthetic_decomposition.csv",
-        "studies/wp03-speed/synthetic_focus.csv",
-        "studies/wp03-speed/synthetic_grid.csv"
-      ]
-    },
-    {
-      "id": "WP04",
-      "title": "WP04 / T1 · Can a service export boom leave most residents worse off?",
-      "entry": "studies/wp04-distribution/README.md",
-      "depends_on": [
-        "WP05"
+      "id": "WP01-G",
+      "folder": "studies/wp01-measurement/global",
+      "question": "What does an economy label measure?",
+      "scope": "141 matched economies",
+      "finding": "Regional imputations in a prior technical report cover 69.13% of working-age residents in the lower GDP-per-person quarter used here. Current national paths remain uncertain.",
+      "method": "Measurement audit",
+      "related": [
+        "research-design"
       ],
-      "results": [
-        "studies/wp04-distribution/synthetic_households.csv",
-        "studies/wp04-distribution/synthetic_scenarios.csv"
-      ]
+      "evidence": "records.md",
+      "review": "review/response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "f66096af3ec0519fe8e09acb2c017ecddad360a9",
+      "design_sha256": "8c371fe80e0e2404ecefa7ee3ff24047323d64bd9089818210d45abde418f807",
+      "pdf_sha256": "7e684e1eeabdb025ec96507e8fb63fd1550b4f10ffdbe13532d7ed7332b21f16",
+      "replay": "python3 -B series/v02/run.py WP01-G",
+      "code_dependencies": [
+        "publications/v02/preamble.tex",
+        "shared/data"
+      ],
+      "external_human_review": false
     },
     {
-      "id": "WP05",
-      "title": "WP05 / T1 · Who receives the income from an AI-assisted service export?",
-      "entry": "studies/wp05-trade/README.md",
-      "depends_on": [],
-      "results": [
-        "studies/wp05-trade/synthetic.csv"
-      ]
+      "id": "WP01-X",
+      "folder": "studies/wp01-measurement/exposure",
+      "question": "Does exposure rank actual use?",
+      "scope": "107 national labels",
+      "finding": "Exposure and reported use reverse order in 1,045 of 5,585 strictly ordered pairs. Both indices have measurement limits.",
+      "method": "Rank comparison",
+      "related": [
+        "WP01-G"
+      ],
+      "evidence": "claims.csv",
+      "review": "review.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "22f715602690b47bad40e9149e66d30f261aea53",
+      "design_sha256": "6b85bf1569a1faed70ba6e0a77e12641f9bdf9c5697e28ba94d82987d48b5929",
+      "pdf_sha256": "aabbec7964b5e95907b4403bbe077e70f749024c8548455e34f85aef035f2c49",
+      "replay": "python3 -B series/v02/run.py WP01-X",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
     },
     {
-      "id": "WP06",
-      "title": "WP06 · Who finances the guarantee?",
-      "entry": "studies/wp06-fiscal/README.md",
-      "depends_on": [],
-      "results": [
-        "studies/wp06-fiscal/synthetic.csv"
-      ]
+      "id": "WP01-F",
+      "folder": "studies/wp01-measurement/field",
+      "question": "Where do saved minutes go?",
+      "scope": "Experiments and Danish workers",
+      "finding": "Checking and repairing wrong answers can exhaust measured savings. Respondents report intended other work. Paid hours remain unresolved.",
+      "method": "Experiment and survey audit",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "claims.csv",
+      "review": "review.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "228846a803c3cbbb1d7b3236754840f4c2d25cee",
+      "design_sha256": "96bc219426b0a9e827a19ccd8b2f47f29ca5e7678e4e45429b222946ea991c91",
+      "pdf_sha256": "ae0482ba656104a7cd37f9002390bc4adf3f8bd8aa91ad9d93b86175d4e01092",
+      "replay": "python3 -B series/v02/run.py WP01-F",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
     },
     {
-      "id": "WP07",
-      "title": "WP07 · When AI accelerates its own development",
-      "entry": "studies/wp07-innovation/README.md",
-      "depends_on": [],
-      "results": [
-        "studies/wp07-innovation/synthetic_feedback.csv",
-        "studies/wp07-innovation/synthetic_jones.csv"
-      ]
+      "id": "WP01-R",
+      "folder": "studies/wp01-measurement/robots",
+      "question": "Do robots follow the same pattern as AI?",
+      "scope": "US manufacturing",
+      "finding": "Weighting by employment or weighting occupations equally changes the sign in an 18-group comparison. Neither gives replacement rates.",
+      "method": "Survey comparison",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "claims.csv",
+      "review": "review.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "34f16666ab18ad05f0c7efddc580d5c56cbce0ad",
+      "design_sha256": "f8e1211774f29f69cc0098dd8c3df6fb7b4965a2454c35f5eb634126023a438b",
+      "pdf_sha256": "0f119dc517de870adc1f0b47a9801d950f0f91702a7abe069c0d4a2bb67c9c9e",
+      "replay": "python3 -B series/v02/run.py WP01-R",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
     },
     {
-      "id": "WP08",
-      "title": "WP08 · Relief while eligibility is being verified",
-      "entry": "studies/wp08-policy/README.md",
-      "depends_on": [],
-      "results": [
-        "studies/wp08-policy/synthetic_losses.csv",
-        "studies/wp08-policy/synthetic_regret.csv"
-      ]
+      "id": "WP02-P",
+      "folder": "studies/wp02-hiring/postings",
+      "question": "When did software recruiting weaken?",
+      "scope": "Six markets, 82 months",
+      "finding": "Relative advertising fell in all six markets in early 2022. A later baseline reverses the pooled contrast. Timing and hires remain separate.",
+      "method": "Descriptive series and timing bounds",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "records.md",
+      "review": "review/delays",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "923dab79566a46023f988b61adef0869d6e6a299",
+      "design_sha256": "74a2182703a9f883ec86a345538e42da868d5cfde051178977df76181bbaafa6",
+      "pdf_sha256": "e4e4044ebff1183cd9ef4e171ff2d2e8c80b096e567431a671608e3011d22b3c",
+      "replay": "python3 -B series/v02/run.py WP02-P",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP02-E",
+      "folder": "studies/wp02-hiring/entry",
+      "question": "Are young workers getting a start?",
+      "scope": "Canadian employees",
+      "finding": "The adjusted short-tenure contrast changes sign with the averaging window. It counts neither first jobs nor unsuccessful applicants.",
+      "method": "Published employee cohorts",
+      "related": [
+        "WP02-P"
+      ],
+      "evidence": "claims.csv",
+      "review": "review/response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "05e96a23d2c7e492046d8a0e0cec478e9a3d333a",
+      "design_sha256": "6b91c7b7c6e6bffc2be8a65ecf7c0e39dafbf5aac07ed4a492666c1c58b736b4",
+      "pdf_sha256": "30f6c58c6c84e7a6ddc67fe3fda2ef25a6ed796ed55efd6859a4807203d6eec6",
+      "replay": "python3 -B series/v02/run.py WP02-E",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP03-C",
+      "folder": "studies/wp03-speed/calendar",
+      "question": "When does compressed job loss raise waiting?",
+      "scope": "US flows and displaced-worker surveys",
+      "finding": "The peak rises in all 251 first-order windows. Equal-age waits rise in 106. The simple entry rule misses all 13 survey targets. A separate history test locates reversals.",
+      "method": "Historical scenarios and proof",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "persistence/methods.md",
+      "review": "adverse/review/review.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": null,
+      "tex": null,
+      "status": "technical results, manuscript in preparation",
+      "file_commit": "ff865525d9acbb690427dfd31f622038b9f602c0",
+      "design_sha256": "181309e78603bfffd11eba02f4b899718bcc0f3dc2b1bc329c6636d0a4b8dd43",
+      "replay": "python3 -B series/v02/run.py WP03-C",
+      "code_dependencies": [],
+      "external_human_review": false
+    },
+    {
+      "id": "WP03-C-H1",
+      "folder": "studies/wp03-speed/holdout",
+      "question": "How stable are job-finding rates?",
+      "scope": "US, 2008–25 evaluation",
+      "finding": "A trailing three-month pool beats the fixed training rates on average. Crises change the ordering in some windows. Revised vintage.",
+      "method": "Forecast supplement",
+      "related": [
+        "WP03-C"
+      ],
+      "evidence": "claims.csv",
+      "review": "audit.md",
+      "design": "protocol.md",
+      "entry": "README.md",
+      "german": "summary_de.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "1a00fd56c57d2492ef1a8a65eec98039e2ff53c2",
+      "design_sha256": "e3a80f0579ab6e599817511dca1fd43e7a524d0657afdbee754249864777e28a",
+      "pdf_sha256": "475b8cd10c42dbb51035d4df108da65705967124f05c7c76d022ece93ca2ec65",
+      "replay": "python3 -B series/v02/run.py WP03-C-H1",
+      "code_dependencies": [
+        "publications/v02/preamble.tex",
+        "studies/wp03-speed/calendar/data"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP03-R",
+      "folder": "studies/wp03-speed/stopping",
+      "question": "What is a head start worth?",
+      "scope": "Stopping model and published calibration",
+      "finding": "Removing the lead in benefit timing can change which path is preferred. An independently implemented benchmark misses some printed last digits.",
+      "method": "Numerical replication and theory",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "README.md",
+      "review": "review/clock/review.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "77bc2002cb53f6d206626a5c6e2d1648907cba75",
+      "design_sha256": "32bc8dcd016a3228ac9dc18eafe45b35a6208dbffdec5f0e797006dc80c0ab6e",
+      "pdf_sha256": "3a760adcc41c3c2c712143f17da2dfff0c09cc3657cc5751c4ed3379a02503e0",
+      "replay": "python3 -B series/v02/run.py WP03-R",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP04-F2",
+      "folder": "studies/wp04-distribution/income",
+      "question": "Who captures the gains?",
+      "scope": "Constructed households and distribution margins",
+      "finding": "Four of five households can lose purchasing power while the median rises 13.68%. The example changes ranks and does not estimate prevalence.",
+      "method": "Distribution bounds and construction",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "claims.csv",
+      "review": "review/response.md",
+      "design": "baseline/design.md",
+      "entry": "README.md",
+      "german": "summary_de.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "4a415faf5bd338a910ead49ef1780ebf41a75e70",
+      "design_sha256": "526f552e775ca96a5f32194401ec0f3750c791750388b16d917301efaff1541e",
+      "pdf_sha256": "c0a10f04961ec3104004ecffa0c0e62f85e7f8f2e28e2495252e0b09ce24010a",
+      "replay": "python3 -B series/v02/run.py WP04-F2",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP05-T2",
+      "folder": "studies/wp05-trade/margins",
+      "question": "What stays at home after an import?",
+      "scope": "India, Israel, Costa Rica",
+      "finding": "The required saving is smallest in India relative to the new bill and largest relative to old imported content. Actual substitution remains unknown.",
+      "method": "Export accounting and stress test",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "claims.csv",
+      "review": "response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "63a1c07173b85264a709eae8fe73a512a2ec9f62",
+      "design_sha256": "49e688766d6cd065994663dc63be48953cf4d1921c8f64a99751d8078e104930",
+      "pdf_sha256": "2b4f0126646f1b5dab4e98a14fdae28cb6ce1727bd8cd2472839a4285032debc",
+      "replay": "python3 -B series/v02/run.py WP05-T2",
+      "code_dependencies": [
+        "publications/v02/preamble.tex",
+        "studies/wp05-trade/network"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP05-T3",
+      "folder": "studies/wp05-trade/network",
+      "question": "Who buys Indian software services?",
+      "scope": "India, US, UK and affiliates",
+      "finding": "The implied joint US–UK increase for cross-border supply is at least 83 billion rupees under the stated coverage. Dollar bounds allow both signs.",
+      "method": "Trade margin bounds",
+      "related": [
+        "WP05-T2"
+      ],
+      "evidence": "claims.csv",
+      "review": "review",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "summary_de.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "9d7eff481fc22a3a780b726687c68c7f20cdae8f",
+      "design_sha256": "3e8cf66678e6ba563b87ec1c8d3bc59b65e63e7f964215be8ab7ecab6dfcb264",
+      "pdf_sha256": "0c2dd19f4f37863bef6c3f278a1d6ce62c12a9dc47e5bf46008880af58c0c783",
+      "replay": "python3 -B series/v02/run.py WP05-T3",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP05-T4",
+      "folder": "studies/wp05-trade/migration",
+      "question": "How much can families lose abroad?",
+      "scope": "Philippines and two Gulf destinations",
+      "finding": "Which workers lose income matters even at a fixed headcount. Survey and banking growth rates differ in coverage and direction.",
+      "method": "Remittance bounds",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "claims.csv",
+      "review": "review.md",
+      "design": "protocol.md",
+      "entry": "README.md",
+      "german": "SUMMARY.de.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "923fb46eff04899ec6d1ecace739c57643af3398",
+      "design_sha256": "b0f8c96b16372dc7aea7d1be464d3ac22b1eb3706c06b24841818d3538cf2702",
+      "pdf_sha256": "2061982e34d0fdbdbd4e62201b8059923bf4985d9bc5bf1fcdaaddfa60b2d15c",
+      "replay": "python3 -B series/v02/run.py WP05-T4",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP06-C",
+      "folder": "studies/wp06-fiscal/coverage",
+      "question": "Who can be paid after a separation?",
+      "scope": "Social protection coverage and India",
+      "finding": "A stock of recipients cannot identify how promptly new claimants get paid. The relevant target is a flow by time since loss.",
+      "method": "Coverage and timing analysis",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "claims.csv",
+      "review": "review.md",
+      "design": "inherited-design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "ca1d1202616557e58901400a0a08db707146bf98",
+      "design_sha256": "2a18ab0f73cc2b19f3bfaf3098ffd5165cfe45731e2496e0139986de8c7b6edb",
+      "pdf_sha256": "3549382e8f82d7e5ab081c0d44c5b3731c659557b5faaa3d3f41bb5e07a41201",
+      "replay": "python3 -B series/v02/run.py WP06-C",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP06-F",
+      "folder": "studies/wp06-fiscal/balances",
+      "question": "When does a shorter shock cost more to finance?",
+      "scope": "Fiscal scenarios and published debt plans",
+      "finding": "Cumulative debt exposure can fall while peak bond placements rise. Refinancing and interest repricing have distinct clocks.",
+      "method": "Accounting model and source reconciliation",
+      "related": [
+        "WP06-C"
+      ],
+      "evidence": "claims.csv",
+      "review": "review_response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "summary_de.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "fb062312c6531dfe0bf3805efa8c513fefb70da7",
+      "design_sha256": "8b7ed00c8a3beb3e72e647b4eaedd7226325ee15daac201f135e9a068bb9284e",
+      "pdf_sha256": "e599f736f9fb54455033785a7c406efa733774da9cacf27db803b8454f6c14d3",
+      "replay": "python3 -B series/v02/run.py WP06-F",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP07-H",
+      "folder": "studies/wp07-innovation/horizon",
+      "question": "How informative are AI task horizons?",
+      "scope": "Benchmark runs and six later systems",
+      "finding": "The apparent direction of a forecast error can depend on the required success rate. The horizon measures human task duration, leaving research output unidentified.",
+      "method": "Benchmark reimplementation",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "claims.tsv",
+      "review": "response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "223e3f37a43b392e60def643dfc6b9b635868fd9",
+      "design_sha256": "d736d461578297a4a82c40a1eb6e023579a78fc92d1e54dc42ec92b1a4209f41",
+      "pdf_sha256": "a3245c0453773edda4a5a21c028488bd8d7051da8a28be1009db1e81c064f81d",
+      "replay": "python3 -B series/v02/run.py WP07-H",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP07-D",
+      "folder": "studies/wp07-innovation/growth",
+      "question": "When can research speed keep increasing?",
+      "scope": "Analytical model and simulated sites",
+      "finding": "Renewal costs change the critical exponent for shortening successive milestones. A short record can hide eventual saturation.",
+      "method": "Dynamic model",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "claims.tsv",
+      "review": "response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "4ebe77b088dbe295a83a38309ef9fcd9301b231d",
+      "design_sha256": "bf0e49f0176f11618c0ee9ce7ee35d60f797ba2903b840d8150ab0a0c3232f18",
+      "pdf_sha256": "e4047d433db35daab3edc5991ca56d1cf023b126b9ba677a4b5048e40174c132",
+      "replay": "python3 -B series/v02/run.py WP07-D",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP07-P",
+      "folder": "studies/wp07-innovation/power",
+      "question": "Can the grid support the annual total?",
+      "scope": "Ireland and Singapore",
+      "finding": "A hypothetical 900 MW ceiling can fit the Irish annual record for 2025 but misses at least 2.4 GWh in the final quarter. Data centres include non-AI uses.",
+      "method": "Physical feasibility and revisions",
+      "related": [
+        "WP07-D"
+      ],
+      "evidence": "claims.tsv",
+      "review": "response.md",
+      "design": "protocol.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "63e0697cdab2562f1c7b16be77768cf179b33c8a",
+      "design_sha256": "43b8da2c8306ca56746798cc6bc9b36317ab8c83ed9e3c937f7964076f15976e",
+      "pdf_sha256": "5a56ee0d9cbcbfc2d56eaa6f68ce5ff70e015043bef70e6425341d93187a29a4",
+      "replay": "python3 -B series/v02/run.py WP07-P",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP08-A",
+      "folder": "studies/wp08-policy/allocation",
+      "question": "Cash or childcare first?",
+      "scope": "Kenyan evidence and a synthetic budget",
+      "finding": "Timing, take-up and displacement change the allocation minimizing worst regret. The benchmark depends on how a place is valued.",
+      "method": "Policy model and evidence audit",
+      "related": [
+        "research-design"
+      ],
+      "evidence": "claims.csv",
+      "review": "review",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "summary_de.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "a36c867ccdf64fda00d02c59912c90bc621cf0bb",
+      "design_sha256": "131e794e7f03c22bc8cf4166733821c3ad554a6443f4f7fb14da57caeb911637",
+      "pdf_sha256": "81eda7ebe7f3f374663ec820c051ab55dad9345bdbc36d3dc40b82b66bc4c1f1",
+      "replay": "python3 -B series/v02/run.py WP08-A",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP08-B",
+      "folder": "studies/wp08-policy/institutions",
+      "question": "When does relief reach workers?",
+      "scope": "18 policy instruments and a transfer agreement",
+      "finding": "Calendar closures can reverse the reserve advantage of spreading conversion dates. A balanced budget alone leaves the settlement date unknown.",
+      "method": "Institutional comparison and proof",
+      "related": [
+        "WP06-C"
+      ],
+      "evidence": "claims.csv",
+      "review": "review",
+      "design": "original/design.md",
+      "entry": "README.md",
+      "german": "summary_de.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "3d85669a344480e7f253be632ba0eae44570771d",
+      "design_sha256": "5ddaa6d9e5b4dfd2e1d31e125158ea5c0b8b43488bc6e0c0ffbd7913651fb5f5",
+      "pdf_sha256": "6b29801273ba970d36094fe145d39da2543f26d7c8675268d36af7c7fa50bec2",
+      "replay": "python3 -B series/v02/run.py WP08-B",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP08-C",
+      "folder": "studies/wp08-policy/social",
+      "question": "What can cash replace?",
+      "scope": "Finland and Bangladesh",
+      "finding": "Trust estimates depend on survey response. Paid work can add short-run psychosocial benefits, with limited transport to displaced workers.",
+      "method": "Social evidence and selection bounds",
+      "related": [
+        "WP08-B"
+      ],
+      "evidence": "claims.csv",
+      "review": "review/response.md",
+      "design": "original/design.md",
+      "entry": "README.md",
+      "german": "summary_de.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "bc6b950daafd240a3118a25687c4c226e40a3ef7",
+      "design_sha256": "b705f71fbd7c260906c1cbcdbf0af6449e6d9a527def6b0d12e7d1938f7f0436",
+      "pdf_sha256": "9428bf614a4b418dca0066c15e077d399c42763b83b4eccdecab51a8e7a36f6a",
+      "replay": "python3 -B series/v02/run.py WP08-C",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
     }
   ]
 }

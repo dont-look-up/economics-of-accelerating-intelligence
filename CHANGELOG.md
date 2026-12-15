@@ -1,3 +1,13 @@
 2026-12-14 · Pilot 01. Research brief, protocol draft, evidence screen, two historical firm observations, reference model, five unit tests, 20 path-hazard combinations and generated figure. No license grant or empirical forecast.
 
 2026-12-14 · Collection 0.1. Expanded the archive to eight exploratory notes. Pilot arithmetic audit, measurement samples, published-summary reconstructions, calendar decomposition, distribution, trade, credit guarantees, innovation delays and transfer allocation. Added RD-01, offline explorer and combined PDF. Incomplete empirical and external validation documented in STATUS.md.
+
+2026-12-15 · Draft 0.2. Added separate English chapters, German summaries and computational records covering all eight questions. Replaced the root navigation with a versioned reading index. Added isolated chapter replays and byte-exact recovery of the first international edition. The original pilot and its 12 versus 48 month comparator are historical.
+
+Corrections and qualifications in this draft include the following.
+
+* WP01-G traces repeated geographic labels to historical imputation markers and distinguishes current country uncertainty. WP07-H records a later benchmark result outside replication tolerance.
+* WP02-P retains pre-release weakening, a baseline-dependent sign and the near-empty-window failure of an unconstrained timing comparison. WP02-E separates short tenure from a first job.
+* WP03-C keeps the failed survey restrictions, tests the 1998 and interrupted 2026 boundaries separately and specifies the shared calendar decision that a valid peak counterexample needs. The 2026 fit at the minimum transition departure requires two specific loss dates under the normalized point target.
+* WP05-T3 corrects the UK interval for Mode 1 in dollars and keeps the old review material. Off-site delivery is a different classification. WP05-T2 uses a revised source record with an explicit limit on bilateral inference.
+* WP06 and WP08 distinguish payments, household eligibility, actual participation, financial settlement and welfare. A rise in total receipts need not cover the date of need.

@@ -3,7 +3,8 @@ message: "Cite the research draft version and the specific study path. The autho
 title: "The Economics of Accelerating Intelligence"
 authors:
   - name: "dont-look-up"
-version: "0.1.0"
-date-released: 2026-12-14
+version: "0.2.0-draft"
+date-released: 2026-12-15
 repository-code: "https://github.com/dont-look-up/economics-of-accelerating-intelligence"
 type: software
+abstract: "Companion software and research records for eight questions on the pace and incidence of technological change. Each chapter carries its own sources and limitations."

@@ -1,31 +1,86 @@
 # The Economics of Accelerating Intelligence
-## Global Working Paper Series
 
-**Research draft 0.1 · 14 December 2026 · AI-assisted, awaiting human review**
+**Global Working Paper Series · Research draft 0.2 · 15 December 2026**
 
-Does faster technological change increase the total cost of adjustment, or mostly concentrate it in time? Do export gains accrue to local workers, domestic owners or shareholders abroad?
+What changes when the same technological opportunity arrives in one year instead of five? When do the costs persist, which households receive the gains, and which country can pay for an adjustment that takes place across borders?
 
-**[Read the 46-page collection](publications/Research-0.1.pdf)** · [Findings and German summary](synthesis/README.md) · [Research design](series/design/RD-01.md) · [Run the interactive experiment](synthesis/explorer.html) (download and open locally)
+**[Study records and stable links](series/v02/chapters.md) · [Reproduction](REPRODUCING.md) · [Status and limitations](STATUS.md) · [Original research design](series/design/RD-01.md)**
 
-The first result is conditional. In a synthetic workforce a one-year rollout gives a higher peak than a five-year rollout. Total search time can increase, remain unchanged or fall. Averaging five differently timed rollouts isolates the effect of pooling under common matching rules. The data here cannot determine which rule applies globally.
+## Three starting points
 
-## Studies
+* **Does faster displacement hurt for longer?** In a [US calendar experiment](studies/wp03-speed/calendar/README.md) a compressed schedule raises peak waiting in every first-order comparison. Under equal follow-up, total waiting goes in both directions. [The same observed monthly flows](studies/wp03-speed/calendar/persistence/README.md) can mask very different individual histories. [A second calculation](studies/wp03-speed/calendar/adverse/README.md) locates how much redistribution between history groups can even reverse the peak.
+* **Is observed use enough to infer lost work?** The [international measurement study](studies/wp01-measurement/global/paper.pdf) asks when the same regional estimate appears under many country labels. A [field evidence audit](studies/wp01-measurement/field/paper.pdf) tracks checking time, corrections and the destination of saved minutes. [Recruitment data](studies/wp02-hiring/postings/paper.pdf) show why a visible decline can precede the proposed mechanism.
+* **Where does the money go?** Follow an [imported service](studies/wp05-trade/margins/paper.pdf) through an exporter's accounts, examine [household purchasing power](studies/wp04-distribution/income/paper.pdf), then ask whether a [cross-border transfer](studies/wp08-policy/institutions/paper.pdf) arrives in time. These mechanisms have different populations, denominators and clocks.
 
-|Study|What the evidence or model can tell us|Boundary|
-|---|---|---|
-|[01 · Use and hours](studies/wp01-measurement/README.md)|US work use rose while the estimated share of assisted hours fell year on year in Q3 2026.|Descriptive survey aggregates|
-|[02 · Hiring](studies/wp02-hiring/README.md) · [International comparison](studies/wp02-hiring/international/README.md)|Employment growth does not identify entrant hiring. Qualification contrasts require covariance information.|German published coefficients, US and Danish comparisons|
-|[03 · Speed](studies/wp03-speed/README.md)|A calendar-balanced inequality separates timing from curvature.|Proof and synthetic cohorts|
-|[04 · Households](studies/wp04-distribution/README.md)|A higher resident income can coexist with losses for four of five households.|Synthetic ownership experiment|
-|[05 · Trade](studies/wp05-trade/README.md) · [India–US observations](series/data/README.md)|Trade margins leave delivery mode unresolved. Ownership can reverse the income result.|Survey bounds and separate theoretical accounts|
-|[06 · Finance](studies/wp06-fiscal/README.md)|Who pays a tax can change the cost of a credit guarantee.|Synthetic fiscal stress|
-|[07 · Innovation](studies/wp07-innovation/README.md)|A reuse delay and a capacity limit constrain different kinds of acceleration.|Analytical results and knowledge-growth check|
-|[08 · Relief](studies/wp08-policy/README.md)|A delayed payment may not repair a past shortfall.|Synthetic regret minimization|
+## How to read the evidence
 
-## Audit and reproduction
+The chapters below belong to eight questions. Each row links to the working files and evidence. **DE** opens a self-contained German summary. The English manuscripts and technical supplements distinguish observations, published estimates, theoretical results and conditional scenarios. A point identified inside a model can be weakly supported for actual workers. The project has no identified global job-loss rate, calendar date for a tipping point or unconditional policy ranking. Reviews and reimplementations here are internal AI-assisted work. Human verification is open.
 
-[Evidence screen](series/evidence/README.md) · [Numerical reconstruction](series/replication/README.md) · [Adversarial review](series/reviews/RD01-review.md) · [Catalog](series/catalog.yml) · [Status](STATUS.md) · [Series brief](SERIES_BRIEF.md)
+### WP01 · Measuring automation
 
-From a clean checkout run **make series**. This recomputes or cross-checks the archived results and compares file hashes. The reference environment is specified in [reproduction instructions](REPRODUCING.md). **make paper** compiles the review volume. Files in the root demo remain compatible with the [original pilot](archive/pilot-001/README.md). That initial 12/48 comparison is superseded by WP03 for the one-versus-five-year question.
+| Question and record | Scope | Finding and limitation | Read |
+|---|---|---|---|
+| [WP01-G](studies/wp01-measurement/global/README.md) · What does an economy label measure? | 141 matched economies | Regional imputations in a prior technical report cover 69.13% of working-age residents in the lower GDP-per-person quarter used here. Current national paths remain uncertain. | [PDF](studies/wp01-measurement/global/paper.pdf) · [DE](studies/wp01-measurement/global/DE.md) · [Evidence](studies/wp01-measurement/global/records.md) |
+| [WP01-X](studies/wp01-measurement/exposure/README.md) · Does exposure rank actual use? | 107 national labels | Exposure and reported use reverse order in 1,045 of 5,585 strictly ordered pairs. Both indices have measurement limits. | [PDF](studies/wp01-measurement/exposure/paper.pdf) · [DE](studies/wp01-measurement/exposure/DE.md) · [Evidence](studies/wp01-measurement/exposure/claims.csv) |
+| [WP01-F](studies/wp01-measurement/field/README.md) · Where do saved minutes go? | Experiments and Danish workers | Checking and repairing wrong answers can exhaust measured savings. Respondents report intended other work. Paid hours remain unresolved. | [PDF](studies/wp01-measurement/field/paper.pdf) · [DE](studies/wp01-measurement/field/DE.md) · [Evidence](studies/wp01-measurement/field/claims.csv) |
+| [WP01-R](studies/wp01-measurement/robots/README.md) · Do robots follow the same pattern as AI? | US manufacturing | Weighting by employment or weighting occupations equally changes the sign in an 18-group comparison. Neither gives replacement rates. | [PDF](studies/wp01-measurement/robots/paper.pdf) · [DE](studies/wp01-measurement/robots/DE.md) · [Evidence](studies/wp01-measurement/robots/claims.csv) |
 
-The collection includes no global unemployment forecast, causal country ranking or recommended benefit rate. Rights in underlying data remain with their providers. No external peer review or institutional endorsement is claimed.
+### WP02 · Recruitment and entry
+
+| Question and record | Scope | Finding and limitation | Read |
+|---|---|---|---|
+| [WP02-P](studies/wp02-hiring/postings/README.md) · When did software recruiting weaken? | Six markets, 82 months | Relative advertising fell in all six markets in early 2022. A later baseline reverses the pooled contrast. Timing and hires remain separate. | [PDF](studies/wp02-hiring/postings/paper.pdf) · [DE](studies/wp02-hiring/postings/DE.md) · [Evidence](studies/wp02-hiring/postings/records.md) |
+| [WP02-E](studies/wp02-hiring/entry/README.md) · Are young workers getting a start? | Canadian employees | The adjusted short-tenure contrast changes sign with the averaging window. It counts neither first jobs nor unsuccessful applicants. | [PDF](studies/wp02-hiring/entry/paper.pdf) · [DE](studies/wp02-hiring/entry/DE.md) · [Evidence](studies/wp02-hiring/entry/claims.csv) |
+
+### WP03 · Displacement and adaptation
+
+| Question and record | Scope | Finding and limitation | Read |
+|---|---|---|---|
+| [WP03-C](studies/wp03-speed/calendar/README.md) · When does compressed job loss raise waiting? | US flows and displaced-worker surveys | The peak rises in all 251 first-order windows. Equal-age waits rise in 106. The simple entry rule misses all 13 survey targets. A separate history test locates reversals. | [Analysis](studies/wp03-speed/calendar/README.md) · [DE](studies/wp03-speed/calendar/DE.md) · [Evidence](studies/wp03-speed/calendar/persistence/methods.md) |
+| [WP03-C-H1](studies/wp03-speed/holdout/README.md) · How stable are job-finding rates? | US, 2008–25 evaluation | A trailing three-month pool beats the fixed training rates on average. Crises change the ordering in some windows. Revised vintage. | [PDF](studies/wp03-speed/holdout/paper.pdf) · [DE](studies/wp03-speed/holdout/summary_de.md) · [Evidence](studies/wp03-speed/holdout/claims.csv) |
+| [WP03-R](studies/wp03-speed/stopping/README.md) · What is a head start worth? | Stopping model and published calibration | Removing the lead in benefit timing can change which path is preferred. An independently implemented benchmark misses some printed last digits. | [PDF](studies/wp03-speed/stopping/paper.pdf) · [DE](studies/wp03-speed/stopping/DE.md) · [Evidence](studies/wp03-speed/stopping/README.md) |
+
+### WP04 · Household purchasing power
+
+| Question and record | Scope | Finding and limitation | Read |
+|---|---|---|---|
+| [WP04-F2](studies/wp04-distribution/income/README.md) · Who captures the gains? | Constructed households and distribution margins | Four of five households can lose purchasing power while the median rises 13.68%. The example changes ranks and does not estimate prevalence. | [PDF](studies/wp04-distribution/income/paper.pdf) · [DE](studies/wp04-distribution/income/summary_de.md) · [Evidence](studies/wp04-distribution/income/claims.csv) |
+
+### WP05 · Trade, ownership and migration
+
+| Question and record | Scope | Finding and limitation | Read |
+|---|---|---|---|
+| [WP05-T2](studies/wp05-trade/margins/README.md) · What stays at home after an import? | India, Israel, Costa Rica | The required saving is smallest in India relative to the new bill and largest relative to old imported content. Actual substitution remains unknown. | [PDF](studies/wp05-trade/margins/paper.pdf) · [DE](studies/wp05-trade/margins/DE.md) · [Evidence](studies/wp05-trade/margins/claims.csv) |
+| [WP05-T3](studies/wp05-trade/network/README.md) · Who buys Indian software services? | India, US, UK and affiliates | The implied joint US–UK increase for cross-border supply is at least 83 billion rupees under the stated coverage. Dollar bounds allow both signs. | [PDF](studies/wp05-trade/network/paper.pdf) · [DE](studies/wp05-trade/network/summary_de.md) · [Evidence](studies/wp05-trade/network/claims.csv) |
+| [WP05-T4](studies/wp05-trade/migration/README.md) · How much can families lose abroad? | Philippines and two Gulf destinations | Which workers lose income matters even at a fixed headcount. Survey and banking growth rates differ in coverage and direction. | [PDF](studies/wp05-trade/migration/paper.pdf) · [DE](studies/wp05-trade/migration/SUMMARY.de.md) · [Evidence](studies/wp05-trade/migration/claims.csv) |
+
+### WP06 · Fiscal capacity and financial stability
+
+| Question and record | Scope | Finding and limitation | Read |
+|---|---|---|---|
+| [WP06-C](studies/wp06-fiscal/coverage/README.md) · Who can be paid after a separation? | Social protection coverage and India | A stock of recipients cannot identify how promptly new claimants get paid. The relevant target is a flow by time since loss. | [PDF](studies/wp06-fiscal/coverage/paper.pdf) · [DE](studies/wp06-fiscal/coverage/DE.md) · [Evidence](studies/wp06-fiscal/coverage/claims.csv) |
+| [WP06-F](studies/wp06-fiscal/balances/README.md) · When does a shorter shock cost more to finance? | Fiscal scenarios and published debt plans | Cumulative debt exposure can fall while peak bond placements rise. Refinancing and interest repricing have distinct clocks. | [PDF](studies/wp06-fiscal/balances/paper.pdf) · [DE](studies/wp06-fiscal/balances/summary_de.md) · [Evidence](studies/wp06-fiscal/balances/claims.csv) |
+
+### WP07 · Innovation and physical constraints
+
+| Question and record | Scope | Finding and limitation | Read |
+|---|---|---|---|
+| [WP07-H](studies/wp07-innovation/horizon/README.md) · How informative are AI task horizons? | Benchmark runs and six later systems | The apparent direction of a forecast error can depend on the required success rate. The horizon measures human task duration, leaving research output unidentified. | [PDF](studies/wp07-innovation/horizon/paper.pdf) · [DE](studies/wp07-innovation/horizon/DE.md) · [Evidence](studies/wp07-innovation/horizon/claims.tsv) |
+| [WP07-D](studies/wp07-innovation/growth/README.md) · When can research speed keep increasing? | Analytical model and simulated sites | Renewal costs change the critical exponent for shortening successive milestones. A short record can hide eventual saturation. | [PDF](studies/wp07-innovation/growth/paper.pdf) · [DE](studies/wp07-innovation/growth/DE.md) · [Evidence](studies/wp07-innovation/growth/claims.tsv) |
+| [WP07-P](studies/wp07-innovation/power/README.md) · Can the grid support the annual total? | Ireland and Singapore | A hypothetical 900 MW ceiling can fit the Irish annual record for 2025 but misses at least 2.4 GWh in the final quarter. Data centres include non-AI uses. | [PDF](studies/wp07-innovation/power/paper.pdf) · [DE](studies/wp07-innovation/power/DE.md) · [Evidence](studies/wp07-innovation/power/claims.tsv) |
+
+### WP08 · Institutions, protection and participation
+
+| Question and record | Scope | Finding and limitation | Read |
+|---|---|---|---|
+| [WP08-A](studies/wp08-policy/allocation/README.md) · Cash or childcare first? | Kenyan evidence and a synthetic budget | Timing, take-up and displacement change the allocation minimizing worst regret. The benchmark depends on how a place is valued. | [PDF](studies/wp08-policy/allocation/paper.pdf) · [DE](studies/wp08-policy/allocation/summary_de.md) · [Evidence](studies/wp08-policy/allocation/claims.csv) |
+| [WP08-B](studies/wp08-policy/institutions/README.md) · When does relief reach workers? | 18 policy instruments and a transfer agreement | Calendar closures can reverse the reserve advantage of spreading conversion dates. A balanced budget alone leaves the settlement date unknown. | [PDF](studies/wp08-policy/institutions/paper.pdf) · [DE](studies/wp08-policy/institutions/summary_de.md) · [Evidence](studies/wp08-policy/institutions/claims.csv) |
+| [WP08-C](studies/wp08-policy/social/README.md) · What can cash replace? | Finland and Bangladesh | Trust estimates depend on survey response. Paid work can add short-run psychosocial benefits, with limited transport to displaced workers. | [PDF](studies/wp08-policy/social/paper.pdf) · [DE](studies/wp08-policy/social/summary_de.md) · [Evidence](studies/wp08-policy/social/claims.csv) |
+
+## Working record
+
+[Catalog](series/catalog.yml) · [Research decisions](DECISIONS.md) · [Open questions](ROADMAP.md) · [Changes](CHANGELOG.md) · [Commission in German](SERIES_BRIEF.md)
+
+Use `make series` to check the earlier collection and current index, `make reproduce` to replay the current chapters, or `python3 -B series/v02/run.py WP02` for a single family. Individual chapters explain which upstream inputs can be distributed. Some reconstructions require the original public records. See the [reproduction guide](REPRODUCING.md).
+
+The [initial collection](publications/Research-0.1.pdf), [early interactive illustration](synthesis/explorer.html) and [original pilot](archive/pilot-001/README.md) remain for comparison. The [restore command](archive/0.1/README.md) recovers the precise 0.1 file tree. Historical examples in the root directories are retained for replication.

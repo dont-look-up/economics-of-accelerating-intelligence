@@ -21,7 +21,23 @@ series: verify
 	python3 studies/wp07-innovation/verify.py
 	python3 studies/wp08-policy/policy.py
 	node synthesis/test_explorer.js
-	shasum -a 256 -c series/SHA256SUMS
+	python3 -B series/v02/legacy.py
+	python3 -B series/v02/navigation.py
 
 paper:
 	python3 publications/build.py build
+
+.PHONY: chapters reproduce analysis manuscripts prepare reference
+chapters:
+	python3 -B series/v02/run.py --list
+prepare:
+	python3 -B series/v02/navigation.py
+	python3 -B series/v02/legacy.py
+reference: prepare
+	python3 -B series/v02/run.py --phase analysis WP03-C-H1
+analysis:
+	python3 -B series/v02/run.py --phase analysis $(STUDY)
+manuscripts:
+	python3 -B series/v02/run.py --phase paper $(STUDY)
+reproduce: series
+	python3 -B series/v02/run.py $(STUDY)

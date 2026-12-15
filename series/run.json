@@ -1,15 +1,21 @@
 {
-  "id": "collection-0.1-verification",
-  "prepared_at": "2026-12-14T21:07:12.434845+00:00",
-  "environment": {
-    "python": "3.14.1",
-    "node": "v25.2.1",
-    "os": "Darwin"
+  "id": "series-0.2-working",
+  "status": "working draft",
+  "catalog": "series/catalog.yml",
+  "entry_points": {
+    "legacy": "python3 -B series/v02/legacy.py",
+    "fast": "make reference",
+    "analysis": "make analysis",
+    "reproduction": "make reproduce",
+    "logged_run": "python3 -B series/v02/run.py --logs build/verification"
   },
-  "inputs": "series/SHA256SUMS",
-  "command": "make series",
-  "seed": null,
-  "source_snapshot": "0ee17dff64d66270bd5cd2ff8a1f37aeaaa27fdb",
-  "protocol_wp03": "69f7229dcb7adf4e72acfb5ee7eb0a9d154b2796",
-  "diagnostics": "Deterministic. See STATUS.md for validity boundaries. The verification log is separate."
+  "environment": {
+    "reference": "macOS ARM64",
+    "python": "3.14.1",
+    "node": "25.2.1",
+    "compiler": "Apple clang 17",
+    "typesetting": "TeX Live 2022"
+  },
+  "randomness": "See study-specific designs and run tables. No probabilistic weights are attached to conditional grids.",
+  "limits": "The input standard varies from original records to published margins or a deterministic model. Read each record before interpreting the replay."
 }

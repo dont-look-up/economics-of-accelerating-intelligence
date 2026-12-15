@@ -1,0 +1,27 @@
+# The Economics of Accelerating Intelligence
+
+**Global Working Paper Series · Research draft 0.2 · 15 December 2026**
+
+What changes when the same technological opportunity arrives in one year instead of five? When do the costs persist, which households receive the gains, and which country can pay for an adjustment that takes place across borders?
+
+**[Study records and stable links](series/v02/chapters.md) · [Reproduction](REPRODUCING.md) · [Status and limitations](STATUS.md) · [Original research design](series/design/RD-01.md)**
+
+## Three starting points
+
+* **Does faster displacement hurt for longer?** In a [US calendar experiment](studies/wp03-speed/calendar/README.md) a compressed schedule raises peak waiting in every first-order comparison. Under equal follow-up, total waiting goes in both directions. [The same observed monthly flows](studies/wp03-speed/calendar/persistence/README.md) can mask very different individual histories. [A second calculation](studies/wp03-speed/calendar/adverse/README.md) locates how much redistribution between history groups can even reverse the peak.
+* **Is observed use enough to infer lost work?** The [international measurement study](studies/wp01-measurement/global/paper.pdf) asks when the same regional estimate appears under many country labels. A [field evidence audit](studies/wp01-measurement/field/paper.pdf) tracks checking time, corrections and the destination of saved minutes. [Recruitment data](studies/wp02-hiring/postings/paper.pdf) show why a visible decline can precede the proposed mechanism.
+* **Where does the money go?** Follow an [imported service](studies/wp05-trade/margins/paper.pdf) through an exporter's accounts, examine [household purchasing power](studies/wp04-distribution/income/paper.pdf), then ask whether a [cross-border transfer](studies/wp08-policy/institutions/paper.pdf) arrives in time. These mechanisms have different populations, denominators and clocks.
+
+## How to read the evidence
+
+The chapters below belong to eight questions. Each row links to the working files and evidence. **DE** opens a self-contained German summary. The English manuscripts and technical supplements distinguish observations, published estimates, theoretical results and conditional scenarios. A point identified inside a model can be weakly supported for actual workers. The project has no identified global job-loss rate, calendar date for a tipping point or unconditional policy ranking. Reviews and reimplementations here are internal AI-assisted work. Human verification is open.
+
+{{contents}}
+
+## Working record
+
+[Catalog](series/catalog.yml) · [Research decisions](DECISIONS.md) · [Open questions](ROADMAP.md) · [Changes](CHANGELOG.md) · [Commission in German](SERIES_BRIEF.md)
+
+Use `make series` to check the earlier collection and current index, `make reproduce` to replay the current chapters, or `python3 -B series/v02/run.py WP02` for a single family. Individual chapters explain which upstream inputs can be distributed. Some reconstructions require the original public records. See the [reproduction guide](REPRODUCING.md).
+
+The [initial collection](publications/Research-0.1.pdf), [early interactive illustration](synthesis/explorer.html) and [original pilot](archive/pilot-001/README.md) remain for comparison. The [restore command](archive/0.1/README.md) recovers the precise 0.1 file tree. Historical examples in the root directories are retained for replication.

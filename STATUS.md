@@ -1,15 +1,18 @@
-# Status · 2026-12-14 · 0.1
+# Research status · Working draft 0.2 · 15 December 2026
 
-|Requirement|State|Evidence and unresolved work|
+Read the [chapter register](series/v02/chapters.md) for each manuscript, design, result ledger and review. A passed computational test establishes only the indicated calculation. A failed empirical restriction is a research result and is retained. The current record has not been endorsed by an outside reviewer.
+
+| Question | Supported result or check | Important unresolved requirement |
 |---|---|---|
-|Series commission and history|Recorded|SERIES_BRIEF.md and DECISIONS.md. Historical pilot remains at cfdc49e.|
-|RD-01 design|Draft delivered|series/design/RD-01.md, including responses to R1–R7, alternatives and cost example. No independent sign-off.|
-|International data|Partial|series/data and WP01–02. Transcribed aggregates and published estimates. No linked global sample, world coverage weights or microdata access.|
-|Evidence|Partial|22 screened records, 30 search queries. Full texts, funding, version reconciliation and multilingual screening incomplete.|
-|Reimplementation|Partial|Two summary calculations and Jones knowledge equation. No replication of restricted microdata.|
-|WP01–08|Exploratory|Study-specific notes with tests and limits. WP03 second review interrupted. WP06 and WP08 files survived interrupted agent sessions and were checked by the main process. No study cleared for final publication.|
-|Validation|Partial|make series checks deterministic computations. External replication, human review, holdouts, power and causal designs remain open.|
-|Dissemination|Draft|Compiled volume and local HTML experiment. No individual final releases, DOI or external submission.|
-|Global integration|Deferred|No identified mapping from task assistance to autonomous replacement or from country adoption to ownership and wages. See ROADMAP.md.|
+| Measurement | Country grouping, imputation, pairwise discordance, survey and experiment rework checks, robot contrasts | No linked country panel of quality-equivalent autonomous hours, paid time and output |
+| Entry | Posting correction before launch, conservative delay bounds, start-share sensitivity | No linked first-job transition for applicants and nonapplicants in the six markets |
+| Speed | Analytical timing baselines, repeated implementation of the stopping benchmark, retrospective holdout, 251 historical windows, history and missing-data certificates | The aggregate first-order entry restriction fails on displacement surveys. Individual hazards, total displacement and feedback to vacancies require separate evidence. |
+| Distribution | Constructive household incidence, attainable bounds and sensitivity to joint ownership | True joint wage, asset, consumption and tax responses are unknown |
+| International transmission | National value-added and export margins, destination and transfer-channel bounds | Contracts, ultimate ownership and bilateral industry production links remain incomplete |
+| Finance | Recipient timing, gross borrowing, repayment and repricing separated | No estimated country banking or monetary response function |
+| Innovation | Benchmark reimplementation, physical consistency checks, dynamic thresholds | No identified global feedback elasticity or human control guarantee |
+| Institutions | Fiscal timing, settlement disruptions, care allocation, response selection and psychosocial experiments | Feasibility under one stated budget cannot determine a universally preferred intervention |
+| Evidence quality | Targeted searches, exact numerical and theoretical comparisons, documented contradictions and independent AI calculations | Incomplete multilingual and full-text coverage, no exhaustive systematic review, external replication and human assessment pending |
+| Release | Editable English sources, PDFs, German explanations, chapter-specific replays and a version map | Some stages start from published tables. Integration and cross-study review are continuing. |
 
-The technical pilot used 12 and 48 months. Its peak gap was implied by its assumptions. The corrected 12 and 60 month contrast and limitations appear in WP03. The original paper brief no longer governs the geographic scope.
+The four labels used in the extended acceptance record are passed, open, failed and blocked. Neither an open item nor a blocked source is interpreted as evidence of no economic effect. A final journal manuscript, DOI or external submission has not been approved. See the [research brief](SERIES_BRIEF.md) and the [decision trail](DECISIONS.md).

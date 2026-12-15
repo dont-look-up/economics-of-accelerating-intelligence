@@ -1,0 +1,10 @@
+source,measure,estimate_a,estimate_b,sd_or_se_a,sd_or_se_b
+FI1,reach,1869,5161,,
+FI1,interviews,586,1047,,
+FI5,politicians,4.28,3.80,2.70,2.69
+FI5,legal,6.62,6.30,2.58,2.61
+FI5,interpersonal,6.68,6.30,2.33,2.50
+BD2,psychosocial,0.211,0.056,0.041,0.050
+BD2,life_satisfaction,0.293,0.229,0.073,0.084
+BD2,sociability,0.172,0.084,0.081,0.098
+BD2,self_worth,0.137,-0.090,0.082,0.090

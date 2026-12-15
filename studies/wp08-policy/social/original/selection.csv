@@ -1,0 +1,4 @@
+outcome,difference,illustrative_se,frame_low,frame_high,opposing_zero,planned_frame_zero,common_missing_mean_zero,common_positive_zero,common_shift_feasible,rounding_zero_low,rounding_zero_high,zero_if_95pct_answer_item,lower_if_missing_within_quarter,lower_if_missing_within_third
+politicians,0.48,0.13910982,-7.40028364,7.43567325,0.32353828,0.32051282,5.15988946,4.33725837,True,0.3167979,0.33027866,0.3180038,0.10910108,-0.0145319
+legal,0.32,0.13366132,-7.17377703,7.66217985,0.21569219,0.21367521,7.20659297,2.89150558,True,0.20895181,0.22243257,0.21200254,-0.05089892,-0.1745319
+interpersonal,0.38,0.12342516,-7.15496483,7.68099205,0.25613447,0.25373932,7.37657916,3.43366287,False,0.24939409,0.26287485,0.25175301,0.00910108,-0.1145319

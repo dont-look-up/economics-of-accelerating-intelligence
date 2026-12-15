@@ -1,0 +1,15 @@
+id	query_2026_12_14	decision_or_exclusion
+b	employment mental health Rohingya work cash intervention employment cash attrition table PDF Hussein	BD. Use WB 10138 only for arithmetic. Earlier version with different attrition headline excluded.
+us	randomized trial cash basic income USA mental health outcomes no effects NBER table depression OR wellbeing cash	US. Use large three-year trial. Separate Stockton pilot excluded from contrast.
+f	Finnish basic income experiment trust institutions survey response rate Kela well-being official results	FI, FG. Govt release for context only. Source numbers from 2019:9.
+family	job loss parental displacement children education outcomes Norway fathers plant closures RCT study earnings Canada	NO. School outcome and parent-specific contrast. Do not mix with adult earnings.
+trust	involuntary job loss political trust institutions unemployment plant closure data Europe study causal	DE. Retain as interpersonal evidence only. No political-trust proxy.
+reg	Finland basic income mental health register medication mental health unemployment randomized trial official Finland 2025	FR. Same Finnish assignment, different endpoint.
+nber	site:nber.org 32711 health income mental health 2026 last years cash trial USA	US. Revision replaces old working paper for qualitative conclusions.
+ro	Rohingya work cash published employment psychosocial experiment Hussam employment 745 year 2022 paper Econometrica corrections	BD. AER record for linkage only. HBS copy unavailable. No version pooling.
+sw	Sweden parental job loss children plant closure evidence labour earnings published 2025 Huttunen Swedish children register	SE. Exclude reverse direction from children losing work to parental outcomes.
+ken	Kenya cash transfer psychological well being RCT Haushofer Shapiro 2016 table 2 0.26 SD GiveDirectly psychological Pubmed	KE. Use PubMed abstract. PMC challenge blocked access.
+sw2	"Consequences of parental job loss" Sweden authors research funding 101911	SE. Employer closure study. Verify acknowledgments.
+kenfund	Haushofer Shapiro Kenya unconditional cash 2016 "GiveDirectly" funding conflict of interest founder GiveDirectly QJE acknowledgments	KE. Verify author role and selected grants via author copy.
+fcor	"1,869" "5,161" Finland basic income survey survey responses survey weights sample 2018 5161 Kela preliminary explanation control group telephone numbers	FI. No reconciliation of intended and reached counts verified.
+ftwo	Finland basic income experiment trust politicians weighted "586" "1047" sample frame 2018 trust response rate sampling	FT. Same trial, methods check. No independent replication.

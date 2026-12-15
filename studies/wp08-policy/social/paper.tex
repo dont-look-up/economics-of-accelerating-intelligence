@@ -1,0 +1,611 @@
+\documentclass[11pt]{article}
+\input{../../../publications/v02/preamble.tex}
+\renewcommand{\draftdate}{15 December 2026}
+\hypersetup{pdftitle={What can cash replace?},pdfsubject={WP08-C. Trust, paid work and family outcomes. Research draft 0.2}}
+\paperhead{WP08 / C}{Trust, participation and well-being \quad / \quad Research draft 0.2}
+\captionsetup{hypcap=false}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt plus 1pt}
+\newcommand{\src}[1]{\hyperlink{src-#1}{\textsf{\small[#1]}}}
+\newcounter{topicnum}
+\newcommand{\topic}[2]{\clearpage\stepcounter{topicnum}\pdfbookmark[1]{#2}{topic\thetopicnum}%
+{\color{sea}\sffamily\small\bfseries #1}\par
+{\color{ink}\sffamily\fontsize{16}{18}\selectfont\bfseries #2}\par\smallskip}
+\newcommand{\sub}[1]{\par\smallskip{\color{ink}\sffamily\bfseries #1}\par\nobreak}
+\newcommand{\sign}[1]{\textcolor{sea}{\sffamily\bfseries #1}}
+\newcommand{\brief}[2]{\textbf{#1} #2\par}
+\newcommand{\page}[1]{\clearpage\section{#1}}
+\newcommand{\Source}[2]{\par\smallskip\hypertarget{src-#1}{}\record{\textcolor{sea}{\sffamily #1}}{#2}}
+\newcommand{\tcaption}[1]{\par\begin{minipage}{\linewidth}\captionof{table}{#1}\end{minipage}\par}
+\linespread{1.04}
+\begin{document}
+\opening{WP08 \enspace / \enspace C}{What can cash replace?}{Trust, paid work and family outcomes after an income shock}{\draftdate}
+
+\textbf{Abstract.} If a new technology takes over a task, a transfer could replace earnings while leaving a second loss unaddressed. What evidence distinguishes a loss of income from a loss of participation? We examine two contrasts. In Finland a 0.48-point gap in trust in politicians among survey respondents permits opposite conclusions even for people who would reply under either assignment. We show this using exact bounds for integer scores and identify why the public archive cannot supply missing arm means directly. In Bangladesh two trials favour paid roles over comparable cash on a short-run psychosocial index. A later draft's direct comparisons stand up better than its claims about the size of the advantage. Neither trial tests the incremental value of a voluntary role on top of secure income. We specify the cost and outcome contrasts that such a test requires.
+
+\sub{Three decisions that require different evidence}
+\begin{tabularx}{\linewidth}{@{}L{.23\linewidth}YY@{}}
+\toprule
+Decision & What we can check & What remains open\\
+\midrule
+Trust a survey difference & Can both signs arise under the same reported means and dispersions? & Who answered each item, how the result was weighted and what nonrespondents would report.\\[4pt]
+Offer cash or a role & Do two experimental packages with similar pay differ at the end of a programme? & Could the same spending fund a better cash option or care for someone else?\\[4pt]
+Sustain a household & Do partners, children and workers move together after a change in work? & Who loses time or opportunities when programmes expand?\\
+\bottomrule
+\end{tabularx}
+
+\sub{How to read the evidence}
+Sections 1--9 separate three Finnish populations and derive two different tipping points. Sections 10--14 examine the direct experiments and their statistical interpretation. Sections 15--17 connect the evidence to family outcomes, financing and a decision that another trial could change. Appendices A and B locate the sources. Appendix C maps selection and spillovers.
+
+This is a targeted analysis of published aggregates and public catalogue metadata. We saw results before choosing the questions. The models are sensitivity exercises. None identifies an effect of AI adoption or a global welfare ranking.
+
+\minor{\statusline}
+
+\page{Which part of a job needs replacing?}
+
+Imagine two workers whose tasks have just moved to software. A payment lets each cover rent. One can now spend time caring for a parent. The other has lost the only regular contact with peers and an occupation that others recognise. Their earnings losses could be identical. The value of another paid task could have opposite signs.
+
+For a person previously at risk of displacement write $Y_t(c,j,h,z)$ for an outcome at date $t$. Let $c$ be the path of disposable resources, $j$ the assignment of duties and recognition, $h$ time left for other activities, and $z$ the rules governing eligibility and scrutiny. The setting includes other people's assignments. One programme can change all four arguments and also change the setting. Even a payment with no earnings test may alter employment, informal obligations and dealings with public institutions.
+
+\sub{Four contrasts}
+\begin{tabularx}{\linewidth}{@{}L{.24\linewidth}YY@{}}
+\toprule
+Question & Comparison & Important uncontrolled margin\\
+\midrule
+Does insurance help? & Cash offer versus existing provision & Payment levels, application costs and residual conditions can all change.\\[4pt]
+Does a role help at similar pay? & Paid activity versus a comparable cash payment & The use of time, uncertainty of payment and social meaning of the offer.\\[4pt]
+Does a role add value after insurance? & A common income guarantee with and without access to voluntary work & Additional earnings unless there is a further matched cash arm.\\[4pt]
+Would the same funds help more elsewhere? & Voluntary work versus the cash increment affordable at the same public cost & Supervision, delivery, take-up, crowding out and the value of output.\\
+\bottomrule
+\end{tabularx}
+
+An experiment in which formerly jobless people gain access to a task speaks to an offer. Separating people from a longstanding job can also destroy tenure, local networks and expectations. The effect of gaining a new role need not be the negative of the effect of losing the old one. This asymmetry is central to a rapid transition. Skills may depreciate before an alternative appears, while newly available time could also acquire value.
+
+\statement{Identification target}{The relevant comparison for adding opportunities to a safety net is the effect of the offer among all eligible people under that safety net. An effect estimated among those who take up work would also reflect the reasons they accept.}
+
+We start with a setting where even the comparison between assigned groups depends on another choice, the decision to answer a phone survey.
+
+\page{Which Finnish households enter the comparison?}
+
+In 2017--18 Finland assigned 2,000 unemployment benefit recipients to a basic payment of 560 euros a month. It replaced a flat component, survived additional earnings and coexisted with claims for supplements or assistance. Administrative contact could persist. The experiment altered both resources and conditions \src{FI}\,\src{FT}\,\src{FR}.
+
+\sub{A denominator puzzle with a partial answer}
+
+The preliminary report describes an intended telephone control sample of 5,000 and reports reaching 5,161. The public archive gives an important additional fact. After a September draw and exclusions, a further 600 controls were drawn in October 2018. Of 558 remaining, 500 were randomly invited. This makes contact with more than 5,000 controls possible. It does not identify all transitions between invitation, attempted contact, interview and release \src{FS}.
+
+\tcaption{Survey counts by source and stage}
+\begin{tabularx}{\linewidth}{@{}YrrrL{.17\linewidth}@{}}
+\toprule
+Stage & Basic payment & Control & Combined & Source\\
+\midrule
+Initial target & 2,000 & 5,000 & 7,000 & FI, FS\\
+Extra invitations & --- & 500 & --- & FS\\
+Called & --- & --- & 7,049 & FS\\
+Reached & 1,869 & 5,161 & 7,030 & FI, FT\\
+Interviews & 586 & 1,047 & 1,633 & FI, FT\\
+Released cases & 569 & 1,028 & 1,597 & FS\\
+\bottomrule
+\end{tabularx}
+\minor{A dash leaves a count unspecified. The rows come from different tabulations. No row-by-row linkage between people is assumed.}
+
+The difference of 19 between called and reached could reflect contact definitions. The released counts are lower than interviews by 17 and 19 respectively. Neither source provides the case links needed to attribute those differences to a specific exclusion. Even a response rate of 23.2\% is ambiguous. Dividing 1,633 by either 7,030 or 7,049 rounds to that number.
+
+\sub{What changes when weights are used?}
+The later trust analysis uses survey weights and cautions about selection. The catalogue describes a response propensity model and underrepresentation of younger people and foreign-language speakers. A weighted estimate can address measured imbalance while still depending on how unmeasured trust predicts response within adjustment cells. We could not establish the exact item counts or the role of weighting in the preliminary means \src{FI}\,\src{FT}\,\src{FS}.
+
+The following audit uses a released histogram only to test what the archive can tell us. The sensitivity calculations then return to the preliminary numbers alone.
+
+\page{A trust score of 99}
+
+A public catalogue lets readers inspect the Finnish survey without the respondent files. For trust in politicians the variable page displays a mean of 6.10 and a standard deviation of 14.360. The latter cannot arise from 1,597 values between 0 and 10. The counts explain both summaries. A value of 99 marks a response outside the rating scale. Including that code in a numerical calculation answers a different question \src{FS}.
+
+\tcaption{Pooled, unweighted counts in archive FSD3488, version 1.0}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+& Politicians & Legal system & Other people\\
+\midrule
+Variable & Q29\_4 & Q29\_2 & Q28\\
+All numeric codes & 1,597 & 1,597 & 1,597\\
+Outside the scale & 36 & 22 & 7\\
+Ratings between 0 and 10 & 1,561 & 1,575 & 1,590\\
+Sum of ratings & 6,177 & 10,109 & 10,254\\
+\midrule
+Mean of all codes & 6.100 & 7.694 & 6.855\\
+Sample SD of all codes & 14.360 & 11.097 & 6.582\\
+\rowcolor{fog} Mean of ratings & 3.957 & 6.418 & 6.449\\
+Complete all cases at 0 & 3.868 & 6.330 & 6.421\\
+Complete all cases at 10 & 4.093 & 6.468 & 6.465\\
+\bottomrule
+\end{tabularx}
+\minor{The last two rows replace only the out-of-scale codes. They hold the released cases fixed. They say nothing about people absent from the archive.}
+
+For politicians, the count identity is
+\[
+  \frac{6177+36\cdot99}{1597}=6.09956\ldots,\qquad
+  \frac{6177}{1561}=3.95708\ldots .
+\]
+Every displayed portal mean and standard deviation agrees with the corresponding calculation on literal codes after rounding. These catalogue statistics are numerical summaries of a field. We have no evidence that the authors of the preliminary report used the special code as a rating.
+
+\sub{A second obstacle}
+Even after excluding 99, a pooled mean does not reveal which people were in the payment arm. The public variable pages give the marginal distribution of the group indicator and the marginal distribution of each score. They do not supply the group by score table. Can the preliminary results and these released distributions nevertheless describe the same unweighted respondents? Integer constraints give a direct test.
+
+\page{Can the two tabulations be combined?}
+
+Suppose $k$ of the 36 politician nonratings came from the 569 released payment cases. Then $t=569-k$ ratings came from this arm and $c=1561-t$ from controls. If an unweighted sample of size $n$ has a mean printed as $m$, its integer sum must lie in
+\[
+ I(n,m)=\big[\lceil n(m-.005)\rceil,\ \lfloor n(m+.005)\rfloor\big].
+\]
+This includes ties in either direction. Write $S$ for the pooled score sum. The payment sum must lie both in $I(t,a)$ and in $S-I(c,b)$ for printed means $a,b$. It must also fall between the sums of the lowest and the highest $t$ ratings in the histogram.
+
+\sub{Why the last restriction is exact}
+Start with the lowest $t$ observations in sorted order. Move the last selected rank up one at a time to the end, then the preceding rank to the second last position, and so on. Each move increases the sum by zero or one because every score occurs. The procedure reaches the highest $t$ and passes through every intermediate integer. Thus the three intervals intersect at an integer if and only if this split works.
+
+\tcaption{What can be recovered from the released marginals?}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+& Politicians & Legal system & Other people\\
+\midrule
+Preliminary means $a,b$ & 4.28, 3.80 & 6.62, 6.30 & 6.68, 6.30\\
+Unlinked gap, minimum & $-4.758$ & $-4.557$ & $-4.204$\\
+Unlinked gap, maximum & 4.390 & 3.621 & 3.485\\
+Feasible splits of nonratings & 0 of 37 & 10 of 23 & 0 of 8\\
+Smallest pooled sum discrepancy & 4 & 0 & 14\\
+\bottomrule
+\end{tabularx}
+\minor{The gap extremes use the released data alone. The last two rows test additional restrictions from the printed means. A discrepancy counts total score points, not points on a mean.}
+
+Even the lowest combined sum compatible with the politician means is 6,181. The archive has 6,177. To assess fragility, preserve every archived record and allow 17 extra payment cases and 19 extra controls with arbitrary scores or no rating. Each arm can now add between zero and ten points per extra rating. Testing all possible counts restores feasibility for each outcome separately. The extension is hypothetical. The arithmetic neither establishes common membership nor accounts for weighting.
+
+\statement{Consequence}{The archive cannot simply supply preliminary item counts or identify the distribution needed to trim by treatment arm. A small change in records can reconcile the totals. The useful next release is an arm-level histogram for each analytic sample, with and without the actual weights.}
+
+\page{How far could missing scores move the gap?}
+
+Return to the preliminary report alone. Take the people reached as a hypothetical frame. Treat all interviews as complete, the means as unweighted and the score as meaningful for people who did not respond. For payment and control let $r=586/1869$ and $s=1047/5161$, about 31.35\% and 20.29\%. Given respondent means $a,b$ and missing means $u,v$, the difference after completing both groups is
+\[
+ D=ra+(1-r)u-sb-(1-s)v.
+\]
+The range below puts the missing means at opposite endpoints of the scale, following the logic of missing outcome bounds \src{HM}. It describes two completed groups. Reaching someone can itself depend on assignment.
+
+\tcaption{Differences on a scale of 0 to 10 in the preliminary frame}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Trust in & $a-b$ & Range for $D$ & Opposing $d^*$ & Common shift\\
+\midrule
+Politicians & 0.48 & $[-7.40,7.44]$ & 0.324 & 4.337\\
+Legal system & 0.32 & $[-7.17,7.66]$ & 0.216 & 2.892\\
+Other people & 0.38 & $[-7.15,7.68]$ & 0.256 & Infeasible\\
+\bottomrule
+\end{tabularx}
+\minor{The last two columns give departures from each arm's own respondent mean that yield $D=0$. Both arms shift upwards in the last column.}
+
+\sub{Three ways response could select people}
+
+\brief{Opposing departures.}{If $|u-a|$ and $|v-b|$ are at most $d$, the minimum difference is $a-b-(2-r-s)d$ until a scale endpoint binds. All three roots are interior. A payment recipient especially pleased with the experiment might be eager to answer. Among controls, dissatisfaction could motivate an interview. For trust in politicians a quarter-point bound leaves at least 0.109. A third permits $-0.015$.}
+
+\brief{A common departure.}{If both groups' missing means exceed their own respondent means by $d$, then $D=a-b+(s-r)d$. The shares now offset one another. A large positive shift is needed and the score ceiling rules it out for interpersonal trust.}
+
+\brief{A common missing mean.}{If $u=v$, trust in politicians has a zero difference at $(ra-sb)/(r-s)=5.160$. Equal missing levels and equal departures select different completions. None of these restrictions is estimated.}
+
+Rounding the two politician means to hundredths puts the opposing threshold between 0.317 and 0.330. If 95\% of each arm's interviews included the item the central threshold would be 0.318. Using initial targets as denominators separately gives 0.321. That last substitution intentionally ignores the subsequent draw.
+
+\page{Whose response can assignment change?}
+
+A second question concerns people who would give an item rating in either arm. Here we require a common representative frame, random assignment, well-defined potential outcomes and no interference. Interpret $r,s$ as population probabilities of a valid rating under the two assignments. These assumptions are stronger than the earlier accounting exercise. We use the published fractions to explore them without claiming the observed contact process satisfies them.
+
+Let $R_1,R_0$ indicate a valid response under the payment and control assignments. Write $f$ for the population fraction responding only under control. Nonnegative masses require $\max(0,s-r)\le f\le\min(s,1-r)$.
+
+\tcaption{Possible responses and shares of the common population}
+\begin{tabularx}{\linewidth}{@{}Yccr@{}}
+\toprule
+Response pattern & $R_1$ & $R_0$ & Population share\\
+\midrule
+Both assignments, group $A$ & 1 & 1 & $s-f$\\
+Payment only & 1 & 0 & $r-s+f$\\
+Control only & 0 & 1 & $f$\\
+Neither & 0 & 0 & $1-r-f$\\
+\bottomrule
+\end{tabularx}
+
+If $s>f$ the share of $A$ among respondents is $p_1=(s-f)/r$ in the payment arm and $p_0=(s-f)/s$ in control. Our new target is
+\[
+       \tau_A = E[Y_1-Y_0\mid R_1=R_0=1].
+\]
+No score is needed from somebody who would never answer. The difficulty is that respondents can also include people outside $A$.
+
+\sub{What monotonicity buys}
+Suppose payment never prevents an answer, so $f=0$. Every control respondent then belongs to $A$, compared with about 64.7\% of payment respondents. A higher observed response rate in one arm does not establish this individual restriction. Some people may engage out of gratitude while others stop dealing with an agency once a payment arrives automatically.
+
+With an observed distribution for each arm, trimming the extremes would bound the mean for the common group, as in Lee's selection argument \src{LEE}. Here the preliminary report gives only the means and standard deviations. Its later archive cannot supply those distributions directly. The next section shows exactly what we can obtain from the integer scale and the reported moments alone.
+
+\statement{Precision is a separate question}{Using all interviews as independent unweighted ratings gives an illustrative standard error of $\sqrt{2.70^2/586+2.69^2/1047}=0.139$ for the politician respondent gap. Neither this calculation nor the report's significance test measures selection uncertainty.}
+
+\page{Sharp bounds from an integer rating scale}
+
+Work within a respondent arm. Let $p>0$ be the share in $A$, $\mu$ the mean, $\sigma$ the standard deviation and $x=E[Y\,1_A\mid R=1]$ the subgroup's contribution to that mean. Treat the standard deviation (SD) and mean as population moments in this exercise. The feasible subgroup mean is $x/p$. With only the first moment and the scale we have
+\begin{equation}
+        \max(0,\mu-10(1-p))\le x\le\min(10p,\mu).
+\end{equation}
+For a mass $w$ and contribution $z$ between 0 and $10w$, set
+\[
+        m(w,z)=\max_{i=0,\ldots,9}\{(2i+1)z-i(i+1)w\}.
+\]
+
+\begin{prop}
+A respondent population on $\{0,\ldots,10\}$ can have the specified moments, share $p$ and subtotal $x$ exactly when (1) holds and
+\begin{equation}
+ m(p,x)+m(1-p,\mu-x)\le \mu^2+\sigma^2\le 10\mu .
+\end{equation}
+The smallest and largest feasible $x/p$ are attainable. The lower bound for $\tau_A$ is the smallest such payment mean less the largest control mean. Reversing the two extrema gives the upper bound.
+\end{prop}
+
+\begin{proof}
+For every integer $y$ on the scale, $(y-i)(y-i-1)\ge 0$. Summing gives the lower envelope $m$ for the second moment of a subpopulation. Mixing the adjacent integers around $z/w$ attains that value whenever $w>0$. A mass of zero contributes zero. The upper envelope is $10z$ because $y^2\le 10y$. Mixing 0 and 10 attains it.
+
+Apply these constructions separately to each of the two subpopulations. Both preserve the mass and first moment within each. A common mixture of the lower and upper constructions therefore attains any second moment in (2). The feasible interval is closed. For either extreme of the contrast, couple the two potential score laws in $A$ arbitrarily. Assign the other observed laws to their respective response types. All remaining scores are unrestricted. This achieves both endpoints without imposing a rank relationship across assignments.
+\end{proof}
+
+\sub{How to reproduce the optimisation}
+For $i,j=0,\ldots,9$ the lower inequality in (2) implies
+\[
+ 2(i-j)x\le \mu^2+\sigma^2-(2j+1)\mu+i(i+1)p+j(j+1)(1-p).
+\]
+Their intersection with (1) determines the exact interval when the upper inequality holds. This is an elementary finite example of moment optimisation \src{POP}. We give endpoint distributions and binding inequalities, so a numerical optimiser is unnecessary.
+
+\page{Even monotone response permits both signs}
+
+With monotone response and complete interviews, the preliminary politician moments are 4.28 and 2.70 in the payment arm, 3.80 and 2.69 in control. The control subgroup mean is fixed. At the lower endpoint for the payment subgroup the score distribution in $A$ lies on 2 and 3. The remaining payment respondents score 7 or 8. At the upper endpoint those supports change to 6 and 7 versus 0 and 1. Both constructions reproduce the very same respondent mean and variance.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.99\linewidth,height=7.25cm,xmin=0,xmax=15,ymin=-10.4,ymax=10.4,
+xtick={0,2,5,10,15},ytick={-10,-5,0,5,10},
+ylabel={Gap in trust points},xlabel={Answer only under control (population percentage points)},
+legend style={draw=none,at={(.5,1.03)},anchor=south,font=\sffamily\small,legend columns=2,column sep=12pt},
+clip=false]
+\addplot[blue,dashed,thick,no marks,name path=slo] table[x=points,y=slo,col sep=comma]{figures/response.csv};
+\addlegendentry{Mean and scale}
+\addplot[a,name path=mlo] table[x=points,y=mlo,col sep=comma]{figures/response.csv};
+\addlegendentry{Also impose the SD}
+\addplot[blue,dashed,thick,no marks,forget plot] table[x=points,y=shi,col sep=comma]{figures/response.csv};
+\addplot[a,name path=mhi,forget plot] table[x=points,y=mhi,col sep=comma]{figures/response.csv};
+\addplot[sea!12,forget plot] fill between[of=mlo and mhi];
+\addplot[slate,solid,thin,no marks,forget plot] coordinates {(0,0)(15,0)};
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Politician trust among people who would answer either way}
+\end{center}
+\minor{Conditional sharp bounds with fixed respondent moments and hypothetical population response rates. Shading covers the range using both moments. Increasing $f$ changes membership in the target group. The curves trace different restrictions and populations, without a sampling distribution.}
+
+\tcaption{Conditional differences for people who would answer either way}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Outcome and $f$ & Mean only & Both moments & With rounding\\
+\midrule
+Politicians, 0 & $[-2.640,2.815]$ & $[-1.491,2.447]$ & $[-1.505,2.460]$\\
+Politicians, .02 & $[-4.023,4.216]$ & $[-2.200,3.410]$ & $[-2.216,3.425]$\\
+Politicians, .05 & $[-5.043,7.006]$ & $[-3.498,4.740]$ & $[-3.514,4.757]$\\
+Legal system, 0 & $[-1.524,3.700]$ & $[-1.524,2.195]$ & $[-1.537,2.208]$\\
+Other people, 0 & $[-1.431,3.700]$ & $[-1.329,2.063]$ & $[-1.342,2.077]$\\
+\bottomrule
+\end{tabularx}
+\minor{Rounding allows each arm mean and SD to vary by 0.005. Bounds concern population distributions. They do not enforce finite interview counts or treat sample variances as observed population parameters outside this exercise.}
+
+\page{What restriction would give a sign?}
+
+Let $t,c$ denote the two means in $A$. Among respondents outside $A$ define the mean departure from $t$ in the payment arm as $\delta_1$ and the departure from $c$ in control as $\delta_0$. Give a missing group zero weight. The two mixture equations imply
+\[
+  \tau_A=(a-b)-(1-p_1)\delta_1+(1-p_0)\delta_0.
+\]
+If both departures have magnitude at most $L$, the contrast is at least $a-b-(2-p_1-p_0)L$. For a positive gap and a positive denominator, the smallest departure allowing zero cannot be less than
+\[
+        L^*=\frac{a-b}{2-p_1-p_0}.
+\]
+To show tightness set $\delta_1=L^*$ and $\delta_0=-L^*$ wherever those groups exist. The common mean $t=c$ then follows from either mixture. All 36 cases in the supplement admit both laws at this value under (2), including after moving the means to their least favourable rounding endpoints.
+
+\tcaption{How trust in politicians can have a zero effect in the common group}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+$f$ & $L^*$ & $t=c$ & Payment only mean & Control only mean & $L^*$, adverse\\
+\midrule
+None & 1.360 & 3.800 & 5.160 & --- & 1.332\\
+2\% & 0.931 & 3.892 & 4.823 & 2.960 & 0.912\\
+5\% & 0.632 & 3.956 & 4.588 & 3.323 & 0.619\\
+\bottomrule
+\end{tabularx}
+\minor{Central means in columns 2--5. Column 6 lowers the payment mean and raises the control mean by 0.005 each. The SDs are unchanged. All entries condition on the reached frame and complete interviews.}
+
+\sub{Two thresholds and one coincidence}
+The quarter-point sensitivity in Section 5 concerns missing people relative to respondents. Here 1.360 compares two types of payment \emph{respondents}. When $f=0$ and $\tau_A=0$ the payment-only mean equals $(ra-sb)/(r-s)=5.160$. The same number arose with a common missing mean because both calculations attribute the observed difference in weighted score totals to a mass of $r-s$. The restrictions on people are different.
+
+\sub{Other checks}
+With monotonicity the intended frame would give $[-1.197,2.184]$ using both moments. Reducing both response shares by 5\% preserves their ratio and the monotone bounds. For rounding we maximise each cut's right side over the two mean endpoints and upper SD, using convexity. This gives outer bounds. Explicit laws reach them in every reported case, a property that need not hold for arbitrary inputs.
+
+\page{A paid task and an equal cash amount}
+
+In three Rohingya refugee camps in Bangladesh, Hussam, Kelley, Lane and Zahra randomised 149 blocks with five participants per block. This study provides a much more direct comparison of paid activity with a similar cash amount than the Finnish experiment. The circumstances also make generalisation particularly difficult \src{BD}.
+
+\tcaption{Eight weeks in the first Bangladesh experiment}
+\begin{tabularx}{\linewidth}{@{}L{.20\linewidth}rrY@{}}
+\toprule
+Assignment & Blocks & People & Design\\
+\midrule
+Small fee & 33 & 165 & 50 taka weekly for survey participation.\\[3pt]
+Larger cash & 33 & 165 & 450 taka weekly, presented as payment for the survey.\\[3pt]
+Paid role & 83 & 415 & 150 taka per workday with an average of three days per week.\\
+\bottomrule
+\end{tabularx}
+\minor{The two larger packages offered about 3,600 taka over eight weeks on the planned average schedule. Equal planned cash does not imply equal time inputs, risk or delivery costs.}
+
+\sub{What did work add?}
+The task involved collecting information on activities in the community. It required repeated effort, made the role visible and assigned a purpose to the activity. Enumerators checked the submissions. Three consecutive weeks of incorrect completion could cost the current week's pay. Facilitators had a separate stipend. A payment for the weekly survey was itself presented as earned cash to limit the potential disempowering effect of a transfer. This makes a reading as a generic unconditional income comparison especially tenuous.
+
+The two packages also differ in the possibility of being judged on performance, control over time and the identity of the payer in social relationships. A positive difference could reflect one of these features, their combination, or a disappointing effect of the cash comparison. Calling the whole difference a benefit of working independently of pay would require a stronger design.
+
+\sub{What is compared statistically?}
+The journal's Table 2 and the World Bank working paper agree on the eight endline outcomes audited here. There are 726 observations in each regression and 745 original assignments. The authors report about 2\% attrition and no detected arm difference. We cannot classify each of the 19 missing regression records. Similar attrition rates would still allow different patterns of loss by initial distress.
+
+The authors adjust for baseline outcomes, camp and enumerator effects and selected covariates. Errors are clustered by block. Their index uses inverse covariance weights on seven measures. The adjusted coefficients cannot be put directly into the finite rating formulas from Finland.
+
+\page{The direct test matters}
+
+The work and large-cash coefficients for the psychosocial index, each relative to the small payment, are 0.211 and 0.056. Their difference is 0.155 index units. Rounding each to three decimals permits 0.154 to 0.156. The reported equality test favours work. The evidence for individual components differs substantially \src{BD}.
+
+\tcaption{Paid work less the larger survey payment, adjusted endline contrasts}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+Outcome & Difference & $s_W$ & $s_C$ & Equality $p$ & Adjusted $q$\\
+\midrule
+\rowcolor{fog}Psychosocial index & .155 & .041 & .050 & .000 & ---\\
+Fewer depressive symptoms & .226 & .075 & .088 & .006 & .019\\
+Less stress & .181 & .086 & .097 & .018 & .031\\
+Life satisfaction & .064 & .073 & .084 & .326 & .103\\
+Sociability & .088 & .081 & .098 & .292 & .103\\
+Self-worth & .227 & .082 & .090 & .002 & .013\\
+Sense of control & .193 & .082 & .103 & .026 & .033\\
+Perceived stability & .181 & .075 & .097 & .032 & .033\\
+\bottomrule
+\end{tabularx}
+\minor{Differences computed from reported coefficients. Columns 3 and 4 give the two marginal standard errors. The last columns record the authors' direct tests and sharpened false discovery rate adjustments. A probability printed as .000 is rounded. All outcomes are oriented so that higher is favourable.}
+
+\sub{Why marginal uncertainty is insufficient}
+For a difference $g$ the sampling variance is $s_W^2+s_C^2-2\rho s_Ws_C$, where $\rho$ is the correlation between estimation errors. Without that covariance, the two reported standard errors permit a standard error between $|s_W-s_C|$ and $s_W+s_C$. The index range is .009 to .091. A normal interval using the largest value reaches from $-.023$ to $.333$. Under that reference, a positive lower limit requires
+\[
+  \rho>\frac{s_W^2+s_C^2-(g/1.96)^2}{2s_Ws_C},
+\]
+or about $-.506$ for the index. The shared comparison arm is one reason to expect dependence. The authors' direct comparison uses information beyond the margins.
+
+\sub{What the components say}
+Self-worth is consistent with a status channel. Its change does not establish mediation. The estimates for life satisfaction and sociability have positive signs but give limited evidence against equality. No equivalence margins were specified here. Neither estimate establishes that a zero or a practically small effect is the right interpretation.
+
+\page{What else can a reader recover?}
+
+\sub{A conditional check on the missing covariance}
+Suppose the reported direct test were an unadjusted, two-sided Gaussian test. A given positive probability $P$ would imply a standard error $h=g/\Phi^{-1}(1-P/2)$ and hence an error correlation
+\[
+ \rho(h)=\frac{s_W^2+s_C^2-h^2}{2s_Ws_C}.
+\]
+A probability reported to three decimals gives a narrow interval for $P$ under nearest rounding. Keep $.000$ between zero and $.0005$ using limits at the endpoints. Intersect the implied range with $[-1,1]$. For the index the resulting correlation is between .536 and 1 when printed coefficients and errors are fixed. Allowing every coefficient and error another .0005 either way lowers the bottom to .519.
+
+\tcaption{Error correlations consistent with a hypothetical normal test}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+& Threshold at 1.96 & Vary $P$ only & Vary all inputs\\
+\midrule
+Index & $-.506$ & $[.536,1]$ & $[.519,1]$\\
+Life satisfaction & $.923$ & $[.663,.664]$ & $[.648,.679]$\\
+Sociability & $.891$ & $[.578,.580]$ & $[.563,.594]$\\
+Self-worth & $.096$ & $[.622,.658]$ & $[.615,.665]$\\
+\bottomrule
+\end{tabularx}
+\minor{The original four outcomes are shown. Results for all eight are provided. These ranges do not recover a cluster covariance matrix or specify the authors' reference distribution.}
+
+For positive $g$, the implied $h$ rises with $g$ and $P$. At each extreme of $h$, evaluate $\rho$ at all error rectangle corners and any edge stationary points, for example $s_W^2=s_C^2-h^2$. For $h>0$ the two interior first-order equations cannot hold together. At zero the minimum of one can be attained where the errors coincide. These diagnostics leave the authors' reported direct tests primary.
+
+\sub{Can the advantage be reduced to a better chance of work?}
+A randomised participation certificate produced little differential change for workers relative to the small-payment group. Its interaction estimate was .006 with standard error .085. The credential may have carried little information. Six weeks after the programme the authors find some advantages over the small-fee arm and no clear employment edge over the large-cash arm \src{BD}. These are different comparisons.
+
+In a separate choice after the job, some workers gave up compensation for a short survey to continue the task unpaid for a week. The choice reveals demand for continuation among experienced workers facing that menu. It cannot price a permanent employment loss or predict who would join an unpaid scheme from the start.
+
+\page{Can unpaid activity do the same thing?}
+
+A later experiment in the same camp setting asks a stronger question. What would happen if participants were assigned the activity without a contemporaneous wage? A March 2026 working draft by Hsu, Hussam, Kelley and Lane adds this arm \src{HW}. We use its results provisionally and keep the study separate from the journal trial.
+
+\tcaption{Six-week experiment beginning in 2023}
+\begin{tabularx}{\linewidth}{@{}YrrL{.38\linewidth}@{}}
+\toprule
+Assignment & Sub-blocks & Index estimate & Terms during the intervention\\
+\midrule
+Survey & 40 & Reference & 50 taka weekly.\\[3pt]
+Paid activity $W$ & 80 & .089 (.031) & Four scheduled days at 300 taka per day.\\[3pt]
+Cash $C$ & 80 & .028 (.032) & 1,200 taka per week.\\[3pt]
+Nominally unpaid $U$ & 80 & .019 (.032) & Same activity with a weekly survey fee of 50 taka.\\
+\bottomrule
+\end{tabularx}
+\minor{Estimates and marginal standard errors from Table 3, column 1 of the 10 March draft. Section 3.2, footnote 1, reports that the nominally unpaid arm received equivalent compensation at the end of the study.}
+
+The authors report a trial registration and describe a shift in focus from workers and partners to workers alone. We could not verify the registration or prespecification independently. The team recruited nine households per sub-block, with both spouses able and willing to work. One spouse was selected at random. The study reports 2,520 assignments and 2,429 observations in the index regression. The paper describes endline attrition of about 3\%. We cannot reconstruct the full analytic sample from that percentage.
+
+\sub{The time and payment paths matter}
+The authors report roughly four hours a day on the task, with reductions in sleep, household chores, family care and leisure in the two activity arms. The paid assignment included checks and a rule for withholding pay after repeated errors. The nominally unpaid arm received a payment at the end. We could not establish how participants anticipated it or its precise timing relative to the outcome interview.
+
+If people expected the later payment, the comparison could involve liquidity, the timing of recognition or perceived reliability. If they had no such expectation, compensation may still matter for later outcomes. An unpaid offer from the outset differs from extending a role after people have experienced the work and its social standing. The earlier choice to continue and the newer index result can therefore coexist.
+
+A table note describes seven components, although eight component columns follow the index. The text retains an unresolved table reference. We use the reported index coefficient directly and leave the precise construction unresolved.
+
+\sub{Dependence between studies}
+The trials have different protocols, dates and reported trial identifiers. We could not verify person-level overlap. The authors and context overlap. The later study's partner paper shares its trial identifier and work and control assignments \src{HH}. We count these analyses as a single study family.
+
+\page{An arithmetic check on the later draft}
+
+The three coefficients permit two direct comparisons and a third question about additivity. Section 5.3 of the draft links the first two contrasts to tests of equality. It associates the last probability with the comparison to the sum, using ambiguous language about the direction of the test. We preserve that ambiguity \src{HW}.
+
+\tcaption{Contrasts based on the printed index coefficients}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Comparison & Difference & Reported $p$ & Implied SE if normal\\
+\midrule
+Paid less cash, $W-C$ & .061 & .007 & .0226\\
+Paid less activity, $W-U$ & .070 & .002 & .0227\\
+Paid less both, $W-C-U$ & .042 & .278 & .0387\\
+\bottomrule
+\end{tabularx}
+\minor{Differences use the three estimates relative to the same reference. The last column asks what a two-sided normal reference would require. It is a check on numerical consistency.}
+
+\sub{Where the sizes differ from the narrative}
+The ratio of paid to cash coefficients is $0.089/0.028=3.18$. The ratio to unpaid activity is 4.68. Calling each fourfold masks the difference. More consequentially, the draft describes a paid coefficient larger than twice the sum of the other two. The table gives $0.089/(0.028+0.019)=1.894$. Even allowing each printed value to move by .0005, the maximum is
+\[
+         \frac{.0895}{.0275+.0185}=1.946.
+\]
+Rounding alone cannot reproduce that description. Ratios to small, uncertain estimates are unstable and these limits cover printing precision only. The direct differences remain the more informative comparisons.
+
+\sub{Could all three reported tests be compatible?}
+Let $h_1,h_2,h_3$ be the standard errors in the last column before rounding. With $s_W$ the marginal error of the paid coefficient, expanding variances gives
+\[
+        2\,\mathrm{Cov}(C,U)=h_3^2-h_1^2-h_2^2+s_W^2.
+\]
+For this calculation letters denote estimates. The three implied correlations are .743 for $W,C$, .742 for $W,U$ and .701 for $C,U$. The matrix is positive definite with determinant .179. A common covariance is possible under this diagnostic.
+
+\statement{No interaction claim}{A positive $W-C-U$ does not show that pay and activity reinforce each other. The reported comparison is imprecise. The four assignments also differ in contingency, timing and the meaning of payment, so they need not implement a clean factorial decomposition.}
+
+\page{Follow the household across time}
+
+\sub{Whose gain?}
+The partner analysis of the later Bangladesh experiment focuses on 1,080 households in the paid and comparison groups. It reports gains for women assigned the job, without a detectable gain for their husbands. When men receive the job, both partners improve. A later choice more than a year on suggests that exposure to women's employment makes a household more willing to select a woman for a subsequent offer \src{HH}. Survey selection, both partners' initial willingness and local norms limit transfer. A short-run household sum could conceal long-run changes in opportunities or autonomy.
+
+\sub{Cash can help without a job}
+In rural Kenya a randomised unconditional transfer improved psychological well-being, with no detected overall change in cortisol. The published correction affects multiple-testing calculations, spillover weighting and the treatment of missing outcomes. We use the qualitative direct comparison and make no inference from the affected tables \src{KE}. In a US trial, 1,000 adults received \$1,000 a month and 2,000 received \$50 for three years. An August 2026 revision reports early improvements in stress and food security, no improvement in mental health after the first year and no detected child-health effect \src{US}. The timing and comparator matter.
+
+A Finnish register study reports an 8--11\% reduction in psychotropic medication use alongside higher income \src{FR}. Prescribing reflects access and treatment decisions as well as need. Administrative ascertainment avoids telephone response selection for this measure. It cannot validate a survey estimate of trust. A German panel links involuntary job loss to lower \emph{interpersonal} trust \src{DE}. That is another outcome again.
+
+\sub{Effects across generations}
+A metropolitan Brazilian panel from 1982--99 links unemployment of a male household head to children's entry into work, leaving school and failure to advance a grade \src{BR}. In Canadian linked records, boys aged 10--14 exposed to paternal displacement around 1980--82 earned about 9\% less as adults than comparison sons. The findings were concentrated among low-income families \src{CA}. The estimate is a difference in subsequent earnings. It neither identifies a rank mobility elasticity nor describes daughters or all cohorts.
+
+A Norwegian closure study reports adverse school outcomes after paternal exposure and little clear evidence for maternal exposure \src{NO}. In Swedish matched registers, paternal effects were limited while some adverse education and early adult outcomes followed maternal job loss. The child-health evidence was weak \src{SE}. Closures can affect neighbours and local schools, parents can sort into vulnerable firms and comparison jobs can disappear. Cross-country differences cannot isolate insurance generosity by subtraction.
+
+\statement{Limits of transport}{These studies identify margins to measure. None tells us how an AI-driven change in job opportunities would alter household roles, trust in government or intergenerational mobility worldwide.}
+
+\page{The price of adding a role}
+
+A government considering a new voluntary offer on top of an income floor needs a comparison at the same budget. The following is an accounting model. Its inputs have no empirical calibration to the trials.
+
+Consider $N$ eligible people, a fixed funding envelope $B$, and total spending $F$ on the existing floor. Let $k$ be the cost per eligible person to offer places, including fixed costs spread across this cohort. A fraction $q$ participates at average wage payment $w$, with supervision and accommodation cost $v$ per participant. Only receipts $j$ that are collectible by the payment date can offset the financing need. Cash delivery costs a fraction $\lambda$ of payments. Assume nonnegative incremental costs and no further cash set-up charge.
+
+\begin{align*}
+  \text{Cost per eligible person of access}\quad K &= k+q(w+v-j),\\
+  \text{Feasibility}\quad NK &\le B-F,\\
+  \text{Equal-cost cash per eligible person}\quad c_B &= K/(1+\lambda).
+\end{align*}
+Matching the average wage instead gives $c_R=qw$. When the role offer is feasible, the difference between these two cash comparators is
+\[
+   c_B-c_R=\frac{k+q(v-j-\lambda w)}{1+\lambda}.
+\]
+If supervision is expensive, the cash alternative can exceed average wages. If output earns receipts quickly or cash distribution is expensive the inequality may reverse. For $q=0$ an unused offer can still consume $k$. Even when the two cash amounts agree, equal payments to everyone insure a different risk from wages paid only to participants.
+
+\sub{Avoid double counting}
+A public payment is a receipt to the household and an outlay to the budget. Private time costs, lost care and other displaced work belong in a household and social evaluation. Marketable output may be valuable before it generates revenue. Counting both gross output and its sale receipts as separate real gains would duplicate value. If the state cannot collect those receipts by the wage deadline, it must finance the interim gap.
+
+\sub{Connections within the series}
+WP06's coverage study asks who qualifies for relief. WP08-B asks when institutions can deliver or finance it. WP08-A examines the allocation of limited resources once available. Here even a funded payment to the right person leaves open what it replaces. Each question requires its own evidence. No synthetic score or programme coefficient is transferred across these studies.
+
+\statement{Normative choice}{A decision that gives priority to the worst-off, to autonomy or to preserving care can rank the same outcomes differently from one that maximises the average psychosocial index. An offer advantage alone gives no welfare case for penalties on people who decline.}
+
+\page{A test that would change the recommendation}
+
+Start with people whose jobs or task bundles have changed. Document the timing and source of each change, including whether a technology was adopted. Keep people who lost hours or left the labour force in scope. Track contractors and unpaid carers separately. Recruitment after displacement cannot estimate the effect of adoption on the original workforce. For that, one would need pre-adoption cohorts and a credible comparison path.
+
+\sub{Make the cash and role margins observable}
+Retain existing entitlements. Where ethical, randomise an extra unconditional income floor and access to a voluntary paid role independently. Include a cash increment within each floor level equal to the expected incremental public cost of access. If resources allow, add a second cash arm matching expected wages. Set the amounts from a pilot before allocation, specify how actual delivery costs will be audited and report budget deviations. An offer should carry no loss of benefits for declining.
+
+\tcaption{Evidence that could reverse a policy inference}
+\begin{tabularx}{\linewidth}{@{}L{.30\linewidth}Y@{}}
+\toprule
+Observation & Implication for that setting\\
+\midrule
+A precise small offer effect on top of the floor despite high take-up & Challenges a large incremental benefit of access. The design needs a justified smallest important effect to interpret a narrow interval.\\[4pt]
+A durable gain for cash alone & Weakens the case that paid activity is necessary for this outcome. It does not settle the value of choice.\\[4pt]
+A role beats matched earnings but loses to equal spending & Implementation absorbs enough resources to alter the practical comparison.\\[4pt]
+Workers improve while partners, carers or neighbours lose & A participant-only evaluation is insufficient. Report who bears the cost before aggregating.\\
+\bottomrule
+\end{tabularx}
+
+\sub{Measure selection as an outcome}
+Choose a validated distress measure and horizon in advance. Record hours, control over tasks, care, status, institutional and interpersonal trust separately. Test translation and scale comparability. Retain assigned groups for inference. Report payment histories, refusals, eligibility losses and responses item by item. Randomly sample initial nonrespondents for funded, intensive follow-up. Track outcome changes after payments end.
+
+Where spillovers are plausible, randomise offer saturation across localities and measure outcomes for nonrecipients. Use design-based inference at the correct assignment levels, allow for attrition and multiple comparisons, and power for a meaningful effect using observed cluster variation. Longitudinal family linkage requires separate consent and safeguards.
+
+\statement{Decision today}{The evidence warrants testing a voluntary paid option against cash under a shared guarantee. It leaves the scale, duration and financing of any expansion open. A permanent work condition would require an entirely different justification.}
+
+\appendix
+\page{Source guide and study families}
+\sub{Finland}
+\Source{FI}{Kangas, Jauhiainen, Simanainen and Ylikännö, eds. (2019). \href{https://julkaisut.valtioneuvosto.fi/server/api/core/bitstreams/f2041c17-878d-490c-8c5f-f12ab5cbd70b/content}{\emph{The Basic Income Experiment 2017--2018 in Finland. Preliminary Results}}. Ministry of Social Affairs and Health, 2019:9. Sampling and Table 1, pp.~9--10. Table 5 and discussion, pp.~19--20.}
+\Source{FS}{Social Insurance Institution of Finland, Kela (2021). \href{https://doi.org/10.60686/t-fsd3488}{\emph{Basic Income Experiment Survey 2018}}. Version 1.0, 11 February. Finnish Social Science Data Archive. Public sampling and weighting descriptions, unweighted variable frequencies TYYPPI, Q29\_4, Q29\_2 and Q28. Only public metadata used.}
+\Source{FT}{Alonso de Andrade, Ylikännö and Kangas. \href{https://doi.org/10.1515/bis-2021-0004}{Increased trust in the Finnish UBI experiment}. \emph{Basic Income Studies}. Data and methods, Table 1 and Appendix A1. Survey weighting and benefit design.}
+\Source{FR}{Hämäläinen, Simanainen and Verho (2025). \href{https://doi.org/10.1016/j.jpubeco.2025.105480}{Health effects of cash transfers}. \emph{Journal of Public Economics}. Register outcomes as reported in the \href{https://tietotarjotin.fi/en/publication/1296603/health-effects-of-cash-transfers-evidence-from-the-finnish-basic-income-experiment}{Kela abstract}. Same Finnish assignment.}
+
+\sub{Bangladesh}
+\Source{BD}{Hussam, Kelley, Lane and Zahra (2022). \href{https://doi.org/10.1257/aer.20211616}{The psychosocial value of employment}. \emph{American Economic Review} 112, 3694--3724. Design and payment rules, pp.~3702--05. Table 2, p.~3708. Follow-up, Figure 4, Table 4 and footnote 15. Also \href{https://documents1.worldbank.org/curated/en/099322308162234611/pdf/IDU0cdafc33f03b6b048b2083ba08812deb8d85f.pdf}{World Bank WPS 10138}, Table 2. Authors report AEA trial 0006000.}
+\Source{HW}{Hsu, Hussam, Kelley and Lane (2026). \href{https://www.gregoryvlane.com/pdfs/Work_Companion.pdf}{\emph{Is it All About the Work?}} Draft of 10 March, Sections 3--5, footnote 1, Tables 1--3 and A3. Authors report AEA trial 0011056. Calculations use the printed first column of Table 3.}
+\Source{HH}{Hsu, Hussam, Kelley and Lane (2026). \href{https://www.hbs.edu/ris/Publication\%20Files/Household_at_Work_Feb2026_63e110c2-d87e-4c0c-a948-aa2520f73db8.pdf}{\emph{Household Preferences for Women's Employment}}. Draft of 10 February, abstract, sampling and assignment. Shares trial 0011056 with HW.}
+
+\sub{What can be audited}
+The accompanying source ledger gives edition-specific links, searches, funding and limitations. The calculation package includes the original design, the added protocols, the relevant input values, exact endpoint distributions and independent arithmetic checks. The checks start from public figures. They do not reproduce the authors' regressions or recover confidential records.
+
+\clearpage
+\section{Contrary evidence and methods}
+\sub{Cash, time and trust}
+\Source{KE}{Haushofer and Shapiro (2016). \href{https://doi.org/10.1093/qje/qjw025}{The short-term impact of unconditional cash transfers to the poor}. \emph{Quarterly Journal of Economics} 131, 1973--2042. Abstract, disclosures and \href{https://doi.org/10.1093/qje/qjx039}{2017 correction}, 132, 2057--60. Rural Kenya.}
+\Source{US}{Miller, Rhodes, Bartik, Broockman, Krause and Vivalt. \href{https://doi.org/10.3386/w32711}{Does income affect health?} NBER Working Paper 32711, August 2026 revision. Abstract, intervention period and reported health findings.}
+\Source{DE}{Friehe and Marcus (2021). \href{https://doi.org/10.1016/j.joep.2021.102369}{Lost job, lost trust?} \emph{Journal of Economic Psychology}. German panel. Interpersonal trust.}
+
+\sub{Parental displacement and children}
+\Source{BR}{Duryea, Lam and Levison (2007). \href{https://doi.org/10.1016/j.jdeveco.2006.11.004}{Effects of economic shocks on children's employment and schooling in Brazil}. \emph{Journal of Development Economics}. Abstract. Changes in schooling and work in short metropolitan panels.}
+\Source{CA}{Oreopoulos, Page and Stevens (2008). \href{https://mepage.faculty.ucdavis.edu/wp-content/uploads/sites/756/2022/08/the-intergenerational-effects-of-worker-displacement.pdf}{The intergenerational effects of worker displacement}. \emph{Journal of Labor Economics} 26(3). Abstract and \href{https://poverty.ucdavis.edu/sites/main/files/file-attachments/stevens_2008jole_finalman.pdf}{author manuscript}, sample definition. Canadian fathers and sons.}
+\Source{NO}{Rege, Telle and Votruba (2011). \href{https://doi.org/10.1093/restud/rdr002}{Parental job loss and children's school performance}. \emph{Review of Economic Studies}. Abstract, p.~1462. Norway.}
+\Source{SE}{Mörk, Sjögren and Svaleryd (2020). \href{https://doi.org/10.1016/j.labeco.2020.101911}{Consequences of parental job loss on the family environment and on human capital formation}. \emph{Labour Economics}. Abstract and highlights. Sweden.}
+
+\sub{Methods and scope}
+\Source{HM}{Horowitz and Manski (1997). \href{https://ideas.repec.org/p/uia/iowaec/97-16.html}{Nonparametric analysis of randomized experiments with missing covariate and outcome data}. Iowa working paper 97-16. Background on completing missing outcomes under weak restrictions.}
+\Source{LEE}{Lee (2009). \href{https://doi.org/10.1111/j.1467-937X.2009.00536.x}{Training, wages, and sample selection}. \emph{Review of Economic Studies} 76, 1071--1102. Trimming with selective observation.}
+\Source{POP}{Popescu (2005). \href{https://doi.org/10.1287/moor.1040.0137}{A semidefinite programming approach to optimal-moment bounds for convex classes of distributions}. \emph{Mathematics of Operations Research} 30, 632--57. Background on bounds subject to moment constraints.}
+
+\minor{The integer construction in this paper is self-contained. We make no priority claim. Results are sharp for the specified populations and restrictions only. External review of the source interpretation, proofs and suitability for policy remains outstanding.}
+
+\page{Causal structure and limits on transport}
+
+\sub{Assignment, behaviour and measurement}
+Let $Z$ be assignment, $M$ the bundle of actual payments, tasks and scrutiny, and $Y$ an outcome just before the survey. $U$ stands for baseline conditions, including prior distress, stable contact details and willingness to engage. $R$ means that a rating is obtained. Dashed arrows allow the outcome or knowledge of assignment itself to affect response.
+
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\sffamily\small,align=center},box/.style={fill=fog,text=ink,rounded corners=1.2pt,minimum width=2.7cm,minimum height=.98cm},cause/.style={-Stealth,thick,color=sea},risk/.style={-Stealth,dashed,thick,color=coral}]
+\node[box] (Z) at (0,0) {Assignment $Z$};
+\node[box] (M) at (4,0) {Programme $M$};
+\node[box] (Y) at (8,0) {Outcome $Y$};
+\node[box] (R) at (12,0) {Response $R$};
+\node[box] (U) at (4,2) {Prior conditions $U$};
+\draw[cause] (Z)--(M);
+\draw[cause] (U)--(M);
+\draw[cause] (U) -- (Y);
+\draw[cause] (U.east) -| (R.north);
+\draw[cause] (M)--(Y);
+\draw[risk] (Y)--(R);
+\draw[risk] (Z.south) -- ++(0,-.50) -| (R.south);
+\end{tikzpicture}
+\captionof{figure}{A possible response process within a fixed eligible cohort}
+\end{center}
+
+If $Z$ is random, $Z$ and $U$ may be independent at assignment. Restricting the analysis to $R=1$ can create an association even when $Y$ has no treatment effect. Reaching the telephone, completing the interview, answering an item and being released for reuse each provide another possible selection stage. Neither the response model nor the diagram requires that all these paths operate.
+
+\sub{Beyond one participant}
+In locality $\ell$, offers to others can change both the tasks available and wages at date $t$. A participant's time use can change a partner's care burden, affecting the partner's later job search and household income. A simple ordering is
+\[
+ \text{local offer density}_t\ \longrightarrow\
+ \text{work and care}_t\ \longrightarrow\
+ \text{partner search}_{t+1}\ \longrightarrow\
+ \text{income}_{t+2}.
+\]
+Outcomes then feed back into future take-up. Announced adoption or future compensation can change behaviour even before an offer takes effect. Controlling for contemporaneous time use or income in estimating the total offer effect could remove part of that response.
+
+\sub{What faster displacement changes}
+More people needing work at once can raise competition for tasks, lower the ratio of supervisors to participants and reduce the value of a credential. A thinner rollout can also delay support for the first people displaced. No intervention above randomised the speed of a technical transition. Their estimates supply neither a twelve-versus-sixty-month comparison nor an elasticity for that experiment. The useful evidence would compare fixed cohorts before announcements and report eligibility, programme quality and outcomes by saturation and calendar time.
+
+\end{document}

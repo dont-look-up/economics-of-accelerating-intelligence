@@ -1,0 +1,104 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,booktabs,microtype}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\raggedbottom
+\begin{document}
+{\small THE ECONOMICS OF ACCELERATING INTELLIGENCE \hfill WP08-S}\par
+\section*{What would a cash payment replace?}
+\textit{Participation, trust and family outcomes after work changes}\\
+Internal research draft, 14 December 2026. Targeted cross-study comparison and independent arithmetic on published moments.
+
+\textbf{Abstract.} A household can recover its lost income while losing routine, recognition or social contact. Equally, a transfer may relieve distress without a job requirement. We examine which contrasts are informative about these competing possibilities. In a Finnish experiment, the reported respondent gap in trust in politicians is 0.48 on a ten-point span. Under an explicit interview-frame interpretation, opposing departures of 0.324 points among nonrespondents suffice to erase the gap. A published denominator discrepancy limits inference. An eight-week Bangladesh experiment supplies a more direct comparison of a paid role and a similar cash amount. Its psychosocial index favors work, but two separate outcomes do not distinguish the arms precisely. Neither design identifies welfare after permanent automation.
+
+\section{Separate the policy questions}
+
+Write $Y_t(c,a,s)$ for an outcome at time $t$ under disposable resources $c$, a role $a$ and administrative conditions $s$. Assigning a transfer changes resources, reporting obligations and potentially time use. An offered job changes expected resources, but also income risk, duties, recognition, social contact and time costs. Holding the expected transfer fixed does not fix consumption or the experience of receiving payment. A factory closure is a third intervention, potentially affecting the entire neighborhood.
+
+Three comparisons would be useful: cash versus the existing safety net, an optional paid role versus comparable cash, and a transfer plus an optional role versus the transfer alone. A preference for one comparison does not imply the same ranking in the others. The last contrast would allow the most direct test of the additional value of access to activity after income insurance. None of the evidence below identifies it generally.
+
+We selected studies after seeing their direction and froze the following calculations before local computation. The primary audit examines trust in politicians in the Finnish survey. The second reconstructs a direct comparison often unavailable in studies of work. Sources and study-family relationships are in the companion ledger. No statistical pooling, ex ante hypothesis test or systematic-review coverage is claimed.
+
+\section{Finland: the response process is part of the estimate}
+
+Finland replaced a flat unemployment benefit with a basic payment for 2,000 randomly selected unemployed people in 2017--18. Recipients could still claim supplements and comply with obligations. This program bundled changes in resources and eligibility. The preliminary government report [FI] describes the late-2018 phone survey. Its Table 1 lists 586 successful interviews among 1,869 persons reached in the treatment arm and 1,047 among 5,161 controls. Direct division gives 31.35\% and 20.29\%. The reported Table 5 means for trust in politicians are 4.28 and 3.80 on a 0--10 scale.
+
+\textbf{An unresolved denominator.} The text preceding Table 1 describes intended samples of 2,000 and 5,000. The number of controls listed as reached exceeds that target. The later trust study [FT] repeats both figures and explicitly discusses weighting. Neither arithmetic nor the later press release [FG] reconciles those stages. We treat Table 1 as a hypothetical reporting frame. Table 5 gives no arm-specific item denominators. The calculations assume full item completion and that the means can be treated as unweighted respondent means in those frames. If those assumptions fail, the survey-weighted response masses and item-specific tabulations are required. No population effect is recovered here.
+
+\subsection*{2.1 A transparent tipping calculation}
+Let $a,b$ be the two respondent means, $r,s$ their response shares and $u,v$ the corresponding missing-outcome means. The completed-frame contrast is
+\[
+D=ra+(1-r)u-sb-(1-s)v.
+\]
+Support alone gives $ra-sb-10(1-s)\le D\le ra-sb+10(1-r)$. Each endpoint follows by assigning the extreme missing scores. These are bounds on a descriptive difference conditional on the reporting frame. Selection into that frame may itself depend on treatment.
+
+Suppose $|u-a|,|v-b|\le d$. Before support binds the smallest possible difference is $a-b-(2-r-s)d$. Its zero is $d^*=(a-b)/(2-r-s)$. All three displayed thresholds are interior. A different restriction, $u-a=v-b=d$, gives $D=a-b+(s-r)d$. Under it, only a large \emph{positive} common shift can erase the politician-trust contrast. Equal shifts and equal missing means are different restrictions.
+\begin{center}\small
+\begin{tabular}{lrrrr}
+\toprule
+Trust measure&Observed gap&Support range&Opposing $d^*$&Common shift to zero\\
+\midrule
+Politicians&0.48&$[-7.40,7.44]$&0.324&4.337\\
+Legal system&0.32&$[-7.17,7.66]$&0.216&2.892\\
+Other people&0.38&$[-7.15,7.68]$&0.256&Infeasible\\
+\bottomrule
+\end{tabular}
+\end{center}
+For politicians, restricting each departure to a quarter point leaves at least 0.109 points. A third of a point allows $-0.015$. If each respondent mean was rounded to the nearest hundredth, the break-even bound ranges from 0.317 to 0.330. Assuming a further 5\% of interviews in each arm lacked the item gives 0.318. Substituting planned sample counts gives 0.321. These last two are separate scenarios. Equal missing means in both arms would yield zero at 5.160, because more outcomes are missing in the control arm. These alternatives demonstrate how much depends on the structure of selection. None estimates actual selection.
+
+\subsection*{2.2 Precision and identification}
+Combining the reported respondent standard deviations with complete interview counts gives the illustrative standard error $\sqrt{2.70^2/586+2.69^2/1047}=0.139$. This assumes independent unweighted samples and complete items. It does not reconstruct the published test. A small standard error for a respondent difference and large uncertainty about whose responses are observed are compatible. Randomization protects comparisons at assignment, not comparisons conditional on answering. Administrative linkage and an intensive probability sample of initial nonrespondents would be more informative than a more precise estimate among the original respondents.
+
+A register study of the same experiment [FR] reports an 8--11\% reduction in psychotropic drug use and no detectable effects on other health outcomes outside the reported mental-health findings. Prescription use reflects need, access and care choices. Registry outcomes avoid phone nonresponse but cannot verify the trust claim. The study also reports income gains and continued benefit claims. Treating the observed change as an effect solely of reduced bureaucracy would require a separate source of variation.
+
+\section{Bangladesh: the strongest direct comparison}
+
+Hussam et al. [BD] randomized 149 blocks across three Rohingya refugee camps. Five participants per block gave 745 people. Thirty-three blocks received a small survey payment, 33 received cash and 83 were offered work. The eight-week cash arm paid 450 taka weekly. Work paid 150 per day for an average of three days weekly. The relevant comparison is assignment to these packages at equal average payment. It is not a test of mandatory work as a condition of basic support.
+
+The World Bank working paper's Table 2 uses 726 observations, 19 fewer than baseline. Table A1 reports little difference in attrition across arms. This does not establish missingness independent of outcomes. Nor do we equate all 19 exclusions with pure attrition. Estimates adjust for baseline outcomes, fixed effects and covariates, with block-clustered standard errors. The index combines seven measures by inverse covariance weighting. A raw-score missingness bound from Finland would not apply to these adjusted estimates.
+
+\subsection*{3.1 An audit of the work-minus-cash contrast}
+In Table 2, column 1, coefficients against the same low-payment group are 0.211 and 0.056. Subtraction gives 0.155 index units. Allowing half a last digit on each gives [0.154, 0.156]. With marginal standard errors $s_W=0.041$ and $s_C=0.050$ and error correlation $\rho$, the contrast has variance
+\[
+s_W^2+s_C^2-2\rho s_Ws_C.
+\]
+The two marginal errors alone permit a standard error from 0.009 to 0.091. The widest normal diagnostic using those rounded margins spans $[-0.023,0.333]$. For a positive difference $g$, its lower endpoint exceeds zero when
+\[
+\rho>\{s_W^2+s_C^2-(g/1.96)^2\}/(2s_Ws_C).
+\]
+For the index the threshold is $-0.506$. This is an information check for a reader with marginal errors only. The authors have more information. Their joint test directly rejects equality for the index, with a reported value rounded to 0.000. Treating this as zero probability, or discarding their test in favor of a hypothetical covariance, would each be erroneous.
+\begin{center}\small
+\begin{tabular}{lrrr}
+\toprule
+Component&Work minus cash&Reported equality $p$&Reported adjusted $q$\\
+\midrule
+Life satisfaction&0.064&0.326&0.103\\
+Sociability&0.088&0.292&0.103\\
+Self-worth&0.227&0.002&0.013\\
+\bottomrule
+\end{tabular}
+\end{center}
+The component choices were informed by the reported results. Self-worth is compatible with a contribution from perceived status. It does not identify mediation by status. Neither of the other two comparisons establishes equivalence. Limited employment opportunities, role visibility and the value of scarce tasks restrict transfer to ordinary labor markets. The six-week follow-up [BD, Appendix Table A4 and discussion] allows investigation of short persistence, far short of a permanent loss of work.
+
+\section{Evidence that limits a ranking}
+
+\textbf{Cash can matter.} In rural Kenya, Haushofer and Shapiro [KE] randomized unconditional cash at village and household levels. Psychological well-being improved, with no detectable overall cortisol response. This supports a cash channel even without paid activity and illustrates disagreement between subjective and biological outcomes. It does not estimate an equal-budget work alternative. An author co-founded the implementing organization, a disclosed relationship relevant for scrutiny of independent replication.
+
+\textbf{Time matters.} In the US trial [US], 1,000 low-income adults aged 21--40 received \$1,000 per month for three years and 2,000 received \$50. The August 2026 working-paper revision reports initial improvements in stress and food security but no sustained mental-health improvement after year one and no measured child-health effect. This conflicts with a simple permanent-benefit story. It does not negate early relief, rule out every small effect, or isolate the effects of abolishing benefit conditions.
+
+\textbf{Family effects are heterogeneous.} A Norwegian closure study [NO] reports worse school performance after paternal exposure and no statistically clear deterioration after maternal exposure. A Swedish study [SE] using matched register histories finds little indication of child-health effects, limited paternal effects and some adverse educational and early adult outcomes following maternal job loss. Parental health and household disruption can worsen even when child outcomes appear buffered. Selection into closing establishments, correlated local shocks, different cohorts and outcome definitions complicate cross-study comparisons. These studies cannot identify the protective effect of a specific national safety net by subtraction.
+
+\textbf{Trust has multiple targets.} The German panel study [DE] associates involuntary job loss with lower interpersonal trust. Its outcome cannot substitute for confidence in politicians, legal institutions or welfare administration. Unmeasured changes in local conditions could affect displacement and trust. Distinct outcomes should remain separate even when their signs align.
+
+\section{A policy test that could change the conclusion}
+
+For a future displacement cohort, randomize an optional paid role and an unconditional supplement independently where ethically permissible, retaining existing entitlements. Also include a pre-specified cash comparison matched to expected program spending including supervision. Separate costs to government from the transfer received and the participant's time cost. The offer contrast, not the difference between takers and non-takers, is primary. Randomize locality saturation when jobs may displace others. Record effects on nonparticipants and informal carers. Never infer that a positive offer effect justifies penalties for nonparticipation.
+
+Select a validated distress measure as primary before recruitment. Record work quality, autonomy, time use, self-worth, social contact, institutional trust, family outcomes and administrative care separately. Assess persistence after payments end. Pilot translations and test measurement comparability. Use treatment-blind outcome assessment where possible, design-based clustered inference, multiplicity control and a funded plan for attrition follow-up. Power the trial for a justified minimum effect using actual cluster variation before launch.
+
+A precise null for the added role despite high take-up would weaken the case for a large incremental participation benefit in that setting. A durable improvement with cash alone would challenge necessity of paid employment. Harm from the offered role, displaced informal care or spillovers onto other jobseekers would change the ranking even if earnings rose. No scalar welfare ranking follows without weights on these outcomes and a budget constraint. No coefficient here measures AI-induced displacement.
+
+\section*{Source key}
+\small
+FI: Kangas et al., eds. (2019), Finnish Ministry report 2019:9, pp.~9--10 and 18--19. FT: \href{https://doi.org/10.1515/bis-2021-0004}{Basic Income Studies, survey methods}. FG: Finnish Government, 6 May 2020. FR: \href{https://doi.org/10.1016/j.jpubeco.2025.105480}{H\"am\"al\"ainen et al. (2025)}. BD: Hussam et al., World Bank WPS 10138, Tables 1, 2, A1 and A4, also \href{https://doi.org/10.1257/aer.20211616}{AER (2022)}. KE: \href{https://doi.org/10.1093/qje/qjw025}{Haushofer and Shapiro (2016)}. US: \href{https://doi.org/10.3386/w32711}{Miller et al., NBER 32711}. NO: \href{https://doi.org/10.1093/restud/rdr002}{Rege et al. (2011)}. SE: \href{https://doi.org/10.1016/j.labeco.2020.101911}{M\"ork et al. (2020)}. DE: \href{https://doi.org/10.1016/j.joep.2021.102369}{Friehe and Marcus (2021)}. Full locators and conflicts in evidence.md. AI-assisted draft with no external review.
+\end{document}

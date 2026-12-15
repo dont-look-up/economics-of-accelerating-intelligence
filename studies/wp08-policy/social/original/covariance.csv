@@ -1,0 +1,5 @@
+outcome,difference,round_low,round_high,se_min,se_max,rho_cut,worst_normal_low,worst_normal_high
+psychosocial,0.155,0.154,0.156,0.009,0.091,-0.50558649,-0.02336,0.33336
+life_satisfaction,0.064,0.063,0.065,0.011,0.157,0.92292707,-0.24372,0.37172
+sociability,0.088,0.087,0.089,0.017,0.179,0.89123036,-0.26284,0.43884
+self_worth,0.227,0.226,0.228,0.008,0.172,0.09556765,-0.11012,0.56412

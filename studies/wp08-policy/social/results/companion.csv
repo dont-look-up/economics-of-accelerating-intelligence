@@ -1,0 +1,2 @@
+work_cash,work_unpaid,work_sum,work_cash_ratio,work_unpaid_ratio,work_sum_ratio,work_cash_ratio_lo,work_cash_ratio_hi,work_sum_ratio_lo,work_sum_ratio_hi,work_cash_se,work_unpaid_se,work_sum_se,rho_wc,rho_wu,rho_cu,determinant
+0.061000000,0.070000000,0.042000000,3.178571429,4.684210526,1.893617021,3.105263158,3.254545455,1.843750000,1.945652174,0.022619030,0.022652019,0.038715989,0.742630798,0.741878049,0.700777996,0.179202002

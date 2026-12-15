@@ -1,0 +1,31 @@
+boundary | -1 | 0 | 24
+sweep | -1 | 0.000000000000 | events | 24 | union | 24 | simultaneous | 24 | first maximizing absolute-parameter interval | 0.979046792607 | 1.000000000000
+sweep | -1 | 0.000000001000 | events | 24 | union | 24 | simultaneous | 24 | first maximizing absolute-parameter interval | 0.979046821099 | 1.000000000000
+extra on this half | -1
+threshold event | -1 | 2013-03 | 0.008170877380 | 0.008170877409
+threshold event | -1 | 1999-05 | 0.054176017788 | 0.054176017817
+threshold event | -1 | 1995-01 | 0.090272977628 | 0.090272977657
+threshold event | -1 | 1995-02 | 0.111622675671 | 0.111622675700
+threshold event | -1 | 2015-09 | 0.246543114830 | 0.246543114859
+threshold event | -1 | 2013-02 | 0.268827891705 | 0.268827891734
+threshold event | -1 | 2015-11 | 0.292359091603 | 0.292359091633
+threshold event | -1 | 2015-10 | 0.327892726084 | 0.327892726113
+threshold event | -1 | 2015-08 | 0.339562160749 | 0.339562160778
+threshold event | -1 | 2015-07 | 0.364764381084 | 0.364764381113
+threshold event | -1 | 2013-09 | 0.406433249183 | 0.406433249213
+threshold event | -1 | 2006-01 | 0.492139888753 | 0.492139888782
+threshold event | -1 | 2011-06 | 0.513134856679 | 0.513134856708
+threshold event | -1 | 2015-06 | 0.525910982746 | 0.525910982775
+threshold event | -1 | 2013-01 | 0.598370156396 | 0.598370156426
+threshold event | -1 | 2013-12 | 0.631624543574 | 0.631624543603
+threshold event | -1 | 2001-10 | 0.724310657650 | 0.724310657679
+threshold event | -1 | 2015-05 | 0.727502336260 | 0.727502336289
+threshold event | -1 | 1999-06 | 0.782212938473 | 0.782212938502
+threshold event | -1 | 2012-09 | 0.802506865642 | 0.802506865672
+threshold event | -1 | 2013-10 | 0.815561668918 | 0.815561668947
+threshold event | -1 | 2011-05 | 0.880763279623 | 0.880763279652
+threshold event | -1 | 2012-10 | 0.885152893257 | 0.885152893286
+threshold event | -1 | 2011-03 | 0.979046821070 | 0.979046821099
+boundary | 1 | 23 | 73
+all 60 immediately reemployed | 1995-01 | 1996-11
+sweep | 1 | 0.000000000000 | events | 94 | union | 90 | simultaneous | 86 | first maximizing absolute-parameter interval | 0.975462454982 | 1.000000000000

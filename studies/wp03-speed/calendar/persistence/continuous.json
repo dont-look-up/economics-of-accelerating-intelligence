@@ -1,0 +1,119 @@
+{
+  "degree": 59,
+  "depth": 35,
+  "coefficient_scale": 60000000000000000000000000,
+  "max_scaled_width": 45817,
+  "strict": {
+    "sides": [
+      {
+        "side": -1,
+        "interior_roots": 24,
+        "endpoint_contacts": 0,
+        "ever": 24,
+        "clusters": [],
+        "simultaneous": 24,
+        "witness": -0.9895233963034116,
+        "interval": [
+          -1.0,
+          -0.9790467926068231
+        ]
+      },
+      {
+        "side": 1,
+        "interior_roots": 94,
+        "endpoint_contacts": 23,
+        "ever": 90,
+        "clusters": [],
+        "simultaneous": 86,
+        "witness": 0.9877312274911674,
+        "interval": [
+          0.9754624549823347,
+          1.0
+        ]
+      }
+    ],
+    "union": 106,
+    "simultaneous": 86
+  },
+  "tolerance": {
+    "sides": [
+      {
+        "side": -1,
+        "interior_roots": 24,
+        "endpoint_contacts": 0,
+        "ever": 24,
+        "clusters": [],
+        "simultaneous": 24,
+        "witness": -0.9895234105497366,
+        "interval": [
+          -1.0,
+          -0.9790468210994732
+        ]
+      },
+      {
+        "side": 1,
+        "interior_roots": 107,
+        "endpoint_contacts": 0,
+        "ever": 90,
+        "clusters": [
+          [
+            34359738132,
+            34359738133,
+            [
+              "1995-11",
+              "1995-12"
+            ]
+          ],
+          [
+            34359738260,
+            34359738262,
+            [
+              "1995-03",
+              "1995-05"
+            ]
+          ]
+        ],
+        "simultaneous": 86,
+        "witness": 0.9877312017779332,
+        "interval": [
+          0.9754624565248378,
+          0.9999999470310286
+        ]
+      }
+    ],
+    "union": 106,
+    "simultaneous": 86
+  },
+  "material": {
+    "sides": [
+      {
+        "side": -1,
+        "interior_roots": 2,
+        "endpoint_contacts": 0,
+        "ever": 2,
+        "clusters": [],
+        "simultaneous": 2,
+        "witness": -0.9952449213160435,
+        "interval": [
+          -1.0,
+          -0.990489842632087
+        ]
+      },
+      {
+        "side": 1,
+        "interior_roots": 33,
+        "endpoint_contacts": 0,
+        "ever": 33,
+        "clusters": [],
+        "simultaneous": 33,
+        "witness": 0.9460329235007521,
+        "interval": [
+          0.8920658470015042,
+          1.0
+        ]
+      }
+    ],
+    "union": 35,
+    "simultaneous": 33
+  }
+}

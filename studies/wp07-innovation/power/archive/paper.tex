@@ -1,0 +1,116 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,booktabs}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\newcommand{\hd}[1]{\textbf{#1}\quad}
+\begin{document}
+{\small ECONOMICS OF ACCELERATING INTELLIGENCE\hfill WP07-D / WP05 companion\\
+Physical infrastructure \hfill Research note, 14 December 2026}
+\section*{Can a data-centre workload fit the grid?}
+{\large What electricity totals can rule out in Ireland and Singapore}
+
+\hd{Question} Suppose a planner knows electricity use over a year and can arrange to send some work abroad. Can the planner guarantee that an instantaneous limit on domestic draw will hold? We separate three distinct claims. An observed energy total can refute a proposed power ceiling. A planner may find some load path consistent with that total and a lower ceiling after moving work. That still leaves open whether every admissible path fits. The gap between the last two statements is measurable, even if the host offers substantial spare energy.
+
+\hd{Main result} Ireland's 2025 national data-centre meter total alone permits a flat 900 MW envelope. Its final quarter excludes it under standard calendar conventions. A second audit asks whether a facility at the scale of Singapore's planned Jurong Island park could have served the country's entire reported 2024 data-centre energy requirement. Even continuous operation falls short by about 0.35 TWh. Both tests are retrospective counterfactuals chosen after inspecting the data. Neither cap represents an observed government restriction.
+
+Allowing instantaneous relocation gives zero minimum unserved load in both examples under explicit, hypothetical assumptions. With exactly the same total work and available host energy, coincidence risk can leave up to 244 GWh of source-equivalent work unserved in the Irish quarter and 973 GWh in the Singapore year. These are sharp mathematical endpoints under a deliberately permissive model. No probabilities attach to them.
+
+\subsection*{What is observed?}
+\hd{Ireland} CSO [I], table 2, reports 7,663 GWh in 2025 and 1,991 GWh in October--December. ESB Networks supplies the meter data. CSO identifies likely data-centre meters using several screens including business activity and known operators. Some mixed uses can remain and membership can change when the series is revised. Large energy users have 15-minute monitoring. The aggregate table does not supply their traces or prove a common interval convention across every meter [B]. Our target is electricity recorded on the selected mains meters. On-site generation consumed behind the meter can separate this from total facility electricity.
+
+\hd{Singapore} In an October 2026 parliamentary speech [S, paras.\ 28--29], the ministry gives approximately 6.5 TWh of data-centre electricity use in 2024. The statement supplies no parallel meter methodology. We use its scale without treating it as a harmonised international statistic. The same speech distinguishes 1.6 GW of maximum IT capacity, including 200 MW allocated in a second call, from 700 MW of facility power at Jurong Island, including cooling and other overheads. There is overlap. Adding these numbers double counts projects and mixes units of service. Dividing 2024 average facility load by the later allocated IT figure cannot recover utilisation.
+
+\newpage
+\section*{A sharp test under partial mobility}
+Take a block of $H$ hours with divisible time and no deferral. In each instant let $x\in[0,M]$ be the original electrical draw in MW, with total $E=\int x\,dt$ in MWh. $M>0$ bounds the original load. $C\geq0$ is a proposed new local ceiling. Suppose the original work can be reproduced linearly in source electricity units. At most a share $\rho\in[0,1]$ is immediately movable. Host spare power $b\in[0,B]$ is net of other customers and hardware limitations, with $B>0$. Each source MW moved needs $r>0$ host MW. No storage, start costs or intertemporal effects are allowed. The residual after serving as much as possible is
+\[
+ f(x,b)=[x-C-\min\{\rho x,b/r\}]_+
+ =\max\{0,(1-\rho)x-C,x-C-b/r\}.
+\]
+It is measured in source-equivalent MW. It represents demand left to serve under a hypothetical constraint, never measured outages. Real facility baseloads need an explicit fixed term before interpreting a movable share.
+
+\hd{Proposition} Let $p=E/(HM)$ and $q=\bar b/B$ with $\bar b=H^{-1}\int b\,dt$, both in $[0,1]$. Knowing just these means and support limits, the sharp range of mean residual $R=H^{-1}\int f\,dt$ is
+\[
+ f(pM,qB)\ \le R\ \le
+ (p-w)f(M,0)+w f(M,B),\qquad w=[p+q-1]_+ .
+\]
+If $b$ is known to be constant, the upper endpoint becomes $p f(M,\bar b)$. Without mobility the corresponding energy interval is
+\[
+ \big[\, [E-HC]_+,\quad (E/M)[M-C]_+\,\big].
+\]
+The lower endpoint here needs no finite $M$. A ceiling is compatible with some original path precisely when $E/H\le C$ provided $E/H\le M$.
+
+\hd{Proof} The maximum of affine functions is jointly convex. Jensen's inequality gives the lower bound with equality for constant profiles. For the upper bound replace each load by a split between $0$ and $M$ preserving its mean and keeping the host value fixed. Then split each host value between $0$ and $B$ in the same way. Each split weakly raises expected residual by convexity along that coordinate. Equivalently these are two successive chord inequalities integrated over time. In the resulting four corners the high states have frequencies $p$ and $q$. Their overlap is at least $w$ by inclusion--exclusion. Since $f(0,b)=0$ and $f(M,B)\le f(M,0)$, minimum overlap maximises loss. Place high source load at the start of the block and high host headroom at the end. This realises the bound. Mixing the constant and corner schedules on rescaled subintervals gives every intermediate value. For constant host power only split the source. Setting $\rho=0$ gives the last formula. \hfill$\square$
+
+\hd{Design consequence} With a positive source mean and constant host allowance, guaranteeing all profiles fit requires $C\ge(1-\rho)M$ and $\bar b\ge r[M-C]_+$. If $q<1$, $p>0$ and $M>C$, host downtime can always overlap positive excess for some admissible schedule. No guarantee follows even as $q$ approaches one. The worst-case volume can nevertheless shrink continuously.
+\newpage
+\section*{Two attempts to falsify a ceiling}
+Calculate $H$ from calendar days times 24. Each row uses only that block's energy. The Irish rows are nested, so their loss bounds must never be added. In particular the annual-only lower bound ceases to be sharp once Q4 is known.
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+\toprule
+Block & Hours & GWh & Mean MW & Test MW & Minimum excess GWh\\
+\midrule
+Ireland 2025 & 8,760 & 7,663 & 874.77 & 900 & 0\\
+Ireland Q4 2025 & 2,208 & 1,991 & 901.72 & 900 & 3.80\\
+Singapore 2024 & 8,784 & $\sim$6,500 & $\sim$740 & 700 & $\sim$351.2\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\hd{Ireland} Any ceiling between the annual and quarterly averages, inclusive at the annual end only, passes the annual feasibility test and fails the quarterly one. This describes the entire reversal interval for this pair of observations. The round 900 MW example lies near its upper end. If Q4 had 2,209 hours due to the autumn clock change and 1,990.5 GWh owing to rounding, the excess would still be $1,990.5-0.9(2,209)=2.4$ GWh. Half a GWh is a sensitivity assumption based on the displayed resolution [B]. A timing or classification revision of that remaining size could change the decision. Q4 average bounds the maximum of aggregate draw from below. It need not occur at the national system peak or on the most constrained Dublin circuit.
+
+\hd{Singapore} Even in a leap year the park-scale envelope admits at most $700(8,784)/1,000=6,148.8$ GWh. Taking 6.45 TWh as a lower sensitivity point leaves 301.2 GWh excess. The exact rejection threshold is 6.1488 TWh. The ministry's approximation supplies no formal error interval. All facilities are hypothetically consolidated at the park's power scale with unchanged electricity intensity. This is neither the park's intended remit nor a test of Singapore's national grid adequacy.
+
+\subsection*{What if work moves?}
+For illustration assume $M=C+200$ MW, $\rho=0.20$, $r=1.20$. Compare 100 MW constantly available abroad with the same mean but $B=200$ MW. These are scenario inputs with no implied physical connection between the two countries. For either block, even the highest assumed load could fit if 240 MW were constantly available and enough work were portable. At 900 MW, a 20\% share moves only 180 MW, so the Singapore case would need $\rho\ge 2/9$ as well. The 100 MW case admits a constant schedule serving everything in each block. Yet the following maxima remain.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Upper residual, GWh & No relocation & Constant host & Variable host\\
+\midrule
+Ireland Q4 2025 & 362.0 & 211.2 & 244.3\\
+Singapore 2024 & 1,444.4 & 842.6 & 972.7\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For Ireland the source can run 1,810 hours at 1,100 MW. A host available at 200 MW for the last 1,104 hours overlaps for only 706 hours. Thus $1,104(200)+706(200-200/1.2)$ MWh remains. Stable baseloads, minimum uptime or observed alignment could rule out these extremes. The bounds quantify exactly what is being left unrestricted.
+
+\newpage
+\section*{From a meter to a research constraint}
+\hd{Location matters} EirGrid's transmission statement [D, p.\ 129] identifies greater Dublin as constrained under the direction discussed there and reports connection enquiries ranging from 20 to over 250 MW, mainly data centres. These are expressions of interest. The Dublin cable programme [P, p.\ iv] proposes roughly 50 km of cables in its first phase and a new central substation, also serving broader electrification. The project's 220 kV circuits are specified by voltage. Neither length nor voltage establishes MW of incremental firm headroom. The Irish regulator's December 2025 announcement [R] describes local generation or storage tied to requested maximum import capacity and separate annual renewable requirements for new connections. Installed generation can be unavailable at peak, storage has finite MWh and energy matching over a year leaves hourly coincidence open.
+
+In Virginia, JLARC [V, ch.\ 1] assigns roughly half the state's site count and building area to Loudoun County. Its approximately 5,050 MW statewide figure refers to a 2024 peak forecast made in August 2023. It cannot provide an observed load factor or a local hosting limit. Singapore's minister explicitly considers regional allocation alongside enterprise proximity [S, paras.\ 9--10]. Training runs may be placed elsewhere before starting, yet moving a live, synchronised cluster can be costly. Interactive inference may face latency or data constraints. Batch inference can be mobile. The same $\rho$ for these tasks is an illustrative restriction.
+
+\hd{Two complementary stocks} Let $A$ be usable accelerator packages at a site, $s$ sustained standard jobs per package-hour when active, $u$ the active fraction, $a$ marginal IT MWh per job, $P_0$ fixed IT MW and $d$ facility-to-IT power ratio. With a facility supply bound $G$ and $G\ge dP_0$, the local job rate obeys
+\[
+ J\le\min\{usA,\ (G/d-P_0)/a\}.
+\]
+This linear approximation requires a fixed job definition and compatible time scales. A contracted import right cannot determine $G$ without energisation, other supplies and reliability accounting. A chip order has to reach installation to count in $A$. TSMC's 2025 report [T, U] separates Arizona production milestones, Taiwan expansion plans and packaging qualification. A wafer fab cannot substitute for missing qualified packages, memory, networking and installation. If each system needs $k$ dies and $\ell$ memory stacks, at most $\min\{D/k,N/\ell,L\}$ systems can enter service from $D$ good dies, $N$ stacks and $L$ suitable package slots absent inventories and other constraints. This material balance gives no estimate of supplier throughput.
+
+\hd{Efficiency and rebound} At fixed mix and proportional overhead, let jobs per facility MWh grow by $g$ and job volume by $v$ (both gross factors). Draw scales by $v/g$. Fitting Singapore's mean requires $v/g\le0.9460$ approximately, Ireland's Q4 requires $v/g\le0.9981$. With $g=1.20$ and $v=1.10$ both mean tests pass. With $v=1.25$ neither does. These cases are algebraic alternatives, with no demand elasticity estimated. If only a fraction of original energy is affected the multiplier becomes $1-\alpha+\alpha v/g$ for affected share $\alpha$. Lower energy per token can coexist with longer reasoning traces, more requests and unchanged grid scarcity.
+\newpage
+\section*{What would change the economic conclusion?}
+\hd{WP07-D} A bounded local supply constrains validated research throughput only if useful validation requires a positive amount of that local resource per unit, bypasses are bounded and the jobs actually support research. A useful counterexample is constant power with unbounded jobs per MWh and no other constraint. Another is a mobile workload served by growing capacity elsewhere. Neither national observation identifies the feedback elasticity, the hardware frontier, a validation rate or even the fraction used for AI. The residual in this note is a physical test at given input requirements. Neither lost output nor a shadow price follows from its size.
+
+\hd{WP05} Moving work can move electricity use and service imports while leaving model ownership, billing entity, electricity production, users and taxable profit in different places. A host's spare power must be measured after incumbent use. If new demand displaces others, the host term needs an opportunity cost. Ranking economic gains requires service prices, contracts, trade, ownership and incidence data in addition to energy.
+
+\hd{Empirical extension} Freeze a cohort of meters and link it to commissioned network nodes. For each synchronised interval obtain import rights, actual draw, generation, charge and discharge, network contingencies and spare host capacity. Measure task completions at fixed quality and deadlines, separating training, inference and non-AI loads. Audit migration eligibility and the receiving cluster's incremental electricity on matched jobs. For an interruptible workload also log release times and deadlines. A positive residual in the no-deferral model may vanish when jobs can wait. A zero residual can fail under fixed memory footprints or migration delays. Reject a claim of binding power for a specified incremental job if it fits reliably on the measured network at that instant and other constraints explain the queue. Estimating a causal response to new supply further requires a comparison design addressing endogenous siting and commissioning.
+
+\subsection*{Source key and reproducibility}
+The companion \texttt{sources.md} records exact URLs, locators, chronology issues and use limits. HTML locators replace page numbers where applicable.
+
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item[I,B] CSO Ireland, \emph{Data Centres Metered Electricity Consumption 2025}, Key Findings, table 2 and Background Notes, Coverage, Definition, Revisions and Rounding. Release body dates publication to 7 July 2026, header displays 2025.
+\item[S] Singapore MDDI, Tan Kiat How, closing speech, Digital Infrastructure Bill, 7 October 2026, paras.\ 9--10 and 28--29.
+\item[D,P] EirGrid, All-Island Ten-Year Transmission Forecast Statement, 2024 file, sec.\ 8.7, p.\ 129 and Powering Up Dublin, Inchicore--Poolbeg 4B, 2025 file, p.\ iv.
+\item[R,V] CRU, 12 December 2025 connection decision announcement, key points. Virginia JLARC, report 598, ch.\ 1, PDF p.\ 23.
+\item[T,U] TSMC, 2025 Annual Report, shareholder letter and CoWoS subsection, PDF pp.\ 6 and 54 in the respective linked editions.
+\end{itemize}
+Run \texttt{python3 check.py} with \texttt{inputs.csv}. Exact fractions are used before display. Independent dispatch enumeration checks 16,848 source schedules and 40,500 paired schedules including repeated parameter settings. This checks finite cases and leaves the continuous result to the proof.
+\end{document}

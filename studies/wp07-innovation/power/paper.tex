@@ -1,0 +1,715 @@
+\documentclass[11pt,a4paper]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\renewcommand{\draftdate}{15 December 2026}
+\hypersetup{pdftitle={What can electricity totals rule out?},
+ pdfsubject={Data centres, load timing and partial identification in Ireland and Singapore},
+ pdfauthor={The Economics of Accelerating Intelligence}}
+\paperhead{WP07-P \quad Electricity and timing}{Research draft 0.2 \quad / \quad \draftdate}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\pwref}[2]{\href{#1}{#2}}
+\newcommand{\subhead}[1]{\par\smallskip\noindent{\bfseries #1}\enspace}
+\newcommand{\tabline}[1]{\par\smallskip\noindent\begin{minipage}{\linewidth}\captionof{table}{#1}\centering\small}
+\newcommand{\tabend}{\end{minipage}\par\smallskip}
+\newcommand{\figline}{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering}
+\newcommand{\figend}[1]{\captionof{figure}{#1}\end{minipage}\par}
+\newcommand{\wpnext}{\clearpage}
+\captionsetup{hypcap=false}
+\makeatletter\let\rowinput\@@input\makeatother
+\begin{document}
+\opening{WP07-P \enspace / \enspace Infrastructure}{What can electricity totals rule out?}
+{Data centres, peak demand and the value of timing in Ireland and Singapore}
+{15 December 2026 \enspace / \enspace Research draft 0.2}
+\linespread{1.17}\selectfont\setlength{\parskip}{3pt plus .6pt}
+\noindent A firm considering a tighter power contract has last year's electricity bill. It also has an offer of spare capacity elsewhere. What can it guarantee? We use national data-centre totals to study this information problem. Averages can reject a proposed limit. They can also conceal a violation. Even knowing both the annual electricity requirement and a destination's spare energy can leave the value of relocation unresolved.
+
+\subhead{An observed reversal}
+In Ireland, data-centre meters register 7,663 GWh in 2025. An artificial ceiling of 900 MW could accommodate this amount over the year. It could not accommodate the final quarter's 1,991 GWh. At the most favourable combination of two clock conventions and nearest-unit rounding, at least 2.4 GWh still lies above the ceiling. Six editions of the statistics show why the vintage matters. A revision changes an annual verdict for 2022 that the original quarterly data had already resolved.
+
+\subhead{A rival explanation}
+The fourth quarter has the highest mean centre load in all eleven years observed. Yet its departure from a local linear trend is positive five times and negative five times. A recurring year-end maximum gives weak grounds for diagnosing seasonal scarcity. National metered consumption has its highest quarterly mean in the first quarter in every comparable year.
+
+\subhead{A decision under uncertainty}
+When domestic demand is observed quarterly, a flexible destination with a given annual energy allowance can improve the best attainable outcome while worsening the largest possible shortfall. We derive both endpoints. If work may wait but cannot arrive early, annual spare energy also fails to ensure service by year-end. A separate calculation for Singapore shows why project awards, maximum IT power and actual facility electricity cannot be pooled.
+
+\statement{Limit of inference}{The thresholds test counterfactuals. Neither example establishes an electricity shortage, an AI share, a foregone invention or a return to grid investment.}
+\minor{\statusline\quad JEL Q41, L94, O33.}
+
+\wpnext
+\section{Three questions that require different evidence}
+Suppose a firm wishes to repeat a year of service under a new limit on power drawn from the network. The limit might represent a connection right, a voluntary reduction or a budgeting exercise. If the original load curve were available, a simple first test would compare each reading with the limit. What can a person holding only the yearly total establish?
+
+\subsection{Feasibility, guarantees and marginal value}
+The first question is whether \emph{any} profile consistent with the total fits. A negative answer rules out a proposed power budget for that exact amount of electricity, even if the customer can flatten every hour. A positive answer may require an implausibly smooth profile.
+
+The second question is whether \emph{every} admissible profile fits. This is a design guarantee against unknown timing. It usually requires information on instantaneous load, fixed commitments, destination availability and the work that can move. The distinction persists if the analyst acquires quarterly bills. A tighter lower bound on the peak can coexist with the same worst-case exposure.
+
+The third question is how much additional economic output another unit of firm power would buy. Neither preceding answer suffices. Historic meter readings reflect prices, decisions about location, earlier rejections, access to alternative supplies and demand that users chose to serve. They omit projects that never connected. A site may have a high average draw while incremental research is waiting for a specialist or for an approval. A low average can coexist with an expensive failure to deliver at a particular hour.
+
+\subsection{What the comparison contributes}
+We connect three exercises. First, by using annual group totals and four quarterly observations together we can impose accounting consistency on published rounding intervals. This produces an exact test for a proposed ceiling. Second, adjacent publication vintages provide a check on whether a verdict actually changed when history was revised. Third, with different reporting intervals at source and destination we can quantify the information lost to aggregation in units of potentially unserved demand.
+
+The application uses national totals as if they were a single portfolio. The scale gives the arithmetic economic relevance. A national portfolio, however, can trade across locations without friction in our first test. No actual customer contract is evaluated. Section~\ref{physical} returns to where electricity, equipment and permission must be available together.
+
+\minor{The selection of study areas and the 900 and 700 MW examples followed source discovery. Additional diagnostics and their sequence are recorded in the accompanying protocol.}
+
+\wpnext
+\section{What crosses the meter?}
+\subsection{The Irish measurement boundary}
+The Central Statistics Office (CSO) starts with ESB Networks records. Data centres have no unique source code in this file. The CSO identifies meter point reference numbers using customer activity, location and name searches, among other information. Its screens include customers in selected business parks above half a GWh and examination of customers above a GWh. A meter may combine uses. A new site may initially consume too little to attract attention. Revising the list can change earlier observations [B, Q].
+
+We therefore study the electricity the CSO assigns to this meter group. It excludes parts of facility consumption served directly behind the meter to the extent these never appear as purchases. It includes cooling and other uses to the extent recorded on those meters. It does not distinguish AI research from ordinary computing, inference, storage or unrelated loads. The published total also includes categories such as non-metered connections [T, TN]. We keep the CSO's term \emph{total metered} for this statistical aggregate. A national generation balance would use a different boundary.
+
+\subsection{The role of time}
+The CSO quality report states that ESB Networks converts readings into quarterly estimates. The supplied file does not flag the actual or estimated basis of a period's consumption [Q, \S\S15.1, 20.1]. High-frequency readings for some large customers do not turn the public centre table into a synchronised trace. A change of group membership, an estimate crossing a boundary or an adjustment to an earlier quarter can all matter more than display rounding.
+
+We calculate hours between successive local midnights. One convention counts 24 hours for every date. The other measures elapsed civil time. In Ireland the latter subtracts an hour in the first quarter and adds one in the fourth. Both give 8,760 hours in 2025. In Singapore both give 8,784 hours in 2024. The independent clock check reproduces these durations using time-zone records. It cannot establish which intervals determine the Irish statistical allocation.
+
+\subsection{A different object in Singapore}
+The reported quantity is a ministerial approximation for the electricity used by data centres in 2024 [S]. We did not recover a parallel identification method or an error interval. The case tests a proposed facility scale against an explicit energy requirement. Differences in observed national averages have no productivity interpretation.
+
+\wpnext
+\section{What a single bill identifies}
+Take a block of duration $H>0$ hours. Its nonnegative integrable load $x(t)$ in MW has energy $E=\int_0^H x(t)\,\dd t$ in MWh. A proposed ceiling is $C\ge0$ MW. Write $[z]_+=\max(0,z)$. The energy in excess of that ceiling is
+\[
+        X_C=\int_0^H[x(t)-C]_+\,\dd t.
+\]
+It counts only the portion above $C$ in each interval. We use \emph{peak} for the essential supremum, ignoring changes on sets of zero duration.
+
+\begin{prop}\label{single}
+Suppose $0\le x\le M$ and $0\le E\le MH$, with $M>0$. Exactly the following values are possible in divisible time.
+\[
+       [E-CH]_+\ \le X_C\le\ \frac{E}{M}[M-C]_+ .
+       \tag{1}
+\]
+For $n$ one-hour slots, the maximum instead equals $k[M-C]_+ + [s-C]_+$ where $k=\lfloor E/M\rfloor$ and $s=E-kM$.
+\end{prop}
+\begin{proof}
+Convexity bounds the average loss from below by the loss at the average and from above by the chord between zero and $M$. Constant load attains the first endpoint. Operating at $M$ for $E/M$ hours and at zero otherwise attains the second. Concatenating time-rescaled versions of these paths preserves the mean and traces the interval. In slots, shift energy from a smaller positive level to a larger one until the smaller empties or the larger fills. The increasing slope of the positive part makes the change weakly profitable for a maximiser. Repeat until at most one partly filled slot remains.
+\end{proof}
+
+Without a finite $M$, the lower result holds and $E$ is the supremum. For $C,E>0$ the supremum is approached by arbitrarily short high loads and is unattainable. If $M=0$, only zero energy fits.
+
+\subhead{How long above the limit?}
+For $M>C>0$ and $E>0$ the minimum time strictly above $C$ is $[E-CH]_+/(M-C)$. At positive excess hold the other hours at $C$ and the high hours at $M$. The supremum is $\min(H,E/C)$ since the energy on those hours strictly exceeds their duration times $C$. If $E>CH$ constant load attains $H$. Otherwise use loads decreasing to $C$ from above, zero elsewhere. At $C=0$ and positive energy, the endpoints are $E/M$ and $H$. Zero energy or $M\le C$ gives zero duration.
+
+\minor{These are applications of classic convex expectation bounds [HZB]. Probability here would mean time sampled uniformly within a block. We place no distribution on possible load paths.}
+
+\wpnext
+\section{When rounded bills have to agree}
+\label{box}
+Let $I$ index quarters with lengths $h_i>0$, $\sum_i h_i=H$ and true energy amounts $e_i$ in MWh. Use closed intervals $l_i\le e_i\le u_i$. Let $[A^-,A^+]$ be the interval for $\sum_i e_i$ after intersecting the printed annual interval with $[\sum l_i,\sum u_i]$ and with any accounting restrictions. We require a nonempty intersection.
+
+For example, write $A,O,N$ for the printed centre, other and national amounts. If each is rounded within $d$ MWh and none is close to zero, intersect $[A-d,A+d]$ with $[N-O-2d,N-O+2d]$. This enforces that the sectors add up. Treating half a displayed GWh as $d=500$ MWh is a sensitivity assumption [B]. It does not quantify the underlying statistical error.
+
+\begin{prop}\label{joint}
+The smallest achievable peak, allowing any consistent realisation of the totals, is
+\[
+ L=\max\left\{\max_{i\in I}\frac{l_i}{h_i},\
+ \max_{\emptyset\ne S\subseteq I}
+ \frac{A^- - \sum_{i\notin S}u_i}{\sum_{i\in S}h_i}\right\} .
+ \tag{2}
+\]
+The largest \emph{required} peak across realisations is
+\[
+ U=\max_{i\in I}\frac{\min(u_i,A^+-\sum_{j\ne i}l_j)}{h_i} .
+ \tag{3}
+\]
+For fixed totals their required peak is the maximum of their block means.
+\end{prop}
+\begin{proof}
+Use a constant path inside each block for given $e_i$. A cap $C$ is possible if and only if every $l_i\le Ch_i$ and $\sum_i\min(u_i,Ch_i)\ge A^-$. Necessity follows by adding feasible upper bounds. For sufficiency, start at the lower amounts and fill up to $A^-$ within the capped intervals. Expand the sum of minima as the minimum over choices of which terms use $Ch_i$. This yields (2). The empty choice holds by consistency. For (3), the largest possible $e_i$ is its upper endpoint clipped by the annual upper amount net of the other lower endpoints. The other blocks can always be increased to meet $A^-$ if necessary. Taking the largest such mean gives $U$.
+\end{proof}
+
+\statement{How to read the interval}{For $C<L$ every admissible set of amounts rules out the cap. At $C\ge U$ each set admits some fitting profile. $U$ does not bound the instantaneous peak of the unknown actual profile.}
+
+\wpnext
+\subsection{A reversal and its size}
+An annual test admits a ceiling if $A/H\le C$. More detailed evidence rejects it if $\max_i(e_i/h_i)>C$. For the annual interval here, the entire set of caps with this reversal for \emph{every} realisation is $[A^+/H,L)$, empty if the endpoints are reversed or equal. The annual upper amount and the least possible block peak may occur at different realisations. A guarantee about all realisations must survive both.
+
+For a reversal in \emph{some} realisation, impose the annual cap first. Put $A'=\min(A^+,CH)$. Require $A'\ge A^-$ and recompute (3) with $A'$ in place of $A^+$. The new value must be strictly greater than $C$. This prevents combining two incompatible annual and quarterly witnesses. To test robustness to timing assumptions, intersect the guaranteed intervals over clock conventions.
+
+\begin{prop}\label{vol}
+The smallest excess energy over consistent totals and profiles is
+\[
+ X^-_C=\max\left\{\sum_i[l_i-Ch_i]_+,\
+ A^--\sum_i\min(u_i,Ch_i)\right\} .
+ \tag{4}
+\]
+If a common peak bound $M>0$ is imposed, first replace $u_i$ by $\min(u_i,Mh_i)$ and lower $A^+$ to the resulting sum of upper amounts if necessary. Reject inconsistent intervals. With the clipped inputs (4) still holds and the largest excess is $A^+[1-C/M]_+$.
+\end{prop}
+\begin{proof}
+Start at each lower amount, incurring $D=\sum_i[l_i-Ch_i]_+$. Free increments total $F=\sum_i[\min(u_i,Ch_i)-l_i]_+$. Reach $A^-$ with these increments first. Each additional MWh beyond them adds one MWh of excess. Thus the minimum is $D+[A^--\sum_i l_i-F]_+$. Simplifying gives (4). Constant block profiles realise it. For the upper result choose any feasible vector summing to $A^+$ and use the two-level construction in (1) within every block.
+\end{proof}
+
+\subhead{Why the annual amount still matters}
+Consider three one-hour blocks with lower amounts zero and upper amounts 1, 9 and 9 MWh. At least 11 MWh must be delivered. The annual mean floor is $11/3$ MW. The second and third blocks must jointly absorb at least 10 MWh, so 5 MW is necessary and sufficient. A 4 MW cap leaves at least 2 MWh above it even though each lower amount alone fits. Joint consistency has identifying content beyond the largest individual lower bound.
+
+\wpnext
+\section{Ireland in 2025}
+\subsection{Why an apparently ample annual allowance fails}
+At 900 MW, 8,760 hours admit 7,884 GWh. That leaves 221 GWh of slack at the printed 2025 centre total. At the same limit, October through December allow 1,987.2 GWh on a 24-hour calendar or 1,988.1 GWh in elapsed civil time. Both are below 1,991 GWh [I, Table 2].
+
+\tabline{Individual blocks at displayed energy. Each row uses only its own information.}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& Hours & GWh & Mean MW & $C$ (MW) & \multicolumn{2}{c}{Excess (GWh)}\\
+\cmidrule(l){6-7}
+&&&&& Min. & Max.\\
+\midrule
+\rowinput tables/anchor.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{The upper endpoint assumes a peak no greater than 1,100 MW in Ireland and 900 MW in Singapore. Both are hypothetical. The Singapore amount is approximate. The overlapping Irish rows cannot be added. Sources [I, S] and equation (1).}
+
+\subhead{How much could rounding change?}
+The quarterly amounts sum to 7,662 GWh. The printed annual amounts of 7,663 and 25,324 GWh sum to 32,987 GWh against a published 32,986 GWh. Treating every display as exact would create an impossible dataset. At half-unit radii the feasible annual centre interval is $[7{,}662.5,7{,}663.0]$ GWh. The full $[1{,}990.5,1{,}991.5]$ GWh interval for Q4 remains possible. One witness for the low endpoint adds one third of a GWh to each of the other three quarters. It gives an annual energy of 7,662.5 GWh.
+
+\subhead{What would reverse the finding?}
+At 2,209 hours, the central gap is 2.9 GWh or about 0.146\% of the quarter. At 1,990.5 GWh the gap is still 2.4 GWh. Even at 1,100 MW this requires at least 12 hours above 900 MW. With no assumed peak bound there is no positive lower bound on duration. The central amount would require $1{,}991{,}000/900=2{,}212.22$ hours to fit. A change of one hour cannot reconcile it. A sufficiently large downward reassignment of energy could.
+
+\minor{For example, at the annual lower endpoint choose other customers at 25,323.5 GWh and the total at 32,986 GWh. Closed endpoints avoid imposing an undocumented tie rule.}
+
+\wpnext
+\subsection{The missing upper bound}
+At the 900 MW test, the smallest exposure compatible with all four quarters is just 2.4 GWh under civil timing. If the national centre portfolio could operate at 1,100 MW or shut down completely, the largest exposure would exceed 1.39 TWh. The resulting width has a specific cause. A quarter total permits arbitrary bunching of consumption within the quarter.
+
+\tabline{Excess energy in Ireland in 2025 under different power ceilings, in GWh}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Displayed minima} & \multicolumn{2}{c}{Joint intervals, $M=1{,}100$ MW}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+$C$ (MW) & Year alone & Q4 alone & Minimum & Maximum\\
+\midrule
+\rowinput tables/stress.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{Civil time. The last two columns use all four quarters and the annual identities at a half-GWh radius. Sources [I], equations (1) and (4).}
+
+\figline
+\begin{tikzpicture}
+\begin{axis}[journal,height=7.4cm,xmin=890,xmax=1630,ymin=-100,ymax=3600,
+ xtick={925,1100,1300,1600},ytick={0,1000,2000,3000},
+ xlabel={Assumed maximum load (MW)},ylabel={Annual excess (GWh)},
+ legend style={at={(.03,.97)},anchor=north west,draw=none,fill=none,font=\sffamily\small}]
+\addplot+[coral,very thick,mark=*,mark options={fill=white,draw=coral}] table[col sep=comma,x=peak,y=high]{tables/peaks.csv};
+\addlegendentry{Largest feasible excess}
+\addplot+[sea,thick,dashed,mark=square*,mark options={fill=sea,draw=sea}] table[col sep=comma,x=peak,y=low]{tables/peaks.csv};
+\addlegendentry{Smallest feasible excess}
+\end{axis}
+\end{tikzpicture}
+\figend{At the same 900 MW ceiling, changing the assumed maximum from 925 to 1,600 MW increases the upper endpoint from 207 to 3,353 GWh. The lower endpoint stays at 2.4 GWh. Lines join selected scenarios.}
+
+The upper path makes every component of the aggregate shut down together, an extreme assumption for a national portfolio. The available data do not show either its plausibility or the minimum continuous service obligation. A positive baseload restricts the set of paths, as Section~\ref{mov} shows.
+
+\wpnext
+\section{Eleven years, six editions}
+\subsection{How much does finer timing add?}
+Use the 2025 edition throughout this comparison. The maximum quarterly mean occurs in Q4 in all eleven years, including under the stated display perturbations. To remove reliance on the selected 900 MW example we report a continuous interval for each year, then count verdicts on a fixed grid of 25 MW increments from 25 to 1,100 MW. No sampling distribution attaches to these increments.
+
+\tabline{A yearly mean can pass a limit that the highest quarterly mean rules out}
+\begin{tabular}{@{}rrrrrrl@{}}
+\toprule
+& \multicolumn{2}{c}{Printed amounts} & \multicolumn{3}{c}{Robust reversal interval} & Grid caps\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Year & Year MW & Q4 MW & Left & Right & Width & Inside (MW)\\
+\midrule
+\rowinput tables/intervals.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{All quantities are MW. Under both clocks, the robust interval starts at the largest admissible annual mean, inclusive, and ends at the smallest feasible peak, exclusive. The Q4 column uses the longer, civil quarter. Grid tests use unrounded fractions. Source [I].}
+
+The 11 years and 44 thresholds yield 484 cells. Annual evidence rejects 187, quarterly evidence 201. The additional 14 are exactly the same when we require the reversal for every admissible rounding realisation and both clocks as when we allow any one of them. This agreement belongs to this grid. A finer grid could include thresholds sensitive to hour conventions or display precision.
+
+The annual and quarterly means grew together. The interval width measures how much the reporting frequency matters across a range of possible caps. It exceeds 57 MW in 2022. In 2025 it is over 26 MW. At 901.5 MW in 2025 the verdict from the printed Q4 energy changes with the clock convention alone. This is one reason to publish the continuous intervals.
+
+\statement{Interpretation}{The counts measure what a change in information can rule out in this specific exercise. Dividing 14 by 484 would not estimate the probability of a system shortfall.}
+
+\wpnext
+\subsection{Can a revision change a decision?}
+A single release hides earlier values of the same observations. We transcribed the CSO releases ending in 2020 through 2025. Each covers the years from 2015 through its terminal year [I20--I]. We retain unchanged observations and compare only adjacent releases. This yields 51 annual rows, 40 common-year pairs and 160 quarter comparisons. Later releases report more years, so earlier years have more opportunities to be revised.
+
+\tabline{Changes to the same quarter across adjacent editions}
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+ & Common & \multicolumn{3}{c}{Quarter changes} & Largest & \multicolumn{2}{c}{Grid flips}\\
+\cmidrule(lr){3-5}\cmidrule(l){7-8}
+Editions & years & Up & Same & Down & (GWh) & Year & Quarter\\
+\midrule
+\rowinput tables/versions.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{A grid flip changes rejection at one year and threshold in adjacent editions, here at the printed values. The quarter test uses the maximum of the four quarterly means. Results coincide across clocks. Sources [I20--I].}
+
+\subhead{A specific change of verdict}
+In the 2022 edition the centre group uses 5,252 GWh for 2022. In the next it uses 5,270 GWh. A 600 MW ceiling allows 5,256 GWh, so the annual verdict changes even after the rounding check. The original Q4 amount of 1,450 GWh already exceeded the 1,325.4 GWh available over 2,209 hours. The 2025 edition now places the annual quantity at 5,273 GWh. This retrospective example tests the decision rule. We cannot infer that anybody took the corresponding decision in real time.
+
+\subhead{Why a one-sided history cannot validate the latest year}
+There are 63 increases, 97 unchanged quarters and no declines. The largest increase is 8 GWh, greater in magnitude than the 2.4 GWh that could undo the most conservative 2025 comparison if it moved in the other direction. No observed revision in the panel makes that downward move. We cannot infer a lower bound on future revisions.
+
+The total for all customers in 2022 also moves from 29,500 to 29,824 GWh. A pure transfer between centre and other meters cannot explain this 324 GWh change. The source gives possible reasons for revisions [B, TN, Q]. It does not assign a cause to each entry in our differences.
+
+\wpnext
+\section{Two tempting proxies}
+\subsection{Did all customers grow at the same rate?}
+A rising national electricity requirement could mechanically raise every group's consumption. The directly published comparison with other customers permits a sharper test. Let subscripts denote the two endpoints. Equal proportional growth requires $A_1=A_0O_1/O_0$. Between 2024 and 2025 this would imply 7,083.2 GWh for the centre group, about 579.8 GWh below the actual display.
+
+\tabline{Net metered changes and growth in the 2025 edition}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Change (GWh)} & \multicolumn{2}{c}{Growth (\%)} & $\Delta A/\Delta N$\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}
+Period & Centres & Other & Total & Centres & Other & (\%)\\
+\midrule
+\rowinput tables/growth.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{Other customers use the reported group series [I, Table 1]. Group changes add to one GWh more than the change in the displayed total in both rows.}
+
+The 2024--25 centre growth rate remains above 9.88\% while the other rate remains below 1.59\% across the display intervals. Subtracting the centre displays from national displays instead gives growth of 393 GWh in the remainder, against 394 GWh in the direct series. Neither convention reconciles equal growth. Conservative outer bounds on the centre group's share of the net increase run from 63.56\% to 63.82\%. A much smaller net denominator would make this ratio unstable.
+
+\subhead{A share greater than one}
+Using the 2022 edition for the preceding year's change, centres add 1,251 GWh while the other group falls 257 GWh. The first change exceeds the national net addition of 994 GWh. The ratio is about 126\%. It describes offsetting movements in the published totals. It does not measure how much national electricity would disappear without the sector. A causal comparison would require an alternative path for prices, capacity, other users' activity and the location of work.
+
+\subhead{A narrower conclusion}
+Measured demand grew disproportionately in one statistical group. More sites, expansion at existing sites, changing coverage, greater use of non-AI services and changes in own generation could all produce that finding. We cannot recover the contribution of any one of those channels.
+
+\wpnext
+\subsection{Do large users reveal the shape of centre load?}
+A finer public series is tempting. The annual tariff group called \emph{large energy users} covers DG8, DG9, DG10 and TCON [T, TN]. The CSO's displayed time-of-day profile covers DG10 and TCON [H]. The centre group is identified across tariff groups [B]. Matching records by a similar label would replace the studied population twice.
+
+\figline
+\begin{tikzpicture}
+\begin{axis}[journal,height=8.1cm,xmin=2016.7,xmax=2025.3,ymin=0,ymax=36,
+ xtick={2017,2018,2019,2020,2021,2022,2023,2024,2025},xticklabel style={/pgf/number format/1000 sep={}},
+ ylabel={Growth over prior year (\%)},legend style={at={(.03,.96)},anchor=north west,draw=none,fill=none,font=\sffamily\small}]
+\addplot+[sea,very thick,mark=*,mark options={fill=sea,draw=sea}] table[col sep=comma,x=year,y=centre]{tables/tariff.csv};
+\addlegendentry{Centre group}
+\addplot+[coral,thick,dashed,mark=square*,mark options={fill=white,draw=coral}] table[col sep=comma,x=year,y=large]{tables/tariff.csv};
+\addlegendentry{Broad tariff group}
+\end{axis}
+\end{tikzpicture}
+\figend{The two published groups differ in growth in all nine adjacent years. Sources [I, T]. These are overlapping classifications.}
+
+Centre growth is higher in every comparison, even after lowering the centre rate and raising the tariff rate by the permitted display errors. The 2025 tariff amount is 10,812 GWh. Its annual growth was 9.25\% against 9.90\% for centres. Even if the groups had identical growth, their margins alone would leave their overlap between $\max(0,7{,}663+10{,}812-32{,}986)=0$ and 7,663 GWh. Actual classification information may rule out the extremes.
+
+Across the narrower 24-bin profile, the highest 2025 bin is just 2.16\% above the lowest. The same ratios for 2022--24 are 2.09\%, 2.01\% and 2.24\%. A flat time-of-day average can conceal variation across days. It can also conceal changes within a group. Two users consuming $(9,1)$ and $(1,9)$ over two hours have the same aggregate as two consuming $(5,5)$ each. A 6 MW individual limit has different consequences in those cases.
+
+\minor{Ratios use like bins within each published profile. The underlying UTC series uses a different clock [H]. No bin is substituted for a centre observation.}
+
+\wpnext
+\section{What a fourth-quarter maximum means}
+\subsection{A check against local growth}
+A centre portfolio expanding steadily throughout the year would be largest in the last quarter even if seasons were irrelevant. As a diagnostic compare the Q4 mean with the line through the previous Q3 and following Q1 means. Place each mean at its interval midpoint. A linear load path has its block average exactly at this point. For successive durations $t,u,v$, the weight on Q1 is $w=(t+u)/(t+2u+v)$. Write $d_i$ for the relevant mean power. Calculate
+\[
+       D=d_{\mathrm{Q4}}-(1-w)d_{\mathrm{Q3}}-w d_{\mathrm{next\ Q1}} .
+\]
+If each energy display can differ by 500 MWh, an outer error bound on $D$ is $500(1/u+(1-w)/t+w/v)$ MW. This conservative calculation relaxes the annual restrictions.
+
+\figline
+\begin{tikzpicture}
+\begin{axis}[journal,height=8.1cm,xmin=2014.6,xmax=2024.4,ymin=-31,ymax=64,
+ xtick={2015,2016,2017,2018,2019,2020,2021,2022,2023,2024},
+ xticklabel style={/pgf/number format/1000 sep={}},ylabel={Q4 difference (MW)},
+ legend style={at={(.02,.98)},anchor=north west,draw=none,fill=none,font=\sffamily\small}]
+\draw[slate,thin] (axis cs:2014.6,0)--(axis cs:2024.4,0);
+\addplot+[sea,thick,mark=*,mark options={fill=sea,draw=sea}] table[col sep=comma,x=year,y=raw]{tables/trend.csv};
+\addlegendentry{Relative to annual mean}
+\addplot+[coral,thick,dashed,mark=square*,mark options={fill=white,draw=coral}] table[col sep=comma,x=year,y=gap]{tables/trend.csv};
+\addlegendentry{Relative to local trend}
+\end{axis}
+\end{tikzpicture}
+\figend{Ten complete triplets in the 2025 edition [I]. The Q4 2025 triplet would require Q1 2026. Lines join separate diagnostics. Civil time.}
+
+The fourth quarter is always above its own year's mean. It is above the local line only five times. All ten signs survive both clocks and the rounding perturbation. In 2021 the Q4 departure is $-27.20$ MW under civil timing. A particularly high next Q1 pulls the reference line upward. In 2024 the departure is only $+0.60$ MW.
+
+This exploratory comparison followed the observation of recurring maxima. It rules out a universally positive deviation from this particular benchmark. Curvature, new connections, classification changes and weather can all move the statistic. Ten triplets supply little basis for a stable seasonal model.
+
+\wpnext
+\subsection{Why adding maxima can misstate the system requirement}
+The national quarterly release [T, Table 1.2] overlaps the centre release in 2016--25. Its annual totals agree in every common year. Write $n_i$ for national mean power, $d_i$ for centre mean power and $o_i=n_i-d_i$ for the residual. In the ten years observed the largest $n_i$ and the largest $o_i$ always occur in Q1. The largest $d_i$ occurs in Q4. All these rankings survive independent half-unit errors in the two reported series, which permit up to one GWh of error per residual quarter.
+
+\figline
+\begin{tikzpicture}
+\begin{axis}[journal,height=8.5cm,xmin=.75,xmax=4.25,ymin=-320,ymax=380,
+ xtick={1,2,3,4},xticklabels={Q1,Q2,Q3,Q4},ylabel={Mean deviation (MW)},
+ legend style={at={(.5,.99)},anchor=north,legend columns=3,draw=none,fill=none,font=\sffamily\small}]
+\draw[slate,thin] (axis cs:.75,0)--(axis cs:4.25,0);
+\addplot+[sea,very thick,mark=*,mark options={fill=sea,draw=sea}] table[col sep=comma,x=quarter,y=dc]{tables/seasons.csv};
+\addlegendentry{Centres}
+\addplot+[coral,thick,dashed,mark=square*,mark options={fill=white,draw=coral}] table[col sep=comma,x=quarter,y=residual]{tables/seasons.csv};
+\addlegendentry{Residual}
+\addplot+[blue,thick,dotted,mark=triangle*,mark options={fill=blue,draw=blue}] table[col sep=comma,x=quarter,y=total]{tables/seasons.csv};
+\addlegendentry{All customers}
+\end{axis}
+\end{tikzpicture}
+\figend{Ireland in 2025. Each series is centred on its own hours-weighted mean of the four displayed quarters, using civil time. The residual is constructed from the other two series. Sources [I, T].}
+
+By construction,
+\[
+      \max_i d_i+\max_i o_i-\max_i n_i\ \ge\ 0.
+\]
+With these rankings the difference equals $d_4-d_1$, or 57.87 MW in 2025 on the civil clock. Adding the two group maxima overstates the largest quarterly mean. It could still understate the maximum hourly load. Consider two constant component profiles within each quarter. Now compress each quarter's demand into its first half at twice the rate. The quarterly statistic is identical while the joint peak doubles if that path is permitted.
+
+In the nine complete national triplets, both the national series and its residual lie below the local Q4 reference line in all nine. Aggregate patterns provide an especially poor substitute for the timing of one rapidly changing customer group.
+
+\wpnext
+\section{Singapore and the denominator problem}
+A ministerial speech in October 2026 puts 2024 data-centre electricity consumption at approximately 6.5 TWh [S, paras.\ 28--29]. Ask whether that entire national energy requirement could have been served at the scale of the proposed Jurong Island park. This is a retrospective consolidation exercise. It does not describe the intended customers of the park.
+
+\subhead{At a facility scale of 700 MW}
+A leap year allows at most 6.1488 TWh, even at full draw every hour. The central input exceeds this by 351.2 GWh. Meeting the test requires a reduction of $1-6.1488/6.5=5.4031\%$ or more. Using 6.45 TWh leaves 301.2 GWh of excess. The speaker's approximation does not imply a formal rounding interval.
+
+\tabline{Sensitivity to the Singapore energy input at 700 MW}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+Input change (\%) & GWh & Mean MW & Min.\ GWh & Max.\ GWh\\
+\midrule
+\rowinput tables/sg.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{The outcomes are excess energy. The maximum assumes $M=900$ MW. Perturbations are chosen sensitivities with no probability content. Source [S], equation (1).}
+
+\subhead{What can be added?}
+The same speech distinguishes 1.6 GW of maximum IT capacity, including 200 MW allocated through a second call, from the planned park's 700 MW of facility power including cooling and other overheads [S, para.\ 28]. The park also accommodates projects from that allocation. Adding the two power numbers mixes measurement boundaries and overlaps projects. Dividing the average 2024 facility demand by the later IT power figure yields no interpretable utilisation rate. A site can hold an award yet draw no electricity during a year before commissioning.
+
+\subhead{A minimum evidence rule}
+An IT utilisation measure would need the IT energy actually used and the time integral of operating IT capacity over the same sites and period. A meter-to-IT conversion would additionally need overhead and self-supply accounts. A broader communications-sector series cannot supply those inputs. We retained the earlier, explicitly dated amount when our targeted official search did not establish a comparable later observation.
+
+\wpnext
+\section{When work can move}\label{mov}
+An energy total becomes a service requirement only under extra assumptions. For the next comparison let a constant $a$ MW be needed locally at all times, with $0\le a\le x(t)\le M$. Treat each MWh above it as a divisible unit of work. At most a fraction $\rho\in[0,1]$ of this variable part can be served elsewhere. One source-equivalent MWh requires $r>0$ destination MWh. At any instant the destination has $b(t)\in[0,B]$ MW spare after other uses. It need not be in either example country.
+
+\subsection{Immediate service}
+Hold the original timing fixed. Set $g(x)=a+(1-\rho)(x-a)$. Demand left to serve under the new constraint, in source-equivalent MW, is
+\[
+ f(x,b)= [x-C-\min\{\rho(x-a),b/r\}]_+
+       =\max\{0,g(x)-C,x-C-b/r\}.
+ \tag{5}
+\]
+This expression minimises unserved volume. Every unit carries equal weight. No electricity is transmitted from the destination to the source. The source instead avoids doing work locally. If $a>C$, (5) includes the unmet local minimum as an additive shortfall. It does not model a site that ceases operating altogether.
+
+\begin{prop}\label{corner}
+Let $\mu=E/H$, $p=(\mu-a)/(M-a)$, $q=\bar b/B$, and $w=[p+q-1]_+$, with $\bar b$ the mean destination allowance. Suppose $\mu\in[a,M]$, $\bar b\in[0,B]$. The least possible mean residual is $f(\mu,\bar b)$. Its greatest possible value is
+\[
+ (1-p)[a-C]_+ + (p-w) f(M,0)+w f(M,B).
+ \tag{6}
+\]
+If the allowance is constant, the final two terms become $p f(M,\bar b)$. Take $p=0$ when $M=a$ and $q=0$ when $B=0$.
+\end{prop}
+\begin{proof}
+The maximum of affine functions is jointly convex, so constant profiles minimise the average loss. Holding the host fixed, split source levels to $a$ and $M$ at the same mean. Then split host levels to zero and $B$. Each chord inequality weakly raises the objective. In the resulting four corners the high states have frequencies $p,q$. Their overlap is at least $w$ by inclusion and exclusion. Since $f(a,b)=[a-C]_+$ and $f(M,B)\le f(M,0)$, minimum overlap maximises loss. Put the high source times first and high destination times last. For a constant host, split only the source. Time sharing gives every intermediate value.
+\end{proof}
+
+\wpnext
+\subsection{Different reporting intervals at the two ends}
+Suppose the source reports exact amounts $e_i$ by quarter while a potential host reports only its annual spare energy $T=H\bar b$. An operator could shape a contract to a known profile. Alternatively the offer might simply describe a yearly average, with the timing entirely unknown to the customer. These situations give different decision criteria.
+
+\begin{prop}\label{target}
+Let $\mu_i=e_i/h_i$ be feasible block means in $[a,M]$. With unknown timing at both ends and given $T$, the smallest possible \emph{total} immediate residual is
+\[
+ \max\left\{\sum_i h_i f(\mu_i,B),\
+       \sum_i h_i[\mu_i-C]_+-T/r\right\}.
+ \tag{7}
+\]
+A constant host instead gives minimum $\sum_i h_i f(\mu_i,\bar b)$. The maxima for both arrangements are unchanged from Proposition~\ref{corner}, multiplied by $H$.
+\end{prop}
+\begin{proof}
+For fixed host block means $b_i$, constant values within each block attain the Jensen lower bound. At this stage $f(\mu_i,b_i)$ starts at $[\mu_i-C]_+$, falls with slope $-1/r$ until it reaches $f(\mu_i,B)$ and then stays flat. Assign the available host energy to these falling portions in any order. Place any surplus on the flat portions. This attains (7). Such an assignment is feasible since $0\le T\le BH$.
+
+For the maximum, put source power at $M$ for fraction $(\mu_i-a)/(M-a)$ of each block, with the remainder at $a$. The overall fraction at $M$ is still $p$. The variable host can put its high states into low source time anywhere in the year first. Its minimum overlap is again $w$. With a constant host the same source path works. If $M=a$ or $B=0$, omit the corresponding split.
+\end{proof}
+
+\subhead{The important quantifier}
+A better minimum need not be good news about reliability. It means that some arrangement fits the reports. To guarantee immediate service for all profiles with $p>0$ and constant host requires $g(M)\le C$ and $\bar b\ge r[M-C]_+$. Both are sufficient. If $q<1$, $p>0$ and $M>C$, a variable host can leave some high source time uncovered, because $p-w>0$. No strict guarantee follows. As $q$ approaches one the volume at risk can still become small, provided service at $B$ suffices.
+
+\wpnext
+\subsection{A small offer that changes both endpoints}
+Return to all four Irish quarters in 2025. Choose $C=900$, $M=1{,}100$, $a=0$, $\rho=0.20$, $r=1.20$ and $B=200$. All powers are MW. Suppose the destination can provide one MW on average over the year. We chose this small offer after seeing the size of the last quarter's excess.
+
+Only Q4 has a positive mean deficit. Its civil-time volume at the permitted rounded amounts is 2.4--3.4 GWh. A constant one MW in that quarter covers $2{,}209/1.2=1{,}840.83$ source-equivalent MWh. Even the best immediate assignment leaves a shortfall. An annual one MW targeted wherever it is useful supplies up to $8{,}760/1.2=7{,}300$ source-equivalent MWh. The portable share and host bound are ample for the quarterly mean deficit. Thus a fitting profile exists for each consistent vector of quarterly totals.
+
+\tabline{Ireland 2025. Immediate annual residuals in source-equivalent GWh}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+Host mean & \multicolumn{2}{c}{Fixed minimum} & \multicolumn{2}{c}{Targeted minimum} & \multicolumn{2}{c}{Maximum}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+(MW)& Low & High & Low & High & Fixed & Variable\\
+\midrule
+\rowinput tables/destination.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{Low and high are extrema of the minimum over coherent display intervals. Both maxima use the highest feasible annual energy. Distinct columns need not share a single witness. Equations (5)--(7) applied to [I]. Civil time.}
+
+The least mean needed for a fitting profile is 1.304--1.847 MW for a constant offer and 0.329--0.466 MW for targeted availability, depending on the Q4 amount. Using 24 hours per date raises these ranges to 1.793--2.337 and 0.452--0.589 MW. The one MW example still separates the cases.
+
+In the adverse arrangement even the full 8,760 MWh of spare energy can coincide with low source demand. At $B=200$ MW this offer occupies only 43.8 hours. The maximum immediate loss rises relative to a constant one MW. Purchasing the option to direct that timing and passively accepting an average are economically distinct contracts.
+
+\wpnext
+\section{What if the customer can wait?}
+\subsection{A deliberately generous scheduling alternative}
+Some work can be shifted in time. Give every portable unit a common release at the beginning of the block and a deadline at its end. Allow the scheduler to advance as well as postpone work, with perfect information, divisible jobs, linear electricity use, no transfer cost except $r$, and no capacity restriction beyond the local and host power limits. Keep $g(x)$ tied to its original time. This is an optimistic boundary case. Deferral alone can be more restrictive.
+
+\begin{prop}\label{sched}
+Write $U_g=\int[g(x)-C]_+\,\dd t$. The least residual for the given original profiles after this scheduling is
+\[
+        R_{\rm window}=\max\{U_g,\ E-CH-T/r\}.
+        \tag{8}
+\]
+Its minimum over all original profiles is $H f(\mu,\bar b)$. Its maximum equals (8) with
+\[
+        U_g=H\{(1-p)[a-C]_++p[g(M)-C]_+\}.
+\]
+\end{prop}
+\begin{proof}
+Serve the immobile component first. It leaves $CH-\int g(x)\,\dd t+U_g$ free locally. Subtract this and $T/r$ from portable demand $E-\int g(x)\,\dd t$, retaining only a positive remainder. Add $U_g$. The common window allows all available service to be pooled, so the resulting lower bound is attainable. Apply the constant and endpoint constructions to the convex function $[g(x)-C]_+$ and use monotonicity of the maximum in (8).
+\end{proof}
+
+\subhead{A change of deadlines reverses the conclusion}
+With no host in Ireland, $a=0$, $M=1{,}100$ MW and $\rho=0.20$, even the highest immobile demand is only 880 MW. At $C=900$ MW the entire 2025 portfolio can fit for every original path consistent with the observations \emph{if} eligible work can move anywhere in the year. This uses the fact that annual energy fits at the new ceiling.
+
+If each quarter's portable work must stay inside its original quarter, apply (8) separately. The very same original profiles leave 2.4--3.4 GWh under civil timing or 3.3--4.3 GWh under the 24-hour convention. In this experiment the quarterly data describe original arrivals. Annual pooling is permitted to change the metered quarters. Requiring the original quarterly totals after rescheduling would rule that solution out by definition.
+
+\wpnext
+\subsection{When work can be postponed but never advanced}
+The previous annual solution uses information and time that a real customer may lack. Consider instead the same zero-baseload portfolio with no host and $0<M$, $(1-\rho)M\le C<M$. Work arrives at its original time. It can wait in an unlimited queue until year-end. The pinned portion fits in every interval. Start with an empty queue and give any spare capacity immediately to the waiting work.
+
+\begin{prop}\label{queue}
+For fixed block amounts the sharp lower and upper endpoints for year-end backlog are respectively
+\[
+ \max_i\left[\sum_{j\ge i}(e_j-Ch_j)\right]_+,\qquad
+ \max_i\left[(1-C/M)e_i+\sum_{j>i}(e_j-Ch_j)\right]_+ .
+ \tag{8a}
+\]
+Under linked display intervals, clip by $M$ as in Proposition~\ref{vol}. Start at the block lower amounts. Fill the earliest blocks first to total $A^-$ for the lower result and the latest first to $A^+$ for the upper result.
+\end{prop}
+\begin{proof}
+Portable arrivals minus residual local capacity equal $x-C$. The backlog is $\sup_{u\in[0,H]}\int_u^H(x-C)\,\dd t$. Every suffix gives a lower bound, and a nonempty terminal queue has been continuously served since its last empty time, attaining that bound. Constant block loads give the first formula since a maximum then occurs at a block boundary. A suffix starting inside block $i$ collects at most $(1-C/M)e_i$ before that block ends, by (1). Placing each block's load at $M$ at its end attains the bound. The weights in each expression are nonnegative and nondecreasing over blocks. Moving energy earlier weakly lowers every weighted sum. Moving it later weakly raises them.
+\end{proof}
+
+\tabline{Deadlines change the range of residuals, Ireland 2025 in GWh}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Advance within quarter} & \multicolumn{2}{c}{Wait until year-end}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+$C$ (MW) & Min. & Max. & Min. & Max.\\
+\midrule
+\rowinput tables/deferral.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{Equations (8) and (8a), 20\% portable, $M=1{,}100$ MW and civil clock. Allowing advance within the whole year gives zero residual at every limit.}
+
+At 900 MW even unlimited deferral leaves at least 2.4 GWh. Earlier idle time cannot serve the final quarter's arrivals. The first alternative permits advance within a quarter. The second permits work to cross quarter boundaries going forward.
+
+\wpnext
+\subsection{How much does unknown coincidence cost?}
+Keep the displayed energy in each example block, with $M=C+200$ MW and $\rho=0.20$. A hypothetical destination needs 1.20 units of electricity for each source unit. It offers 100 MW continuously or 100 MW on average with $B=200$ MW. We also introduce a fixed load equal to half the local ceiling. These are stress assumptions, with no inference that either country serves the other.
+
+\tabline{Largest residuals under matched assumptions, in source-equivalent GWh}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& $a$ (MW) & No move & Fixed host & Variable host & Full window\\
+\midrule
+\rowinput tables/mobility.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{The Irish quarter uses 2,209 hours. The Singapore year uses 8,784 hours. Without movement, the lower endpoints are 2.9 and 351.2 GWh respectively. The other three arrangements all admit zero residual in each row. Equations (5), (6) and (8).}
+
+\subhead{Constructing two histories with the same bills}
+With $a=0$ the Irish load can run at 1,100 MW for 1,810 hours. Put destination availability of 200 MW in the last 1,104.5 hours, leaving 705.5 hours of overlap. The volume left to serve is
+\[
+       1{,}104.5(200)+705.5(200-200/1.2)=244{,}416.67
+       \quad\text{MWh}.
+\]
+Using a fixed 100 MW instead leaves 211,166.67 MWh on the same source profile. With the 2,208-hour convention the variable maximum is 244,333.33 MWh. Smooth both profiles to their means and nothing is left unserved.
+
+\subhead{Why adding a baseload can move the endpoints differently}
+An increase in $a$ shrinks the time that a high peak can occupy at given energy. It also reduces the movable portion of that peak. With $a=450$ in Ireland, 130 MW of peak work is portable, against 220 MW at zero baseload. The fixed host can accept only 83.33 source MW, so shorter peak time lowers the maximum. The variable host can accept 166.67 when available. Eligibility now binds in its high state, increasing its worst residual. In Singapore even at $a=0$ the immobile peak is 720 MW. Full timing flexibility cannot guarantee 700 MW.
+
+\wpnext
+\section{Efficiency, demand and rebound}
+A change in energy intensity alters the input requirement itself. Suppose a fraction $\alpha$ of the original load in every interval belongs to a service whose volume changes by a factor $v$ and whose units per facility MWh improve by a factor $g_\eta>0$. Hold quality fixed and leave the rest of the load unchanged. The new path is $zx(t)$ with
+\[
+   z=1-\alpha+\alpha\,v/g_\eta .
+\]
+For $E>0$ the block mean fits if $z\le CH/E$. With $M>0$ the limit works for every original path from Proposition~\ref{single} if $z\le C/M$, a strictly stronger test when $\mu<M$ and $C>0$. For the Irish quarter on the civil clock the two thresholds are 0.99854 and 0.81818. For Singapore they are 0.94597 and 0.77778.
+
+\tabline{A 20\% productivity increase with alternative volume responses}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+& & & \multicolumn{2}{c}{Ireland Q4 (GWh)} & \multicolumn{2}{c}{Singapore (GWh)}\\
+\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Affected (\%) & $v$ & $z$ & Min. & Max. & Min. & Max.\\
+\midrule
+\rowinput tables/efficiency.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{Excess energy under the artificial ceilings. Both original energy and peak bound scale by $z$. No relocation or scheduling. The affected share is hypothetical, with no relationship imposed to the mobility share $\rho$. Source amounts [I, S].}
+
+For a 10\% increase in service volume, Singapore's central mean passes if at least $12(1-6.1488/6.5)=64.84\%$ of the old energy is affected. Half is insufficient. Even when every unit benefits, the upper endpoint remains positive. At $v=1.25$ the affected load increases despite more efficient service.
+
+This proportional exercise assumes the same timing and mix of affected energy. It ignores new demand arriving precisely at the peak, utilisation of idle equipment and changes in overheads. A price response can make $v$ endogenous. No elasticity of demand, carbon effect or change in total surplus follows from these cases.
+
+\wpnext
+\section{Where economics enters}\label{physical}
+\subsection{A national MW may not reach the relevant customer}
+Electricity service depends on which network node is available when a project needs it. A simple example illustrates why a country balance is insufficient. Two regions have local supplies of 10 and 5 MW, with 6 and 9 MW of demand. Four MW must reach the second region from the first. A two MW transfer limit leaves two MW unmet despite exact national balance. A switch of workload location could help, but only if the necessary equipment and rights exist there.
+
+\subhead{Ireland}
+The Commission for Regulation of Utilities' December 2025 decision announcement distinguishes location, generation or storage linked to requested import capacity, and a separate annual renewable requirement [R]. EirGrid's connection page identifies the May 2026 update to the process [D]. These rules operate at the application and system level. The 900 MW ceiling in our arithmetic is unrelated to them. An annual renewable share places a condition on energy over the year. A storage installation has both an output limit and a finite duration. Neither implies supply at a particular site in a stressed hour.
+
+EirGrid describes roughly 50 km of underground cable for the Dublin programme, and a September 2026 announcement records work beginning on the Poolbeg 220 kV upgrade [P]. A project length and voltage do not establish incremental firm MW. Starting construction and energising a connection are separate events. The 2025 market intelligence exercise explicitly seeks information on potentially unused contractual capacity and future demand [L].
+
+\subhead{Virginia and Singapore}
+Virginia's legislative review locates roughly half the state's data-centre count and floor area in Loudoun County [V]. Its approximately 5,050 MW statewide figure for a 2024 peak is an August 2023 forecast. We exclude it from observed-load comparisons. Singapore explicitly considers regional location in its discussion of service needs [S, paras.\ 9--10]. A jurisdiction can be an importer of computing services while still hosting substantial physical capacity.
+
+\subhead{The comparison with WP05}
+The producer of power, owner of equipment, seller of service, end user and recipient of profit need not coincide. Relocation can turn domestic energy expenditure into an imported service. The destination may face congestion or lose other business. Counting only local energy savings omits these effects. A welfare or incidence calculation would require contracts, market prices, displacement, ownership and the relevant tax base.
+
+\wpnext
+\subsection{Why electricity alone cannot diagnose research capacity}
+For an accounting illustration let $K$ be units of usable equipment at a site, $u$ the active fraction and $s$ completed standard jobs per active unit-hour. Suppose a job needs $e>0$ incremental IT MWh, fixed IT load is $P_0$ MW, the facility-to-IT ratio is $d\ge1$, and actually available supply is $G\ge dP_0$ MW. A job rate $J$ per hour satisfies
+\[
+       J\le\min\{usK,\ (G/d-P_0)/e\}.
+\]
+A connection right can exceed usable $G$. Orders can exceed installed $K$. If complementary components are needed in fixed proportions, the number of complete installations possible with inventories $D_j$ and requirements $k_j>0$ is bounded by $\min_j\lfloor D_j/k_j\rfloor$. An order for one component does not relax a shortage of another. TSMC's 2025 shareholder letter distinguishes production already under way from future expansion [F]. That corporate account provides no measure of the equipment available to Irish or Singaporean users.
+
+\subhead{A bridge to the growth model}
+WP07-D studies a fixed energy allowance for validated research, delayed embodiment of ideas in equipment and the costs of replacing installed vintages. Its maintained annual allowance and service per unit of energy refer to a defined activity. Here the energy is a recorded group outcome. To equate the two would require a measured share assigned to that activity, evidence that it could not draw more, an accounting of bypasses, and a mapping from energy to validated work.
+
+A finite local power budget could limit accepted results per year if each result requires at least $\varepsilon>0$ local MWh, the available annual budget is $E_0$ and there are no external alternatives. Then the count is at most $E_0/\varepsilon$. Let the energy per result instead decline as $\varepsilon/(1+t)$ with no other constraint. The same fixed budget admits a growing count. Outsourcing to expanding capacity elsewhere is a second counterexample. A metered time series cannot choose among these paths.
+
+\subhead{A price needs an objective}
+If a firm values every served source MWh equally at $\pi$ and faces no other costs or substitution, the incremental value of a higher cap on a fixed path is $\pi$ times avoided excess. With heterogeneous jobs, transfers, deadlines and capital costs this formula fails. The scarcity value can be zero when power is slack at the relevant margin, even alongside high spending on hardware.
+
+\wpnext
+\subsection{What an extra MW could save}
+Compare limits $C$ and $C+\delta$ on the \emph{same} path without relocation. The resulting gain in served MWh is
+\[
+ V_\delta=X_C-X_{C+\delta}=\int\min\{\delta,[x(t)-C]_+\}\,\dd t .
+\]
+Subtracting two independently chosen loss extrema could use incompatible paths. For instance, the minimum annual residual at the higher limit could be zero only on a profile whose residual at the original limit is already small.
+
+\begin{prop}\label{gain}
+For $\delta>0$ and $M>C$, let $k=\min(\delta,M-C)$. Use the clipped intervals from Proposition~\ref{vol}. Write $X^-_c(A^+)$ for (4) after fixing the annual energy at its upper endpoint. The sharp extrema are
+\[
+ \frac{k}{M-C} X^-_C\ \le V_\delta\le\
+ \frac{k}{C+k}\big\{A^+-X^-_{C+k}(A^+)\big\}.
+ \tag{9}
+\]
+If $\delta=0$ or $M\le C$, the gain is zero.
+\end{prop}
+\begin{proof}
+The integrand lies above $k[x-C]_+/(M-C)$. For a given block mean below $C$ use that mean throughout. For a higher mean mix $C$ and $M$. These choices attain the lower bound block by block. The integrand lies below $k\min(x,C+k)/(C+k)$. For means below $C+k$ mix zero and $C+k$. Above it use the constant mean. The resulting upper bound increases weakly in each block amount, so select total $A^+$ and allocate it to minimise excess above $C+k$.
+\end{proof}
+
+\tabline{Extra energy served in Ireland, at the same original demand}
+\begin{tabular}{@{}rrr@{}}
+\toprule
+Increment above 900 MW & Minimum MWh & Maximum MWh\\
+\midrule
+\rowinput tables/gains.tex
+\bottomrule
+\end{tabular}
+\tabend
+\minor{The 2025 civil clock and all display intervals, with an assumed 1,100 MW maximum. Source [I], equation (9). Unit change to MWh is deliberate.}
+
+At one extra MW, the two endpoints differ by a factor above 700. A firm valuing every MWh equally at $\pi$ could multiply this interval by $\pi$ before subtracting costs. It would still need to decide how to evaluate unknown timing. The right derivative at zero on a fixed path equals its duration strictly above $C$ by dominated convergence.
+
+\wpnext
+\section{What related studies already establish}
+\subsection{Electricity constraints and investment}
+Naudé and Neves Sequeira [NS, Propositions 3, 4 and 7] model how capacity arrives after investment and how a growing electricity requirement interacts with efficiency. Their test for first binding compares a cumulative growth gap with log initial headroom. Our observed $E$ is neither desired demand nor an initial capacity ratio. Comparing it with an artificial $CH$ cannot date the first binding constraint. The present exercise addresses what a historical aggregate could rule out before specifying a dynamic law.
+
+Rice [RI] separates conventional and rapidly obsolescing AI assets in a growth model. Gross spending can fluctuate considerably while much of it replaces obsolete equipment. This distinction also matters for WP07-D. Replacing an installed share with a more efficient vintage can raise effective service holding power constant. Conversely, neither higher capital spending nor a higher connection award establishes greater realised throughput.
+
+\subsection{Dispatch, flexibility and location}
+Kay, Reaser and Taylor [KRT] study US wholesale markets using hourly dispatch, regional trade limits and scenarios for how data-centre capacity is used. Senga, Wang and Knittel [SWK] model temporal flexibility in three US power systems. They find cost savings alongside emissions effects that depend on the generation mix. Such conclusions require a supply side. Our equations can bound the volume at stake but omit the generators, fuel costs and marginal emissions needed to value it.
+
+Caprara and colleagues [CAP] use Alibaba traces to study deferrable work. Their one-week case attributes more than a fifth of modelled GPU-side power to tasks with deferrable latency. Our illustrative 20\% share predates this comparison. Deferral in one cluster does not validate international relocation, the right to advance tasks, or the same share in the total facility load. Those are separate restrictions in (5) and (8).
+
+Manokha [MAN] already compares Irish connection policy and Virginia's legislative review. We claim no novelty for that pairing. The narrower contribution here combines a release-by-release test, an exact accounting treatment of rounded totals and service bounds under distinct timing obligations. The convexity and overlap arguments themselves are elementary. The search was targeted, so it cannot establish priority.
+
+\minor{The register specifies when access was limited to an abstract or indexed record. None of these studies supplies a fitted parameter for the numerical cases in this chapter.}
+
+\wpnext
+\section{What would change the economic conclusion?}
+\subsection{A design that can distinguish rival constraints}
+The decision-relevant unit is an incremental request for service in a defined interval, with a fixed completion standard. A prospective study would identify the sites, network nodes and original customers before a capacity change. It would keep records for denied and delayed applicants as well as users that connected. Otherwise it could mistake a composition change for an effect on existing users.
+
+\subhead{Measure the margin}
+Link interval draw, self-supply, outages and storage balances to effective import limits and commitments to other customers. Record work requested, accepted and completed, the necessary local portion, timing restrictions and resource use at the destination. Measure quality, waiting, transfer costs and displacement of other activities. For research applications distinguish a validated result from a completed computing job. Protect commercially sensitive and personal records through approved aggregation.
+
+\subhead{A demanding negative case}
+Consider a class of delayed jobs. If every job fits jointly at its allowed times with documented spare capacity after other commitments and outages, a pure local power explanation fails for those delays. If removing only the power limit changes feasible service while all other restrictions remain fixed, power matters mechanically for that assignment. This comparison requires simultaneous checks. A separate claim about revealed choices still requires willingness to pay, prices, budgets and contractual priority.
+
+\subhead{Toward a causal design}
+Commissioning responds to expected demand. Comparing connected and unconnected locations after a project is therefore vulnerable to selection and anticipatory moves. A credible design could use a dated supply change whose timing was set independently of the relevant requests. It would require comparable untreated nodes, pre-event service trends, evidence against simultaneous equipment changes, and exposure measures for displaced work and cross-node spillovers. A spike in activity before energisation or a simultaneous demand shock would weaken that design. No such instrument is claimed here.
+
+\statement{Conclusion}{Quarterly data can overturn an annual feasibility verdict even after rounding. A change in the timing rights granted to the customer can overturn it again for the original service. Actual scarcity, economic loss and the effect on research remain distinct empirical questions.}
+
+\minor{The package includes a source register, data dictionary, criticism and response, check record and German summary. All calculations here are descriptive or conditional. No sampling, statistical significance or human review is claimed.}
+
+\wpnext
+\appendix
+\section{Statistical and institutional sources}
+\minor{Links identify primary publications. Exact locators for every vintage and the targeted search record appear in the companion source file. Accessed 15 December 2026.}
+\small
+\record{I20--I}{Central Statistics Office, Ireland. \emph{Data Centres Metered Electricity Consumption}, editions ending in
+\pwref{https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2020/keyfindings/}{2020},
+\pwref{https://www-cloud.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2021/keyfindings/}{2021},
+\pwref{https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2022/keyfindings/}{2022},
+\pwref{https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2023/keyfindings/}{2023},
+\pwref{https://www.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2024/keyfindings/}{2024} and
+\pwref{https://www-cloud.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/keyfindings/}{2025}. Key Findings, Tables 1 and 2. The final edition has conflicting July dates in the page header and release body. We use the year covered, with no claim about the first public availability of individual values.}
+\record{B, Q}{CSO, same release, \pwref{https://www-cloud.cso.ie/en/releasesandpublications/ep/p-dcmec/datacentresmeteredelectricityconsumption2025/backgroundnotes/}{Background Notes}, especially coverage, definition, tariff groups and revisions. \pwref{https://www.cso.ie/en/media/csoie/methods/datacentresmeteredelectricityconsumption/SIMS_Quality_Report_for_Data_Centres_Metered_Electricity_Consumption_2025.pdf}{SIMS Quality Report}, 2025, \S\S15.1, 17.2, 19.2 and 20.1.}
+\record{T, TN, H}{CSO. \emph{Metered Electricity Consumption 2025}.
+\pwref{https://www-cloud.cso.ie/en/releasesandpublications/ep/p-mec/meteredelectricityconsumption2025/keyfindings/}{Key Findings}, Tables 1.1 and 1.2.
+\pwref{https://www.cso.ie/en/releasesandpublications/ep/p-mec/meteredelectricityconsumption2025/backgroundnotes/}{Background Notes}, tariffs and coverage.
+\pwref{https://www-cloud.cso.ie/en/releasesandpublications/ep/p-mec/meteredelectricityconsumption2025/non-residential/}{Non-Residential}, Figure 3.2 and discussion.}
+\record{S}{Ministry of Digital Development and Information, Singapore. Tan Kiat How, \pwref{https://www.mddi.gov.sg/newsroom/closing-speech-by-sms-tan-kiat-how-for-the-second-reading-of-the-digital-infrastructure-bill/}{closing speech on the Digital Infrastructure Bill}, 7 October 2026, paras.\ 9--10 and 28--29.}
+\record{R, D}{Commission for Regulation of Utilities.
+\pwref{https://www.cru.ie/en-ie/about-us/news/the-cru-publishes-its-decision-on-new-electricity-connection-policy-for-data-centres/}{New electricity connection policy}, announcement, 12 December 2025. EirGrid,
+\pwref{https://www.eirgrid.ie/industry/becoming-customer/demand-connections}{Demand Connections}, updated process, May 2026.}
+\record{P, L}{EirGrid. \pwref{https://www.eirgrid.ie/dublin}{Powering Up Dublin} and
+\pwref{https://www.eirgrid.ie/news/esb-networks-begins-work-major-upgrade-poolbeg-220-kv-substation-part-eirgrids-powering-dublin}{Poolbeg update}, 2 September 2026. \pwref{https://consult.eirgrid.ie/en/content/leu-market-intelligence-exercise}{Large energy users market intelligence exercise}, 2025.}
+\record{V, F}{Virginia Joint Legislative Audit and Review Commission, \pwref{https://jlarc.virginia.gov/pdfs/reports/Rpt598.pdf}{Data Centers in Virginia}, Report 598, 2024, ch.\ 1, PDF p.\ 23. Taiwan Semiconductor Manufacturing Company, \pwref{https://investor.tsmc.com/sites/ir/annual-report/2025/2025\%20TSMC\%20Annual\%20Report.E.pdf}{Annual Report 2025}, shareholder letter, PDF p.\ 6.}
+\subsection*{What was excluded}
+A national power outlook, electricity for the whole information sector and the IT capacity of new projects all leave the data-centre load shape unidentified. We retained the historical energy figures with their original group boundaries. No unobserved times were imputed. Numerical cases assigning a profile are explicitly constructed witnesses. The Irish release includes both direct group totals and an independently displayed national total. Combining them in the rounding exercise does not turn them into independent measurements.
+
+\statement{Reuse}{Irish statistics from the Central Statistics Office. Copyright Government of Ireland, \pwref{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}. We selected, reformatted and combined entries and computed changes, bounds and graphics. The original producers do not endorse these calculations.}
+\normalsize
+
+\wpnext
+\section{Research references and audit trail}
+\small
+\record{CAP}{Caprara, A., Y. Yu, F. Teng, A. Junyent-Ferré, E. Bullich-Massagué and M. Aragüés-Peñalba (2026). \pwref{https://doi.org/10.1016/j.ijepes.2026.111940}{Data center workload flexibility for power system demand response. Evidence from Alibaba traces}. \emph{International Journal of Electrical Power \& Energy Systems}, 111940. Abstract and study description.}
+\record{HZB}{Huang, C. C., W. T. Ziemba and A. Ben-Tal (1977). \pwref{https://doi.org/10.1287/opre.25.2.315}{Bounds on the expectation of a convex function of a random variable}. \emph{Operations Research} 25, 315--325. Abstract for the history of the Jensen and Edmundson--Madansky bounds. The dependent case here is proved directly.}
+\record{KRT}{Kay, O., R. Reaser and R. Taylor (2026).
+\pwref{https://doi.org/10.24149/wp2606r1}{Processing power. The effect of data centers on wholesale electricity markets}. Dallas Fed Working Paper 2606, October revision. Abstract and utilisation assumptions.}
+\record{MAN}{Manokha, I. (2026).
+\pwref{https://doi.org/10.1016/j.erss.2026.105079}{The electron as `chokepoint'. Grid connection policy and the infrastructural governance of computation}. \emph{Energy Research \& Social Science} 142, 105079. Indexed abstract only.}
+\record{NS}{Naudé, W. and T. Neves Sequeira (2026).
+\pwref{https://docs.iza.org/dp19141.pdf}{Electricity constraints and the timing, magnitude and duration of AI-driven economic growth}. IZA Discussion Paper 19141, November, Propositions 3, 4 and 7.}
+\record{RI}{Rice, J. (2026).
+\pwref{https://doi.org/10.1017/S1365100526100911}{The macroeconomics of AI capacity. Insights from a two-asset growth model}. \emph{Macroeconomic Dynamics}, online 26 March. Abstract.}
+\record{SWK}{Senga, J. R. L., S. Wang and C. R. Knittel (2026).
+\pwref{https://doi.org/10.1016/j.isci.2026.116497}{Flexible data centers reduce power system costs but can increase emissions}. \emph{iScience}, 116497. Abstract.}
+
+\subsection*{Independent calculations within the project}
+We first read the prior design and three inputs, reconstructed the single-block and linked calculations, and then inspected the predecessor's results and implementation. The earlier four-corner result is retained in Proposition~\ref{corner} with a new baseload term. The remaining scheduling, mixed reporting and value calculations followed that comparison. These are internal checks by AI-assisted analysis. There was no external preregistration.
+
+The program verifies 34,636 short integer schedules across 288,700 schedule--threshold combinations, 631 rounding boxes, 48,654 paired source--destination cases, 7,800 host budgets, 3,511 queue cases, 1,350 queue boxes and 71,344 same-path gain tests. Counts include repeated scenarios. The finite checks cannot replace the proofs or certify the source measurements.
+
+\minor{Run \texttt{python3 -B replicate.py} for the public tables and tests. From the series checkout, \texttt{sh build-paper.sh} also rebuilds this chapter. The source register lists inputs that could not be established and limits on secondary use.}
+\end{document}

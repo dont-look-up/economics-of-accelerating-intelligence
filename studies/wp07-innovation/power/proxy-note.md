@@ -1,0 +1,5 @@
+# Tariff comparison · 15 December 2026 UTC
+
+Exploratory. The CSO release on non-residential metering shows a relatively flat 24-bin profile. The tariffs listed for this figure are DG10 and TCON. The separate ten-year annual large-user series covers DG8, DG9, DG10 and TCON. The CSO locates data centres across more than one tariff group. No joint profile of centre identification, tariff and hours was recovered in this screen.
+
+Retain the annual series and the four years of profile bins as separate selected statistical facts under the CSO terms. Compare annual growth of each group against centre growth. For the profiles compute within-year ratios of the highest and lowest displayed bins, as homogeneous comparisons within a series. Avoid identifying an hour's actual MW, a data-centre maximum, or a transferable share from a time-of-day profile. Use display rounding as a sensitivity. A compositional example will show why neither annual group margins nor a flat pooled shape imply a flat target group's load. Do not impute an hourly data-centre trace.

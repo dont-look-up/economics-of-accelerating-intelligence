@@ -1,0 +1,41 @@
+id	type	claim	locator	replay_or_source	qualification
+P01	report	Irish centre totals were 7663 GWh in 2025 and 1991 in Q4	I Table 2	cso.csv and inputs.csv	CSO meter classification, no AI allocation
+P02	report	All years are revisable and estimated readings are not flagged in the supplied file	Q sections 15.1 19.2 and 20.1	sources.md	No error distribution inferred
+P03	theory	Single-block excess lower and upper endpoints and duration result	Proposition 1	bounds.py and results/enumeration.csv	Continuous time unless finite slots specified
+P04	theory	Required peak interval and linked rounding test	Proposition 2	bounds.py and results/thresholds.csv	Closed display intervals and compatible totals
+P05	theory	Joint excess extremes and attainability	Proposition 3	bounds.py and results/stresses.csv	No ramp restrictions or unknown physical ceiling inferred
+P06	calculation	Annual 900 MW comparison admits a profile and Q4 rules it out	Table 1	results/blocks.csv and results/stresses.csv	Retrospective hypothetical cap
+P07	calculation	With both clocks and nearest GWh, Q4 minimum is 2.4 GWh	Table 2	results/stresses.csv	Allocation or coverage revisions could remove it
+P08	calculation	At 1100 MW maximum this needs at least 12 hours above 900 MW	Section 5.1	2400 divided by 200 and bounds.overload_duration	No positive duration floor without peak assumption
+P09	calculation	At 900 MW the conditional annual upper changes from 207 to 3353 GWh	Figure 1	results/stresses.csv	Synthetic peak limits from 925 to 1600 MW
+P10	description	187 annual and 201 quarterly rejections on 484 year-cap cells	Table 3	results/cells.csv	Fixed grid counts only
+P11	description	63 positive and 97 unchanged quarter changes across consecutive editions	Table 4	results/revisions.csv	Repeated dates, no probability law
+P12	description	2022 annual centre amount changes from 5252 to 5270 GWh, crossing the 600 MW test	I22 and I23 Tables 1 and 2	results/revisions.csv and cso.csv	Original Q4 already ruled out that artificial cap
+P13	description	National 2022 display also changes by 324 GWh	I22 and I23 Table 1	results/revisions.csv	Changing the centre classification alone cannot explain it
+P14	description	Reported centre increase equals 76.59 percent of 2015 to 2025 net growth	Table 5	results/growth.csv	Descriptive share, no behavioral counterfactual
+P15	description	2024 to 2025 centre growth exceeds other growth after rounding	Table 5	results/growth.csv	Net share 63.71 percent, sets need not have stable membership
+P16	description	Centre growth exceeds broad tariff growth in nine of nine comparisons	Figure 2	results/tariff.csv	Classifications overlap and can change
+P17	description	Narrow time-of-day profile high over low premium is 2.16 percent in 2025	H Figure 3.2	results/profiles.csv	Restricted tariffs and aggregated bins
+P18	description	Q4 has highest centre mean in all eleven years, but five of ten local deviations are negative	Figure 3	results/timing.csv and results/trend.csv	Exploratory diagnostic, no seasonality model
+P19	description	Q1 has highest national and residual quarterly means in ten common years	Figure 4	results/timing.csv	Quarter maxima do not identify hourly coincidence
+P20	report	Singapore data centres reportedly use approximately 6.5 TWh in 2024	S paragraph 29	inputs.csv	Ministerial approximation, no formal error range
+P21	report	IT capacity 1.6 GW includes allocation of 200 MW and overlaps the 700 MW facility park	S paragraph 28	sources.md	Mixed boundaries, chronology and overlapping projects
+P22	calculation	At 700 MW the leap year admits 6.1488 TWh, 351.2 GWh below the central amount	Table 6	results/singapore.csv and results/blocks.csv	Artificial consolidation at a park power scale
+P23	theory	With fixed local baseload and unknown host alignment joint corner extremes are sharp	Proposition 4	mobility.limits and results/paired.csv	Instantaneous divisible service
+P24	theory	Quarter-specific source totals can lower the best attainable residual with targeted host timing relative to a flat contract	Proposition 5	mobility.nested and results/destination.csv	Annual host energy fixed, no queue
+P25	scenario	At 1 MW mean host a targeted profile can fit while a constant profile cannot	Table 7	results/destination.csv	Existence across rounded totals is weaker than guaranteed service
+P26	theory	Shared release and deadline lead to a pooled residual depending on pinned demand	Proposition 6	mobility.limits and results/windows.csv	Advancement and postponement are allowed
+P27	theory	With immobile work always served and no host the suffix deficit identifies the terminal fluid queue	Proposition 7	mobility.defer and results/deferral.csv	No advance, empty initial queue
+P28	scenario	At 900 MW common annual release yields zero, quarterly windows 2.4 to 3.4 GWh, deferral alone 2.4 to 362.09 GWh	Table 8	results/windows.csv and results/deferral.csv	Synthetic 20 percent movement, zero baseload, 1100 MW maximum and civil time
+P29	scenario	Q4 244.4 and Singapore 972.7 GWh are variable-host maxima at zero baseload	Table 9	results/mobility.csv	100 MW average, B 200 MW, r 1.2, 20 percent portable and civil clock
+P30	scenario	Efficiency can pass mean tests and leave some peak exposures positive	Table 10	results/efficiency.csv	Uniform mix and time scaling without behavioral estimates
+P31	context	Connection obligations, works and market intelligence measure different stages	Section 13.1	R D P L in sources.md	No project compliance finding
+P32	context	Virginia 5050 MW is a prior forecast and Loudoun concentration is spatial	V chapter 1 PDF page 23	sources.md	Geographical context only
+P33	context	Existing production and planned equipment investment are distinct	F shareholder letter	sources.md	Corporate report, no local equipment counts
+P34	theory	A finite energy allowance bounds validated results only given restrictions on local requirements and bypasses	Section 13.2	Conditional inequality and counterexamples in text	No calibration for WP07-D
+P35	theory	Same-path energy gains require joint bounds	Proposition 8	bounds.gain and bounds.gain_checks	Original demand fixed, zero relocation
+P36	scenario	An additional MW could serve 12 to 8504.8 MWh in the civil 2025 comparison	Table 11	results/gains.csv	Uniform valuation would require an added assumption
+P37	prior	Energy investment delays, economic obsolescence and regional dispatch have prior models	Section 14	NS RI SWK KRT in sources.md	No calibration imported
+P38	prior	One trace-based study models a deferrable share of device power	Section 14	CAP in sources.md	No validation of national migration eligibility
+P39	prior	Ireland and Virginia have previously been compared as governance cases	Section 14	MAN in sources.md	Indexed description only
+P40	verification	Independent replay agrees on all earlier numerical displays	Appendix B	audit.py and results/checks.csv	Internal reconstruction, no independent human validation

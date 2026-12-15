@@ -1,0 +1,11 @@
+clock,cap_mw,assumed_peak_mw,share,annual_window_min_mwh,annual_window_max_mwh,quarter_window_min_mwh,quarter_window_max_mwh
+calendar,880,1100,0.2,0,0,60420,61920
+calendar,890,1100,0.2,0,0,25380,26380
+calendar,900,1100,0.2,0,0,3300,4300
+calendar,910,1100,0.2,0,0,0,0
+calendar,920,1100,0.2,0,0,0,0
+civil,880,1100,0.2,0,0,59540,61040
+civil,890,1100,0.2,0,0,24490,25490
+civil,900,1100,0.2,0,0,2400,3400
+civil,910,1100,0.2,0,0,0,0
+civil,920,1100,0.2,0,0,0,0

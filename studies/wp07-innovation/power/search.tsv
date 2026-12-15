@@ -1,0 +1,57 @@
+query_id	date_utc	scope	captured_references	query
+power01	2026-12-15	primary_first	10	site:cso.ie Data Centres Metered Electricity Consumption 2025 CSO Table 2 quarterly 7663 1991 key findings
+power02	2026-12-15	primary_first	10	site:cso.ie Data Centres Metered Electricity Consumption 2024 quarterly CSO Table 2 October revisions
+power03	2026-12-15	primary_first	10	site:cso.ie metered electricity consumption 2025 Key findings business non domestic megawatt data centres total metered Ireland year 2025
+power04	2026-12-15	singapore_initial	10	site:mti.gov.sg OR site:mddi.gov.sg OR site:imda.gov.sg Singapore data centres consumption 2024 6.5 TWh Singapore actual electricity use 2025 data centres
+power05	2026-12-15	singapore_initial	10	site:mddi.gov.sg OR site:imda.gov.sg OR site:mti.gov.sg 2026 data centre 700 MW Singapore capacity 2025 park 2024 IT annual demand
+power06	2026-12-15	singapore_initial	10	Singapore "6.5" TWh data centres Singapore 2024 electricity power TWh site:gov.sg
+power07	2026-12-15	singapore_initial	10	Singapore data centre 6500 GWh 2024 parliamentary terawatt hour electricity 2025 site:gov.sg 6.5TWh
+power08	2026-12-15	singapore_initial	10	site:gov.sg data centre load 700 MW Jurong Island park future 2026 IT power capacity 1.4 GW 2026 response
+power09	2026-12-15	rights	10	site:cso.ie copyright open data Creative Commons reproduction data ireland CSO licensing statistical tables
+power10	2026-12-15	primary_extensions	10	site:gov.sg Singapore 2025 how much energy data centres consumed total electricity TWh 2025 2026 consumption new data centres
+power11	2026-12-15	primary_extensions	10	site:cso.ie data centres metered electricity consumption 2023 key findings Table 2 quarter 2022 revised data centres 2015
+power12	2026-12-15	primary_extensions	10	site:cso.ie data centres metered electricity consumption 2022 Table 2 quarter revis 2021 previous data centres key findings
+power13	2026-12-15	primary_extensions	10	site:cso.ie data centres electricity 2021 metered quarters Ireland revisions data centre timetable primary first year
+power14	2026-12-15	primary_extensions	10	site:cso.ie 2025 electricity data centres counties Dublin energy use by businesses data centre regional share Irish grid 2025 data centres 15-minute
+power15	2026-12-15	primary_extensions	0	site:cso.ie "29,824" "29,500" Irish metered electricity consumption 2022 corrections revisions
+power16	2026-12-15	primary_extensions	10	site:cso.ie Electricity metered 2023 data 2022 revised prior year adjustment actual estimated large energy users total
+power17	2026-12-15	primary_extensions	10	site:cso.ie quarterly consumption data centre 2025 quarters timezone clock change DST estimates ESB networks meter reading actual estimated Data Centres revision annual 2022 2023
+power18	2026-12-15	primary_extensions	10	site:cso.ie data centres metered electricity 2020 2015 release key findings data centre first release
+power19	2026-12-15	institutions	10	site:cru.ie data centre connection policy final transmission Irish data centres implementation 2026 dispatch 80% maximum import capacity Dublin project
+power20	2026-12-15	institutions	10	site:eirgrid.ie 2026 data centre connection process new connections locational constraints Dublin generation requirement local December 2026 generation operational
+power21	2026-12-15	institutions	10	site:eirgrid.ie Ireland Dublin 2026 operating data centres transmission need planned cable project 50km Inchicore Poolbeg substation 220 kV
+power22	2026-12-15	institutions	10	site:jlarc.virginia.gov Loudoun number data centers August 2023 5050 demand 2024 peak Virginia JLARC 598
+power23	2026-12-15	institutions	10	site:investor.tsmc.com 2025 annual report packaging volume production Arizona Taiwan 2025 first fab qualification
+power24	2026-12-15	singapore_extension	10	site:ema.gov.sg Singapore energy statistics 2025 electricity consumption data centre communications 2024 2025 info communications electricity sector data centres energy statistics
+power25	2026-12-15	singapore_extension	10	site:mddi.gov.sg 2026 data centre electricity consumption 2025 terawatt-hours Singapore total annual consumption government approximate 2025 2026
+power26	2026-12-15	clock	10	site:gov.ie clocks time summer winter 2025 Ireland October March 26 2025 civil hour legal times
+power27	2026-12-15	clock	10	site:europa.eu daylight saving 2025 30 March 26 October 2025 2026 EU clock change 2025 2015 2020
+power28	2026-12-15	clock	10	site:gov.ie time change daylight saving Irish standard time GMT summer last Sunday March October 2025 Ireland minister
+power29	2026-12-15	clock	10	site:gov.sg singapore no daylight saving standard zone utc +8 2024 Singapore
+power30	2026-12-15	singapore_boundary	10	site:ema.gov.sg Singapore energy statistics 2024 2025 electricity consumption sub-sector information communications data centres TWh chapter industrial infocomm
+power31	2026-12-15	singapore_boundary	8	site:ema.gov.sg 2025 2024 total electricity consumption Singapore "TWh" electricity 2024 5 Singapore statistics 2025 all sectors
+power32	2026-12-15	singapore_boundary	10	site:tablebuilder.singstat.gov.sg electricity consumption sector information communications 2024 2025 electricity Singapore gigawatt hour total consumption
+power33	2026-12-15	singapore_boundary	2	site:data.gov.sg "Electricity Consumption" "Information" annual 2024 Singapore Data Centres information communications EMA
+power34	2026-12-15	singapore_boundary	10	site:imda.gov.sg second DC CFA 200 MW data centres 2026 PUE 1.25 IT 700 MW Jurong Island
+power35	2026-12-15	comparators	10	Irish data centres electricity quarterly CSO hourly operation flat profile 24/7 energy observed load Irish grid journal 2025 2026 energy paper
+power36	2026-12-15	comparators	10	Irish data centres measured electricity load profiles Dublin Ireland peak coincidence large energy users report actual flexible demand 2025 2026
+power37	2026-12-15	comparators	10	data center electrical load timing workload flexibility carbon shifting measured evidence electricity grid empirical Google data centres power hours 2025 2026 study
+power38	2026-12-15	comparators	10	load duration curve electricity demand bounds Jensen Edmundson Madansky mean support overflow partial moment sharp bounds
+power39	2026-12-15	comparators	10	economics computing power constraints AI growth data center electricity bottleneck obsolescence 2026 IZA working papers Rice
+power40	2026-12-15	comparators	10	site:cso.ie data centre metered electricity industrial data centres demand 2025 hourly electricity date 15-minute dataset large users Irish
+power41	2026-12-15	comparators	10	site:eirgrid.ie data centre demand half hourly profiles MW annual average large energy users observations hourly 2025 electricity load
+power42	2026-12-15	tariffs	10	site:cso.ie "DG10" "TCON" "DG9" Large energy users electricity 2025 difference MEC04 Ireland large users 10812 hourly GWh
+power43	2026-12-15	tariffs	10	site:cso.ie metered electricity consumption MEC04 2025 hourly DG10 TCON methodology 2025 10812 15 minute user electricity
+power44	2026-12-15	tariffs	10	site:cso.ie MEC04 "GWh" "Large Energy Users" hourly electricity 2025 DG10 and TCON
+power45	2026-12-15	tariffs	0	site:data.cso.ie MEC04 hourly large energy users 2025 demand 2025 exact unit
+power46	2026-12-15	tariffs	10	site:cso.ie "DG10" 2025 "TCON" "GWh" annual users consumption large businesses excluding DG8 DG9
+power47	2026-12-15	tariffs	10	site:data.gov.ie MEC04 15 minute electricity large energy users GWh unit
+power48	2026-12-15	tariffs	10	data centres Ireland 2025 meter "DG10" CSO share large energy users consultation energy demand
+power49	2026-12-15	literature	10	"Flexible data centers reduce power system costs" Knittel Senga Wang DOI Nature Energy manuscript published revised 2026
+power50	2026-12-15	literature	10	Jensen mean support sharp upper bound planar convex function random variable Edmundson Madansky convex expectations 1959 multivariate dependent upper bound
+power51	2026-12-15	literature	10	data center flexibility uncertain load power aggregation geographical shifting upper bound minimum power deficits unknown load shape grid center energy flex March 2026 sharp bounds
+power52	2026-12-15	literature	10	Irish grid connection data centres regulation 2026 qualitative "chokepoint" Ireland time power DOI
+power53	2026-12-15	literature	10	Naudé Neves Sequeira DP 19141 Electricity Constraints timing capacity growth Journal 2026 paper IZA
+power54	2026-12-15	literature	10	Rice 2026 "macroeconomics of AI capacity" Cambridge Core obsolescence
+power55	2026-12-15	literature	10	site:dallasfed.org research working papers 2606 Processing Power data centers effect wholesale electricity markets energy 2026 title
+power56	2026-12-15	literature	10	site:sciencedirect.com Manokha Irish electricity grid connection policy data centres DOI 105079 Ireland Europe

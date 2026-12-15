@@ -1,10 +1,18 @@
 """Format the frozen output tables and figure data. No estimation or tuning."""
 import csv
+import lzma
 from pathlib import Path
 
 BASE=Path(__file__).resolve().parent
 def load(name):
-    with (BASE/'results'/(name+'.csv')).open() as f:
+    path=BASE/'results'/(name+'.csv')
+    packed=path.with_suffix('.csv.xz')
+    # The publication stores large source tables as XZ. A full rerun
+    # in a clean tree produces their ordinary CSV counterparts instead.
+    if packed.is_file():
+        with lzma.open(packed,mode='rt',encoding='utf-8',newline='') as f:
+            return list(csv.DictReader(f))
+    with path.open(encoding='utf-8',newline='') as f:
         return list(csv.DictReader(f))
 def lines(name,rows):
     (BASE/name).write_text(''.join(' & '.join(r)+r'\\'+'\n' for r in rows))

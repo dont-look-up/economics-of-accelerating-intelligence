@@ -44,3 +44,5 @@ The [protocol](protocol.md) specifies candidate models, windows and definitions.
 Scores are serialized to ten decimal places. The phase rows partition forecast origins by residue in chronological order. For D12, origins eleven months apart share no future transition, although they still share training observations. Counts vary by horizon and overlapping forecasts are dependent. No confidence interval is inferred from the phase or deletion ranges.
 
 This supplement tests out-of-time transport of the aggregate-rate assumption. Its data and descriptive comparisons overlap earlier WP03-C analyses. Count it once when discussing US transition evidence.
+
+To rebuild the PDF after numerical verification run `sh build-paper.sh`. On 15 December 2026 a clean compilation revealed that the first rendering script expected an uncompressed duration table. It now reads the archived XZ data directly, and still accepts plain CSV outputs from a full isolated recomputation. No scores, chart data, protocol or manuscript bytes were changed by this packaging correction.

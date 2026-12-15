@@ -1,0 +1,3 @@
+# First U.S. digest
+
+[The first public inputs list](https://github.com/dont-look-up/economics-of-accelerating-intelligence/blob/0e88764a6357b34fba9da295662b6b4c5015f0fa/studies/wp06-fiscal/banks/US.sha256) is retained byte for byte under [US-original.txt](US-original.txt). It includes the original loan-summary label. [The numerical reviewer](review/first-note.md) explains how to recover that digest and what was corrected before the first numerical comparison. [US.sha256](US.sha256) refers to the corrected label and is the one to check against the four distributed files. Neither the numerical inputs nor the other three table hashes changed. This note and the first public seal supplement the study manifest.

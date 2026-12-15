@@ -28,3 +28,7 @@ studies/wp01-measurement/business/review-transfer/verify.py whitespace=-blank-at
 studies/wp01-measurement/business/review/canada_compare.py whitespace=-blank-at-eof
 studies/wp01-measurement/business/review/compare_tables.py whitespace=-blank-at-eof
 studies/wp01-measurement/business/review/other_compare.py whitespace=-blank-at-eof
+# WP06-B original working-paper files carry a terminal blank line covered by the dated checksums.
+studies/wp06-fiscal/banks/*.py whitespace=-blank-at-eof
+studies/wp06-fiscal/banks/*.md whitespace=-blank-at-eof
+studies/wp06-fiscal/banks/paper.tex whitespace=-blank-at-eof

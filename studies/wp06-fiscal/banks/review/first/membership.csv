@@ -1,0 +1,64 @@
+year,prior_index,now_index,matched,name
+2025,1,,0,Ally Financial Inc.
+2025,2,1,1,American Express Company
+2025,6,5,1,BMO Financial Corp.
+2025,3,2,1,Bank of America Corporation
+2025,5,4,1,Barclays US LLC
+2025,7,6,1,Capital One Financial Corporation
+2025,9,8,1,Citigroup Inc.
+2025,10,,0,"Citizens Financial Group, Inc."
+2025,11,9,1,DB USA Corporation
+2025,12,,0,Discover Financial Services
+2025,13,,0,Fifth Third Bancorp
+2025,15,,0,HSBC North America Holdings Inc.
+2025,16,,0,Huntington Bancshares Incorporated
+2025,17,11,1,JPMorgan Chase & Co.
+2025,18,,0,KeyCorp
+2025,19,12,1,M&T Bank Corporation
+2025,20,13,1,Morgan Stanley
+2025,21,14,1,Northern Trust Corporation
+2025,23,16,1,RBC US Group Holdings LLC
+2025,24,,0,Regions Financial Corporation
+2025,25,,0,"Santander Holdings USA, Inc."
+2025,26,17,1,State Street Corporation
+2025,27,18,1,TD Group US Holdings LLC
+2025,4,3,1,The Bank of New York Mellon Corporation
+2025,8,7,1,The Charles Schwab Corporation
+2025,14,10,1,"The Goldman Sachs Group, Inc."
+2025,22,15,1,"The PNC Financial Services Group, Inc."
+2025,28,19,1,Truist Financial Corporation
+2025,30,21,1,U.S. Bancorp
+2025,29,20,1,UBS Americas Holding LLC
+2025,31,22,1,Wells Fargo & Company
+2026,,1,0,Ally Financial Inc.
+2026,1,2,1,American Express Company
+2026,5,6,1,BMO Financial Corp.
+2026,2,3,1,Bank of America Corporation
+2026,4,5,1,Barclays US LLC
+2026,6,7,1,Capital One Financial Corporation
+2026,8,9,1,Citigroup Inc.
+2026,,10,0,"Citizens Financial Group, Inc."
+2026,9,11,1,DB USA Corporation
+2026,,12,0,Fifth Third Bancorp
+2026,,13,0,"First Citizens Bancshares, Inc."
+2026,,15,0,HSBC North America Holdings Inc.
+2026,,16,0,Huntington Bancshares Incorporated
+2026,11,17,1,JPMorgan Chase & Co.
+2026,,18,0,KeyCorp
+2026,12,19,1,M&T Bank Corporation
+2026,13,20,1,Morgan Stanley
+2026,14,21,1,Northern Trust Corporation
+2026,16,23,1,RBC US Group Holdings LLC
+2026,,24,0,Regions Financial Corporation
+2026,,25,0,"Santander Holdings USA, Inc."
+2026,17,26,1,State Street Corporation
+2026,,27,0,Synchrony Financial
+2026,18,28,1,TD Group US Holdings LLC
+2026,3,4,1,The Bank of New York Mellon Corporation
+2026,7,8,1,The Charles Schwab Corporation
+2026,10,14,1,"The Goldman Sachs Group, Inc."
+2026,15,22,1,"The PNC Financial Services Group, Inc."
+2026,19,29,1,Truist Financial Corporation
+2026,21,31,1,U.S. Bancorp
+2026,20,30,1,UBS Americas Holding LLC
+2026,22,32,1,Wells Fargo & Company

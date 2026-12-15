@@ -1,0 +1,14 @@
+table,rows,exact,numbers,bounds,max_abs,largest_tolerance
+clock follow-up,36,80,446,0,4.9541962e-11,1e-10
+frequency,20,40,260,0,4.9999863e-11,1e-10
+grid1,512,1656,10972,0,5.0000004e-11,1e-10
+grid4,512,1652,10984,0,5.0000004e-11,1e-10
+main,8,8,224,0,7.9000001e-11,1e-10
+monthly_fragile,240,240,2640,0,9.5000001e-11,1e-10
+monthly_reference,240,240,2640,0,9.1000006e-11,1e-10
+paired contracts,280,720,3200,0,4.9858684e-11,1e-10
+pulse coefficients,60,0,420,0,5.0000002e-11,1e-10
+pulse dates,372,0,1488,0,4.9949975e-11,1e-10
+pulse nonlinear,60,60,240,0,4.9764017e-11,1e-10
+single contracts,112,112,2654,0,4.9876103e-11,1e-10
+timing,15,30,195,0,4.9623276e-11,1e-10

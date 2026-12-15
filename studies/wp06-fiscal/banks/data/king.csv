@@ -1,0 +1,16 @@
+name,value,unit,locator
+loans,51.6,pct_assets,p18
+risk,53.3,pct_assets,T4
+equity,5.3,pct_assets,T4
+whole,14.2,pct_assets,T4
+long_extension,3.5,pct_assets,T7A
+tax,33,percent,p16
+roe,13.8,percent,T4
+alternative_roe,15.5,percent,T2
+interest_saving,3.2,bp_assets,p18
+needed,7.8,bp_assets,p18
+spread,15,bp_loans,T3A
+full,28.5,bp_loans,p19
+reduction10,13,bp_loans,T3B
+reduction15,12,bp_loans,T3C
+reduction20,11,bp_loans,T3D

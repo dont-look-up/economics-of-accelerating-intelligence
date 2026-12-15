@@ -1,0 +1,56 @@
+id	pages	evidence_type	claim	source_or_design	result_stems	principal_limit_or_challenge
+B01	2–3	scope	The labour-share path is an input while wages respond to spending	L1 L2 L3 L4 L5 model-design.md	settings	No causal adoption or displacement interpretation
+B02	4	identity	Centred ramps have 7.5 exposure years over the decade	model-design.md ledger.py	main timing	Their finite adaptation gaps differ
+B03	5–8	identity	Deposits and equity reconcile with mortgages and public debt	model-design.md ledger.py	main monthly_fragile	Single bank, no interbank funding or insurance
+B04	7	conditional result	A locked coupon and equal rental cost neutralise the contemporaneous tenure switch	paper.tex goods	contracts	Sale surplus, wealth and price changes still matter
+B05	9	conditional result	Ongoing uneven investment eventually violates domestic cash at fixed positive forcing	derivations.md ledger.py	main	No external borrowing or adjustment in the spending rule
+B06	10	derivative	At severity .18 repricing can reduce equity and the signed shortfall together	derivations.md stability.py	derivative	Fixed past cash, bids and policy, pre-payout
+B07	11–12	local theorem	A current plus delayed coefficient sum below one damps a sufficiently small pulse	derivations.md stability.py	pulses pulse_dates	Governs the gap near the stationary family
+B08	12	local theorem	A sum above one implies departure from a small gap neighbourhood	derivations.md stability.py	pulses	Departure need not be failure
+B09	13–14	theorem and numerical check	At equality the permanent loss of borrowers is of square-root order with stated leading constant	review/dynamics/derivation.md review/dynamics/review.md critical.py	critical	Fixed update frequency, positive lag coefficient, zero prehistory
+B10	15–16	certificate	At P0 1.35 the monthly trajectory breaches at month 604 and the four-update trajectory survives indefinitely	certificate-design.md certificate.py	proof long	Discrete contracts, seed one millionth, no new loans
+B11	15–16	numerical stress	The four-update book has about 3.183 percent left after 500 mathematical years	critical.py	long	Floating trajectory describes a limiting mechanism, no real calendar prediction
+B12	17–18	simulation	In the reference lower prices offset wage losses and in the supply case even cumulative wages rise	model-design.md	main settings milestones monthly_reference monthly_supply monthly_no_offset	No production capacity or endogenous investment benefit
+B13	18–21	simulation	Fast minus slow worker loss is .01549 in the fragile case and −.00041 with a locked coupon	model-design.md	contracts frequency contract_grid	Units of initial yearly wages, no welfare ranking
+B14	19–20	simulation	Fast fragile sales remove 11.92 percent of titles despite closing target repair	model-design.md	main monthly_fragile	Permanent tenure change and no personal recourse
+B15	20	simulation	Discounting changes the small centred reference spending order	model-design.md	timing_gap timing_dates	Start and end alignment also matter
+B16	21	simulation	Lower rent and private equity subscription change the consumption order	model-design.md	contracts contract_grid	Owners finance the alternative, no free resource
+B17	22	simulation	At .05 additional debt a .65 pledge runs out earlier than .25 and both banks fail under .65	extensions-design.md	fiscal_room fiscal_room_diff	Fixed cap and contemporary levy
+B18	23	simulation	The tight regime permits both fragile paths with .7 funding pass-through and three-year smoothing	extensions-design.md B2	funding funding_diff	Funding and asset repricing are separate assumptions
+B19	24	enumeration	Of 483 completed four-update pairs 259 have higher worker loss under compression	model-design.md	grid4 grid_summary switches	Deterministic corners, no event probability
+B20	25	stops	Of 29 incomplete pairs 16 stop fast only, one slow only and 12 both, all on capital	extensions-design.md	stops stop_clock	A failed step is not a resolution model
+B21	25	partial identification	Across 512 pairs mean changes in survival lie between −.04818 and −.00169	extensions-design.md	censor stops	Monotone runoff without replacement, separate outer intervals
+B22	25	timing check	Among 482 common pairs one spending sign and eight loss signs reverse under refinement	model-design.md extensions-design.md	grid1 grid4 refined stop_clock	No general convergence claim
+B23	26	assignment	At .025 unequal earnings, adverse and favourable collateral yield .30297 and −.00040 additional worker loss	extensions-design.md	groups groups_diff	Equal-sized artificial groups and equal support
+B24	27–28	threshold	At target underwriting and no initial project loans the specified bank approves none	lending-design.md lending.py	loans	Post-expense approval or different retention can reverse it
+B25	28	simulation	At floor .095 new credit denial produces .00915 extra loss even under mortgage lock	lending-design.md L3 L6 L7 L8	loans_diff	All projects require financing and cannot switch lender
+B26	29	accounting	Equal foreign-currency face amounts can leave equity fixed while the ratio falls	currency-design.md	currency	One mark and a single reset with no external hedge
+B27	29	published arithmetic	At a constant payment factor a 25 percent payment reduction leaves 6.25 points beyond principal relief	H1	hungary	Aggregate means and assumed same borrower populations
+B28	30	computational comparison	Independent reconstruction of eight F paths agrees in 3520 positions within 5.1e−12	F1 crossover-design.md	fiscal_check	Other maturity and price combinations reconstructed under stated law
+B29	31	financing constraint	At zero matched renewal the fast additional peak is 6.588 versus 7.515 points	crossover-design.md	placement_gross	Fragile B, foreign .30, four quarters, F advances without premium, synchronous
+B30	31–32	financing constraint	Full matched renewal reverses the ranking to 2.346 versus 1.466 points	crossover-design.md	placement_renewed placement_partial	At two points fast first fails in quarter 10, and an earlier F start changes feasibility
+B31	32	envelope	The illustrative crossing is .767094 and 214 of 312 cash-feasible schedules change order	placement-note.md	switch_points envelope1 envelope4 envelope20	Floating active intervals at fixed prices, no behavioural rollover forecast
+B32	33	cash test	With foreign .70 and foreign buyers absent after onset, replaceable bank shares are 47.28 and 51.88 percent	crossover-design.md	buyers placement_dates	Fragile four-quarter case, equal returns on deposits and public debt
+B33	34–35	reported historical rates	No supported quarter admits one contemporaneously common prior-delinquency conversion	U1 U2 benchmark-design.md	quarterly_common conversion	Rate stocks and net flows have different denominators
+B34	35	exact restriction	Minimum pooled error after rounding is 6.6707 NSA or 6.3310 SA points	U1 U2 benchmark-design.md	constant rate_breaks episodes	Fixed rule with no intercept, independent rounding
+B35	36	retrospective holdout	Pooled NSA MAE .1410 for dynamic credit versus .1633 for previous	U1 U2 benchmark-design.md	predictions rate_pool coefficients forecast_scores	Adjusted and individual rankings differ
+B36	36	independent challenge	One of 48 rankings changes under a different training support	review/review.md	forecast_scores	See also review/first/rate_scores.csv, full period unchanged
+B37	37–38	exploratory prediction	Adding labour and collateral changes pooled expanding error by about −.000061 and raises RMSE to .45518	U1 U3 U4 macro-design.md	macro_nsa macro_sa macro_coefficients macro_scores macro_deletion	Revised data, lag and period sensitivity, one missing month
+B38	39	mechanism test	Payment halving removes strain in all 98 active steps of the main fragile fast case	L9 L10 L11 A2 lending-design.md	hazard_shape hazard_paths	Settlement differs from delinquency, no calibration
+B39	40	supervisory projection	2026 terminal depletion is 17.98 billion within 5.41 to 30.56 by rounding	U5	depletion reconciliation capital_sum	The minimum ratio lacks a concurrent denominator here
+B40	41	exact restriction	33 of 85 bank equations fail even at separate total-loss slopes and 456 of 1192 pairs invert strictly	U5	stress_summary bank_fit ordering	Conditional populations, shared banks, no sampling interpretation
+B41	42	exact minimax	Smallest unavoidable maximum misses are 13.166, 10.696 and 9.866 points for total loans	U5 diagnostics.py review/review.md	joint_fit exact_fit omit_banks	Independent printed boxes are favourable, no latent joint feasibility imposed
+B42	43	out-of-publication check	The 2024 loan fit loses to zero change in 2026 while earnings help	U5	account_scores fitted compressed	Uses contemporary scenario accounts on both sides
+B43	43	matched names	Prior bank ratio change gives MAE 1.623 and 1.268 points on successive matched panels	U5	matched matched_scores matched_alt	Corrected prior publications and changing scenarios
+B44	44	residual	Full-retention 2026 aggregate residual lies between 49.06 and 74.51 billion	U5 U6	residual stress_summary	Not a dividend or a tax estimate
+B45	44	scale	2026 principal-loss, equity and ratio restoration equivalents are 306.67, 8.82 and 6.15 basis points	U5 U6	scale house_scale	Full retention for nine quarters, no endogenous responses
+B46	45	published theory check	King's 15 basis points are reproduced conditional on the interest saving	L12 post-benchmark.md	reference reference_price reference_range	Other displayed rates and repriced debt assumptions matter
+B47	46	published scenario	Exposure contribution to consumer charge change is at least GBP 3.86 billion	B1 B2	uk_exposure	Separate stress scenarios, not a causal contribution
+B48	47	conditional bound	A fixed settlement set requires at least 8.2 percent at the central doubling	B2 B3	uk_collateral uk_severity	Changing borrowers or expected losses break the translation
+B49	47	scenario translation	Approximate protection implies 46.1 percent of gross risk covered at 70 percent payout	A1	au_insurance	Reported offset is approximate and coverage depends on leverage
+B50	48	published calculation	Monthly factor .0055 gives 39.90 percent of files above 35 percent versus 22.46 at 3.5 nominal	L5 F2 F3	fr_payment	Models a uniform multiplier, distinct from French regulatory measurement
+B51	49	bounds	At 54 percent mean and 40 percent shock, homogeneous uncovered debt is zero but debt-weighted upper bound 24.84 percent	R1 R2 R3	br_ltv	All loans sell at .9 of appraisal and support ends at par
+B52	50	bounds	Fixed-pool gross joint entry ratio spans 8.33 to 53.54 percent, rising to 89.83 at the mobile upper bound	K1	kr_overlap kr_turnover	Stress uses a different base and joint condition
+B53	51	analytical alternative	Scheduled principal can close the gap directly while depressing worker purchases	checks.py test_scheduled_principal	–	Conditional on prior sales, available current income and no anticipation
+B54	51	analytical alternative	Replacing every exit at appraisal shifts the local coefficient sum from .99031 to 1.00698	checks.py test_full_replacement	–	Unlimited re-entry at full appraisal without a down payment
+B55	52–53	open evidence	Co-movement of pay, payment resets, collateral and financing remains unidentified	I1 B4 L5	–	No transport from exposures or supervisory stress to an AI crisis probability

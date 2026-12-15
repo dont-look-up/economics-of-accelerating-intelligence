@@ -1,0 +1,70 @@
+query_id	date_utc	returned_links	query
+B1	2026-12-15	6	site:federalreserve.gov 2024 annual stress test results loan loss rates projected CET1 table by loan type cards first lien mortgage banks
+B2	2026-12-15	7	site:federalreserve.gov all commercial banks charge-off delinquency rates loans leases residential credit cards seasonally adjusted table
+B3	2026-12-15	8	site:bankofengland.co.uk stress test 2025 capital impairments projected UK mortgage credit card loan losses 2022 2023 scenario
+B4	2026-12-15	7	site:rba.gov.au household bank mortgage loss rates testing unemployment negative equity dual trigger empirical housing stress test 2025
+B5	2026-12-15	5	site:federalreserve.gov 2024 supervisory stress test results Appendix A individual banks risk weighted assets loan losses first lien 2024:Q1–2026:Q1
+B6	2026-12-15	8	site:federalreserve.gov 2024 annual stress test revisions historic balances 2025 error recalculation bank losses risk weighted
+B7	2026-12-15	8	site:bankofengland.co.uk 2022 2023 ACS bank mortgage impairment UK unsecured published impairment rates LTV rates interest income Table
+B8	2026-12-15	6	site:rba.gov.au stress test household unemployment mortgage lending collateral debt service interest arrears banks defaults home price fall impairment 2025 2026
+B9	2026-12-15	6	site:federalreserve.gov stress tests collateral household defaults income shocks unemployment leverage prices based mortgage default double trigger empirical rates housing
+B10	2026-12-15	7	bank capital pass through regulatory requirements mortgage repricing bank capital ratio target lending spreads losses effects on defaults nonperforming loans feedback model
+B11	2026-12-15	10	site:bis.org loan rate hikes borrower defaults profit bank capital accelerator spread credit risk raising rates counterproductive dynamic model
+B12	2026-12-15	7	site:bankofengland.co.uk feedback loop stress test capital requirements bank lending rates real economy mortgage costs bank strategy repricing demand
+B13	2026-12-15	7	site:imf.org macroprudential household bank stress tests endogenous second round feedback bank deleveraging capital ratio stress tests household RWA lending spread
+B14	2026-12-15	10	site:nber.org household debt mortgage bank stress test aggregate demand double trigger default consumption credit rates mortgage collateral income shocks
+B15	2026-12-15	5	site:bis.org automation labour displacement artificial intelligence household default mortgage losses financial stability stress test banks
+B16	2026-12-15	6	site:federalreserve.gov releases chargeoff About loans charged off delinquent retained accounting 2010 structural breaks credit cards securitization adjustments 2026
+B17	2026-12-15	6	site:federalreserve.gov Dodd Frank Act 2025 supervisory stress test results Appendix A individual bank-specific results capital severely adverse 2027
+B18	2026-12-15	9	site:federalreserve.gov Dodd Frank Act 2026 supervisory stress test results Appendix A individual bank-specific results capital severely adverse 2028
+B19	2026-12-15	9	"site:federalreserve.gov ""Appendix A: Additional Bank-Specific Results"" 2026 June stress testing severely adverse 2028 bank"
+B20	2026-12-15	10	site:federalreserve.gov 2026 supervisory stress test capital net income after taxes common equity tier 1 projections DTA tax provisions dividends projections risk weighted 2025
+B21	2026-12-15	10	"site:federalreserve.gov ""capital"" 2026 stress test projected 9-quarter values pre-tax AOCI for 2025 taxes preferred dividends income projections change in CET1 methodology"
+B22	2026-12-15	9	site:federalreserve.gov stress test methodology tax rate net income pre provision CET1 regulatory capital changes taxes 2024 capital action deferred tax assets
+B23	2026-12-15	10	bank capital requirements loan spread return on equity debt cost mechanical bank capital loss spread formula 1 percentage point 12 basis points BIS long term impact King 2010
+B24	2026-12-15	8	bank capital requirement loan spread elasticity interest premium equity ROE Basel mortgage mechanical reference formula model lending spread BIS working paper Table 1 100 basis points debt costs 2010
+B25	2026-12-15	7	site:federalreserve.gov how capital ratios regulatory capital net income taxation deferred tax assets supervisory stress test 21 percent 2025 overview 2026
+B26	2026-12-15	8	site:federalreserve.gov Federal Reserve Board of Governors website copyright public domain data proper attribution
+B27	2026-12-15	7	financial stability artificial intelligence labour market automation unemployment stress test residential mortgages household debt defaults 2026 US Canada AI scenario household debt bank capital
+B28	2026-12-15	10	AI stress test labour shock worker credit risk mortgages lender forced sales automation exposure mortgage delinquency banks credit card 2026 research
+B29	2026-12-15	8	site:bankofengland.co.uk financial stability household mortgage stress automation disruption AI labour displacement credit risk 2026 scenario
+B30	2026-12-15	4	site:bankofcanada.ca automation AI job displacement household mortgage credit debt scenario stress test 2026 financial stability
+B31	2026-12-15	9	"""The Safe-Tail Paradox"" Hurlin Perignon stress testing AI exposure mortgage 2026 pdf site:papers.ssrn.com OR site:ssrn.com OR site:hec.edu OR site:hal.science OR site:arxiv.org"
+B32	2026-12-15	10	"""AI"" labor exposure automation employment mortgage defaults borrowers credit stress financial banks mortgages Hurlin 2026 modelling severe household losses"
+B33	2026-12-15	10	"""AI"" mortgage delinquency exposure automation household debt worker job earnings bankruptcy empirical 2026 artificial intelligence labour substitution borrowers loans credit risk data"
+B34	2026-12-15	7	site:economie.gouv.fr HCSF décision D-HCSF-2021-7 texte taux effort amortissement charges emprunt assurance 35 % durée 25 ans définition flexibilité 2025
+B35	2026-12-15	6	site:acpr.banque-france.fr financement de l'habitat 2024 taux effort 2025 montant moyens taux crédit habitat durée à la production LTV données 2026
+B36	2026-12-15	6	site:hec.edu OR site:hal.science Hurlin Pérignon safe tail stress testing AI mortgages 0.0055 September November 2026 new working paper
+B37	2026-12-15	9	site:bcb.gov.br financial stability report residential real estate losses collateral price stress unemployment drop income families Brazil loan-to-value loans % stress test
+B38	2026-12-15	7	site:banxico.org.mx household mortgage rate collateral stress default income shocks financial stability report unemployment Mexico loans households stress test
+B39	2026-12-15	7	site:bcentral.cl Chile household debt liquidity stress unemployment shocks mortgages Financial Stability Report mortgages UF household arrears interest rate stress
+B40	2026-12-15	10	site:imf.org financial sector assessment India Korea Indonesia interest resets mortgage stress test households vulnerable credit shock debt payments loss estimates
+B41	2026-12-15	8	"""mortgage"" ""labour"" ""AI"" employment financial stability households stress test site:centralbank.ie OR site:bankofengland.co.uk OR site:bankofcanada.ca OR site:bankofcanada.ca 2026 mortgages"
+B42	2026-12-15	9	"""AI"" automation displacement household credit risk mortgage stress bank solvency losses financial stability 2026 ""AI"" mortgages debt bank NBER CEPR IMF SSRN"
+B43	2026-12-15	9	stock flow consistent model mortgage defaults bank capital housing fire sale endogenous loan rates unemployment household defaults financial instability model
+B44	2026-12-15	9	mortgage bond bank capital borrower defaults endogenous interest rates spreads mortgage repricing credit real effects macroeconomic feedback stress testing ECB financial accelerator model delinquency
+B45	2026-12-15	10	"""The impact of prudential regulation on the UK housing market and economy"" PDF household rates agent based UK housing market agents"
+B46	2026-12-15	8	"""Higher Bank Capital Requirements and Mortgage Pricing"" evidence mortgage rates PDF refinancing active loans capital requirements mortgage prices"
+B47	2026-12-15	10	"""Why Do Borrowers Default on Mortgages?"" income shocks negative equity working paper pdf research panel"
+B48	2026-12-15	10	"""Mortgage Rates, Household Balance Sheets, and the Real Economy"" bank loans cash rate resets Kaplan consumption debt working paper PDF"
+B49	2026-12-15	10	"""interest rate"" payment reduction borrower mortgage default identification negative equity mortgage reset Fuster Willen Federal Reserve mortgage paper"
+B50	2026-12-15	8	"""The pass-through of bank capital requirements to corporate lending spreads"" mortgage Basel pricing competitive pass through banks paper pdf"
+B51	2026-12-15	10	site:snb.ch countercyclical capital buffer mortgage rates Switzerland impact Basel 2013 empirical lending pricing basis points
+B52	2026-12-15	6	site:bankofengland.co.uk capital requirements mortgage spreads UK interest rates bank sensitivity LTV repricing basis points
+B53	2026-12-15	9	site:ecb.europa.eu mortgage spreads risk weighted capital requirements interest rates cost banks real economy new loans impact basis points
+B54	2026-12-15	6	site:fred.stlouisfed.org/data/USSTHPI all transactions house price index quarterly United States 2026Q2 1991
+B55	2026-12-15	6	site:fred.stlouisfed.org/data/UNRATE unemployment rate seasonally adjusted 1991 2026Q3
+B56	2026-12-15	7	site:bls.gov labor force statistics unemployment rate seasonally adjusted 1990 2000 2026 monthly historical table 
+B57	2026-12-15	4	site:fHFA.gov quarterly home price index seasonally adjusted all transactions HPI statistics prices United States table quarterly history
+B58	2026-12-15	1	site:fred.stlouisfed.org FRED Terms of Use public domain BLS data redistribution 2026 attribution
+B59	2026-12-15	8	site:fHFA.gov House Price Index data public domain redistribution copyright statistics 2026
+B60	2026-12-15	9	site:bls.gov use public domain data unemployment rate October 2025 CPS federal shutdown 2026
+B61	2026-12-15	10	site:bls.gov monthly unemployment 1948 1991 1992 all months 1999 seasonally adjusted table 2001 2020 monthly LNS14000000 January February December
+B62	2026-12-15	7	site:bls.gov 2008 2009 2010 1990 1991 historical unemployment rate January 1990 February 1990 chart monthly 1970 CPS 
+B63	2026-12-15	10	site:bls.gov copyright public domain redistribution website data
+B64	2026-12-15	5	site:fhfa.gov all transactions index mortgage appraisals data GSE refinancing seasonal quarterly voluntary use government public domain
+B65	2026-12-15	10	site:mnb.hu FX household mortgage conversion Hungarian exchange rate Swiss franc 2014 bank balance sheet foreign currency risk mortgage contracts actual
+B66	2026-12-15	7	site:nbp.pl foreign currency mortgage financing Poland Swiss franc exchange rate depreciation household payments bank risk provisions 2015 2026
+B67	2026-12-15	9	site:bis.org Hungary conversion foreign currency mortgages Swiss franc fixed rate exchange rate central bank currency household balance sheet risk
+B68	2026-12-15	8	site:federalreserve.gov 2010 charge off rates credit card securitization loans consolidation FAS 166 167 first quarter assets credit cards charge-off
+B69	2026-12-15	9	"site:bcb.gov.br ""ICP"" ""CET1"" índice de capital principal Banco Central do Brasil"

@@ -1,0 +1,1229 @@
+\documentclass[11pt,a4paper]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+ {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\renewcommand{\draftdate}{15 December 2026}
+\ifdefined\pdfcompresslevel\pdfcompresslevel=9\pdfobjcompresslevel=3\fi
+\hypersetup{pdftitle={When mortgages transmit a wage shock},
+ pdfsubject={Household spending, bank capital and sovereign refinancing},
+ pdfauthor={The Economics of Accelerating Intelligence}}
+\paperhead{WP06-B \quad Banks and households}{Research draft 0.2 \quad / \quad \draftdate}
+\captionsetup{hypcap=false}
+\makeatletter\let\rowinput\@@input\makeatother
+\newcommand{\tbl}[4]{\par\smallskip\noindent\begin{minipage}{\linewidth}%
+ \captionof{table}{#1}\centering\small\renewcommand{\arraystretch}{1.18}%
+ \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#2@{}}%
+ \toprule #3\\\midrule \rowinput tables/#4.tex \bottomrule
+ \end{tabular*}\end{minipage}\par\smallskip}
+\newcommand{\figstart}{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering}
+\newcommand{\figend}[1]{\captionof{figure}{#1}\end{minipage}\par}
+\newcommand{\wpnext}{\clearpage}
+\newcommand{\lead}[1]{\par\smallskip\noindent{\sffamily\bfseries\color{sea}#1}\enspace}
+\newcommand{\ep}[1]{\textsf{\small\color{blue}[#1]}}
+\newcommand{\nav}[2]{\hyperref[#1]{#2}}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\newcommand{\pos}[1]{[#1]_+}
+\newcommand{\dd}{\,\mathrm{d}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\bq}{\bar q}
+\newcommand{\area}{\mathcal A}
+\newcommand{\flow}{\mathcal F}
+\newcommand{\db}{\Delta_{\!B}}
+\newcommand{\checkit}{\textsf{\small\color{sea}Check}}
+\linespread{1.115}
+\setlength{\parskip}{3pt plus .5pt}
+\pgfplotsset{bankaxis/.style={axis lines=left,axis line style={slate},tick label style={font=\sffamily\footnotesize,color=slate},label style={font=\sffamily\small},grid=major,grid style={faint},tick align=outside,scaled ticks=false,legend style={draw=none,font=\sffamily\footnotesize,cells={anchor=west}},title style={font=\sffamily\bfseries\small,color=ink},line width=.5pt}}
+\newcommand{\heavy}[1]{{\sffamily\bfseries #1}}
+\newtheoremstyle{bankstyle}{7pt}{6pt}{\normalfont}{}{\sffamily\bfseries\color{ink}}{.}{.55em}{}
+\theoremstyle{bankstyle}
+\newtheorem{bankprop}{Proposition}
+\begin{document}
+\opening{WP06-B \enspace / \enspace FINANCIAL STABILITY}
+{When mortgages transmit\\a wage shock}
+{Household spending, bank capital and sovereign refinancing}
+{Research draft 0.2 \enspace / \enspace \draftdate}
+
+\noindent A bank short of capital can try to raise the margin on mortgages that reset. The extra interest helps if borrowers keep paying. When more households have to sell, the lender can lose principal and interrupt a flow of payments. Less spending also reduces sales and wages, which can affect the next group of borrowers. How much does the speed of a labour-income shock matter for that sequence?
+
+\lead{An explicit counterexample}
+We compare the same imposed change in the labour share delivered over one year or five. With fragile collateral, compression costs workers another 1.55 percent of an initial year's wages in cumulative real spending. Locking coupons reverses this small ranking even though compression still increases principal losses. In a separate local experiment, a growing capital gap can end in bank failure or in proven survival with a much smaller loan book. The distinction depends even on how often contracts can adjust.
+
+\lead{A confrontation with evidence}
+US bank data give little reason to translate a stock of overdue credit mechanically into losses. In a retrospective exercise adding unemployment and house prices to recent credit outcomes changes mean absolute error by less than 0.001 annualised percentage point while raising the root mean squared error. In three Federal Reserve stress exercises, even a different multiplier for each bank cannot convert nonnegative loan losses into the implied capital change at many banks.
+
+\lead{Who refinances the response?}
+In an experiment with two issuers, the quicker transition needs less peak gross placement. It needs more capacity for placements that require new buyers. Which comparison governs depends on rollover, on the investor holding the maturing bond and on cash available to a replacement buyer.
+
+\statement{Scope}{All transition speeds and behavioural responses are conditional. The study establishes no causal estimate of job displacement, household losses or bank failure from artificial intelligence.}
+\minor{\statusline}
+
+\wpnext
+\section{Where a faster transition could matter}\label{question}
+
+A machine that makes a service cheaper can help a household immediately. The same family may earn less, hold a mortgage fixed in money terms and have little room to postpone repayments. Whether real spending falls depends on which prices decline, which claims keep their face value, what households own and who is willing to supply funds during the adjustment. Those questions remain even if the long-run productivity gain is known.
+
+We take the change in labour income as an input to a financial experiment. The technological interpretation requires an adoption shock that temporarily reduces the labour share at given sales and leaves a smaller lasting reduction. The wage bill itself remains endogenous. A change in market power, imports or industrial organisation could produce the same input. No measure of machine capability appears as an employment probability.
+
+\subsection{Four distinct propositions}
+\begin{enumerate}
+\item \heavy{Incidence.} Does a faster change in the labour share reduce workers' cumulative real spending if it causes more mortgage exits? A comparison with stable rent and locked debt isolates the role of ownership transfers.
+\item \heavy{Stability.} Can the bank repair its position by charging more? Direct revenue, changes in the denominator of the capital ratio and the delayed wage response have different derivatives.
+\item \heavy{Funding.} If public transfers and productive investment support demand, can they both be financed on the dates when cash is most scarce? An additional lending experiment makes some projects depend on approval. A second treasury shares a placement ceiling.
+\item \heavy{Evidence.} How much can published distress, losses and capital ratios tell us about these mechanisms? We check predictive content, internal accounting restrictions and what survives changing the country or the risk measure.
+\end{enumerate}
+
+\lead{Reading routes}
+The model begins on p.~\pageref{clock}, the instability result on p.~\pageref{local}, the transition comparisons on p.~\pageref{outcomes} and the refinancing experiment on p.~\pageref{fiscal}. Readers interested in observed loan outcomes can start on p.~\pageref{observed}. Supervisory scenarios follow on p.~\pageref{supervisory} and the cross-country checks on p.~\pageref{international}. Each comparison has its own unit and admissible interpretation.
+
+\minor{The series separates measuring substitution, tracing transitions and assessing household policy. WP06-F studies arrears and sovereign debt. WP06-C studies who receives support. Neither supplies an estimated shock for this chapter.}
+
+\wpnext
+\section{What would count as a contribution?}\label{prior}
+
+\noindent A two-way financial response to economic activity is already central to macroprudential analysis. Krznar and Matheson \ep{L1} place individual bank stress exercises inside a semi-structural macroeconomic model. Catalán and Hoffmaister \ep{L2} allow banks to respond differently to common losses, with repercussions across institutions. Lang and Menno \ep{L3} find a first-order role for quantity restrictions when issuing equity is difficult. Bardoscia and co-authors \ep{L4} build a much richer stock-flow-consistent agent economy with housing, lending and employment.
+
+The closest comparison specifically about AI is Hurlin and Pérignon \ep{L5}. They assign labour-income exposure to synthetic borrowers, then ask where stressed losses occur in a portfolio ranked by initial credit risk. If displaced workers are disproportionately well paid and highly leveraged, aggregate mortgage ratios can conceal a concentrated loss. We check a disclosed contract calculation from that paper on p.~\pageref{france}. We cannot reconstruct an observed borrower panel from a synthetic portfolio.
+
+\lead{The narrower claim here}
+We give an explicit condition under which a higher coupon improves the bank's currency shortfall while making the dollar value of its equity fall. We derive a boundary result for a delayed response when borrowers can leave permanently. We then give a discrete counterexample with an infinite-horizon certificate. The treasury application separates a peak of gross issues from a peak of issues requiring a new placement. None requires a new theory of the business cycle.
+
+\lead{What a stronger rival would predict}
+Fixed-rate borrowers may be insulated for years. Liquid savings can absorb a shock. Bank capital may matter mainly for new business. Investing firms may find other lenders or use cash. Labour substitution may lower essential prices enough to prevent a payment problem. These are substantive reasons for a weak or absent response. They give us competing closures to test.
+
+\lead{Which evidence belongs where}
+Realised US loan outcomes test coarse conversions and aggregate predictions. Published supervisory projections test which accounting summaries can recover a different summary. International exercises challenge definitions and institutional reach. Neither an accurate accounting identity nor a crisis scenario estimates how frequently an exposed worker will default.
+
+\minor{Reference codes point to the source register at the end. Detailed locators, versions, source rights, earlier designs and a second internal implementation accompany the calculations.}
+
+\wpnext
+\section{A common clock for different kinds of pressure}\label{clock}
+
+Measure time in years. One year's initial wages is the unit of money. There are $s$ equal updates within a month and each step lasts $d=1/(12s)$ years. Except for the timing checks, $s=4$. This is a specified sequence of transactions, with a full month of delay under every refinement.
+
+Let $x$ rise linearly from zero to one over $l$ months, then remain at one. The adaptation state $y$, initially zero, evolves at speed $\lambda>0$. The price of nonhousing goods and the share of sales paid in wages follow
+\[
+ \dot y=\lambda(x-y),\qquad
+ p=1-\pi x,\qquad
+ \alpha=\alpha_0-a(x-y)-a_\infty x.
+\]
+A rising $x$ may lower prices, raise planned investment and displace some claims on sales. The gap $z=x-y$ disappears after a permanent change, whereas $a_\infty x$ persists. The price and investment effects are separate inputs. The firm meets demand at the quoted price. It has no capacity ceiling or independent capital requirement in the main experiment.
+
+\subsection{What is held equal}
+Start the five-year ramp at month zero, the one-year ramp at month 24 and observe both until month 120. The two economies have the same terminal $x$, the same mean exposure date and the same 7.5 exposure-years $\int x\dd t$. They have different ages since completion. With linear adjustment,
+\[
+ \int_0^T (x-y)\dd t=\frac{y(T)}{\lambda}.
+\]
+At $\lambda=.5$ the realised areas under the two adjustment gaps are 1.95247 and 1.93972 years. Each would approach two over an unlimited continuation of this exogenous process. Equality of technological potential leaves the income histories free to differ.
+
+\lead{Step means}
+On a segment with slope $v$, the closing gap and mean gap for an opening value $z$ are
+\[
+ z'=\ee^{-\lambda d}z+v d R,\qquad
+ \bar z=Rz+(1-R)v/\lambda,\qquad
+ R=\frac{1-\ee^{-\lambda d}}{\lambda d}.
+\]
+All changes of slope occur at step boundaries. We use the exact mean of $x$ and $\bar z$ in current prices and wage shares. Nonlinear spending and settlement use those current values. They are discrete rules, so a finer grid can have economic as well as numerical consequences.
+
+\wpnext
+\section{The opening balance sheets}\label{stocks}
+
+A unit mass of worker households initially owns the housing stock. A share $n$ still has a mortgage and title to a dwelling. Each surviving loan has face value $b$ and pays interest only. A bank owns $L=bn$ of these loans and $G$ of government paper. The fiscal authority also owes $J$ to investors. The bank has book equity $K$ and deposits $D=D_w+D_H+D_F=G+L-K$. Subscripts $w,H,F$ denote workers, domestic owners and foreign owners.
+
+Owners have shares $h_H=1-f$ and $h_F=f$ of the bank, the firm, public bonds $J$ and dwellings bought from workers. They accumulate durable investment goods $V_j$. Dwellings have a single indicative price $P$. A sold dwelling can fetch less than $P$. Every household remains in the labour and consumption account after a sale.
+
+\par\smallskip\noindent\begin{minipage}{\linewidth}
+\captionof{table}{Assets less liabilities at the opening of a step. Equity is a claim on the bank at book value.}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule Account & Net financial claims & Physical assets at current prices\\
+\midrule Workers & $D_w-L$ & $nP$\\
+Owner $j$ & $D_j+h_j(K+J)$ & $h_j(1-n)P+pV_j$\\
+Bank after equity claims & $L+G-D-K=0$ & 0\\
+Fiscal authority & $-G-J$ & 0\\
+\midrule All accounts & 0 & $P+p(V_H+V_F)$\\
+\bottomrule\end{tabular*}\end{minipage}\par
+
+\lead{Initial conditions}
+Start with $n=1$, $K=\kappa b$, deposits $D_j=h_j[G+(1-\kappa)b]$, and $D_w=J=V_j=0$. The firm distributes all operating profit. Its workers and owners spend on goods other than housing. Mortgage payments, rents, taxes and servicing fees are transfers in the accounts below. We exclude imputed housing services. Sales $X$ are therefore narrower than GDP and consumption comparisons exclude tenure security.
+
+\lead{Risk borne outside the workforce}
+Foreign ownership is an enforceable claim on this economy in its own currency. In the main specification foreign owners can keep deposits here and purchase fewer of its investment goods. This closure permits divergent asset accumulation without a foreign wage account. It cannot determine exchange rates, foreign production or a global welfare sum.
+
+\wpnext
+\section{When a payment triggers a sale}\label{sale}
+
+Use the previous month's wage bill $W_-$ and transfer $T_-$ at the same point within that month. Before the experiment they are 1 and 0. Let $w=\pos{1-W_-}$ and $Q$ be the share of the original cohort that sold during the preceding twelve months, excluding this step. Write $\pos{u}=\max(0,u)$.
+
+\subsection{Policy and contracts}
+The baseline policy rate is $i_0$. An easing rule sets $i=\max(0,i_0-.20w)$, and a tightening rule sets $i=i_0+.02x$. Public obligations and deposits initially earn $i$. The mortgage coupon is
+\[
+ g=\kappa-\frac{K}{bn},\qquad
+ r=\min\{.14,\max(0,r_0+\beta(i-i_0)+\rho\pos{g})\}.
+\]
+An indexed contract has $\beta=1,\rho=0$. A locked coupon has both slopes zero. A reset in this experiment can change the margin as well as the index. It only applies where contracts or refinancing terms permit such adjustment.
+
+A transfer $T=\min(tw,\pos{J_{\max}-J}/d)$ is financed by issuing $J'-J=dT$. Owners pay the public interest bill $i(G+J)$ as a current levy. Workers receive $T$ now, but the settlement decision uses the earlier $T_-$. This delay matters when the cap is reached.
+
+\subsection{Appraisal, bid and recovery}
+\[
+\begin{aligned}
+ P&=P_0\max(.25,1-v_x x-v_w w-v_q Q),\qquad F=\eta P,\\
+ e&=\pos{pM+br-W_--T_-},\qquad q=1-\ee^{-d\mu e},\\
+ n'&=n(1-q),\qquad \ell=\pos{1-F/b}.
+\end{aligned}
+\]
+Here $M$ is desired real expenditure. The household can consume less than $M$. The hazard is an imposed response to strain. A sale occurs for $nq$ workers. The buyer pays $F$ for each dwelling. The lender gets $\min(F,b)$ and the former owner saves $\pos{F-b}$. A sale at full recovery has no principal loss. Those exiting skip this step's coupon and pay rent $u$ immediately. No unsold arrears stock exists in this specification.
+
+\minor{Direct tests replace $e$ in the hazard by $e^2/.05$ or require $F<b$ as a second trigger. A fixed cost of foreclosure would differ from a percentage discount on the bid.}
+
+\wpnext
+\section{Goods demand and the wage bill}\label{goods}
+
+Let $u_0=br_0$, $C_0=1-u_0$, and $O_0=1/\alpha_0-C_0$. Owners buy nonhousing consumption goods $O$ and durable assets $I_j$. Define
+\[
+\begin{aligned}
+ O &= O_0p^{1-\epsilon}\{1-\omega\pos{1-P/P_0}\},\\
+ I_H&=(1-f)v_Ix,\qquad I_F=f r_F v_Ix,\qquad I=I_H+I_F,\\
+ V'_j&=(1-.10d)V_j+dI_j/p .
+\end{aligned}
+\]
+The parameter $r_F$ is a fraction of a desired purchase made in this economy. Durable investment depreciates, yet has no further effect on production here. Owners pay from current flows and deposits. Failure of the liquidity test ends the path.
+
+Worker spending $C$ exhausts current resources after housing costs. Only principal surplus from a sale stays in deposits. Households spend interest on previously accumulated sale proceeds. Joint clearing implies, at $L'=bn'$,
+\[
+ \begin{aligned}
+ W&=\alpha X,\qquad C=W+T+iD_w-rL'-u(1-n'),\\
+ X&=C+O+I=\frac{O+I+T+iD_w-rL'-u(1-n')}{1-\alpha},\\
+ C&=\frac{\alpha(O+I)+T+iD_w-rL'-u(1-n')}{1-\alpha}.
+ \end{aligned}
+\]
+Worker consumption in purchasing-power units is $C/p$. This puts a current multiplier on wages and avoids a within-step ambiguity. When workers save more than the sale surplus or supply is constrained, the same multiplier need not apply.
+
+\begin{bankprop}[A neutral sale for current spending]
+Hold $\alpha,p,O,I,T,D_w$ and $i$ fixed. If $r=r_0$ and $u=u_0$, changing the mortgaged share has zero effect on current worker consumption.
+\end{bankprop}
+\noindent Indeed $rL'+u(1-n')=br_0$. With no sale surplus or wealth effect this equality extends along otherwise identical paths with locked coupons and common policy, for as long as each is feasible. Sales still change net worth. If $u<br$, exiting substitutes a cheaper cash payment. If $u>br$, the same sale raises costs. A consumption gain can accompany the loss of a home.
+
+\wpnext
+\section{Who pays for a write-off?}\label{accounts}
+
+The bank pays $cL$ in annual servicing costs to owners, with $c=r_0-i_0(1-\kappa)-m$. The parameter $m$ is an earnings margin available before distributions on an undisturbed book. Let $K^*$ be capital before net distributions $B_D$. Write
+\[
+ \begin{aligned}
+ K^*&=K+d(rL'+iG-iD-cL)-\ell b n q,\\
+ \mathrm{Div}&=\pos{K^*-\kappa L'},\qquad K'=K^*-B_D,\\
+ B_D&=\mathrm{Div}-\mathrm{Rec}.
+ \end{aligned}
+\]
+In the main case $\mathrm{Rec}=0$. In a private subscription experiment, owners pay $\mathrm{Rec}=\pos{\kappa L'-K^*}$ from deposits. Even negative intermediate equity could then be covered in the same step if owners can pay. The programme has neither a public guarantee nor free recapitalisation.
+
+\subsection{Post the other side}
+Let $\tau=i(G+J)$, $A_j=h_j O+I_j$ and $\Psi=X-W+u(1-n')+cL+iJ-\tau$. Workers and owners post
+\[
+ \begin{aligned}
+ D'_w&=D_w+nq\pos{F-b},\\
+ D'_j&=D_j+d(h_j\Psi+iD_j-A_j)+h_j(B_D-Fnq-dT).
+ \end{aligned}
+\]
+These entries and $J'=J+dT$ give
+\[
+ D'_w+D'_H+D'_F=G+L'-K'.
+\]
+To check this directly, the sale removes $Fnq$ from owner deposits and adds only $nq\pos{F-b}$ to workers. The difference is the recovery at the bank. The rest of the change in deposits equals the distribution less operating income. Principal already written down is never charged a second time.
+
+\lead{Valuation}
+For total durable assets $V$ at opening prices $p_{\rm old}$, the change in aggregate wealth must equal
+\[
+ (P-P_{\rm old})+(p-p_{\rm old})V+d(I-.10pV).
+\]
+The discount $P-F$ affects the distribution of wealth. An unsold valuation is not a deposit. We verify both the separate balances and the valuation change on every ordinary step.
+
+\wpnext
+\section{Foreign owners and finite liquidity}\label{foreign}
+
+Foreign holdings change the location of the claims created by adjustment. Subtract $f$ times the combined owners' deposit equation from the foreign equation. For $B_F=D_F-f(D-D_w)$, this gives the exact law
+\[
+ B'_F=(1+id)B_F+d\,f(1-f)(1-r_F)v_I x .
+\]
+The second term is the missing local investment relative to joint proportional spending. It need not correspond to any cross-border shipment. Add equity and public paper. The change in foreign financial wealth is
+\[
+ \Delta\{D_F+f(K+J)\}=B'_F-B_F+f(dT-nq\max(F,b)).
+\]
+The maximum appears because a sale with positive equity raises the former owner's deposits as well as removing bank principal. Another derivation combines foreign profit and rent receipts, purchases, taxes, mortgage receipts net of funding costs and the price of transferred titles. The two postings agree.
+
+\begin{bankprop}[Cash runs out under a permanent asymmetry]
+Suppose $0<f<1$, $r_F<1$, $v_I>0$, $i\ge0$, $B_F$ starts at zero and cumulative exposure grows without bound. With the stated spending plans it is impossible to continue indefinitely with nonnegative bank capital and domestic owner deposits.
+\end{bankprop}
+\noindent The forcing term makes $B_F$ unbounded. Yet
+\[
+ D_H=(1-f)(D-D_w)-B_F\le(1-f)(G+b)-B_F .
+\]
+Even identical bank health across two economies need not make their long-run spending rules compatible. Domestic purchases eventually need to adjust or owners must refinance. The stability experiment below switches off this forcing.
+
+\lead{When a path ends}
+The accounts stop at the first nonpositive closing capital, negative consumption or wage, negative owner deposits or an outstanding share below $10^{-12}$. A breach of a numerical accounting identity beyond $10^{-10}$ raises an error. Observed flows through a failed step are kept as diagnostics. We assign no continuation value by default. For a failed pair we report dates separately and only bound terminal comparisons under stated continuation restrictions.
+
+\minor{In this single-bank closure the credit risk belongs to capital until failure. We model neither deposit insurance nor loss allocation after resolution. The public and deposit rates here are equal.}
+
+\wpnext
+\section{Two signs for the same rise in the coupon}\label{margins}
+
+\noindent Define the shortfall before distributions per unit of opening principal, $B=(\kappa L'-K^*)/L$. Substitute deposits from the balance sheet and the definition of $c$ to obtain
+\[
+ B=(1+id)g+d\{(i-i_0)(1-\kappa)-(r-r_0)-m\}
+       +(\ell-\kappa+dr)q .
+\]
+Without recapitalisation $g'=\pos{B}/(1-q)$. A shrinking denominator can change the ranking of policies. If $m\ge0$, $M\le1-br_0$, $u=br_0$ and $K=\kappa bn$ at the opening, zero pressure with no prior wage or transfer gap leaves the portfolio undisturbed. The bank pays $dmbn$ to owners. There is a family of stationary books indexed by $n$ with proportional deposits and zero new investment.
+
+\begin{bankprop}[Repricing at fixed past income]
+At positive strain with the linear hazard, fixed policy, no equity gate and a freely varying coupon,
+\[
+\begin{aligned}
+ \frac1L\frac{\partial K^*}{\partial r}&=d(1-q)\{1-\mu b(\ell+dr)\},\\
+ \frac{\partial B}{\partial r}&=d(1-q)\{-1+\mu b(\ell-\kappa+dr)\},\\
+ \frac{\partial C}{\partial r}&=\frac{n'b}{1-\alpha}\{-1+d\mu(br-u)\}.
+\end{aligned}
+\]
+\end{bankprop}
+\noindent Differentiate $q$ to get $q_r=d\mu b(1-q)$. Differentiating the surviving coupon, the loss and the target gives the first two lines. The last uses the clearing equation for $C$. For $B>0$ the derivative of $g'$ is $d\{-1+\mu b(\ell-\kappa+dr+g')\}$. At a trigger or payout boundary use the relevant one-sided derivative. When $B<0$ the next reported gap is zero.
+
+\lead{A separating case}
+Take $b=1.5,\mu=4,r=.06,\kappa=.10,d=1/12$, and severity $\ell=.18$. Then $\mu b(\ell+dr)=1.11$ but $\mu b(\ell-\kappa+dr)=.51$. Equity falls as the coupon rises, even as the pre-distribution shortfall shrinks. Fewer mortgages require capital. At severity .34 both effects are adverse. An exercise that holds the book fixed suppresses this distinction.
+
+\wpnext
+\section{A shortfall with a one-month memory}\label{local}
+
+\noindent Isolate one mechanism. Set $x=T=m=0$, $M=1-r_0 b$, $u=r_0 b$, $\omega=0$, $i=i_0$ and $P=P_0$ with $\eta P_0<b$. Start with $n_*>0$ and proportional deposits. A small capital loss $g_0=\varepsilon>0$ raises owner deposits by the same amount in currency. All earlier gaps are zero. Adjusting deposits in this way is an initial balance-sheet perturbation. It is not an additional flow of current spending.
+
+With $\chi=\alpha_0/(1-\alpha_0)$ and $h=s$ steps of delay, the wage equation gives $1-W_t=\chi b\rho n_{t+1} g_t$ on the positive branch with slack coupon cap. Put
+\[
+ A=\ell-\kappa+dr_0,\quad a_0=1+(i_0-\rho)d,\quad
+ z=d\mu b\rho,\quad L_i=1+i_0 d .
+\]
+For $A>0$, $0<a_0<1$ and $\mu,\rho>0$, the exact recursion before failure is
+\[
+\begin{aligned}
+ H_t &=z(g_t+\chi n_{t-h+1}g_{t-h}),\\
+ n_{t+1}&=n_t\ee^{-H_t},\\
+ g_{t+1}&=a_0g_t+(A+L_i g_t)(\ee^{H_t}-1).
+\end{aligned}
+\]
+The lagged term vanishes until $t=h$. The index on $n$ is important. The wage shortfall a month ago depended on households still paying a coupon \heavy{after} that month's exits. The last line uses $1/(1-q)=\ee^{H_t}$.
+
+\lead{Which state is stable?}
+Once a house is sold it stays off the original mortgage book. A perturbation to $n$ alone therefore need not dissipate. Likewise a foreign deposit imbalance can compound. The following statements concern the shortfall after a positive capital pulse, near the zero-gap family under the specified financial positions. They do not assert stability of every balance sheet in an arbitrary direction.
+
+\lead{The relevant linear terms}
+At $n_*$ the shortfall coefficients are $a=a_0+Az$ and $c_h=Az\chi n_*$. A movement in $n$ has no separate first-order effect on $g$ at this point. It multiplies a gap that vanishes at the stationary book. This fact permits a scalar criterion and complicates its boundary.
+
+\wpnext
+\section{Damping, amplification and the critical slope}\label{root}
+
+\begin{bankprop}[Local response]
+Maintain the preceding hypotheses. For $a+c_h<1$ the shortfall from a sufficiently small positive pulse converges to zero, with cumulative mortgage runoff of order at most $\varepsilon$. For $a+c_h>1$ every sufficiently small positive pulse exits a fixed small gap neighbourhood. The critical settlement coefficient is
+\[
+ \mu_c=\frac{\rho-i_0}{A b\rho(1+\chi n_*)}.
+\]
+\end{bankprop}
+
+\noindent The linear recursion has characteristic equation $R^{h+1}=aR^h+c_h$. The positive root is unique by monotonicity of $R-a-c_h/R^h$. Taking absolute values shows that every other root has modulus bounded by that root. Its position relative to one follows by evaluating the increasing function at one.
+
+\lead{Below the boundary}
+Use $n_t\le n_*$ and the Taylor remainder of the exponential, bounded uniformly on a small compact interval. For all sufficiently small gaps,
+\[
+ 0\le g_{t+1}\le(a+\delta)g_t+(c_h+\delta)g_{t-h},
+ \qquad a+c_h+2\delta<1 .
+\]
+The maximum of every new block of $h+1$ gaps is at most the preceding maximum times this coefficient sum. Thus $\sum_t g_t=O(\varepsilon)$ and the total hazard is of the same order. This ensures $n$ stays close to $n_*$.
+
+\lead{Above the boundary}
+Reduce $n_*$ to $\underline n$ slightly so that the dominant root $\underline R$ remains above one. Until $n$ crosses that lower level the nonlinear recursion dominates the reduced nonnegative linear one. Use $\ee^H-1\ge H$. For the gap history vector $(g_t,\ldots,g_{t-h})$, the reduced companion matrix has a strictly positive left eigenvector. With its first coordinate one, the remaining coordinates are $(\underline R-a)\underline R^{j-1}$ for $j=1,\ldots,h$. Its scalar product $V_t$ with the history grows by at least $\underline R$ per step.
+
+Consequently the cumulative hazard through any such step is bounded by a constant times the latest $V_t$, by summing a geometric series backwards. Choose a fixed small gap neighbourhood so that this bound rules out the first crossing of $\underline n$ while gaps remain inside. The weighted history cannot grow forever inside it. This proves exit at a positive scale. The argument stops well before capital necessarily runs out.
+
+\wpnext
+\section{At equality, loan runoff restores contraction}\label{boundary}
+
+\begin{bankprop}[A square-root response]
+At $a+c_h=1$ with $c_h>0$, fixed step and zero gap prehistory, $g_t$ is summable. For $D_*=z(1+\chi n_*)$,
+\[
+ n_*-n_\infty=n_*\sqrt{2D_*\varepsilon/c_h}+O(\varepsilon).
+\]
+\end{bankprop}
+\noindent This is a level effect on a closed loan book. A unit root in the local shortfall equation alone would miss it.
+
+\lead{Proof}
+Write $S_T=\sum_{t=0}^{T-1}g_t$ and $V_t=g_t+c_h\sum_{j=1}^h g_{t-j}$. Separate the exact positive remainder
+\[
+ R_t=A(\ee^{H_t}-1-H_t)+L_i g_t(\ee^{H_t}-1).
+\]
+For small gaps $0\le R_t\le C(g_t+g_{t-h})^2$ for a constant $C$. The cancellation at equality gives
+\[
+ V_{t+1}-V_t=-\frac{c_h}{n_*}(n_*-n_{t-h+1})g_{t-h}+R_t .
+\]
+The first term is zero when the delayed gap is zero. For horizons with $S_T\le\delta$ small, $V_t$ dominates a fixed positive multiple of $g_t+g_{t-h}$. Dropping the negative term and multiplying the resulting upper bounds gives $V_t\le\varepsilon\exp(2C_1\delta)$ for $t\le T$. Hence $\sum_{t<T}R_t=O(\varepsilon S_T)$.
+
+The cumulative hazard is between $z S_T$ and $D_* S_T$. On this small interval $n_*-n_{j+1}$ is bounded above and below by positive multiples of $S_{j+1}$. Since $\sum_{j<N}g_j S_{j+1}\ge S_N^2/2$, summing the identity yields
+\[
+ 0\le V_T\le\varepsilon+C_2\varepsilon S_T-C_3 S_{\max(0,T-h)}^2 .
+\]
+The final $h$ increments are $O(\varepsilon)$ for fixed $h$. Thus $S_T=O(\sqrt{\varepsilon})$ up to a putative first crossing of $\delta$. An additional increment is $O(\varepsilon)$, so the crossing cannot occur for sufficiently small $\varepsilon$. The same bounds exclude departure from the small-gap interval or loss of the entire book. They hold for all $T$.
+
+\wpnext
+\subsection{The leading term and its numerical check}
+
+\noindent Summability implies $V_T\to0$. Uniformly in $j$, the accumulated hazard through step $j$ equals $D_* S_{j+1}+O(\varepsilon)$. To see this, the delay omits at most $h$ terminal gaps of order $\varepsilon$. Replacing $n$ by $n_*$ in the sum costs $O(\sqrt{\varepsilon})$ times $O(\sqrt{\varepsilon})$. Expanding the survival factor therefore gives
+\[
+ n_*-n_{j+1}=n_*D_* S_{j+1}+O(\varepsilon).
+\]
+Further, $2\sum_j g_j S_{j+1}=S_\infty^2+\sum_j g_j^2$ and the latter sum of squares is $O(\varepsilon^{3/2})$. Summing the preceding page's cancellation identity to infinity now gives
+\[
+ \varepsilon=\tfrac12 c_h D_* S_\infty^2+O(\varepsilon^{3/2}).
+\]
+Take the positive square root and substitute back into the survival factor. This proves the claim for the specified pulse. The constants can depend on $s$. No joint limit in calendar resolution and pulse size is required. \hfill$\square$
+
+\tbl{Checking the leading coefficient at $P_0=1.20$ and $n_*=1$.}
+{rrrrrr}{$s$ & Seed & Coefficient & Runoff to date & Lower ratio & Upper ratio}{critical}
+\minor{Divide runoff by the leading term. For the upper ratio add the geometric tail bound below. Floating-point arithmetic, with ratios rounded to six decimals. These displays are diagnostics. The next section supplies separate rigorous enclosures for fixed supercritical cases.}
+
+\noindent The approach to the limit can be very slow. At $s=4$ and $\varepsilon=10^{-6}$ the initial 120-year check at equality gives a decline of only .000306 in the mortgaged share. The leading term for the permanent decline is .004202. Stopping at the short horizon could give an order-of-magnitude error even though the capital gap is tiny. The longest diagnostic uses 7,471,104 updates, well outside any credible economic forecast.
+
+\wpnext
+\section{An expanding gap need not exhaust capital}\label{infinite}
+
+\noindent Set $b=1.5,\eta=.90,\kappa=.10,r_0=.06,i_0=.025,\alpha_0=.625$, $\rho=.50,\mu=4,n_*=1$ and $\varepsilon=10^{-6}$. Change only the initial house price and update clock. Keep the one-month delay. All six linear roots are above one.
+
+\tbl{Amplification in every case, different eventual outcomes.}
+{rrrrrrr}{$P_0$ & $s$ & $a$ & $c_h$ & $\log(R)/d$ & Peak gap (\%) & Failure month}{long}
+\minor{Peak means the largest gap relative to remaining principal through the first capital failure or the verified maximum. Survives means positive capital and a positive book for every later step under the stated mathematical rules.}
+
+At $P_0=1.35$ and four updates a month the current coefficient is below one. The delayed term still raises the sum above one. By month 630.25 the gap peaks around .03645. The original loan book eventually becomes so small that an additional rate increase affects few workers. In a floating-point iteration the share left after 500 years is .03183. A monthly reset schedule with the same physical delay instead exhausts capital at month 604. Updating sixteen times a month gives survival with approximately .04814 of the original book at the same long horizon.
+
+\lead{Two qualifications}
+The term $dr_0$ in $A$ reflects the missed coupon in a discrete step. More frequent updates also change how quickly today’s capital loss can affect prices. The monthly and finer contracts are different economic conventions. We make no claim to have identified a unique continuous-time policy.
+
+A bank may also have a positive earnings cushion. For $m>0$ the shortfall before payout includes $-dm$. It absorbs a sufficiently small disturbance and its finitely many lagged effects. With a quadratic hazard the loss response near the threshold is second order and the one-sided linear coefficient falls to $a_0<1$. If $A<0$, exits reduce the gap locally until its nonnegative projection binds. These alternatives can remove the local mechanism while leaving large shocks costly.
+
+\wpnext
+\subsection{A certificate beyond the last iteration}
+
+\noindent Write $M_t=\max_{j=0,\ldots,h}g_{t-j}$, $\nu=n_{t-h+1}$, $D_\nu=z(1+\chi\nu)$. The next delayed mortgage weight is at most $\nu$ and subsequent weights cannot rise. On $[0,M_t]$, convexity bounds the next gap by $R_* M_t$, where
+\[
+ R_*=a_0+(A+L_i M_t)\frac{\exp(D_\nu M_t)-1}{M_t}.
+\]
+Use the right limit at zero. If $R_*<1$, all $h+1$ gaps in the next block are at most $R_* M_t$. The same argument applies to successive blocks. In particular the gap sum from $t$ is at most
+\[
+ U=M_t\left(1+\frac{(h+1)R_*}{1-R_*}\right).
+\]
+The remaining hazard including delayed terms already incurred is at most $D_\nu U+z\chi\nu h M_t$. The resulting bound on future runoff is $n[1-\exp(-\text{bound})]$.
+
+\lead{Outward arithmetic}
+For the six supercritical cases the proof uses a fixed denominator $10^{72}$. All constants enter as rational numbers. Directed integer division encloses every nonnegative product and quotient. For $0\le v\le1$ the exponential lies between its degree-27 Taylor polynomial and that polynomial plus $2v^{28}/28!$, since the ratios of subsequent terms are at most $1/29$. Both endpoints are propagated. At every step the proof checks for a strictly positive book and verifies the ordering of the gap against $\kappa$.
+
+For the infinite tail use $\exp(x)-1\le x/(1-x)$ for $0\le x<1$, then $\exp(-x)\ge1-x$. The four-update enclosure first closes at step 3,275. Its contraction factor is below .996813 and the surviving share stays above .000031. For sixteen updates the corresponding step is 14,243 and the share stays above .000018. These lower bounds can be loose. For the other four cases the lower end of the gap interval reaches $\kappa$ on the reported step, after all previous upper endpoints stayed below it.
+
+\minor{When $g<.10$ the coupon is below .11 and the wage shortfall at most .125. Owner deposits stay proportional and positive under these assumptions. The proof therefore also checks the applicability of the unclipped recursion.}
+
+\wpnext
+\section{The transition experiment}\label{outcomes}
+
+Return to a finite window, $m>0$, positive investment, and a spending target below undisturbed income net of the mortgage. For each calendar define the workers' cumulative loss, cumulative principal loss and maximum capital need relative to the initial mortgage book by
+\[
+ \mathcal C=\sum_t d(C_0-C_t/p_t),\qquad
+ \mathcal L=\sum_t n_t q_t \ell_t,\qquad
+ \mathcal K=\max_t\pos{\kappa n_t-K_t/b}.
+\]
+Here $K_t,n_t$ are the jointly dated stocks. Include the opening and final states. For a change in initial equity use the same perturbed no-pressure path for comparison. A positive $\Delta\mathcal C$ means faster transition costs workers more. A positive $\Delta n$ means more households retain title.
+
+\subsection{Parameters chosen for stress, in annual units}
+The reference uses $b=G=1.5,\kappa=.10,r_0=.06,i_0=.025,m=.006,\beta=1,\rho=.50$, $M=.88,\mu=4,\alpha_0=.625,a=.035,a_\infty=.006,\lambda=.5$. The initial housing price is $P_0=1.875$, the bid fraction .90 and $(v_x,v_w,v_q)=(.08,.90,.35)$. Set $\pi=.04$, $\epsilon=1$, $\omega=0$, $v_I=.015$, $f=.30$, $r_F=.25$, $t=.25$, $J_{\max}=.16$ and $u=br_0$.
+
+\begin{itemize}
+\item \heavy{Fragile.} Change $P_0$ to 1.50, $v_w$ to 1, $v_q$ to .40, $a$ to .040, $a_\infty$ to .008, $\pi$ to .025 and $v_I$ to .010. The mortgage starts at par with the appraisal and exceeds the discounted bid.
+\item \heavy{Supply gain.} Starting from the reference, raise $\pi$ to .10 and $v_I$ to .055. Higher purchasing power and investment can absorb the disturbance.
+\item \heavy{No offsets.} Remove both price relief and additional investment from the reference. Transfers and adaptation remain.
+\end{itemize}
+
+\lead{Scale}
+A gap of .01 in cumulative spending is one percent of one year's initial wages, even though the comparison spans ten years. A capital difference of .0025 is 25 basis points of original principal. These scales were chosen for visibility. Neither is a probability, an error band or a regulatory minimum. The four cases are constructed portfolios. No fitted coefficient from the historical tests enters them.
+
+\wpnext
+\subsection{Wages, prices and the role of the bank}
+
+\tbl{Cumulative worker losses and credit outcomes over the same ten years.}
+{lrrrrrrr}{Portfolio & Months & Wages & Spending & Peak \% & Loss \% & Left \% & Debt}{outcomes}
+\minor{Wages and spending are shortfalls against the undisturbed path. Peak and loss are $100\mathcal K$ and $100\mathcal L$. Left is the surviving mortgaged share at month 120. Debt is additional public issuance $J$.}
+
+In the fragile case faster adjustment raises spending losses by .01549. The faster path has .00799 more wage loss, .00856 more housing payments and .00201 more transfers, in initial wage units. Its purchasing-power gain from lower prices is .00095 smaller. These differences add up to the reported loss to rounding. The principal written off does not enter current worker consumption separately.
+
+\tbl{Nominal and real effects, investment and changes in sales.}
+{lrrrrrr}{Portfolio & Months & Nominal loss & Price gain & PV loss & Investment & Sales gap}{offsets}
+\minor{Price gain sums $d(C/p-C)$. PV discounts spending shortfalls at 3 percent continuously, evaluated at step midpoints. Sales gap sums nominal sales above $1/\alpha_0$. Investment is nominal spending over the window.}
+
+\noindent Two distinct offsets matter. In the reference both paths lose nominal wages and real spending rises. In the supply case even the wage bill exceeds its no-pressure total. Without either offset both speeds produce principal losses but the bank absorbs them without an end-step shortfall. High write-offs alone do not establish a need to reprice.
+
+\wpnext
+\subsection{Why the peak and the ten-year sum disagree}
+
+\figstart
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=1 by 3,vertical sep=1.55cm},
+ bankaxis,width=.946\linewidth,height=5.05cm,xmin=0,xmax=120,
+ xtick={0,24,36,60,84,120},no markers]
+\nextgroupplot[title={Nominal wages},xticklabels={,,,,,},ymin=.88,ymax=1.015,ytick={.90,.95,1},
+ legend columns=2,legend style={at={(.98,.08)},anchor=south east,draw=none,font=\sffamily\small}]
+\addplot[coral,very thick] table[x=month,y=wf]{tables/fragile.dat};
+\addlegendentry{12 months}
+\addplot[blue,thick,dashed] table[x=month,y=ws]{tables/fragile.dat};
+\addlegendentry{60 months}
+\nextgroupplot[title={Real consumption of workers},xticklabels={,,,,,},ymin=.84,ymax=.932,ytick={.85,.88,.91}]
+\addplot[coral,very thick] table[x=month,y=cf]{tables/fragile.dat};
+\addplot[blue,thick,dashed] table[x=month,y=cs]{tables/fragile.dat};
+\nextgroupplot[title={Capital shortfall in percent of initial principal},ymin=-.06,ymax=.86,
+ ytick={0,.2,.4,.6,.8},xlabel={Month after the start of the five-year transition}]
+\addplot[coral,very thick] table[x=month,y=gf]{tables/fragile.dat};
+\addplot[blue,thick,dashed] table[x=month,y=gs]{tables/fragile.dat};
+\end{groupplot}
+\end{tikzpicture}
+\figend{Fragile portfolio. Flow observations average the four updates of a month. The capital shortfall uses closing balances. The faster ramp begins at month 24 and ends at month 36. The reference real consumption flow is .91.}
+
+The peak loss of real spending in annual flow units is .06168 against .02176. The 12-month portfolio briefly charges a coupon of 6.43 percent. Later, as strain declines and retained profits restore the target, the gap vanishes. Mortgage exits are permanent in this experiment. A zero capital gap at the horizon coexists with a loss of title among 11.92 percent of workers.
+
+\wpnext
+\subsection{Wealth, rent and the time horizon}
+
+\tbl{Closing wealth and the location of financial claims.}
+{lrrrrrrr}{Portfolio & Months & Workers & Home & Abroad & House & Capital & $B_F$}{wealth}
+\minor{Workers and owners include net financial and physical positions at current prices. House is the appraisal of the unit stock. Capital belongs to owners and is already included in their wealth. $B_F$ is a deviation from proportional deposits.}
+
+In the fragile case workers' closing net worth is higher under compression while their consumption is lower. The reason is loss allocation. A borrower who surrenders an underwater property can extinguish a debt exceeding its market value. Owners acquire the house and the bank takes the principal loss. Restoring full personal recourse, legacy deficiency claims or a period in arrears would change this result. So would charging higher rent or recognising a separate cost of leaving a home.
+
+\tbl{Reference spending contrast by duration and alignment.}
+{rrrrrr}{Fast & Slow & Common start & Centred & Common end & Centred PV}{timing}
+\minor{Durations in months. In each row the window runs from the first start until 60 months after the later completion. PV is discounted from the common origin.}
+
+\noindent With common starts the quicker calendar delivers cheaper goods earlier. Align the ends and the longer ramp is already supplying benefits when the shorter one begins. Even the small centred 12 versus 60 ranking changes under discounting. For 120 and 240 months the five-year ramp becomes the faster calendar. A result for one alignment or one planning horizon need not transfer to another.
+
+\wpnext
+\section{Which contracts carry the shock?}\label{contracts}
+
+\tbl{Fragile portfolio under isolated changes. Fast minus slow, centred ramps.}
+{llrrr}{Change & Completed & Spending loss & Peak, pp & Write-offs, pp}{variants}
+\minor{Both means both calendars remain feasible. Slow means only the slower calendar completes. A dash marks an unavailable full-window difference. Peak shortfall and write-offs are measured in percentage points of initial principal.}
+
+\noindent Locking contracts or subscribing new equity removes the surcharge. Spending then differs by only $-.00041$, yet faster delivery still adds 2.04 percentage points of write-offs. Private recapitalisation costs owners .00843 in that faster case. Treating the cost as a saving by society would double count the bank recovery.
+
+The rent cases replace $u_0$ by $.75u_0$ or $1.25u_0$. The wealth case sets $\omega=.2$, and the price responses set $\epsilon=0$ or $1.5$. Greater real demand when prices fall attenuates losses. Reducing planned nominal spending in proportion to prices instead makes the faster path infeasible. Which owner obligations adjust is empirically material. Constant aggregate appreciation or access to liquid deposits cannot be presumed from a rise in firm profits.
+
+\minor{Initial equity changes by one percentage point. Excess capital is paid out immediately. The initial deficit may determine the peak.}
+
+\wpnext
+\section{When a larger promise runs out earlier}\label{transfers}
+
+\noindent The faster calendar can be vulnerable because spending support runs out close to a wave of mortgage sales. A higher replacement fraction can also use up scarce borrowing room before the bank recovers. Here the cap limits the stock of \heavy{additional} public paper. It has no effect on the policy rate. Owners bear all interest payments through the contemporaneous levy.
+
+\tbl{Fragile case with different transfer rules.}
+{rrrrrrr}{$t$ & $J_{\max}$ & Fast & Slow & $\Delta\mathcal C$ & $\Delta J$ & $\Delta\mathcal L$, pp}{room}
+\minor{A number in either calendar column is the first month with nonpositive closing capital. OK means the full 120 months. Differences are only defined for completed pairs.}
+
+At $J_{\max}=.05$ the rule with $t=.25$ spends all its fiscal space after 58.50 months in the fast case and 63.75 months in the slow one. Both banks survive. With $t=.65$ the same caps bind at months 43.50 and 44.00. Subsequent capital failures occur at months 60 and 72.25. The exercise keeps the funding limit unchanged across programmes. It cannot show that higher transfers harm similarly situated borrowers if new financing is available.
+
+At the slightly higher cap .075 the larger replacement fraction allows both calendars to complete. The slow portfolio now writes off 8.66 percent of initial principal against 4.82 percent for the fast one. Consumption losses are also greater under the slow path. There is no general ordering of a promise by its statutory rate alone.
+
+\lead{Institutional qualification}
+A tax base expanding with capital profits, a floor indexed to necessity prices, eligibility delays, incomplete take-up or a reduction in owner spending to finance levies would change the timing. The companion studies separately handle collection, treasury receivables and benefit coverage. Here all workers can receive a transfer immediately when the rule allows it.
+
+\wpnext
+\section{Monetary transmission depends on both sides}\label{funding}
+
+\tbl{Policy and mortgage terms with complete deposit adjustment.}
+{llrrrrr}{Rule & Contract & Fast & Slow & $\Delta\mathcal C$ & Peak, pp & Loss, pp}{policy}
+\minor{Fragile portfolio. Calendar columns show the month of first failure. Final columns measure fast minus slow in points of initial principal.}
+
+Ease the policy rate and borrowers with indexed loans may avoid forced sales. Hold mortgage rates fixed and the primary benefit can instead be lower funding costs at the bank. Under tightening a locked book delays the fast bank failure here, yet the bank still loses capital as liability rates rise.
+
+Let deposits earn $j=i_0+\delta(i-i_0)$ while public paper pays $i$. Then
+\[
+ B=(1+jd)g+d\{(j-i_0)(1-\kappa)-(r-r_0)-m+(j-i)G/L\}
+       +(\ell-\kappa+dr)q .
+\]
+Both owners and workers now receive $j$ on deposits, and $j$ replaces $i$ on the inherited foreign imbalance. For smoothing time $\tau_r>0$ close $1-\exp(-d/\tau_r)$ of the distance to the clipped target each step. The initial coupon is $r_0$. Zero time means immediate reset.
+
+\tbl{Fragile resettable mortgages with partial deposit adjustment.}
+{lrrrrr}{Rule & $\delta$ & Years $\tau_r$ & Fast & Slow & $\Delta\mathcal C$}{funding}
+
+\noindent When deposits adjust by .7 and the mortgage rate adjusts over three years, even the tighter policy allows both paths to complete. This comparison holds public financing costs fixed only within a policy path. A funding advantage on deposits is income forgone by depositors.
+
+\wpnext
+\section{A stress grid with no assigned probabilities}\label{grid}
+
+The named cases can be misleading if small parameter changes undo their ranking. Starting from the reference, take all combinations of the following nine binary choices. They generate 512 timing comparisons at each main clock.
+\[
+\begin{aligned}
+ P_0&\in\{1.50,1.875\},\quad \mu\in\{1,6\},\quad t\in\{0,.45\},\\
+ \rho&\in\{0,.50\},\quad v_I\in\{0,.04\},\quad \pi\in\{0,.08\},\\
+ \lambda&\in\{.25,1\},\quad i\in\{\text{anchor, easing}\},\quad m\in\{0,.012\}.
+\end{aligned}
+\]
+\tbl{All 483 pairs completing both calendars at four updates per month.}
+{lrrrrrr}{Contrast & Positive & Zero & Negative & Min & Max & Mean}{grid}
+\minor{Spending in initial wage units. Remaining shares and bank quantities in fractions. Differences within $10^{-10}$ are treated as zero. Counts and means weight every stated corner equally.}
+
+\tbl{How often does the sign of the spending comparison change?}
+{lrrrrr}{Switch to upper value & Pairs & Flips & Status & Min & Max}{changes}
+\minor{For each factor, hold all other choices fixed. Of 256 matched switches, Pairs counts those with four complete paths. Flips counts strict changes of sign within that set. Status counts changes of the two completion indicators across all 256. Min and Max bound the change in the spending contrast among complete switches.}
+
+\noindent Adaptation speed changes the strict ranking on 175 of 233 comparable switches. The gap enters wages, prices enter real consumption and a delay shifts the burden between borrowers. Moving a single elasticity while holding these interactions fixed is a limited measure of uncertainty. These counts are sensitive to the selected corners. Even their signs cannot describe a national probability distribution.
+
+\wpnext
+\subsection{The 29 incomplete pairs}\label{missing}
+
+All 29 stop because bank capital becomes nonpositive. The quicker calendar alone stops in 16, the slower alone in one, and both stop in 12. The goods and mortgage transaction remains defined for each failed step before checking the bank. Include that step in the prefix. The archive records the settings, times and worker comparison to the earlier of the two terminal dates.
+
+For a hypothetical continuation allow no new loans, no reversals of recorded losses and losses on remaining principal no higher than face. With prefix survival $n_e$ and principal loss $\mathcal L_e$, respectively,
+\[
+ 0\le n_T\le n_e,\qquad
+ \mathcal L_e\le\mathcal L_T\le\mathcal L_e+n_e .
+\]
+These are separate bounds. Pair the fast lower value with the slow upper one and conversely. The peak gap can only rise from its observed maximum. Absent a resolution rule we give it no finite upper bound. For spending assume nonnegative real consumption and, in two sensitivities, an annual ceiling of 1.25 or 2.00. For $a_e$ years remaining, add between $a_e(C_0-\text{ceiling})$ and $a_e C_0$ to the recorded loss.
+
+\tbl{Outer ranges across all 512 comparisons, contingent on continuation.}
+{lrrrrrr}{Metric & Min $+$ & Max $+$ & Min $-$ & Max $-$ & Mean low & Mean high}{limits}
+\minor{The first spending row has no upper consumption limit. Unbounded mean limits are omitted. Separate minima and maxima need not be jointly attainable across metrics.}
+
+Even assigning every unknown spending comparison against the positive sign leaves at least 259 positive gaps. Their mean can have either sign. The mean change of the surviving share remains negative under these particular loan restrictions. A fresh origination or reinstatement programme would remove that guarantee.
+
+\lead{Clock check}
+Across 482 pairs complete at both one and four updates per month, one spending sign and eight principal-loss signs reverse strictly. Two status pairs change. Recalculating all 30 pairs with a stop at either clock at eight and sixteen updates yields the four-update failure counts. We retain each original outcome. Agreement of counts cannot establish convergence throughout the grid.
+
+\wpnext
+\section{Which borrowers lose income?}\label{heterogeneity}
+
+Divide workers permanently into two equal groups. Give group 1 wage $(1-\delta_w x)W$ and the other $(1+\delta_w x)W$. Their collateral values are $(1+v)P$ and $(1-v)P$, with the same principal. These assignments leave aggregate wages and the valuation of all housing unchanged at given $W,P$. The common price rule still depends on total wages and total sales. Each group has its own prior pay, prior transfers, savings and surviving loans. Owners acquire the same share of each type of property. Transfers either go to both groups equally or follow their relative positive wage shortfalls one month ago.
+
+\tbl{Reassigning houses at the same initial average price. Fragile reset case.}
+{rrllrrrr}{$\delta_w$ & $v$, \% & Payment & Complete & $\Delta\mathcal C$ & Loss, pp & Group 1 & Group 2}{groups}
+\minor{Groups show losses per member. Spending averages both groups. Loan losses use points of initial principal.}
+
+At $\delta_w=.025$ and $v=-.20$, workers exposed to the larger earnings decline have the weaker collateral. With uniform transfers the extra consumption loss from compression is .303. Exchanging houses between groups reduces it to slightly below zero. With the adverse assignment and $\delta_w=.05$, only the slower bank survives the window. The difference grows through common repricing. The other workers can lose consumption when the first group loses homes.
+
+\lead{Why the mean fails}
+Among current borrowers the loss fraction is the mean of $q_j\ell_j$, weighted by remaining principal. It equals the product of the means plus their covariance. Assigning collateral changes the covariance immediately and survival weights later. Reporting the overall employment effect and the average loan-to-value ratio would miss both terms. Evidence on earnings histories \heavy{linked} to collateral and contract terms is particularly valuable here.
+
+\wpnext
+\section{What if the bank refuses new projects?}\label{loans}
+
+The strongest objection to a mortgage repricing channel is that the next loan can be easier to withhold than an old contract is to change. Introduce a one-year investment loan. Let $A$ be opening project credit, $M_A$ principal due, and $\bar I$ planned purchases before financing. Projects representing a fraction $\lambda_I$ require funding. Remaining projects pay from cash. The bank approves
+\[
+ N=\min\{d\lambda_I\bar I,\pos{K/\kappa_L-L-A+M_A}\},
+ \qquad I=(1-\lambda_I)\bar I+N/d .
+\]
+At $\kappa_L=0$ the quantity limit is removed. Approval precedes mortgage exits and current income. $\kappa_L$ is a floor for new lending only. It does not force an asset sale after a loss. The bank still distributes capital above its target $\kappa$.
+
+\lead{Funding and counterparties}
+Let $A'=A+N-M_A$. Opening deposits become $G+L+A-K$. Use $K/(L+A)$ in the reset rule and the closing book $L'+A'$ in the payout rule. Add $i_A A$ to annual bank revenue. The owners' accounts add $w_j(N-M_A-di_A A)$ in money and $-w_j A'$ in closing liabilities, where $w_j$ is the group's share of planned investment. Their spending on the realised purchase is $w_j I$. Newly originated loans create matching deposits. A due loan pays its final coupon on opening principal.
+
+Project finance is allocated proportionally. All project loans perform until any owner runs out of cash. There is no independent loan recovery after that event. The foreign claim changes by the same deposit, equity and public-paper postings as before, less the change in foreign project debt. The code checks these positions along with total wealth.
+
+\begin{bankprop}[An extreme quantity limit]
+If $\kappa_L=\kappa$, $A_0=0$ and opening capital never exceeds the target after distributions, this rule never approves the first investment loan.
+\end{bankprop}
+\noindent With no outstanding project the principal due is zero. The initial headroom is nonpositive, so $N=0$. Payouts then ensure $K'\le\kappa L'$ and the argument repeats. This is a property of the approval clock. Retaining current income before underwriting, issuing equity or testing a lower floor can undo it. The no-loan limit reproduces a portfolio buying only the cash-financed projects.
+
+\wpnext
+\subsection{Price and quantity can reinforce each other}
+
+\tbl{All projects require a loan. Fragile portfolio at the funding rate.}
+{rrlrrr}{Floor, \% & Margin, bp & Completed & Refused & Write-offs, pp & $\Delta\mathcal C$}{loans}
+\minor{Margin is basis points of coupon adjustment per percentage point of capital shortfall. Refused is the fast-minus-slow difference in forgone purchases. Principal loss in points of initial mortgage debt. The project rate is .025 and annual opening wages equal one.}
+
+At a floor of .095, locking the mortgage rate still leaves the compressed trajectory with .01146 more refused investment and .00915 more spending loss. Repricing at the highest slope raises the gap in consumption losses to .05895. The fast bank cannot approve all new projects. The associated reduction in current demand lowers wages and puts additional strain on existing loans. At one and sixteen updates per month this contrast is .06074 and .05952 respectively.
+
+A .10 floor denies all debt-financed projects in both calendars. Thus their difference in refusals returns to zero even as the two investment levels collapse. A zero difference in credit availability can coexist with a severe constraint on both paths. Allowing half the projects to use cash or charging a positive margin on project loans yields further comparisons in the archive.
+
+\lead{Is the reset slope realistic?}
+Fifty basis points per point of shortfall is a strong stress. D'Amario, de-Ramon and Francis \ep{L6} report no statistically significant long-run UK mortgage-spread response to capital ratios in their updated analysis. Basten and Koch \ep{L7} study Swiss offers and find differences linked to bank buffers. Bichsel and co-authors \ep{L8} estimate zero to five basis points for risk-weighted capital ratios and Swiss corporate spreads. Those estimates concern different loans, margins and identifying variation. None validates a response of an existing mortgage to a shortfall on this book. The small slopes and the locked case deserve equal attention.
+
+\wpnext
+\section{Currency choice and the first loss}\label{fx}
+
+Suppose part of the debt is indexed to a foreign currency. Let a unit of foreign money cost $\xi$ more proportionally. Let $u_F$ and $v_F$ denote indexed mortgage principal and indexed foreign-owner deposits, both as fractions of initial principal. Domestic appraisal, pay and public debt are unchanged at the mark. With superscript $+$ denoting values just after translation,
+\[
+ L^+=L(1+u_F\xi),\quad D^+=D+v_F\xi L,\quad
+ K^+=K+(u_F-v_F)\xi L,\qquad
+ g^+=\frac{g+(\kappa u_F-u_F+v_F)\xi}{1+u_F\xi}.
+\]
+Worker wealth falls by $u_F\xi L$. The foreign depositor gains $v_F\xi L$. Owners divide the bank valuation change according to their pre-existing shares. These changes sum to zero in the common unit.
+
+\tbl{One mark and a single reset. Initial appraisal 1.50 and $g=0$.}
+{rrrrrrr}{$u_F$, \% & $v_F$, \% & $\xi$, \% & Capital, \% & Coupon, \% & Due & Exits, bp}{fx}
+\minor{Capital is the marked ratio. Due is annual service on the translated loan. A dash indicates nonpositive marked equity before a further coupon can be set. One update is 1/48 year. Interest and servicing apply to translated principal.}
+
+With matched currency positions the bank's dollar equity is unchanged in local units, yet a larger principal denominator can trigger repricing and a household sale. Funding domestic assets with foreign deposits instead exposes the bank immediately. A fixed parity avoids this particular mark only while maintained. A currency union also limits the ability of one region to choose the easing path independently.
+
+Hungary illustrates why policy cannot simply erase the mismatch. The Magyar Nemzeti Bank describes foreign-currency tenders covering positions created by loan conversion \ep{H1}. It reports average franc housing debt falling from HUF 8 to 6.5 million and payments falling 25 percent. At constant payment per unit the debt change explains 18.75 points. The remaining 6.25 points range from 5.125 to 7.375 under joint display rounding. This ratio-of-means calculation assumes comparable populations and isolates no separate rate, term or exchange-rate effect.
+
+\wpnext
+\section{Can both treasuries sell their bonds?}\label{fiscal}
+
+\noindent A response affordable over ten years can still fail in the quarter when buyers are scarce. We combine two calendars at one placement facility. The issuers remain distinct. Economy B is the bank model with a fixed policy rate. Economy F uses the severe low-claim advance or settlement programme of companion WP06-F \ep{F1}. Each has initial quarterly output .4 in a common money unit, so pooled quarterly output is .8. This is a numeraire assumption, with no pooling of households or claims.
+
+\subsection{An independent reconstruction of F}
+In F's own units initial quarterly output is one. Nonemployment obeys $z_t=.85z_{t-1}+.30/l$ during $l=4$ or 20 displacement quarters and decays at the same rate thereafter. Take $Y=.45$. The missed instalment, repayment and expiry of old arrears $A_F$ are
+\[
+ b_m=\min(.054Y,\pos{Yz_t-.015Y}),\quad
+ R_m=\min(A_F,\pos{.015Y-Yz_t}),\quad
+ L_m=.10(A_F-R_m).
+\]
+Close arrears at $A_F'=A_F+b_m-R_m-L_m$. Public cash paid to lenders is $.8(b_m-R_m)$ under advances or $.8 L_m$ under loss settlement. The treasury owns $.8 A_F$ of the receivable only in the advance case.
+
+Write $x_F$ for debt above initial face 2 and $z_F$ for that amount less the public receivable. Net issuance is
+\[
+ .005x_F+\mathrm{premium}+.06z_t+\mathrm{cash}-.04z_F .
+\]
+Redeem one inherited or replacement tranche each quarter. Initial tranches have equal face and maturities from one through $m_F$ quarters. Add net issuance to the redemption to get new gross placement for $m_F$ quarters. Its spread above .005 is either zero or $.004x_F'$ until maturity. The sum of outstanding spread coupons is the premium.
+
+\minor{Across eight F histories over 40 quarters, the maximum discrepancy in 3,520 entries is below $5.1\times10^{-12}$. Maturity 4 and additional pricing combinations are reconstructed under the same law. F's owners pay the levy, receive creditor and bond cash and purchase new bonds. Their residual consumption must remain nonnegative.}
+
+\wpnext
+\subsection{A common ceiling and a change in ranking}
+
+In B, stagger the bank's $G$ across the same number $m_F$ of quarterly maturities. Each transfer issue is renewed at its original step every $m_F$ quarters. Public coupons in B equal its deposit rate. Aggregate every placement to calendar quarters. For issuer and holder class $j$ at quarter $t$, let $a_{jt}$ be face offered and $r_{jt}$ redemption. If a fraction $\theta$ of matched redemptions rolls automatically, required placement per initial joint output is
+\[
+ U(\theta)=\frac1{.8}\max_t\sum_j\{a_{jt}-\theta\min(a_{jt},r_{jt})\}.
+\]
+All F amounts are first scaled by .4. B separates the bank and the two owner groups. F has one holder group. Assume quarter-level netting within each class and unchanged issue prices. The facility does not lend its own capital.
+
+\tbl{Joint auction requirement as automatic renewal increases.}
+{rrrrrrrr}{Roll \% & Quarters & Date & F at peak & B at peak & Peak & Extra & Upper}{auctions}
+\minor{Percent of pooled output except duration and date. Fragile B, $f=.30$, ordinary buyers. Four-quarter maturities and F advances without a spread. Both fast calendars start in quarter 8, counting the first as zero. Upper is the sum of separate maxima. Extra removes $(.8+G)(1-\theta)/(.8m_F)$.}
+
+Without automatic renewal the faster calendar requires 6.588 percentage points above baseline and the slower one 7.515. A seven-point allowance would cover only the former. Under full matching 2.346 points are needed fast against 1.466 slow. At an explicit two-point allowance, slow clears but fast first exceeds capacity in quarter 10. The busiest dates also change.
+
+The order depends on synchronisation. Move the fast F onset from quarter 8 to quarter 0 while keeping fast B centred. Under full matching the peak drops to 1.650 percent and both speeds fit under the two-point allowance. The threshold concerns the specified placement channel. Failure to clear at given prices does not establish insolvency.
+
+\wpnext
+\subsection{Finding every switch, including between tested rates}
+
+Each calendar's required capacity is a maximum of affine functions $a_t-\theta b_t$. A date $t$ can govern only on the intersection of
+\[
+ (b_j-b_t)\theta\ge a_j-a_t\quad\text{for every date }j,
+ \qquad 0\le\theta\le1.
+\]
+Intersect the active intervals of the two calendars. Their difference is affine on each common piece. Check endpoints and the interior zero if it exists. A finite set of trial renewal rates alone could miss a reversal and its reversal back.
+
+\figstart
+\begin{tikzpicture}
+\begin{axis}[bankaxis,width=.96\linewidth,height=6.1cm,xmin=0,xmax=100,
+ ymin=-1.11,ymax=1.03,xtick={0,20,40,60,80,100},ytick={-1,-.5,0,.5,1},
+ xlabel={Automatic renewal share (\%)},ylabel={Fast minus slow, pp}]
+\addplot[slate,thin] coordinates {(0,0) (100,0)};
+\addplot[sea,very thick,no marks] table[x=rho,y=delta]{tables/boundary.dat};
+\addplot[coral,only marks,mark=*,mark size=2.1pt] coordinates {(76.7093985,0)};
+\node[font=\sffamily\small,anchor=east,color=coral] at (axis cs:75,.17){76.71\%};
+\end{axis}
+\end{tikzpicture}
+\figend{Difference in maximum requirements, in percentage points of pooled initial output. The curve joins calculated changes of the active dates. All other assumptions are as in the preceding table.}
+
+At the crossing, fast quarter 12 and slow quarter 21 determine the peaks. In units of initial pooled output the difference on the common interval is approximately $-.035872+.046763\theta$. Its zero is .767094. At a higher renewal fraction the faster schedule puts more pressure on the facility even though each schedule's absolute external placement requirement declines.
+
+Across 384 comparisons 312 pass both sets of B cash restrictions discussed next. Of those, 214 have one strict change of order and 98 have none. The remaining 72 schedules are conditional issuance demands under infeasible purchaser assignments. Maturities, pricing, timing, foreign shares and financing rules repeat certain calendars. No population frequency follows.
+
+\wpnext
+\subsection{Cash for a replacement buyer}\label{buyers}
+
+At the start of B's shock let foreign owners cease purchasing new public paper. Let a fraction $\zeta$ of each inherited bank tranche transfer to domestic owners at its first subsequent maturity. A foregone purchase does not remove the investor's dividend. Let $Z$ be the extra public paper held by domestic investors in place of foreign investors, and $R$ the cumulative principal reassigned by the bank. With common public and deposit rates, the exact alternative closing stocks are
+\[
+ \tilde D_F=D_F+Z,\quad \tilde D_H=D_H-Z-R,\quad
+ \tilde G_{\rm bank}=G-R .
+\]
+The domestic and foreign owners' net financial claims are unchanged. The bank loses the same amount of public assets and deposit funding. Its income is invariant. These equations follow by induction from identical interest payments on each pair of exchanged claims. If deposits paid $j\ne i$, the bank's income change from the inherited reassignment alone would be $(j-i)R$ per year.
+
+Let $R^1_t$ be the principal reassigned by step $t$ under full departure. Then domestic cash requires $\zeta\le\min_{t:R^1_t>0}(D_{Ht}-Z_t)/R^1_t$, in addition to any prior cash tests. Evaluate it at each step. Actual issue feasibility requires this test and the facility ceiling.
+
+\tbl{Can domestic owners take the bank's paper? Fragile B, four maturities.}
+{rrlrrrr}{$f$, \% & Length & Buyers & Limit, \% & Min cash & Stop, mo. & Foreign div.}{buyers}
+\minor{Length in quarters. Renew keeps all buyers. Half and Both exclude foreign purchases and replace half and all bank paper respectively. Limit is the maximum replaceable bank fraction at that foreign rule. Cash and dividends describe the required full schedule. Negative cash rejects it at the recorded date.}
+
+At $f=.70$ and no new foreign purchases, the domestic owner can replace 47.28 percent of the bank's holdings fast and 51.88 percent slow. Half replacement therefore works only under the longer transition. A matched par rollover and a forced placement with a new buyer are materially different commitments.
+
+\wpnext
+\section{What an overdue loan tells us}\label{observed}
+
+The model moves directly from strain to the sale of a home. In reporting data there are more states. A loan can be overdue without a sale, return to current status after an income recovery or generate cash for a bank after being written down. We start with realised outcomes, then turn to published projections.
+
+\subsection{Populations and vintages}
+
+We read the Federal Reserve's all-bank charge-off and delinquency tables, both seasonally adjusted (SA) and unadjusted (NSA), updated 1 December 2026 \ep{U1}. The reporting population is insured US-chartered commercial banks. The three classes are residential real estate booked in domestic offices, including home equity credit lines, credit cards and other consumer lending. We use the Call Report aggregates, without merging in a changing largest-bank group.
+
+A quarterly delinquency rate $D_t$ is a stock relative to ending loan balances. It includes loans at least 30 days past due and still accruing plus nonaccrual loans. A net charge-off rate $C_t$ is an annualised flow relative to average loans after recoveries. These letters refer only to this data exercise. If $N_t$ denotes net write-offs during the quarter, $B_{t-1}$ prior delinquent dollars, $\bar L_t$ average loans and $L_{t-1}$ the prior closing book, then where both denominators are positive
+\[
+ \frac{C_t}{4D_{t-1}}=\frac{N_t}{B_{t-1}}\frac{L_{t-1}}{\bar L_t}.
+\]
+The second factor is often hidden when a reported percentage is treated like a transition probability. The first can be negative or reflect defaults outside the prior delinquent cohort. Both sides can also change with reporting scope.
+
+\lead{Keep missing cells}
+The extract begins in 1990Q4. All three delinquency rates and the residential charge-off entry are missing that quarter. Common levels run from 1991Q1 to 2026Q3. The first complete one-lag target is therefore 1991Q2. Negative net charge-offs occur in 21 of the 426 unadjusted class-quarters with a lag, all residential. There are 16 in the adjusted series. They measure net recovery in those cells.
+
+\minor{Before looking at panel results we specified a retrospective split, reporting windows and error measures. We knew the reporting structure, early observations and historical context. All data vintages are later than most forecast dates.}
+
+\wpnext
+\subsection{Can one conversion survive rounding?}
+
+Test $C_t=4aD_{t-1}$ with a common $a\in[0,1]$. Allow an independent half-unit $w=.005$ percentage point in each printed input. If a maximum further discrepancy $e$ is allowed, each cell restricts $a$ to
+\[
+ \left[\frac{C_t-w-e}{4(D_{t-1}+w)},
+       \frac{C_t+w+e}{4(D_{t-1}-w)}\right]
+\]
+intersected with $[0,1]$. All $D_{t-1}>w$. The smallest $e$ making the intersection nonempty is a minimax error. Pair every lower requirement with every upper one and include the two slope endpoints. The resulting exact linear inequalities in $e$ require no fitted variance or search tolerance.
+
+\tbl{Smallest uniform error in annualised percentage points.}
+{lrrrrrr}{Class & NSA $a$ & NSA error & SA $a$ & SA error & $C\ge0$ & From 2011}{conversion}
+\minor{The last two columns use unadjusted data and show minimax errors after excluding negative outcomes or requiring both dates in 2011 or later. Slopes here are minimax choices, distinct from regression coefficients.}
+
+The full unadjusted result is constrained by credit cards in 2010Q2 and housing loans in 2012Q4. The former has $C=10.97$ against prior $D=5.88$. The latter has $C=1.07$ against $D=10.62$. A minimum discrepancy of 6.671 points remains. Permitting a new common coefficient every quarter also fails in all 142 quarters, in either adjustment.
+
+\lead{Breaks and definitions}
+The Board documents a 2001 reporting change and 2010 balance-sheet consolidation under FAS 166 and 167 \ep{U2}. Dropping every pair touching 2010 still gives 5.903 points. Removing pairs around the 1999Q3 residential delinquency estimate and 2008Q1 fair-value reporting issue leaves the original pooled minimum unchanged. These checks weaken a single-break explanation. They cannot recover a common cohort.
+
+Equal-balance arithmetic over nine quarters illustrates the scale. Summing $C/4$ from 2007Q4 through 2009Q4 gives 3.82, 16.03 and 5.89 points for residential, cards and other consumer. From 2019Q4 through 2021Q4 the figures are $-.05$, 6.55 and 1.36. These sums are neither cumulative defaults nor a loss rate for an unchanged loan pool.
+
+\wpnext
+\section{A harder benchmark than exact equality}\label{prediction}
+
+Real data can reject a useful approximation. We ask whether a lagged delinquency rule forecasts subsequent losses at least as well as simple competitors. Keep 112 common training targets from 1992Q1 through 2019Q4 and 27 later quarters through 2026Q3. Use the same four-lag support even for rules needing only one lag. No coefficient is refitted during the test. Every new forecast can use earlier realised credit observations.
+
+Constrain the through-origin least-squares conversion to $[0,1]$. The pooled unadjusted slope is .13169. Separate slopes are .03196 for residential, .29883 for cards and .11067 for other consumer. Include an unconstrained rule for each portfolio,
+\[
+ \widehat C_t=b_0+b_1 C_{t-1}+b_2D_{t-1}
+                 +\sum_{j=2}^4 b_{j+1} \mathbf{1}\{\mathrm{quarter}(t)=j\}.
+\]
+A conditional prediction can be negative. Pooled scoring gives equal weight to each portfolio-quarter. The leading measure is mean absolute error (MAE). Root mean squared error (RMSE) and mean prediction minus outcome are diagnostics.
+
+\tbl{Retrospective forecasts for 2020Q1 through 2026Q3.}
+{lrrrrrr}{Rule & Housing & Cards & Other & Pooled & RMSE & SA pooled}{forecast}
+\minor{Annualised percentage points, MAE unless marked RMSE. All except the final column use unadjusted outcomes. Trailing four averages the last four quarters. The second-last column pools squared errors before taking the root.}
+
+For housing the previous rate is a demanding benchmark. For cards and other credit a dynamic rule reduces full-period MAE. In the adjusted pooled series the previous observation beats it. In the unadjusted residential regression the lagged charge-off coefficient is 1.057. This predictor is re-anchored on observed data each quarter. Extrapolating its own predictions over a decade would be a different experiment.
+
+A separate implementation re-estimated using all available one-lag training dates. Of 48 subperiod, adjustment, exclusion and portfolio comparisons, one lowest-MAE ranking changed. For adjusted other consumer loans after 2021 with flagged windows removed, the dynamic error fell from .07028 to .06481, just below the previous-rate benchmark .06579. The full-period leaders did not change.
+
+\wpnext
+\section{Does adding labour and collateral data help?}\label{signals}
+
+After the first US results we added a harder test. Use the Bureau of Labor Statistics monthly seasonally adjusted unemployment rate and the Federal Housing Finance Agency national all-transactions house price index \ep{U3, U4}. Let $U$ be the unweighted mean of the three monthly rates and $H$ the unadjusted quarterly index. We add the following signals to credit dynamics.
+\[
+  \Delta U=U_{t-1}-U_{t-5},\qquad
+  h=100(H_{t-2}/H_{t-6}-1).
+\]
+The housing series incorporates appraisals and sales. The year difference limits simple seasonality and the extra quarter respects part of the reporting lag. The comparison retains revised values and uses no real-time release archive. A national labour-market change measures joblessness across people who may have no debt. A national price change can miss the collateral securing a particular loan.
+
+\lead{Prediction rule}
+Start with 1992Q1--2006Q4 and expand through the quarter preceding each prediction. Estimate separately for each class. Compare the two signals individually, together, and jointly with their product. The federal shutdown left October 2025 without a CPS estimate. Requiring three monthly observations removes 2026Q1 as a forecast target at the principal lag. There are 78 common dates and 234 class-quarters in the unadjusted comparison.
+
+\tbl{Incremental information, expanding estimates from 2007Q1.}
+{lrrrrr}{Rule & MAE & RMSE & Bias & Delete low & Delete high}{signals}
+\minor{Deletion columns give the smallest and largest change in MAE relative to credit dynamics after dropping each contiguous four-quarter calendar block in turn. Existing predictions are held fixed. They are influence diagnostics, without a confidence interpretation.}
+
+The two-signal rule improves MAE by .000061 annualised point and increases RMSE from .345 to .455. Deleting the block starting in 2020Q3 produces an MAE change of $-.03072$. Deleting the block starting in 2012Q4 gives $+.00805$. The unemployment-only rule looks better on absolute error than credit dynamics, yet the previous outcome remains better still on that measure. A coefficient that matters inside a stress experiment need not improve an aggregate short-horizon prediction.
+
+\wpnext
+\subsection{A pooled tie with conflicting components}
+
+\figstart
+\begin{tikzpicture}
+\begin{axis}[bankaxis,width=.965\linewidth,height=7.2cm,unbounded coords=jump,xmin=2007,xmax=2027,ymin=0,ymax=12,
+ xtick={2007,2010,2013,2016,2019,2022,2025},xticklabel style={/pgf/number format/1000 sep={}},
+ ylabel={Annualised rate (\%)},legend pos=north east,no markers]
+\addplot[ink,very thick] table[x=time,y=annual]{tables/signals.dat};
+\addlegendentry{Reported cards}
+\addplot[blue,thick,dashed] table[x=time,y=credit]{tables/signals.dat};
+\addlegendentry{Credit dynamics}
+\addplot[coral,thick] table[x=time,y=both]{tables/signals.dat};
+\addlegendentry{With both signals}
+\end{axis}
+\end{tikzpicture}
+\figend{US unadjusted credit card charge-offs and expanding predictions on common dates. Source data from the Federal Reserve, BLS and FHFA. One unsupported 2026 observation is omitted from all three lines.}
+
+\tbl{Change in MAE from adding both signals. Negative favours inclusion.}
+{lr lrrrr}{Rates & Delay & Training & Housing & Cards & Other & Pooled}{robust}
+\minor{Extra delay shifts both signals back another quarter. Fixed training ends in 2019Q4 and scoring starts in 2020Q1. Each comparison uses identical dates for the two rules.}
+
+For the main expanding comparison the pooled credit-only and augmented MAEs are .362 and .352 in 2007--12, .196 and .106 in 2013--19, .165 and .438 in 2020--21, and .127 and .159 thereafter. The direction after 2019 differs from the earlier comparison. Allowing the two available months for 2025Q4 changes the pooled expanding gap to $-.00017$. It does little to change the adverse fixed-training result. There is no basis here for a stable conversion across time, portfolios or reporting conventions.
+
+\wpnext
+\section{A test of the settlement mechanism}\label{hazard}
+
+Mortgage-level evidence gives a stronger challenge to the model than a national correlation. Ganong and Noel \ep{L9} distinguish cash-flow shocks, negative equity and interactions. In the 2022 working-paper revision, only 6 percent of underwater defaults in their decomposition arise from negative equity alone. Australia's Bergmann \ep{A2} distinguishes the ability to pay at entry into arrears from the later role of equity in foreclosure. A single exit in the simulation combines processes that these studies can separate.
+
+\subsection{A payment cut with a measurable implication}
+Fuster and Willen \ep{L10} study hybrid adjustable-rate mortgages. Their working paper reports an approximate 55 percent fall in the hazard of becoming delinquent for a payment cut in half. Let $P_m=br$ be the worker's payment before a hypothetical cut. Hold prior income, transfers and the price of desired consumption fixed. For $e>0$, the fractional fall in our linear settlement hazard would be
+\[
+ 1-\frac{\pos{e-P_m/2}}{e}=\min\{1,P_m/(2e)\}.
+\]
+A homogeneous fall of .55 would require $e/P_m=.909$. Falls of .45 and .65 would require 1.111 and .769. In the fragile fast calculation with $\rho=.50$, 98 of 480 steps have positive strain and the largest ratio is .343. Halving the payment would remove all instantaneous strain at every one of those dates. There is no positive-strain step in the corresponding slow or reference cases.
+
+\lead{What fails under a literal translation}
+The response of this homogeneous trigger is too abrupt to match the stated contrast if one equates the two hazards and the populations. A delinquency hazard precedes any repossession decision, and the observed sample selects particular rate contracts. Heterogeneous balances or delayed costs can sustain distress after a payment reduction. The comparison tests a proposed interpretation of the synthetic rule, rather than refuting a loan-level finding.
+
+Keys and co-authors \ep{L11} also find that some released liquidity initially repays card debt. Here all current interest savings are spendable and workers have no unsecured balance. Both assumptions can overstate the immediate wage response. Linked information on liquid assets, other debts, payment modifications and actual exits would be required to estimate a different spending or hazard law.
+
+
+\wpnext
+\section{From projected losses to bank capital}\label{supervisory}
+
+The bank in the experiment has one class of risky assets, no equity issue and a simple payout rule. If this abstraction were harmless for projecting capital, a severe loan-loss scenario might suffice to determine the relevant bank constraint. We try to break that interpretation using a larger set of conditional balance sheets.
+
+\lead{Three exercises}
+Use the Federal Reserve's severely adverse projections from the tests published in 2024, 2025 and 2026 \ep{U5}. Each starts at the preceding December and spans nine quarters. We include every institution in Appendix A, giving 31, 22 and 32 banks. Scenarios, starting portfolios and participants change. The first two exercises use the corrected publications, including revisions dated June and September 2025 respectively. A later test checks the portability of a summary across publications. It cannot establish accuracy against subsequent experience.
+
+Let $R_0,R_1$ be risk-weighted assets in billions of US dollars and $k_0,k_1$ the common equity tier 1 ratios in percent. Define implied dollar depletion $Z$ and depletion in points of initial risk-weighted assets $y$ by
+\[
+ Z=(k_0R_0-k_1R_1)/100,\qquad
+ y=100Z/R_0=k_0-k_1+k_1(1-R_1/R_0).
+\]
+Restoring the initial ratio at the end instead requires $(k_0-k_1)R_1/100$ dollars in billions, signed. A ratio can deteriorate while equity rises. At Discover in 2024 the displayed ratio falls by .3 point and $y=-.196$. Both signs survive half-unit rounding. This is the only such strict sign opposition at displayed inputs.
+
+\lead{A denominator that is missing}
+In the 2026 aggregate, $R$ falls from 12,583.7 to 12,541.2 and $k$ from 12.8 to 12.7. Implied depletion is 17.98, or 5.41 to 30.56 allowing independent rounding of each input by .05. The minimum ratio is 11.2. Its contemporaneous denominator cannot be read from the terminal column. Using 11.2 in place of 12.7 would silently change both the date and the economic question.
+
+\minor{All repeated loss cells agree. Loan sums, revenue, pre-tax and accumulated other comprehensive income checks and sums across banks fit separate rounding allowances. The six endpoint intervals for implied aggregate capital overlap the sums of individual intervals. No joint latent balance sheet has been imposed.}
+
+\wpnext
+\subsection{Can a nonnegative fraction of losses suffice?}
+
+Write $L$ for total loan losses, $H$ for first and junior residential liens plus card and other consumer losses, $N$ for pre-tax net income, and $A$ for the change in accumulated other comprehensive income included in capital. We test whether any of the following three relations can hold.
+\[
+ Z=\lambda L,\qquad Z=\lambda H,\qquad Z+A=-\gamma N,\qquad
+ 0\leq\lambda,\gamma\leq1 .
+\]
+We first allow a separate coefficient at each institution and favourable half units in every displayed input. Treat loan losses as nonnegative even when reported zero. Of 85 rows, 33 fail the first equation, 54 the second and 52 the third. These are restrictions on what the published summaries can convey. A bank can earn income or distribute capital during a stress.
+
+\tbl{Impossible bank equations and opposing orderings of pairs.}
+{lrrrrrrr}{Year & Banks & Loan & House & Income & Pairs & Reversed & Strict}{bank}
+\minor{House denotes the four household-facing categories. Reversed counts pairs with opposite rankings by $100L/R_0$ and $y$. Strict requires disjoint rounding intervals for both comparisons. Pairs share banks.}
+
+\figstart
+\begin{tikzpicture}
+\begin{axis}[bankaxis,width=.965\linewidth,height=7.05cm,xmin=-.6,xmax=22,ymin=-11,ymax=16,
+ xtick={0,5,10,15,20},ylabel={Capital depletion, points},xlabel={Loan losses, points of opening risk-weighted assets},
+ legend pos=north east]
+\addplot[slate,thin,dashed,no markers,forget plot] coordinates {(-.6,0)(22,0)};
+\addplot[only marks,mark=*,mark size=2pt,ink] table[x=loss,y=depletion]{tables/ordering2024.dat};
+\addlegendentry{2024}
+\addplot[only marks,mark=triangle*,mark size=2.4pt,blue] table[x=loss,y=depletion]{tables/ordering2025.dat};
+\addlegendentry{2025}
+\addplot[only marks,mark=square*,mark size=1.75pt,coral] table[x=loss,y=depletion]{tables/ordering2026.dat};
+\addlegendentry{2026}
+\end{axis}
+\end{tikzpicture}
+\figend{Each point uses one institution's projected endpoint capital and cumulative loan losses. Negative depletion indicates an implied rise in capital. Federal Reserve scenario data, authors' calculations.}
+
+Of 1,192 pairs, 456 reverse strictly. Even an arbitrary common nondecreasing function of the loan measure cannot preserve these rankings within a year. Portfolio composition and earnings could account for the reversals.
+
+\wpnext
+\subsection{The smallest unavoidable worst error}
+
+Let $a=0$ or $A$ and $x=L,H$ or $-N$. For a common coefficient $\theta$ in one exercise define
+\[
+ m=\min_{0\leq\theta\leq1}\max_i\,\min_{v_i\in B_i}
+ \left|100(Z_i+a_i-\theta x_i)/R_{0i}\right|.
+\]
+Each box $B_i$ contains the admissible printed inputs at one bank, with the same $R_{0i}$ in both places. This is a favourable bound. Cross-field identities could narrow the boxes and increase the discrepancy.
+
+\begin{bankprop}
+With independent boxes and positive assets and ratios, $m$ is obtained by finitely many one-dimensional linear programmes.
+\end{bankprop}
+\noindent\heavy{Proof.} For fixed $\theta$, continuity on a connected box yields an interval of residuals. Its distance from zero is the maximum of zero and the minima of the two signed residuals. In each direction choose the favourable endpoints of $k_0,k_1,R_1,a,x$, leaving $c+(u+b\theta)/R_0$. Use the upper $R_0$ if the numerator is nonnegative, the lower otherwise. Partition the unit interval at all sign changes. On each piece minimise the upper envelope of these lines and zero. A candidate error is feasible precisely when all the resulting lower bounds on $\theta$ meet all upper bounds and constant rows pass. Rational inputs permit exact arithmetic. \hfill$\square$
+
+\tbl{Common slope and minimum maximum error in points.}
+{llrrrll}{Year & Rule & Slope & Printed & Rounded & Binding row & Second}{minimax}
+\minor{Printed fixes each centre. Rounded permits half units and gives the displayed slope and an active set. Names identify appendix constraints, with no assessment of any institution.}
+
+For the first equation, using $R_0+.05$ to scale all dollar distances gives the earlier conservative bounds 13.134, 10.675 and 9.866. Omitting any one bank leaves at least 8.850, 6.010 and 8.934 by this test. Restriction to the 22 shared names or allowing signed values hidden by zero still rules out exact conversion.
+
+
+\wpnext
+\subsection{Which additional accounts help?}
+
+Fit each equation by least squares in points of opening risk-weighted assets, equal weights per bank, zero intercept and slope in $[0,1]$. Keep the 2024 slopes .338, .294 and 1 in both subsequent publications. Compare with fixed unit slopes, zero capital change, provisions less pre-provision net revenue and negative pre-tax income alone.
+
+\tbl{Compressing the same publication, absolute and squared errors.}
+{lrrrrr}{Rule & MAE 24 & MAE 25 & MAE 26 & RMSE 26 & WMAE 26}{bank_fit}
+\minor{WMAE weights absolute errors by $R_0$. All columns use points of opening risk-weighted assets. Include AOCI uses $-N-A$. Income fit varies only the multiplier on $-N$.}
+
+The fitted total-loss rule improves on zero change in 2025 and loses in 2026. Earnings information consistently helps. In 2026 the AOCI adjustment increases absolute error. The pre-tax line already incorporates provisions, securities, trading and other losses. Earlier tests have a separate other-revenue field, absent in 2026. We reconstruct each publication's pre-tax equation with its own fields.
+
+\lead{A comparison without contemporaneous earnings}
+Use only the previous exercise to predict the next terminal ratio decline $k_0-k_1$. Match identical bank names. There are 22 pairs in each transition. Nine earlier names leave in the first comparison and ten enter in the second. Using the previous value at that bank gives MAE 1.623 and 1.268 points. Assigning the previous full-panel average gives 2.992 and 2.634. Restricting the average to the matched banks gives 3.014 and 2.634.
+
+The institution thus carries predictive information across these exercises. The test holds neither the stress nor the balance sheet fixed. A persistent business mix could account for this result, and using corrected prior publications gives an advantage relative to an actual historical forecast.
+
+\wpnext
+\subsection{The missing dollars and their price equivalents}
+
+Define the residual $\Omega_\gamma=Z+\gamma N+A$ in billions of dollars. Under full conversion of pre-tax income the central residual is positive at every bank. A common choice of .79 mimics only the arithmetic of a 21 percent tax \ep{U6}. Actual taxes, deferred tax assets, capital distributions and prudential adjustments can move capital differently. The residual cannot identify a dividend or a tax bill.
+
+\tbl{Aggregate residual and number of strictly positive bank residuals.}
+{lrrrrrr}{Year & $\Omega_1$ & Strict & $\Omega_{.79}$ & Strict & Gains & Opposed}{residual}
+\minor{Strict permits full half-unit rounding. Gains counts $Z<0$ at displayed values. Opposed counts opposite strict signs of numerator depletion and ratio decline at those values.}
+
+The 2026 aggregate $\Omega_1$ is between 49.06 and 74.51 even though reported pre-tax income is just 1.2. Treating loan losses, the income gap and capital repair as three additive charges would count parts of the same loss more than once.
+
+\lead{A unit conversion}
+Suppose a bank collects extra interest for nine quarters on an unchanged average balance $\bar L$, retaining fraction $f$. Raising an amount $X$ corresponds to $10^4(4/9)X/(f\bar L)$ annual basis points. Infer $\bar L$ from a reported loss and its cumulative rate. The household calculation sums four implied balances before dividing.
+
+\tbl{Annual basis points at full retention, alongside dollars in billions.}
+{lrrrrrr}{Year & $\bar L$ & Loss & Replace loss & Repair $Z$ & Repair ratio & Household}{scale}
+\minor{The last column replaces household losses from household balances alone. Other rate columns spread the named requirement over all covered loans.}
+
+For 2026 rounding permits 304.44--308.89 basis points to replace losses and 2.63--15.11 to replace depleted capital. At .79 retention the centres rise to 388.19 and 11.17. Asking household borrowers alone to cover all losses raises the first full-retention number to 771.46. These scales omit repayment, maturity, demand, new defaults and the date of peak need. They cannot identify how much a bank can earn by raising a current coupon.
+
+\wpnext
+\section{A different experiment in capital pricing}
+
+King \ep{L12} asks how much the lending spread would have to change to sustain a given return on equity when equity replaces debt. This is a useful independent calculation because it gives a precise price for a different capital objective.
+
+Normalise assets to one. Let opening equity be $E$, risk-weighted assets $R$, loans $B$, tax rate $\tau$, target return $r_e$ and interest saved per debt unit $r_d$. Raise equity by $u=.01R$ and retire as much debt. With all else fixed, shareholders require incremental after-tax earnings $u r_e$. Therefore
+\[
+ (1-\tau)(B\Delta r+u r_d)=u r_e,\qquad
+ \Delta r=\frac{u}{B}\left(\frac{r_e}{1-\tau}-r_d\right).
+\]
+Use $R=.533$, $B=.516$, $E=.053$, $\tau=.33$, $r_e=.138$. The worked example's 3.2 asset basis points of savings imply $r_d=.06004$. Conditioning on that saving yields 7.778 asset basis points of new interest, or 15.074 loan basis points. The printed values 7.8 and 15 agree to display precision.
+
+\lead{Where the comparison stops working}
+Using the 15.5 percent return from the summary table gives 17.695. Setting $R=1$ at the worked return gives 28.282 versus a displayed 28.5. Rounding the answer alone fails. Allowing rounding of the displayed inputs expands this last calculation to 27.623--28.948. We therefore cannot infer a calculation error from the difference.
+
+If required equity returns and the rate on a remaining liability share $D$ both fall by $c$ basis points, subtract
+\[
+ c\big[(E+u)/(1-\tau)+D\big]/B
+\]
+from the original answer in basis points. At $c=10$, matching 13 exactly requires $D\simeq.020$. Taking $D=0$ gives 13.39 and also rounds to 13. Repricing a longer-term share $.142-.035-u=.10167$ gives 11.42. The 15 and 20 basis point variants imply shares .0187 and .0181 at displayed centres.
+
+Our lender instead rebuilds equity from income while losses and the required numerator change. The price of issuing a unit of equity and the response to being a unit short have different units of time. Equating them would assume the very adjustment process under examination.
+
+
+\wpnext
+\section{Different books, different stress measures}\label{international}
+
+\subsection{United Kingdom. Balances hidden behind a rate}
+The Bank of England's 2022/23 and 2025 tests report five-year impairment charges $I$ and rates $r$ on average gross on-balance-sheet exposures $E$ \ep{B1, B2}. Compare only the domestic mortgage and consumer books. In billions of pounds, mortgages move from 11.6 at .9 percent to 12.3 at 1.0 percent. Consumer credit moves from 29.8 at 27.2 percent to 29.3 at 23.3 percent. Using fractions for rates,
+\[
+ E_j=I_j/r_j,\qquad \Delta I=\tfrac12(E_0+E_1)\Delta r+
+                                \tfrac12(r_0+r_1)\Delta E.
+\]
+This symmetric accounting split assigns half the interaction to each factor. It does not hold the banks, scenario, or impairment judgements constant.
+
+\tbl{Implied exposures and components of the charge change, GBP billions.}
+{llrrrrr}{Book & Case & Earlier $E$ & Later $E$ & $\Delta I$ & Rate & Exposure}{britain}
+\minor{Allow .05 billion and .05 percentage point either way. Each expression is linear in the charges given rates, and monotone in each rate at fixed charges. The 16 corners give separate bounds. They need not occur together.}
+
+The decline in the consumer impairment rate masks the scale of the implied increase in exposure. Even favourable rounding leaves its contribution above 3.86 billion. The mortgage exposure contribution can change sign. Five-year impairment charges include changes in expected losses and cannot simply replace realised cash write-offs in the balance sheet.
+
+\lead{Asset and funding rates move separately}
+The 2025 scenario widens mortgage spreads over risk-free rates from about 60 to 80 basis points while assuming around 70 percent first-year pass-through of policy rate increases to sterling deposit rates. A 10 percentage point pass-through change moves the aggregate trough capital ratio by about 15 basis points in the Bank's sensitivity analysis. Hedges, deposit composition, the rate path and how quickly assets reprice all matter. Applying only the asset margin would miss the competing funding effect.
+
+\wpnext
+\subsection{What would a doubling of impairments require?}
+
+The UK house price scenario uses a 28 percent decline \ep{B3}. The Bank reports that an additional ten points would roughly double domestic mortgage impairments \ep{B2}. To examine one possible interpretation, suppose a fixed share $D$ of original principal settles at both shocks on a common denominator. A loan with initial debt-to-value $v>0$ receives a fixed fraction $\eta$ of stressed appraisal. Its uncovered principal share is $\ell_s(v)=\pos{1-\eta(1-s)/v}$.
+
+\begin{bankprop}
+For $c=.10/.72$, direct principal losses $L_s$ as shares of total initial debt satisfy $L_{.38}\leq cD+(1-c)L_{.28}$. If the losses are .01 and .02, the smallest possible $D$ equals .082.
+\end{bankprop}
+\noindent\heavy{Proof.} Before truncation the second loss share equals $c$ plus $1-c$ times the first. Replacing the first by its positive part gives a nonnegative upper bound. Integrate across the fixed principal and rearrange. Set $v/\eta=.82$ for every settlement. Then $.082(1-.72/.82)=.01$, and replacing .72 by .62 gives .02. \hfill$\square$
+
+Allowing .95--1.05 percent for the initial loss and 1.8--2.2 for the multiple gives lower bounds from 6.42 to 10.12 percent. If settlement expands, $v=1$, $\eta=.9$ reproduces the central losses with just 2.84 and 4.52 percent settling respectively. Neither construction estimates a default frequency. Five-year charges, moving denominators and insurance weaken the translation further.
+
+\lead{Australia. Who absorbs the uncovered balance?}
+An RBA stress calculation \ep{A1} puts household debt at risk relative to housing debt at .8 percent initially and 2.1 under stress. Removing insurance adds about one point. At 70 percent payout the implied covered part of gross risk is $1/(.70\times3.1)=46.1$ percent. Full coverage would give .93, well below 2.1. Assignment there depends on leverage. About one-third of households with negative margins have liquidity for two years. In a separate consumption calculation roughly nine of a twelve percent peak-to-trough fall in real spending per person come from wealth. Our cash-flow experiment can miss precisely that source of contraction.
+
+\wpnext
+\section{An AI credit model with a different contract}\label{france}
+
+Hurlin and Pérignon \ep{L5} draw a synthetic mortgage as a multiple $m$ of annual gross income. In their Appendix B, $m$ is uniform on $[3.5,6.5]$. A monthly payment factor $f=.0055$ per unit of principal creates a ratio $12fm$, clipped to $[.12,.40]$. Integrating this rule gives 32.79 percent, consistent with the reported mean of 32.8.
+
+For a level-payment mortgage in arrears over 25 years with monthly interest $i$, the corresponding factor is
+\[
+ f(i)=\frac{i}{1-(1+i)^{-300}}.
+\]
+A 3.5 percent nominal rate gives $i=.035/12$. An effective annual rate gives $i=1.035^{1/12}-1$. Neither reproduces .0055. That factor corresponds to 4.397 percent nominal interest or an extra annual charge of about 593 euros per 100,000 above the nominal 3.5 percent payment. This is an equivalent sum, without identifying its source.
+
+\tbl{Synthetic ratios and shares above a 35 percent reference line.}
+{lrrrrr}{Convention & Monthly $f$ & Nominal \% & Mean \% & Files \% & Debt \%}{france}
+\minor{For $z=.35/(12f)$ inside the multiplier support, the file share is $(6.5-z)/3$. Assuming independent income and multiplier, the debt share is $(6.5^2-z^2)/(6.5^2-3.5^2)$. The cut lies below the clipping ceiling.}
+
+Under independence a gross income mean of 46,534 euros implies population mean principal of 232,670 versus 221,000 reported in the simulation. We cannot recover the joint realised draws. The arithmetic tests a contract specification. It does not reproduce a ranking of credit losses.
+
+French guidance \ep{F2} uses net income before tax and includes other credit obligations and mandatory insurance. The synthetic fractions above cannot indicate regulatory compliance. The ACPR reports mean effort of 30.4 percent, nearly 99.6 percent fixed-rate production in 2025 and 97.4 percent of outstanding credit with security or guarantees \ep{F3}. In this setting the unchanged coupon deserves priority over a prompt bank response on existing loans. A change in rates can instead affect purchases and new lending.
+
+\wpnext
+\section{Brazil. The average mortgage and the tail}
+
+Two Banco Central do Brasil exercises \ep{R1, R2} report mean loan-to-value ratios of 54.9 percent in December 2025 and 54.0 in June 2026. Both place a capital shortfall beyond a 35 percent nominal price fall relative to a 36-month IVG-R reference. The reported threshold for negative common equity tier 1 moves from 45 to 40 percent. The later English text uses the ratio ICP, with the same sign at positive risk weights \ep{R3}. The direction alone cautions against mapping the average loan into a bank threshold.
+
+\lead{Conditional bounds}
+Assume every loan settles at bid $a=\eta(1-s)$ per unit of original collateral. Let $v\in[0,V]$ denote initial leverage, $0<a<V$, and $g(v)=\pos{1-a/v}$ with $g(0)=0$. If $m$ is the principal-weighted mean, sharp bounds for uncovered debt are
+\[
+ \frac{\pos{m-a}}{V}
+ \ \leq\ \mathbb E_{\rm debt}g(v)\ \leq\
+ \begin{cases}
+ m g(t)/t,&m\leq t,\\
+ g(m),&m>t,
+ \end{cases}\qquad t=\min(2a,V).
+\]
+The lower convex bound joins $a$ to $V$. The upper concave bound joins zero to the maximum of $g(v)/v$, then follows $g$. Mixtures at contact points or a single value attain the bounds, with zero leverage a limit for positive debt. If $m$ is debt divided by total collateral, the loss is $\mathbb E_{\rm value}\pos{v-a}/m$. Convexity and the endpoint chord instead give $[g(m),g(V)]$.
+
+\tbl{Uncovered principal in percent at a bid of 90 percent of stressed value.}
+{lrrrrrr}{Date & Fall & $V$ & Same $v$ & Debt low & Debt high & Value high}{brazil}
+\minor{Dates denote the two stock observations. Falls and supports are in percent. Same $v$ also gives the lower bound under collateral weighting. These hypothetical all-settlement bounds use a common valuation date. They omit exits, insurance, bank-level mortgage shares and other buffers. The central bank uses a different calculation.}
+
+\wpnext
+\section{Korea. When two types of distress overlap}
+
+The IMF's 2020 assessment \ep{K1} distinguishes household debt exposed to a cash shortfall from debt at households with liabilities above assets. In its 2018 description the first group holds about 15 percent of debt, the second 11 percent of GDP, and their intersection 4 percent of GDP. Relative to independent assignment the overlap is $4/(.15\times11)=2.42$. Even a half-point perturbation of each input leaves at least 1.96. Multiplying the marginals would understate overlap in this population.
+
+\lead{A change in definitions}
+The descriptive shortfall estimate is 14.3 percent of GDP. The stress comparison starts at 13.7, reaches 19.6 after a 15 percent income decline and 17.0 under a 200 basis point rate rise. The first increase is 43 percent relative to its base. Paragraph 51's approximate 20 percent does not follow from paragraph 46's levels. Box 9 lets households use 70 percent of eligible savings, assumes 70 percent floating loans and allows different spending responses of 10 and 5 percent. Its stressed solvency test requires both a shortfall and excess debt. We treat 5.3 after the income shock as this joint quantity.
+
+\lead{Gross entry is only partly identified}
+Translate the initial joint amount as 4 and freeze debt weights, units per 100 GDP and the negative-equity pool of 11. Of the initial 13.7 at liquidity risk, let $i\in[0,4]$ remain at risk inside this pool and $o\in[0,9.7]$ remain outside. The ratio of gross joint entry to gross liquidity entry is
+\[
+ \frac{5.3-i}{19.6-i-o}.
+\]
+Without exits this is 22.03 percent. Allowing turnover gives sharp bounds of 8.33 and 53.54 percent at $(4,0)$ and $(0,9.7)$. Even disjoint entrants fit with debt of at least 40. If solvency membership can move, total liquidity retention ranges from $i$ to 13.7. The lower bound survives. The upper becomes $5.3/5.9=89.83$ percent, attainable with all previous liquidity risks retained and all 5.3 units newly jointly exposed. Joint entrants may then already have been illiquid.
+
+\minor{Starting instead at 4.1 gives 20.34 percent without exits and 7.74--53.00 with fixed-pool turnover. None of these conditional translations identifies an observed transition or a default.}
+
+
+\wpnext
+\section{Repayment and replacement change the threshold}
+
+The preceding evidence cautions against treating settlement as the only way a balance changes. Two contract variations show where the stability result depends on the loan book.
+
+\lead{Scheduled principal}
+After this step's sales, suppose surviving borrowers repay fraction $w\in[0,1)$ of $L_s=L(1-q)$ out of current income. Hold the sale decisions and interest on $L_s$ fixed. With sufficient cash and positive goods demand, annual worker consumption falls by $wL_s/[d(1-\alpha)]$. The fall in operating profits reduces owner deposits by $wL_s$ before distributions. The bank loses the same principal from deposits and assets. Pre-distribution equity is unchanged. Its new gap after payout becomes
+\[
+ \left[\frac{B/(1-q)-\kappa w}{1-w}\right]_+ .
+\]
+On the positive branch its derivative is $-K^*/[L_s(1-w)^2]$. Thus a positive-capital bank can close a gap faster at the expense of worker spending. For subsequent steps the principal, payment trigger and wage history must all be updated. A payment above $d(1-\alpha)C$ would imply negative consumption, where $C$ is pre-repayment spending. An anticipated instalment also enters today's trigger. This is a conditional comparison of current postings.
+
+\lead{Replacing every sale}
+Take the local experiment on p.~\pageref{local} with $P_0=b=1.5$ and $\eta=.90$. After each forced sale at $.9b$ and current consumption, owners immediately resell the home to a worker at appraisal $b$. The bank lends the full purchase price to the buyer. The loan increases deposits by $b$, credited to the seller, and restores the original book. Owners receive the difference between the two prices. The new mortgage first pays next step. This assumes unrestricted re-entry with no down payment even after a forced exit.
+
+Equity before payout is still $K^*$ but the target is now $\kappa L$. The signed gap equals $B+\kappa q$. In the one-sided linearisation replace $A$ by $\ell+dr_0$. At four updates a month with $\mu=4$, $n_*=1$ and the other parameters of p.~\pageref{infinite}, the sum of the two coefficients changes from .99031 to 1.00698. Even the direction of the local response changes. The bank absorbs the principal loss without any release of required equity. The square-root result relies on declining mortgage coverage of the workforce.
+
+\wpnext
+\section{What would change the conclusion?}
+
+The international comparisons suggest a concrete order of inquiry. Determine whose income falls and when a contractual payment can actually rise. Then establish who bears the loss, which creditors are paid first, and which lenders can replace a missing source of credit. A stress exercise that starts from a single number for job loss skips all three steps.
+
+\lead{A test against outside substitution}
+Link income and hours, scheduled resets, loan modifications, liquid balances, appraisals and spending for borrowers observed before an adoption event. Compare similar borrowers whose pre-existing reset dates fall just before and after the event. Record payment changes, cures, repossessions and later sales separately. Verify that lender funding costs and asset quality move differently across otherwise comparable banks. Separate the policy index from a voluntary or contractual margin change.
+
+A large payment first stage with little change in spending, overdue balances or sale hazards among borrowers with thin buffers would weaken this mechanism. A decline confined to new lending would move the test towards project finance. Other lenders and firms' cash purchases must be tracked. A contraction in one loan book can accompany unchanged investment.
+
+\lead{Identification matters}
+A lender's low buffer can reflect weak borrowers. Firms can install new technology in response to falling demand or rising financing costs. Reset cohorts differ in vintage. A credible comparison needs evidence on pre-trends, anticipation, refinancing, changing local prices and lending by nearby institutions. Scheduled exposure to a reset can identify sensitivity to payment timing under additional assumptions. It cannot on its own identify an income shock caused by AI.
+
+\lead{An omitted common shock}
+The Central Bank of Ireland discusses limited direct domestic bank financing of data centres alongside large multinational investment, wealth and corporation-tax exposures \ep{I1}. The Bank of England highlights complex financing relationships and global repricing risk \ep{B4}. A slowdown in that investment could reduce labour income, collateral and tax capacity together. Such a shock can tighten the placement ceiling as the need to borrow rises. Our two issuers take that ceiling as given. Neither an estimated probability of such a shock nor a complete international propagation model follows.
+
+\wpnext
+\section{Conclusions and reproducibility}
+
+\noindent\heavy{A cash shortfall has a calendar.}
+A closed credit relationship matters twice. It imposes an immediate loss and changes the future base for earnings and capital requirements. A local multiplier above one need not imply eventual insolvency. At the critical slope, a small loss can leave a larger-order permanent mark on the book. The result depends on limited reopening, the delay and the rule for paying out excess capital.
+
+\lead{Cheaper output and weaker claims can coexist}
+In the reference case lower prices outweigh lost wages in real spending. In the fragile case rising mortgage margins reverse a small calendar ranking. Locking rates removes that reversal while leaving substantial principal losses. With a lending constraint, planned investment can fail to materialise. None of these closures establishes a universal order of benefits, public obligations, bank equity or aggregate welfare.
+
+\lead{Combining the studies}
+The hiring and transition studies can inform timing, subject to a bridge from records to borrower earnings. The distribution and trade work motivates looking at ownership and foreign payments. WP06-C asks who receives support. WP06-F specifies collection and refinancing. Our paired-issuer exercise tests a shared placement constraint. It does not sum estimates of a national programme. A policy comparison in WP08 would need an incidence objective, a resolution rule for failed institutions and credible evidence on which contracts change.
+
+\lead{Reproduction}
+The chapter directory contains the dated designs, inputs, source notes, a claim map and an offline replay using Python 3.10 or later. The replay recomputes 92 result tables and the inputs to the printed displays. It includes a second internal implementation of the two US comparisons and the initial dynamic exercise. Its first passes were sealed before access to the corresponding results. Later extensions, including the sovereign comparison and macro predictors, are identified separately.
+
+A second implementation can expose arithmetic mistakes. Both implementations use the same stated economic restrictions. The exercise received no independent human peer review, no public preregistration and no statistical guarantee from the number of cells checked. The weakest remaining link is the joint empirical distribution of earnings losses, payment changes and creditor recoveries following a specific technological change.
+
+
+\wpnext
+\section*{Sources and reading guide}
+\subsection*{Credit supply, household responses and stress models}
+\noindent Titles and data labels link to the versions used. Working papers can differ from later publications. Full source locators and field definitions accompany the chapter.
+
+\lead{L1} Ivo Krznar and Troy Matheson (2017), \src{https://www.imf.org/-/media/files/publications/wp/2017/wp17149.pdf}{Towards Macroprudential Stress Testing}, IMF Working Paper 17/149. Bank-level stress and feedback to the macroeconomy.
+
+\lead{L2} Mario Catalán and Alexander W. Hoffmaister (2020), \src{https://www.imf.org/-/media/files/publications/wp/2020/english/wpiea2020072-print-pdf.pdf}{When Banks Punch Back}, IMF Working Paper 20/72. Heterogeneous responses and feedback across banks.
+
+\lead{L3} Jan Hannes Lang and Dominik Menno (2023), \src{https://www.ecb.europa.eu/pub/pdf/scpwps/ecb.wp2828~9c4e7428de.en.pdf}{The state-dependent impact of changes in bank capital requirements}, ECB Working Paper 2828.
+
+\lead{L4} Marco Bardoscia and co-authors (2024), \src{https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2024/the-impact-of-prudential-regulations-on-the-uk-housing-market-and-economy-insights.pdf}{The impact of prudential regulations on the UK housing market and economy}, Bank of England Staff Working Paper 1066.
+
+\lead{L5} Christophe Hurlin and Christophe Pérignon (27 May 2026), \src{https://www.paris-december.eu/sites/default/files/papers/2026/7215_P\%C3\%A9rignon\%20Christophe_2026_complete.pdf}{The Safe-Tail Paradox}, conference manuscript, Appendix B, equation B.2 and footnote 9.
+
+\lead{L6} Federico D'Amario, Sebastian de-Ramon and William B. Francis (28 May 2026), \src{https://www.bankofengland.co.uk/bank-insights/2026/revisiting-the-economic-cost-of-bank-capital-what-has-changed-since-2017}{Revisiting the economic cost of bank capital}, Bank of England, estimates through 2024.
+
+\lead{L7} Christoph Basten and Cathérine Koch (2015), \src{https://www.ier.hit-u.ac.jp/hit-refined/wp-content/uploads/2013/12/wp.026.pdf}{Higher Bank Capital Requirements and Mortgage Pricing}, June manuscript. See also \src{https://www.bis.org/publications/working-paper-511-higher-bank-capital-requirements-and-mortgage-pricing-evidence-countercyclical-capital-buffer-ccb}{BIS Working Paper 511}.
+
+\lead{L8} Robert Bichsel, Luisa Lambertini, Abhik Mukherjee and Dan Wunderli (2020), \src{https://www.epfl.ch/labs/cfi/wp-content/uploads/2020/04/BLMW_final_March_2020.pdf}{The Pass-through of Bank Capital Requirements to Corporate Lending Spreads}, April manuscript.
+
+\lead{L9} Peter Ganong and Pascal J. Noel, \src{https://www.nber.org/system/files/working_papers/w27585/w27585.pdf}{Why Do Borrowers Default on Mortgages?}, NBER Working Paper 27585, August 2022 revision.
+
+\lead{L10} Andreas Fuster and Paul S. Willen (2013), \src{https://www.nber.org/system/files/working_papers/w19345/w19345.pdf}{Payment Size, Negative Equity, and Mortgage Default}, NBER Working Paper 19345.
+
+\lead{L11} Benjamin J. Keys, Tomasz Piskorski, Amit Seru and Vincent Yao (2014), \src{https://www.nber.org/system/files/working_papers/w20561/w20561.pdf}{Mortgage Rates, Household Balance Sheets, and the Real Economy}, NBER Working Paper 20561.
+
+\lead{L12} Michael R. King (2010), \src{https://www.bis.org/publ/work324.pdf}{Mapping capital and liquidity requirements to bank lending spreads}, BIS Working Paper 324, Tables 2--4 and 7, section 5.
+
+\wpnext
+\section*{US data and international comparisons}
+
+\lead{U1} Federal Reserve Board, Charge-Off and Delinquency Rates on Loans and Leases at Commercial Banks. All banks, \src{https://www.federalreserve.gov/releases/chargeoff/chgallnsa.htm}{unadjusted charge-offs} and \src{https://www.federalreserve.gov/releases/ChargeOff/delallnsa.htm}{delinquencies}, \src{https://www.federalreserve.gov/Releases/chargeoff/chgallsa.htm}{adjusted charge-offs} and \src{https://www.federalreserve.gov/Releases/ChargeOff/delallsa.htm}{delinquencies}. Tables updated 1 December 2026.
+
+\lead{U2} Federal Reserve Board, \src{https://www.federalreserve.gov/releases/chargeoff/about.htm}{series notes} and \src{https://www.federalreserve.gov/publications/other-reports/credit-card-profitability-2011.htm}{credit card profitability report} (2011) on consolidation under FAS 166 and 167.
+
+\lead{U3} Bureau of Labor Statistics, \src{https://data.bls.gov/timeseries/LNS14000000?years_option=all_years}{LNS14000000}, seasonally adjusted civilian unemployment rate. See the \src{https://blsmon1.bls.gov/cps/methods/2025-federal-government-shutdown-impact-cps.htm}{CPS shutdown note} for October 2025.
+
+\lead{U4} Federal Housing Finance Agency, \src{https://www.fhfa.gov/hpi/download/quarterly_datasets/hpi_at_us_and_census.txt}{quarterly all-transactions index}, US series, original units. See the \src{https://www.fhfa.gov/faqs/hpi}{index methodology} for scope and construction.
+
+\lead{U5} Federal Reserve Board, annual stress test results. \src{https://www.federalreserve.gov/publications/2024-june-dodd-frank-act-stress-test-results.htm}{2024 totals} and \src{https://www.federalreserve.gov/publications/2024-june-dodd-frank-act-stress-test-appendix-a.htm}{Appendix A}, \src{https://www.federalreserve.gov/publications/2025-june-dodd-frank-act-stress-test-results.htm}{2025 totals} and \src{https://www.federalreserve.gov/publications/2025-june-dodd-frank-act-stress-test-appendix-a.htm}{Appendix A}, \src{https://www.federalreserve.gov/publications/files/2026-dfast-results-20260624.pdf}{2026 report} and \src{https://www.federalreserve.gov/supervisionreg/files/DFAST_data_dictionary_2026.pdf}{data dictionary}. Aggregate Tables 4, 7 and 9, individual projections and last appendix loan summaries.
+
+\lead{U6} Federal Reserve Board, supervisory stress test methodology, modelling overviews for \src{https://www.federalreserve.gov/publications/2024-march-supervisory-stress-test-methodology-overview-modeling-framework.htm}{2024} and \src{https://www.federalreserve.gov/publications/2025-june-supervisory-stress-test-methodology-overview-modeling-framework.htm}{2025}. The common tax convention is used only as a sensitivity.
+
+\lead{B1} Bank of England, \src{https://www.bankofengland.co.uk/stress-testing/2023/bank-of-england-stress-testing-results}{2022/23 test results}, Table C, domestic mortgage and consumer impairment charges and rates.
+
+\lead{B2} Bank of England, \src{https://www.bankofengland.co.uk/financial-stability-report/2025/december-2025}{December 2025 Financial Stability Report}, Table 5.C, sections 5.3 and 5.5, Charts 5.2 and 5.4. Five-year impairment charges, house prices and interest margins.
+
+\lead{B3} Bank of England, \src{https://www.bankofengland.co.uk/stress-testing/2025/key-elements-bank-capital}{Key elements of the 2025 Bank Capital stress test}, UK house price scenario, Chart 5.
+
+\lead{B4} Bank of England, \src{https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026/}{November 2026 Financial Stability Report}, overview and section 1.4 on financing structures and common market risks.
+
+\lead{A1} Reserve Bank of Australia (2020), \src{https://www.rba.gov.au/publications/rdp/2020/2020-05/stress-testing-household-debt.html}{How Risky is Australian Household Debt?}, RDP 2020-05, sections 3.1--3.2, notes 29--31.
+
+\lead{A2} Michelle Bergmann (2020), \src{https://www.rba.gov.au/publications/rdp/2020/2020-03/introduction.html}{The Determinants of Mortgage Defaults in Australia}, RBA RDP 2020-03. See also the RBA's \src{https://www.rba.gov.au/publications/bulletin/2024/jul/recent-drivers-of-housing-loan-arrears.html}{July 2024 arrears analysis}.
+
+\wpnext
+\section*{Contracts, financing and the evidence trail}
+
+\lead{F1} Companion WP06-F (2026), When job losses bunch together. The public finance folder of this series contains its ledger and cases under \textsf{balances}. The numerical interface used here is recorded separately, so the computations also run without the companion directory.
+
+\lead{F2} Haut Conseil de stabilité financière, \src{https://www.economie.gouv.fr/files/files/directions_services/hcsf/HCSF_FAQ_decisions_octroi_credits_immobiliers.pdf}{questions on real estate credit conditions}, questions 11--13 on counting payments, insurance and income.
+
+\lead{F3} Autorité de contrôle prudentiel et de résolution, \src{https://acpr.banque-france.fr/fr/publications-et-statistiques/publications/ndeg-183-le-financement-de-lhabitat-en-2025}{Le financement de l'habitat en 2025}, Analyses et synthèses 183. Distinguish new lending from outstanding loans.
+
+\lead{H1} Magyar Nemzeti Bank, \src{https://www.mnb.hu/letoltes/felidos-jelentes-2013-2016-eng-0623.pdf}{Mid-term Report 2013--2016}, loan conversion and foreign exchange tenders, p.~79 and surrounding discussion.
+
+\lead{R1} Banco Central do Brasil, \src{https://www.bcb.gov.br/content/publications/financialstabilityreport/202605/fsrFullRep.pdf}{May 2026 Financial Stability Report}, residential collateral exercise around Chart 1.2.5.9 and note 53.
+
+\lead{R2} Banco Central do Brasil, \src{https://www.bcb.gov.br/content/publications/financialstabilityreport/202610/fsrFullRep.pdf}{October 2026 Financial Stability Report}, same chart number and note 49.
+
+\lead{R3} Banco Central do Brasil, \src{https://aprendervalor.bcb.gov.br/content/financialstability/Brazilian_Prudential_Financial_Regulation_Docs/Resolution_BCB_54.pdf}{Resolution BCB 54}, English text p.~5, expression for ICP. Used for terminology and the sign of the ratio.
+
+\lead{K1} IMF (2020), \src{https://www.imf.org/-/media/files/publications/cr/2020/english/1korea2020005.pdf}{Republic of Korea, Financial Sector Assessment Program}, technical note on non-financial balance sheets, paragraphs 41--47 and 51. Box 9 defines the joint test in the stress scenario.
+
+\lead{I1} Central Bank of Ireland, \src{https://www.centralbank.ie/docs/default-source/publications/financial-stability-review/financial-stability/financial-stability-review-2026-ii.pdf}{Financial Stability Review 2026 II}, domestic risk assessment on AI investment, valuations and fiscal risk.
+
+\subsection*{Where to check the analysis}
+The source register records decisions about country coverage, terms and version differences. The claim ledger links quantitative statements to the underlying tables. The review folder preserves the second implementation, its initial records and the reconciliation after disclosure. The response note distinguishes challenges addressed from assumptions still open. All calculations and graphics are the study's own. No institutional affiliation or endorsement is implied. These calculations make no investment recommendation.
+
+\end{document}
+

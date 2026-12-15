@@ -1,0 +1,102 @@
+file	rows	columns	header
+data/external.csv	57	5	code quantity value unit source
+data/ffiec.csv	288	8	adjustment quarter res_chg card_chg other_chg res_del card_del other_del
+data/fiscal.csv	320	16	finance eta maturity n t A x u cash premium new redeem workers owners x_next A_next
+data/hungary.csv	1	6	source old_million new_million drop_million payment_decline_percent payment_drop_HUF
+data/king.csv	15	4	name value unit locator
+data/loan-summary.csv	88	11	year row label loan first junior ci cre card consumer other
+data/macro.csv	147	5	quarter unemployment_month1 unemployment_month2 unemployment_month3 us_at_index
+data/stress.csv	85	37	year index bank cet0 cet1 cmin rwa0 rwa1 loan loan_pct first first_pct junior junior_pct ci ci_pct cre cre_pct card card_pct consumer consumer_pct other other_pct ppnr nii noninterest expense other_revenue provision securities trade misc pretax oci aoci0 aoci1
+data/totals.csv	3	37	year index bank cet0 cet1 cmin rwa0 rwa1 loan loan_pct first first_pct junior junior_pct ci ci_pct cre cre_pct card card_pct consumer consumer_pct other other_pct ppnr nii noninterest expense other_revenue provision securities trade misc pretax oci aoci0 aoci1
+results/account_scores.csv	27	8	year rule n_large n mae rmse bias wmae
+results/au_insurance.csv	9	12	base stress change offset pay source_payout gross protected fraction all_protected_net wealth other
+results/bank_fit.csv	264	12	year index label model compatible theta_low theta_high minimum numer denom witness1 witness2
+results/br_ltv.csv	24	14	vintage mean shock V eta debt_min debt_max same value_min value_max debt_lower_outer debt_upper_outer value_lower_outer value_upper_outer
+results/buyers.csv	96	15	case f n m policy possible stop_month min_implied max_replace cap_month infeasible_zero end_G end_H end_F foreign_dividends
+results/capital_sum.csv	6	9	year date total total_lo total_hi sum_banks sum_lo sum_hi overlap
+results/censor.csv	6	15	metric cap n observed observed_mean count_pos count_neg max_pos_missing max_neg_missing mean_low mean_high min_positive max_positive min_negative max_negative
+results/coefficients.csv	12	12	adjustment omit asset n common separate constant lagC lagD Q2 Q3 Q4
+results/compressed.csv	88	13	year index label actual flat loss family net_provision negative_income income_aoci loan_fit house_fit income_fit
+results/constant.csv	96	14	adjustment omit sample asset n half_unit compatible theta_low theta_high minimum numer denom witness1 witness2
+results/contract_grid.csv	280	23	case variant s fast slow fast_time slow_time loss peak_gap end_n writeoff discount wage_loss peak_worker end_gap min_ratio end_J end_imbalance price_benefit interest end_worker end_foreign end_home
+results/contracts.csv	112	62	case variant style width start end horizon age status observed end_n end_gap peak_gap min_ratio peak_r peak_T cap_date peak_worker peak_charge end_K end_J end_DH end_DF end_DW min_DH end_VH end_VF end_P end_p end_imbalance end_worker end_home end_foreign error area overhang loss discount nominal_loss wage_loss owner_demand real_owner service interest rent investment resale settlements cures loss_sales writeoff distributions calls bank_income bill_total transfers interest_levy paid base_loss sales_extra price_benefit foreign_wedge
+results/conversion.csv	852	14	adjustment quarter asset annual lagged coefficient compatible theta_low theta_high minimum numer denom witness1 witness2
+results/critical.csv	12	10	s seed steps reached R tail_bound leading current ratio_lower ratio_upper
+results/currency.csv	64	22	P fx_loan fx_funding epsilon rho principal deposits equity ratio mark_worker mark_home mark_foreign status coupon due strain exit charge dividend end_equity worker ratio1
+results/depletion.csv	88	19	year index label dollars lower upper depletion ylo yhi loss xlo xhi ratio_drop denominator target drawdown bounce d_aoci family
+results/derivative.csv	24	8	strain loss mu capital gap ratio consumption max_error
+results/envelope1.csv	1808	19	case f m policy timing finance eta both_cash lower upper sign fast slow intercept slope excess_lower excess_upper joint_ties_lower joint_ties_upper
+results/envelope20.csv	476	19	case f m policy timing finance eta both_cash lower upper sign fast slow intercept slope excess_lower excess_upper joint_ties_lower joint_ties_upper
+results/envelope4.csv	1441	19	case f m policy timing finance eta both_cash lower upper sign fast slow intercept slope excess_lower excess_upper joint_ties_lower joint_ties_upper
+results/episodes.csv	12	9	adjustment start end asset sum_quarter_rates low_c high_c low_d high_d
+results/exact_fit.csv	9	11	year model compatible theta_low theta_high minimum numer denom witness1 witness2 segments
+results/fiscal_check.csv	8	6	finance eta m n positions max_error_trillionths
+results/fiscal_room.csv	144	18	case t cap style status observed cap_date end_J peak_T peak_gap peak_r min_ratio end_n loss writeoff end_DW paid bank_income
+results/fiscal_room_diff.csv	72	23	case t cap fast slow fast_time slow_time loss peak_gap end_n writeoff discount wage_loss peak_worker end_gap min_ratio end_J end_imbalance price_benefit interest end_worker end_foreign end_home
+results/fitted.csv	1	4	year loan house income
+results/forecast_scores.csv	216	9	adjustment omit period asset rule n mae rmse bias
+results/fr_payment.csv	3	13	case annual_nom annual_eff yearly_extra_per100k mean_principal_independent mean_principal_residual factor raw_mean mean cross above volume at_cap
+results/frequency.csv	20	22	case s fast slow fast_time slow_time loss peak_gap end_n writeoff discount wage_loss peak_worker end_gap min_ratio end_J end_imbalance price_benefit interest end_worker end_foreign end_home
+results/funding.csv	288	20	case policy rho deposit tau style status observed cap_date end_J peak_T peak_gap peak_r min_ratio end_n loss writeoff end_DW paid bank_income
+results/funding_diff.csv	144	25	case policy rho deposit tau fast slow fast_time slow_time loss peak_gap end_n writeoff discount wage_loss peak_worker end_gap min_ratio end_J end_imbalance price_benefit interest end_worker end_foreign end_home
+results/grid1.csv	512	27	id P0 mu transfer rho invest price speed policy m fast slow fast_time slow_time fast_loss slow_loss loss fast_peak_gap slow_peak_gap peak_gap fast_end_n slow_end_n end_n fast_writeoff slow_writeoff writeoff residual
+results/grid4.csv	512	27	id P0 mu transfer rho invest price speed policy m fast slow fast_time slow_time fast_loss slow_loss loss fast_peak_gap slow_peak_gap peak_gap fast_end_n slow_end_n end_n fast_writeoff slow_writeoff writeoff residual
+results/grid_summary.csv	152	15	s factor choice metric n completed only_fast_stops only_slow_stops both_stop positive zero negative min max avg
+results/groups.csv	192	23	case contract wage property rule style status observed end_n end_J peak_gap loss writeoff end_K n1 n2 loss1 loss2 principal1 principal2 T1 T2 error
+results/groups_diff.csv	96	18	case contract wage property rule fast slow end_n end_J peak_gap loss writeoff loss1 loss2 n1 n2 principal1 principal2
+results/hazard_paths.csv	16	9	case rho style active_steps above_half at_risk_years over_half_years max_strain_ratio one_step_fraction_removed
+results/hazard_shape.csv	3	2	fall active_ratio
+results/house_scale.csv	3	4	year annual_bp lower upper
+results/hungary.csv	9	7	principal_before principal_after drop payment_drop residual intensity_change implied_initial_HUF
+results/joint_fit.csv	18	11	year model half compatible theta_low theta_high minimum numer denom witness1 witness2
+results/kr_overlap.csv	9	6	risk_share solvency both independent conditional ratio
+results/kr_turnover.csv	8	12	start keepI keepO join join_other liquidity_gross share mobile_least mobile_most income_net rate_net income_relative
+results/loans.csv	560	23	case share floor ra rho s style status observed loss peak_gap end_n writeoff min_ratio issued refused realized loan_interest peak_investment_book end_A years_constrained first_denial error
+results/loans_diff.csv	280	14	case share floor ra rho s fast slow loss peak_gap writeoff issued refused realized
+results/long.csv	6	14	P s a c root annual_log status months peak peak_at end_share end_gap ratio_min ledger_months
+results/macro_coefficients.csv	480	19	adjustment partial delay scheme asset rule first end target n intercept lagC lagD Q2 Q3 Q4 du h product
+results/macro_deletion.csv	320	12	adjustment partial delay scheme asset rule change min_delete min_start max_delete max_start blocks
+results/macro_nsa.csv	1260	15	adjustment partial delay scheme asset quarter du h annual carry credit labour price both interaction
+results/macro_sa.csv	1260	15	adjustment partial delay scheme asset quarter du h annual carry credit labour price both interaction
+results/macro_scores.csv	1536	11	adjustment partial delay scheme period asset rule n mae rmse bias
+results/main.csv	8	61	case style width start end horizon age status observed end_n end_gap peak_gap min_ratio peak_r peak_T cap_date peak_worker peak_charge end_K end_J end_DH end_DF end_DW min_DH end_VH end_VF end_P end_p end_imbalance end_worker end_home end_foreign error area overhang loss discount nominal_loss wage_loss owner_demand real_owner service interest rent investment resale settlements cures loss_sales writeoff distributions calls bank_income bill_total transfers interest_levy paid base_loss sales_extra price_benefit foreign_wedge
+results/matched.csv	63	7	previous current bank old new prior_mean status
+results/matched_alt.csv	2	6	year mean n mae rmse bias
+results/matched_scores.csv	4	7	previous current rule n mae rmse bias
+results/milestones.csv	48	13	case style month real_C W spread n J ratio gap cum_loss writeoff peak_gap
+results/monthly_fragile.csv	240	42	style month x adapt p alpha P F i r W T X C real_C demand investment service strain rent bank_income sales_rate loss_rate distributions capital_calls n K J gap ratio DW DH DF VH VF worker home abroad wealth cum_loss writeoff status
+results/monthly_no_offset.csv	240	42	style month x adapt p alpha P F i r W T X C real_C demand investment service strain rent bank_income sales_rate loss_rate distributions capital_calls n K J gap ratio DW DH DF VH VF worker home abroad wealth cum_loss writeoff status
+results/monthly_reference.csv	240	42	style month x adapt p alpha P F i r W T X C real_C demand investment service strain rent bank_income sales_rate loss_rate distributions capital_calls n K J gap ratio DW DH DF VH VF worker home abroad wealth cum_loss writeoff status
+results/monthly_supply.csv	240	42	style month x adapt p alpha P F i r W T X C real_C demand investment service strain rent bank_income sales_rate loss_rate distributions capital_calls n K J gap ratio DW DH DF VH VF worker home abroad wealth cum_loss writeoff status
+results/omit_banks.csv	273	12	year model omitted n compatible theta_low theta_high minimum numer denom witness1 witness2
+results/ordering.csv	1192	10	year i j loss_diff depletion_diff tie reverse robust loss_separation capital_separation
+results/placement_dates.csv	640	20	case f n m policy t sale matched stock bank domestic foreign cash_home cash_foreign dividend dividend_F moved_bank redirect moved_F feasible_to_date
+results/placement_gross.csv	576	21	case f n m policy timing finance eta possible peak quarter extra upper F_at_peak B_at_peak F_max B_max over1 over2 over4 over8
+results/placement_partial.csv	576	21	case f n m policy timing finance eta possible peak quarter extra upper F_at_peak B_at_peak F_max B_max over1 over2 over4 over8
+results/placement_renewed.csv	576	21	case f n m policy timing finance eta possible peak quarter extra upper F_at_peak B_at_peak F_max B_max over1 over2 over4 over8
+results/predictions.csv	324	11	adjustment omit asset quarter annual last year four common separate dynamic
+results/proof.csv	6	15	P s outcome steps at_month n_lower n_upper gap_lower gap_upper peak_lower peak_upper R_upper tail_upper forever_floor future_gap_upper
+results/pulse_dates.csv	372	10	mode s ratio pulse n0 months n g linear gap_difference
+results/pulses.csv	60	17	mode s ratio pulse n0 A mu_critical mu a c root annual peak final exit_share months status
+results/quarterly_common.csv	284	10	adjustment quarter compatible theta_low theta_high minimum numer denom witness1 witness2
+results/rate_breaks.csv	40	12	adjustment span asset count compatible theta_low theta_high minimum numer denom witness1 witness2
+results/rate_pool.csv	24	8	adjustment omit rule visible n mae rmse bias
+results/reconciliation.csv	1124	8	year index item display reconstructed delta allow fits
+results/reference.csv	4	7	test recomputed target difference tolerance compatible unit
+results/reference_price.csv	12	6	cut_bp case repriced_share computed reported fits
+results/reference_range.csv	1	5	implied_rate worked_lo worked_hi full_lo full_hi
+results/refined.csv	36	22	id s fast slow fast_time slow_time loss peak_gap end_n writeoff discount wage_loss peak_worker end_gap min_ratio end_J end_imbalance price_benefit interest end_worker end_foreign end_home
+results/residual.csv	176	7	year index factor center lo hi strict
+results/scale.csv	36	11	year reprice objective retention balance_low balance balance_high amount annual_bp bp_low bp_high
+results/settings.csv	4	34	case b G k r0 i0 m beta rho minimum mu alpha transient permanent speed P0 bid vx vw vq price elasticity wealth invest foreign home_share transfer cap policy rent_ratio initial gate quadratic recap
+results/stop_clock.csv	120	15	id P0 mu transfer rho invest price speed policy m s fast slow fast_time slow_time
+results/stops.csv	29	33	id P0 mu transfer rho invest price speed policy m fast slow fast_time slow_time fast_loss slow_loss loss fast_peak_gap slow_peak_gap peak_gap fast_end_n slow_end_n end_n fast_writeoff slow_writeoff writeoff residual common prefix_gap end_n_min end_n_max writeoff_min writeoff_max
+results/stress_summary.csv	3	16	year count pairs opposite_ratio gain blocked_loan blocked_house blocked_income growing_rwa tie reverse robust positive_one strict_one positive_tax strict_tax
+results/switch_points.csv	384	13	case f m policy timing finance eta both_cash n_segments flips fast_higher fast_lower tied
+results/switches.csv	76	15	factor metric s total paired stop_change flip ties_change min from_min to_min max from_max to_max mean
+results/timing.csv	30	62	duration alignment style width start end horizon age status observed end_n end_gap peak_gap min_ratio peak_r peak_T cap_date peak_worker peak_charge end_K end_J end_DH end_DF end_DW min_DH end_VH end_VF end_P end_p end_imbalance end_worker end_home end_foreign error area overhang loss discount nominal_loss wage_loss owner_demand real_owner service interest rent investment resale settlements cures loss_sales writeoff distributions calls bank_income bill_total transfers interest_levy paid base_loss sales_extra price_benefit foreign_wedge
+results/timing_dates.csv	172	14	duration alignment style month real_C W spread n J ratio gap cum_loss writeoff peak_gap
+results/timing_gap.csv	15	22	duration alignment fast slow fast_time slow_time loss peak_gap end_n writeoff discount wage_loss peak_worker end_gap min_ratio end_J end_imbalance price_benefit interest end_worker end_foreign end_home
+results/uk_collateral.csv	9	7	L1 R L2 min_fixed homogeneous_at_min grow_v1_start grow_v1_end
+results/uk_exposure.csv	6	7	book case gross0 gross1 delta_charge via_rate via_exposure
+results/uk_severity.csv	15	8	ltv bid initial shock1 shock2 ratio settlement1 settlement2

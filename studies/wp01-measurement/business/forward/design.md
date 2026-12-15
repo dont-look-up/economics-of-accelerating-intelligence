@@ -1,0 +1,21 @@
+# WP01-B · A prospective Canadian scoring rule
+
+**Dated 15 December 2026 UTC, before calculating next-year predictions.** The earlier comparisons including 2026 results informed this specification. No 2027 outcomes exist in these files. This local record does not prove publication time. Use the repository history to check whether the forecast manifest preceded release of the test data. The intended use is a prospective challenge, never an implicit result. No automated monitoring.
+
+## 1. Reported use in Q2 2027
+
+Use the first public Canadian Survey on Business Conditions estimates of use during the previous twelve months in producing goods or delivering services, displayed to one decimal, 16 industries as in `data/ca_use.csv`. Score at equal industry weights, with national and four size-group comparisons kept separate. The fixed predictors in percentage points are the Q3 2026 plan, Q2 2026 use, that use plus the 2025–26 national gain, twice the latest sector use less its 2025 value, and the plan plus the 2025 plan's national miss. Clip to [0,100]. Judge the raw plan a strong guide only if it beats all four alternatives on equal-industry MAE. Give bias (observed less forecast), RMSE, centred RMSE, ties, and MAE advantages after each omission without re-estimation. Size bands and the single national comparison are diagnostics only. Later revisions to the historical baseline cannot enter.
+
+Use a first-release official table with identical units. If the wording, universe, sector codes or denominator materially change, document them and mark the comparability test unavailable for affected cells. If the programme omits the question, this target fails to materialize. Printed grades remain quality qualifiers.
+
+## 2. Q3 2027 labour outcomes
+
+Use only first published monthly seasonally adjusted industry rates and payrolls for July, August and September, as defined in `transfer.md`. Compute G and V exactly as before. Use the displayed 2026 JVWS rates already locked as the base. For 2027 payroll growth use each 2027 release's own prior-year employee count. A code whose first release reports a suppression is unavailable. Do not substitute later revisions. Do not screen on outcomes, including E flags.
+
+Roll the historical exercise forward one year with identical six models. Train on the cross-section of 2026 changes with Q3 2025 plans and Q3 levels or growth in 2025 and 2024. Apply the estimated coefficients with Q3 2026 plans, Q3 2026 and Q3 2025 levels or growth. Freeze each forecast from the full and every single-deletion fit at both weights. Retain strict (12) and broader (15) industries and the original July 2024 payroll weight from the July 2025 release. No Q3 2024–26 target or training period has a vacancy caution or suppression. There is thus no second screened sample. Record any invalid level but do not clip forecasts. Exclude planning measures from all alternative models except the two specified augmentations. No shrinkage, target-year shift, override or conditioning on 2027 information.
+
+Judge the two-lag model with plans a useful additional signal for each outcome independently only if it beats the two-lag model on MAE and RMSE at both weights and all strict single deletions improve MAE at both weights. Report all scores including the simpler alternatives even if they perform better. No causal interpretation or repeated-year significance. Performance of the raw plan for use cannot decide labour outcomes, or vice versa.
+
+## 3. Missing inputs and permissible comparisons
+
+For every analysis, report scored sectors and omissions. Use common available target support across methods within each outcome. Where any target is missing, preserve the full set of issued predictions and report the available subset as a sensitivity only. No success or failure of a complete-support criterion is declared from partial observations. Broad-sample omissions do not govern the strict outcome. Use a tie tolerance of 1e−9 in score differences. Missing data do not count as ties. If the program or unit changes, report noncomparability explicitly. For a verifiable assessment archive the original release references, dates, grades and exact scoring inputs in a separate dated record. Preserve these predictions and all failed forecasts.

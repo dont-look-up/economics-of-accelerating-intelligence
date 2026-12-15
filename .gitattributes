@@ -22,3 +22,4 @@ studies/wp06-fiscal/banks/benchmark-design.md whitespace=-blank-at-eof
 studies/wp06-fiscal/banks/model-design.md whitespace=-blank-at-eof
 # Selection record hashed before looking up the two pension systems.
 studies/wp04-distribution/pensions/selection.md whitespace=-blank-at-eol
+studies/wp04-distribution/pensions/blind.md whitespace=-blank-at-eol

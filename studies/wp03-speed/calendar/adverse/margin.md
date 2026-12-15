@@ -1,0 +1,5 @@
+# Report a material peak difference alongside strict signs
+
+15 December 2026 UTC, internal amendment. Initial envelopes and trial feasible paths for [C4f](design.md) indicate a strict change is possible around a parameter of 0.61 in the broad class and 0.78 with a common rule per month. They also show that some feasible differences at nearby dyadic points are below $10^{-9}$ in magnitude. We have yet to certify these values over all starts.
+
+Report the same search also requiring a reversed gap larger than **one percentage point of the fictional cohort**. This reporting scale was used for switch examples in C4e. It has no empirical welfare interpretation. Use exact inequalities rather than treating an extremely small certified sign as automatically material. Report grid bounds at step $2^{-24}$ if attainable and preserve coarser resolution if needed. Include the results of applying one fixed calendar to all 251 starts, with zero deviation outside its selected 59 decisions, plus gap ranges and dates. As a simple shape check, also apply the same sequence shifted to each start, clearly labelled as a different rule.

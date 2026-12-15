@@ -1,0 +1,318 @@
+\documentclass[12pt,a4paper]{article}
+\input{../preamble.tex}
+\usepackage[ngerman]{babel}
+\DeclareUnicodeCharacter{2212}{\ensuremath{-}}
+\pdfstringdefDisableCommands{\def\quad{ }}
+\hypersetup{pdftitle={KI und Arbeit. Wer gewinnt Zeit, wer muss warten?},pdfsubject={Zwischenstand der internationalen Forschungsreihe, 15. Dezember 2026}}
+\definecolor{warm}{HTML}{AC3F24}
+\definecolor{muted}{HTML}{506979}
+\definecolor{mint}{HTML}{E9F4F1}
+\definecolor{paleblue}{HTML}{EBEFF5}
+\definecolor{sky}{HTML}{386792}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\sffamily\small\color{slate}The Economics of Accelerating Intelligence}
+\fancyhead[R]{\sffamily\small\bfseries\color{sea}ZWISCHENSTAND\quad 15.12.2026}
+\fancyfoot[L]{\sffamily\small\color{slate}Internationale Forschungsreihe \textbullet\ Arbeitsfassung \textbullet\ Fachbegutachtung ausstehend}
+\fancyfoot[R]{\sffamily\bfseries\color{sea}\thepage\enspace\textcolor{slate!70}{/ 10}}
+\renewcommand{\headrulewidth}{.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\linespread{1.075}
+\microtypesetup{protrusion=false,expansion=false}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.18}
+\newcommand{\topline}[1]{{\sffamily\bfseries\small\color{sea}\MakeUppercase{#1}\par}}
+\newcommand{\titel}[1]{{\sffamily\bfseries\color{ink}\fontsize{25}{26.7}\selectfont\RaggedRight #1\par}}
+\newcommand{\gross}[1]{{\sffamily\color{ink}\fontsize{15}{18.6}\selectfont\RaggedRight #1\par}}
+\newcommand{\absatz}[1]{\par\vspace{2pt}{\sffamily\bfseries\fontsize{14.2}{16}\selectfont\color{sea}#1\par}\vspace{-2pt}}
+\newcommand{\grafik}[1]{{\sffamily\bfseries\fontsize{11.6}{13.4}\selectfont\color{ink}#1\par}\vspace{-2pt}}
+\newcommand{\lese}[1]{{\small\sffamily\color{muted}\RaggedRight #1\par}}
+\newcommand{\fuss}[1]{\par\vfill\noindent{\color{faint}\rule{\linewidth}{.6pt}}\par\vspace{-4pt}\lese{#1}}
+\newcommand{\schluss}[1]{\par\smallskip\begingroup\setlength{\fboxsep}{9pt}\colorbox{mint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\sffamily\color{ink}\RaggedRight #1}}\par\endgroup}
+\newcommand{\thema}[3]{\newpage\phantomsection\pdfbookmark[1]{#2}{#1}\topline{#2}\titel{#3}}
+\newcommand{\studie}[2]{\href{\gitroot/tree/main/studies/#1}{\textbf{#2}}}
+\newcommand{\blattkern}[2]{\noindent\begin{minipage}[t]{.467\linewidth}\RaggedRight\textsf{\bfseries\color{sea}#1}\par\smallskip#2\end{minipage}}
+\newcommand{\zahl}[1]{\pgfmathprintnumber[fixed,precision=1,fixed zerofill,use comma]{#1}}
+\newcommand{\markt}[5]{%
+\pgfmathsetmacro{\yy}{-#1*1.12}%
+\node[anchor=east,font=\sffamily\small] at (3.77,\yy) {#2};
+\fill[sea] (4,\yy+.03) rectangle ({4-.118*#3},\yy+.30);
+\fill[sky] (4,\yy-.31) rectangle ({4-.118*#4},\yy-.04);
+\node[anchor=west,font=\sffamily\footnotesize\bfseries,text=sea] at ({4-.118*#3},\yy+.17) {\zahl{#3}\,\%};
+\node[anchor=west,font=\sffamily\footnotesize,text=blue] at ({4-.118*#4},\yy-.18) {\zahl{#4}\,\%};
+\node[anchor=east,font=\sffamily\small\bfseries,text=warm] at (15.5,\yy) {\zahl{#5}\,\%};}
+\begin{document}
+\shorthandoff{"}
+\color{ink}
+\pdfbookmark[0]{KI und Arbeit}{start}
+\topline{Eine Lesefassung auf zehn Seiten}
+{\fontsize{35}{37}\selectfont\sffamily\bfseries KI und Arbeit\par}
+\vspace{-3pt}{\fontsize{23}{26}\selectfont\sffamily\color{sea}Wer gewinnt Zeit, wer muss warten?\par}
+\vspace{5pt}
+\gross{Ein fiktiver Betrieb mit 1.000 Beschäftigten kommt durch eine neue Technik am Ende mit 854 aus. Wie viele Menschen verlieren ihren Arbeitsplatz?}
+\par\medskip
+\grafik{Gleiche Verringerung des Personalbedarfs, zwei verschiedene Wege}
+\lese{Rechenbeispiel mit steigender Nachfrage und drei regulären Abgängen pro Monat}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \label/\y in {Ein Jahr/1.25,Fünf Jahre/0}{
+\node[anchor=east,font=\sffamily\bfseries] at (2.05,\y+.35) {\label};}
+\fill[warm] (2.25,1.25) rectangle (12.05,1.95);
+\fill[sea] (12.05,1.25) rectangle (15.25,1.95);
+\fill[sea] (2.25,0) rectangle (15.25,.7);
+\node[white,font=\sffamily\bfseries] at (7.15,1.6) {110 Beschäftigte verlieren ihren Job};
+\node[white,font=\sffamily\bfseries] at (13.65,1.6) {36 Abgänge};
+\node[white,font=\sffamily\bfseries] at (8.75,.35) {146 frei gewordene Stellen werden nicht nachbesetzt};
+\end{tikzpicture}
+
+In einem Jahr gehen 36 Menschen regulär in den Ruhestand. Weitere 110 verlieren ihre Stelle. Über fünf Jahre reichen die regulären Abgänge aus. Dafür entfallen 146 Stellen, die der Betrieb sonst neu besetzt hätte. Wer nur Entlassungen zählt, übersieht hier sämtliche verlorenen Einstiegschancen.
+
+\absatz{Warum das Tempo so wichtig ist}
+Für die Beschäftigten im Betrieb macht es einen großen Unterschied, ob sie ausscheiden können, bevor ihre Stelle entfällt. Für Berufseinsteiger stellt sich eine andere Frage. Finden sie anderswo eine Stelle? Und für die Arbeitsvermittlung zählt, wie viele Menschen gleichzeitig Hilfe brauchen.
+
+\schluss{\textbf{Wer hat etwas von der Zeitersparnis?} Eine Technik kann Arbeit sparen. Wer davon profitiert, hängt auch davon ab, wann neue Stellen entstehen, wer sie bekommt und wem die produktiveren Unternehmen gehören.}
+\par\smallskip
+\lese{\textbf{Zum Weiterlesen}\quad 2 Stellenanzeigen \enspace 3 Wartezeit \enspace 4 Vermittlung \enspace 5 Kaufkraft\newline
+6 Produktivität \enspace 7 Lieferketten \enspace 8 Engpässe \enspace 9 Soziale Folgen \enspace 10 Offene Fragen}
+\fuss{\studie{wp03-speed/matching}{WP03-L · Personalbedarf}. Angenommen sind 30\,\% weniger Arbeitsstunden je Einheit und ein Preisrückgang um 18\,\%. Der Umsatz bleibt konstant. Der Personalbedarf fällt damit auf $1.000\times0{,}70/0{,}82$. Alle Personenzahlen sind gerundet. Der Betrieb ist erfunden.}
+
+\thema{anzeigen}{02 \quad Stellenanzeigen \quad / \quad Beobachtung}{Die Schwäche bei Softwarestellen begann schon vor ChatGPT}
+\gross{Die Zahl neuer Anzeigen für Softwareentwicklung ging in sechs Arbeitsmärkten stark zurück. Wann man den Vergleich beginnt, ändert die Geschichte.}
+
+\grafik{Veränderung der Anzeigenindizes vom dritten Quartal 2022 bis zum dritten Quartal 2026}
+\begin{tikzpicture}[x=1cm,y=.89cm]
+\fill[sea] (4,.72) rectangle (4.24,.96);
+\node[anchor=west,font=\sffamily\footnotesize] at (4.28,.84) {Softwareentwicklung};
+\fill[sky] (8.15,.72) rectangle (8.39,.96);
+\node[anchor=west,font=\sffamily\footnotesize] at (8.43,.84) {Installation und Wartung};
+\node[anchor=east,font=\sffamily\bfseries\footnotesize,text=warm] at (15.5,.84) {Verhältnis};
+\draw[faint] (3.98,.4)--(3.98,-6.07);
+\input{daten/maerkte.tex}
+\end{tikzpicture}
+\lese{Längere Balken stehen für stärkere Rückgänge. Die rechte Spalte gibt an, wie sich das Verhältnis der beiden Indizes verändert hat. Die Plattform Indeed liefert die Daten.}
+
+\absatz{Was die Jahreszahlen verbergen}
+Bereits vom ersten zum dritten Quartal 2022 fiel das Verhältnis in allen sechs Ländern. Im Mittel waren es \textbf{15,6\,\%}. Als ChatGPT Ende November 2022 öffentlich wurde, war dieser Teil des Rückgangs schon eingetreten.
+
+Wählt man das dritte Quartal 2023 als Ausgangspunkt, fällt der Softwareindex bis Sommer 2026 um 29,9\,\%. Bei Installation und Wartung beträgt der Rückgang 36,0\,\%. Software gewinnt im Vergleich 9,6\,\%, obwohl wesentlich weniger Anzeigen erscheinen.
+
+\schluss{\textbf{Wie groß ist der Anteil der KI?} Die Daten zeigen, dass eine Erklärung allein über den Start von ChatGPT zeitlich nicht aufgeht. Sie lassen zusätzlichen Einfluss durch KI ebenso zu wie eine Abkühlung nach dem Einstellungsboom oder veränderte Investitionen.}
+\fuss{\studie{wp02-hiring/postings}{WP02-P · Internationale Anzeigenreihe}. Sechs gleich gewichtete Märkte, geometrische Mittel saisonbereinigter Indizes für neue Ausschreibungen. Eine Anzeige kann mehrere Stellen betreffen. Tatsächliche Einstellungen sind hier unbeobachtet.}
+
+\thema{zeit}{03 \quad Arbeitsmarkt \quad / \quad Modell mit historischen Daten}{Mehr Menschen warten gleichzeitig. Der Einzelne kann früher Arbeit finden.}
+\gross{Was passiert, wenn gleich viele Menschen in einem statt in fünf Jahren ihre Stelle verlieren? Wir haben beide Verläufe durch 251 historische US-Arbeitsmarktphasen geschickt.}
+
+\grafik{Wie viele von 100 Betroffenen warten gleichzeitig auf eine neue Arbeit?}
+\begin{tikzpicture}
+\begin{axis}[journal,width=15.8cm,height=5.43cm,xmin=1,xmax=60,ymin=0,ymax=50,
+xtick={1,12,24,36,48,60},ytick={0,10,20,30,40,50},xlabel={Monat seit Oktober 2004},clip=false]
+\addplot [a,line width=1.5pt] table[x=monat,y=lang] {daten/warten.dat};
+\addplot [b,line width=1.55pt,solid] table[x=monat,y=kurz] {daten/warten.dat};
+\node[anchor=west,font=\sffamily\small\bfseries,text=warm] at (axis cs:37,45) {12 Monate};
+\node[anchor=west,font=\sffamily\small\bfseries,text=sea] at (axis cs:4,24) {60 Monate};
+\end{axis}
+\end{tikzpicture}
+\lese{Die kurze Entlassungsphase liegt in der Mitte der langen. Das Beispiel mit dem größten rechnerischen Zeitgewinn wurde nach der Auswertung ausgewählt.}
+
+In der Spitze warten rund \textbf{46 statt 18 Personen}. Trotzdem sinkt die durchschnittliche Zeit bis zur ersten beobachteten Beschäftigung von 10,28 auf 9,65 Monate. Denn die Chancen auf neue Arbeit ändern sich im Lauf der Jahre. Die kurze Welle kann auf besonders günstige oder ungünstige Monate treffen.
+
+\grafik{Wie verändert sich die mittlere Wartezeit in allen 251 Vergleichen?}
+\begin{tikzpicture}
+\begin{axis}[journal,width=15.8cm,height=3.5cm,xmin=0,xmax=250,ymin=-.8,ymax=.8,xtick={0,60,120,180,240},
+xticklabels={1995,2000,2005,2010,2015},ytick={-.6,0,.6},yticklabels={$-0{,}6$,0,$+0{,}6$}]
+\addplot[draw=sea,fill=sea!45,line width=.55pt] table[x=i,y=kurz] {daten/fenster.dat} \closedcycle;
+\addplot[draw=warm,fill=warm!42,line width=.55pt] table[x=i,y=lang] {daten/fenster.dat} \closedcycle;
+\draw[slate,line width=.45pt] (axis cs:0,0)--(axis cs:250,0);
+\end{axis}
+\end{tikzpicture}
+\lese{Die Jahreszahlen bezeichnen den Beginn des Fünfjahresfensters. Gegenüber der langsamen Variante ist die Wartezeit in Monaten \textcolor{sea}{\textbf{145-mal kürzer}} und \textcolor{warm}{\textbf{106-mal länger}}. Die Spitze ist 251-mal höher.}
+\par
+Das Modell lässt die Arbeitssuchenden hier noch nicht um dieselbe Stelle konkurrieren. Genau das ändert die nächste Rechnung.
+\fuss{\studie{wp03-speed/calendar}{WP03-C · Arbeitsmarkt im Zeitverlauf}. US-Monatsdaten 1995 bis 2025, künstliche Jobverluste, jede Person höchstens 60 Monate beobachtet. Die Fenster überlappen sich stark. Bereits die Annahme eines ersten Monats in Arbeitslosigkeit passt schlecht zu Befragungsdaten.}
+
+\thema{vermittlung}{04 \quad Arbeitsvermittlung \quad / \quad Modell}{Wenn die KI mir eine Stelle verschafft, wer wartet dann länger?}
+\gross{Eine Arbeitsagentur setzt KI für eine Gruppe von Bewerbern ein. Im Schnitt findet diese Gruppe in allen drei Rechnungen schneller Arbeit. Der Rest des Arbeitsmarkts erlebt drei sehr verschiedene Ergebnisse.}
+
+\grafik{Gewonnene oder zusätzlich benötigte Suchmonate}
+\lese{Veränderung gegenüber derselben Entlassungswelle ohne bevorzugten Zugang. Insgesamt werden 100 von 1.000 ursprünglich Beschäftigten über zwölf Monate arbeitslos.}
+\begin{tikzpicture}[x=.035cm,y=1cm]
+\draw[slate] (0,.58)--(0,-4.05);
+\foreach \x in {-150,-100,-50,50,100,150}{\draw[faint] (\x,.47)--(\x,-4.04);}
+\node[anchor=east,font=\sffamily\small\bfseries,text=sea] at (-7,.8) {Weniger Suchzeit};
+\node[anchor=west,font=\sffamily\small\bfseries,text=warm] at (7,.8) {Mehr Suchzeit};
+\foreach \yy/\x/\y/\word in {0/-129/129/A,-1.53/-149/53/B,-3.06/-162/-4/C}{
+\node[font=\sffamily\bfseries\large,text=ink] at (-208,\yy-.24) {\word};
+\fill[sea] (0,\yy-.04) rectangle (\x,\yy+.33);
+\node[anchor=east,font=\sffamily\small\bfseries,text=sea] at (\x,\yy+.14) {$\x$};
+\ifnum\y>0
+\fill[warm] (0,\yy-.57) rectangle (\y,\yy-.20);
+\node[anchor=west,font=\sffamily\small\bfseries,text=warm] at (\y,\yy-.385) {$+\y$};
+\else
+\fill[sea] (0,\yy-.57) rectangle (\y,\yy-.20);
+\node[anchor=east,font=\sffamily\small\bfseries,text=sea] at (\y,\yy-.385) {$\y$};
+\fi
+\node[anchor=west,font=\sffamily\footnotesize,text=slate] at (4,\yy+.14) {Geförderte};
+\node[anchor=east,font=\sffamily\footnotesize,text=slate] at (-43,\yy-.385) {Übrige};}
+\end{tikzpicture}
+\absatz{A \quad Die KI verändert nur die Reihenfolge}
+Die Geförderten sparen zusammen 129 Monate. Genau diese Zeit verlieren alle anderen zusammen. Das System hat die Wartezeit umverteilt.
+
+\absatz{B \quad Die KI bringt mehr passende Paare zusammen}
+Die Suchzeit sinkt insgesamt. Die übrigen Bewerber brauchen trotzdem 53 Monate mehr. Wer nur den Gesamtgewinn meldet, übersieht ihre Nachteile.
+
+\absatz{C \quad Arbeitgeber suchen zusätzlich Personal}
+Wenn mehr passende Bewerbungen die Unternehmen dazu bringen, ihre Personalsuche auszuweiten, können beide Gruppen Zeit gewinnen. Der kleine Vorteil für die übrigen Bewerber hängt von dieser Reaktion ab. Die neuen Stellen verursachen Kosten.
+
+\fuss{\studie{wp03-speed/matching/calculated/challenges}{WP03-L · Zugang und Konkurrenz}. Obere Balken für die geförderte Gruppe, untere für alle übrigen Bewerber. Ein Suchmonat entspricht einem Monat Wartezeit einer Person. Die drei Wirkungsweisen sind Annahmen. Welcher tatsächlich wirkt, muss man auch bei Arbeitgebern und nicht geförderten Personen prüfen.}
+
+\thema{kaufkraft}{05 \quad Verteilung \quad / \quad Rechenbeispiel}{Vier von fünf Haushalten verlieren. Die Kaufkraft in der Mitte steigt.}
+\gross{Wie kann das stimmen? In der Mitte steht nach der Umstellung ein anderer Haushalt. Eine kleine Modellwirtschaft macht den Wechsel sichtbar.}
+
+Fünf Haushalte beziehen Lohn und zum Teil Gewinne aus Unternehmen. Nach der Umstellung sinken die Preise eines heimischen Produkts. Die Lohneinbußen überwiegen für vier Familien. Haushalt A hat die größten Ansprüche auf die steigenden Unternehmensgewinne.
+
+\grafik{Die fünf Haushalte nach Kaufkraft, von oben nach unten sortiert}
+\begin{tikzpicture}[x=1cm,y=.92cm]
+\node[anchor=west,font=\sffamily\bfseries,text=slate] at (.35,.66) {Vorher};
+\node[anchor=east,font=\sffamily\bfseries,text=slate] at (11.35,.66) {Nachher};
+\node[anchor=east,font=\sffamily\bfseries,text=slate] at (15.5,.66) {Änderung};
+\fill[mint] (.27,-2.42) rectangle (15.65,-1.57);
+\foreach \i/\j/\ha/\a/\b/\v/\c in {0/0/E/29.52/29.22/-1.02/sky,1/1/D/20.72/20.40/-1.53/sky,2/3/C/15.36/15.01/-2.26/warm,3/2/A/15.20/17.46/14.88/sea,4/4/B/10.40/10.13/-2.58/sky}{
+\node[anchor=west,font=\sffamily\bfseries,text=\c] at (.4,-\i) {\ha};
+\node[anchor=east,font=\sffamily\bfseries,text=\c] at (3.05,-\i) {\pgfmathprintnumber[fixed,precision=2,fixed zerofill,use comma]{\a}};
+\draw[draw=\c,line width=1.5pt,-{Stealth[length=1.9mm]}] (3.25,-\i)--(8.18,-\j);
+\node[anchor=west,font=\sffamily\bfseries,text=\c] at (8.4,-\j) {\ha};
+\node[anchor=east,font=\sffamily\bfseries,text=\c] at (11.35,-\j) {\pgfmathprintnumber[fixed,precision=2,fixed zerofill,use comma]{\b}};
+\node[anchor=east,font=\sffamily\bfseries,text=\c] at (15.4,-\j) {\pgfmathprintnumber[fixed,precision=2,fixed zerofill,use comma,showpos]{\v}\,\%};}
+\end{tikzpicture}
+\lese{Jeder Buchstabe bleibt derselbe Haushalt. Die farbige Zeile zeigt den mittleren Rang. Kaufkraft in Einheiten des jeweiligen Warenkorbs, einheitlich mit 100 multipliziert. Änderungen vor Rundung berechnet.}
+
+\absatz{Drei Zahlen beantworten drei Fragen}
+\textbf{+13,68\,\%}\quad Um diesen Anteil steigt die Kaufkraft am mittleren Rang. Vorher sind es 15,36 Einheiten bei C, danach rund 17,46 bei A.
+
+\textbf{−2,26\,\%}\quad So verändert sich die Kaufkraft von C, dem Haushalt, der anfangs in der Mitte stand.
+
+\textbf{−1,53\,\%}\quad Das ist der mittlere Wert, wenn man die individuellen Veränderungen der fünf Haushalte sortiert.
+
+\schluss{Wer wissen will, wie sich der Lebensstandard der heutigen Mittelschicht entwickelt, muss dieselben Menschen über die Zeit begleiten.}
+\fuss{\studie{wp04-distribution/income}{WP04-F2 · Haushalte und Eigentum}. Bewusst gewähltes Gegenbeispiel mit festen Eigentumsrechten. Es zeigt, was rechnerisch möglich ist. Wie oft solche Rangwechsel vorkommen, lässt sich daraus nicht ableiten.}
+
+\thema{zeitgewinn}{06 \quad Produktivität \quad / \quad Experimente und Befragungen}{Wie viel Zeit spart eine schnellere Antwort wirklich?}
+\gross{Eine Aufgabe ist erst fertig, wenn das Ergebnis brauchbar ist. Ein gemessener Vorsprung kann beim Prüfen oder Nacharbeiten verloren gehen.}
+
+\absatz{Knapp sieben Minuten Vorsprung}
+Bei einer schwierigen Beratungsaufgabe sparte eine Gruppe mit KI im Durchschnitt 6,79 Minuten. Zugleich stieg der Anteil falscher Empfehlungen um 13,9 Prozentpunkte. Stellen wir uns vor, Beschäftigte müssten jede Abgabe fünf Minuten lang kontrollieren und würden dabei alle Fehler entdecken.
+
+\begin{tikzpicture}[x=1cm,y=1cm]
+\fill[sky] (.2,0) rectangle (11.47,.83);
+\fill[sea] (11.47,0) rectangle (15.5,.83);
+\node[white,font=\sffamily\bfseries] at (5.84,.415) {5 Minuten zusätzliche Kontrolle};
+\node[white,font=\sffamily\bfseries] at (13.48,.415) {1,79 Minuten};
+\end{tikzpicture}
+\lese{Von 6,79 Minuten Ersparnis bleiben im Beispiel 1,79 Minuten je Empfehlung für zusätzliche Reparaturen. Die Kontrollzeit ist eine Annahme.}
+
+Bei 100 Empfehlungen wären das 179 Minuten für rund 14 zusätzliche Fehler. Wenn eine Korrektur im Schnitt länger als \textbf{12,87 Minuten} dauert, ist der Zeitgewinn weg. Wie oft sich die Kontrolle verkürzen lässt, ohne die Ergebnisqualität zu verschlechtern, wäre für einen Betrieb entscheidend.
+
+\absatz{Was bei erfahrenen Entwicklern passierte}
+Anfang 2025 bearbeiteten 16 erfahrene Entwickler 246 Aufgaben in ihnen vertrauten Open-Source-Projekten. Per Los wurde festgelegt, bei welchen Aufgaben KI erlaubt war. Unsere Nachrechnung ergibt mit dem statistischen Verfahren der Originalstudie einen \textbf{um 18,8\,\% höheren Zeitaufwand} bei erlaubter KI. Ein nach Entwicklern gruppiertes 95-Prozent-Intervall reicht von rund 1,6 bis 39,0\,\% mehr Zeit.
+
+Das ist ein enger Test für damalige Werkzeuge und erfahrene Menschen mit viel Vorwissen im jeweiligen Projekt. Er beantwortet weder die Frage nach Anfängern noch nach heutigen Systemen.
+
+\schluss{\textbf{Eine brauchbare Messung im eigenen Betrieb} vergleicht dieselbe Menge abgenommener Arbeit und zählt auch Prüfung, Fehlerbehebung und die Arbeitszeit der Kollegen mit.}
+\fuss{\studie{wp01-measurement/field}{WP01-F · Beratung} und \studie{wp01-measurement/selective}{WP01-S · Softwareentwicklung}. Die Entwickler dokumentierten ihre eigene Zeit. Arbeitsstunden der prüfenden Personen wurden nicht vollständig erfasst.}
+
+\thema{welt}{07 \quad Welthandel \quad / \quad Modell mit Handelsdaten}{Wie ein fehlendes Land das Ergebnis umkehrt}
+\gross{Ein US-Hersteller von Elektronik kommt mit einem Fünftel weniger Arbeit je Produktionseinheit aus und senkt den Preis. Wie viel Arbeit steckt anschließend in einem US-Investitionsauftrag?}
+
+Unser Modell verfolgt den Auftrag durch die Lieferketten der OECD. Es lässt die Kunden auf die veränderten Preise reagieren. Für eine übersichtliche Rechnung skalieren wir den Auftrag von einer auf 100 Millionen US-Dollar. In dieser Variante bleibt die Gesamtausgabe gleich.
+
+\grafik{Veränderung des rechnerischen Arbeitsbedarfs im Liefernetz von 2022}
+\begin{tikzpicture}[x=.89cm,y=1cm]
+\draw[faint,thick] (12.4,.54)--(12.4,-3.67);
+\foreach \yy/\lab/\x/\val/\c in {0/{Nur die 47 mit allen vier Datenarten}/-5.07/{−5,07}/warm,-1/{Diese 47 und China}/0.11/{+0,11}/sea,-2/{Alle außer China}/-3.29/{−3,29}/warm,-3/{Alle 68 mit Beschäftigungsdaten}/1.89/{+1,89}/sea}{
+\node[anchor=west,font=\sffamily\small] at (-.1,\yy) {\lab};
+\fill[\c] (12.4,\yy-.18) rectangle ({12.4+.78*\x},\yy+.18);
+\node[anchor=east,font=\sffamily\bfseries,text=\c] at (16.8,\yy) {\val};}
+\node[anchor=east,font=\sffamily\footnotesize,text=slate] at (16.8,.62) {Personen};
+\end{tikzpicture}\par
+\lese{Der Auftrag und die Produktionsbeziehungen bleiben in allen vier Zeilen gleich. Verändert wird nur, wessen Beschäftigungsbeitrag wir mitrechnen.}
+
+\absatz{Warum ausgerechnet China fehlt}
+Wer gleichzeitig KI-Nutzung, berufliche Betroffenheit, Arbeitsbedarf und Angaben zur Arbeitslosenunterstützung verlangt, bekommt 47 passende Länder und Gebiete. China fehlt in der verwendeten engeren Auswahl zur beruflichen Betroffenheit. Dabei steuert es in diesem Beispiel rechnerisch rund 5,18 Personen zum Zuwachs bei.
+
+Die Größen sind klein und hängen davon ab, wie leicht Käufer den Lieferanten wechseln können. In der entsprechenden Rechnung mit den Produktionsverflechtungen von 2019 bleibt das Ergebnis bei allen 68 und bei den 47 negativ.
+
+\schluss{Bei einer internationalen Studie ist der erste Blick auf die fehlenden Länder manchmal aufschlussreicher als eine weitere Nachkommastelle beim Durchschnitt.}
+\fuss{\studie{wp05-trade/input-output}{WP05-I · Lieferketten} und ergänzende Länderauswertung in diesem Bericht. Modell mit voller Preisweitergabe, Nachfrage- und Bezugsquellenelastizität jeweils eins. Die Einheiten beruhen auf durchschnittlichen Arbeitsbedarfen. Sie zählen weder Kündigungen noch Vollzeitstellen.}
+
+\thema{grenze}{08 \quad Energie und Finanzierung \quad / \quad Belastungstests}{Genug für das ganze Jahr. Zu wenig für das letzte Quartal.}
+\gross{Selbst wenn die Mittel insgesamt reichen, kann eine Umstellung zeitweise an eine Grenze stoßen. Bei Strom und bei der Finanzierung von Hilfe lässt sich dieser Unterschied konkret zeigen.}
+
+\absatz{Rechenzentren in Irland}
+Irlands Statistikamt meldete für 2025 einen Stromverbrauch von 7.663 Gigawattstunden für Rechenzentren. Was wäre, wenn ihr gemeinsamer Strombezug zu keinem Zeitpunkt über 900 Megawatt steigen dürfte? Das ist eine von uns gewählte Testgrenze.
+
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+\textsf{\textbf{Strommenge in Gigawattstunden}} &\textsf{\textbf{Jahr 2025}}&\textsf{\textbf{4. Quartal}}\\
+\midrule
+Veröffentlichter Verbrauch &7.663&1.991\\
+Bei durchgehend 900 Megawatt möglich &7.884&1.988,1\\
+\midrule
+\textbf{Rechnerischer Spielraum} &\textbf{\textcolor{sea}{+221}}&\textbf{\textcolor{warm}{−2,9}}\\
+\bottomrule
+\end{tabularx}
+\lese{Im letzten Quartal ist die zusätzliche Stunde durch die Zeitumstellung schon enthalten. Selbst bei günstiger Rundung fehlen rechnerisch mindestens 2,4 Gigawattstunden.}
+
+Damit kann man die Testgrenze anhand der Quartale ausschließen, sofern die Strommengen den jeweiligen Zeiträumen korrekt zugeordnet sind. Daraus folgt kein tatsächlicher Stromausfall. Rechenzentren erledigen außerdem viele andere Aufgaben als KI.
+
+\absatz{Ein Staat, der Kreditausfälle überbrückt}
+In einem getrennten, bewusst schweren Modellversuch verlieren 30 von 100 Beschäftigten einmal ihre Stelle. Der Staat schießt einen Teil der entfallenden Kreditraten vor. Bei schnellerer Umstellung ist er insgesamt weniger lange mit Schulden belastet. Trotzdem steigt der größte Betrag, den er auf einmal in einem Quartal aufnehmen muss, von 12,43 auf 13,31\,\% einer Quartalsproduktion.
+
+Verkürzt man die Laufzeit der Anleihen von fünf Jahren auf drei Monate, dreht sich dieser Vergleich um. Dann zählt auch, wie oft der Staat bestehende Schulden neu finanzieren muss.
+\fuss{\studie{wp07-innovation/power}{WP07-P · Strom} und \studie{wp06-fiscal/balances}{WP06-F · Finanzierung}. Das Finanzmodell hält die Produktion konstant und unterstellt Käufer für alle Anleihen. Die 30\,\% sind eine gesetzte Belastung. Die beiden Rechnungen betreffen verschiedene Systeme.}
+
+\thema{geld}{09 \quad Gesellschaft \quad / \quad Feldversuche}{Was eine Geldzahlung ersetzen kann}
+\gross{Wer seine Arbeit verliert, braucht oft als Erstes Geld für Miete und Lebensmittel. Gehen Anerkennung, Tagesstruktur und Kontakte verloren, stellt sich eine weitere Frage. Hilft eine bezahlte Aufgabe zusätzlich?}
+
+\absatz{Gleich viel Geld, andere Erfahrung}
+In drei Flüchtlingslagern in Bangladesch teilte das Los 745 Menschen in 149 Siedlungsblöcken auf drei Gruppen auf. Acht Wochen lang erhielten zwei Gruppen wöchentlich unterschiedliche Beträge für die Teilnahme an einer Befragung. Die dritte Gruppe bekam eine bezahlte Aufgabe.
+
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+\textsf{\textbf{Gruppe}} &\textsf{\textbf{Taka pro Woche}}&\textsf{\textbf{Wohlbefinden}}\\
+\midrule
+Kleine Zahlung für Befragung &50& Vergleichswert\\
+Höhere Zahlung für Befragung &450& +0,056\\
+Bezahlte Erhebungsaufgabe &im Schnitt 450& \textbf{\textcolor{sea}{+0,211}}\\
+\bottomrule
+\end{tabularx}
+\lese{Unterschiede im psychosozialen Wohlbefinden gegenüber der kleinen Zahlung, in Punkten des Studienindex. Eine größere Zahl steht für eine günstigere Veränderung. 726 auswertbare Beobachtungen.}
+
+Der direkte statistische Vergleich spricht kurzfristig für einen zusätzlichen Nutzen der Aufgabe. Beim Selbstwertgefühl ist der Vorteil erkennbar. Bei der Lebenszufriedenheit und der Geselligkeit bleibt er unklar. Eine andere Untersuchung in Kenia zeigt, dass auch Geld allein das Wohlbefinden verbessern kann.
+
+\absatz{Wer antwortet, kann das Bild verändern}
+Im finnischen Grundeinkommensversuch gaben Befragte mit Grundeinkommen mehr Vertrauen in Politiker an. Sie kamen im Mittel auf 4,28 von 10 Punkten, die Vergleichsgruppe auf 3,80. Zugleich gaben rund 31\,\% der erreichten Menschen mit Grundeinkommen ein Interview, in der Vergleichsgruppe nur rund 20\,\%. Wie die übrigen Menschen geantwortet hätten, bleibt offen.
+
+\schluss{Eine sinnvolle Anschlussfrage wäre, ob ein freiwilliges Arbeitsangebot zusätzlich zu gesichertem Einkommen mehr hilft als eine höhere Geldzahlung bei gleichem öffentlichen Budget. Dabei gehören auch Pflegezeit, Verwaltung und die Qualität der Arbeit in die Rechnung.}
+\fuss{\studie{wp08-policy/social}{WP08-C · Arbeit, Teilhabe und Vertrauen}. Die Versuche untersuchen soziale Folgen von Arbeit und Transfers. Die besonderen Lebensumstände begrenzen die Übertragung auf Menschen, die wegen KI ihre Stelle verlieren.}
+
+\thema{fragen}{10 \quad Ausblick \quad / \quad Urteile und offene Fragen}{Woran würden wir eine Überforderung früh erkennen?}
+\gross{Für eine weltweite Zahl gefährdeter Arbeitsplätze oder ein Jahr, in dem die Wirtschaft das Tempo der KI nicht mehr verkraftet, reichen die bisherigen Messungen nicht aus. Vier Prüfungen würden die Diagnose voranbringen.}
+
+\absatz{1 \quad Werden weniger Menschen eingestellt?}
+Ersteinstellungen, Wechsel zwischen Firmen und die Besetzung frei werdender Stellen sollten separat erfasst werden. In Kanada verbesserte die geplante KI-Nutzung von Betrieben die Vorhersage späterer offener Stellen in einem historischen Test mit zwölf Branchen nicht. Der mittlere Fehler stieg von 0,42 auf 0,61 Prozentpunkte. Für 2027 sind neue Vorhersagen bereits vorab festgehalten.
+
+\absatz{2 \quad Wer bekommt die neuen Aufgaben?}
+Wenn die Chancen der Berufseinsteiger sinken, während erfahrene Mitarbeiter bleiben, kann der Personalbestand zunächst stabil wirken. Wichtig sind deshalb auch Bewerber, die keine Stelle finden. Ein schnellerer Erfolg einzelner Bewerber kann zulasten anderer gehen.
+
+\absatz{3 \quad Kommt bessere KI schneller in der Wirtschaft an?}
+Ein von Google DeepMind berichteter Rechenschritt wurde dank KI um 23\,\% schneller. Die gesamte Trainingszeit sank um 1\,\%. Für die weitere Entwicklung zählt, wie viel Zeit die nächste überprüfte Verbesserung tatsächlich braucht, einschließlich Tests, Hardware und Energieversorgung.
+
+\absatz{4 \quad Kommt Hilfe vor der ersten unbezahlten Rechnung?}
+Entscheidend sind der Zeitraum bis zur ersten Zahlung und die Kaufkraft der betroffenen Haushalte. Der spätere Jahresdurchschnitt kann verdecken, wer vorher schon Schulden machen musste.
+
+\schluss{\textbf{Vorläufiges Urteil.} Das unmittelbarste Risiko ist eine zeitliche Lücke. Betriebe können Tätigkeiten schneller abbauen, als andere Arbeitgeber Menschen einstellen und Sicherungssysteme reagieren. Wie groß diese Lücke tatsächlich wird, ist offen.}
+\fuss{\studie{wp01-measurement/business}{WP01-B · Kanada}\quad
+\studie{wp07-innovation/horizon}{WP07-H · Forschung}\quad
+\studie{wp06-fiscal/coverage}{WP06-C · Absicherung}\quad
+\href{\gitroot}{\textbf{Alle Studien}}\\
+Diese Auswahl wurde mit KI erarbeitet und intern rechnerisch geprüft. Kein externer Peer Review. Die Links führen zu den fortlaufend ergänzten Forschungsunterlagen.}
+\end{document}

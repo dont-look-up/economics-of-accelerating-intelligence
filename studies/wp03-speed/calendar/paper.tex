@@ -1,0 +1,802 @@
+\documentclass[a4paper,11pt]{article}
+\input{../../../publications/v02/preamble.tex}
+\renewcommand{\draftdate}{15 December 2026}
+\hypersetup{pdftitle={A higher peak and a shorter wait},pdfauthor={The Economics of Accelerating Intelligence},pdfsubject={Displacement, timing, labour flows and inference from employment histories}}
+\paperhead{WP03-C\quad Displacement and the calendar}{WP03-C \quad Research draft 0.2 \hspace{1em} \draftdate}
+\newcommand{\tv}{\mathrm{TV}}
+\newcommand{\I}{\mathbf{1}}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\file}[1]{\nolinkurl{#1}}
+\newcommand{\pp}{\text{ pp}}
+\captionsetup{hypcap=false}
+\makeatletter\let\rows\@@input\makeatother
+\newcommand{\tabfit}[2]{\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}#1@{}}\toprule#2\bottomrule\end{tabular*}}
+\pgfplotsset{clock/.style={journal,xmin=0,xmax=250,xtick={0,36,72,108,144,180,216,250},
+xticklabels={1995,1998,2001,2004,2007,2010,2013,Nov 15},xlabel={Start of five-year schedule},height=6.45cm,width=.93\linewidth},
+stock/.style={journal,xmin=1,xmax=119,ymin=0,ymax=61,ytick={0,20,40,60},xtick={1,25,36,60,90,119},height=5.65cm,width=\linewidth,
+ylabel={Waiting (\%)}}}
+\newcommand{\zeroaxis}{\addplot[slate,thin,no marks,forget plot] coordinates {(0,0) (250,0)};}
+\newcommand{\cchart}[3]{\addplot[#1] table[x=i,y=#2,col sep=comma]{exhibits/#3.csv};}
+\newcommand{\loc}[1]{\textcolor{sea}{\sffamily\small #1}}
+\linespread{1.12}
+\setlength{\parskip}{3pt plus .7pt}
+\begin{document}
+\opening{WP03-C}{A higher peak and a shorter wait}{What a faster wave of job loss does to the time before work resumes}{\draftdate}
+\noindent\textbf{Abstract.}
+Can a labour market look overwhelmed and still put a displaced worker back into employment sooner on average? We move the same hypothetical job losses from a five-year schedule to its middle year. The entrants encounter successive monthly US employment transitions. No additional searcher depresses anyone else's chance of finding work. With 60 observations per entrant, peak waiting rises by 27.0--36.4 percentage points of the displaced group across 251 starts. Mean waiting falls in 145 and rises in 106. Closing the books in month 60 would record higher cumulative waiting in all 251.
+
+The completed comparison is a weighted sum of changes in the slope of expected waiting across arrival months. We recover it from every possible order of introducing four dated transition rates. The contribution of the entire unemployment row is larger in magnitude in 191 comparisons. The identity of the leading individual rate depends on how we express the same probabilities.
+
+The restriction that makes this calculation easy fails a separate test. If every long-tenured displaced worker initially enters unemployment, no distribution of loss dates reproduces the observed three-way status composition in any of 13 US survey waves. A history rule preserving the same aggregate transitions can reverse 86 waiting comparisons simultaneously. The peak survives any constant choice in this family. We bound the size of calendar variation needed to overturn that finding and construct examples at the bounds.
+
+\statement{Implication}{A temporary rise in the number awaiting work can arise from arithmetic alone. Evidence of congestion requires learning how the presence of other displaced workers changes individual outcomes.}
+\minor{Keywords\quad job finding, displacement, nonparticipation, timing, partial identification\\
+JEL\quad J63, J64, J65, C41 \hfill \href{\gitroot/tree/main/studies/wp03-speed/calendar}{Code, data and technical proofs}}
+\minor{\statusline\\We hold the number of losses fixed. No AI treatment effect is estimated.}
+
+\newpage
+\section{Which question does a queue answer?}
+A municipality must decide whether to increase the number of advisers at its employment office. A separate team must estimate the cost of income support. Both can agree on the number of people displaced and when they arrive, yet need different answers. The first decision could turn on the largest monthly caseload. The second depends on how long the people in that caseload wait and whether payments continue outside active search. A third decision, whether to slow an employer's adoption of new technology, requires an account of the gains from adoption and who else faces a change in job opportunities.
+
+This paper isolates a step common to these decisions. Hold fixed the number of job losses, the calendar of employment opportunities and each entrant's observation length. What is the effect of moving losses closer together? A fixed employment probability at every date gives a useful limiting case. Each entrant has the same expected wait, so changing only entry dates cannot alter total completed exposure to joblessness. A pronounced peak can coexist with that exact zero. When the market varies over time, a concentrated release can land in a favourable or an unfavourable set of months. This alternative explanation has to be investigated before attributing a difference to training capacity.
+
+\subsection{Why the distinction matters for AI}
+Cline and Kaymak (2026, Figure 2) compare occupational groups ranked by exposure. They study US civilians aged 23--54 and compare January 2015--December 2019 with January 2024--April 2026 for monthly flows. With the two task measures the fitted decline in job finding is roughly six percentage points larger at the high-exposure end. Their separation evidence lacks a consistent parallel gradient. They classify unemployed people by their most recent occupation. A return to another occupation counts as a job. Changing industry demand, hiring standards and selection into unemployment could also produce a gradient.
+
+This distinction has consequences for model design. A contraction in hiring can affect those who would have entered a field without generating a comparable increase in dismissals. An employer can instead shed staff, raising inflow to search. The same technology can improve matching elsewhere. Treating the first empirical pattern as a quantity of new dismissals would impose the mechanism one wants to learn. Our experiment supplies a counterfactual benchmark conditional on inflow. It has nothing to say by itself about how much inflow a given model release produces.
+
+\newpage
+\section{Three rival explanations}
+\subsection{Capacity, calendar and composition}
+Levy Yeyati (2026, v1) makes retraining capacity scarce. Concentration affects the opportunity to complete training, and the value of continued participation determines exit. Our companion WP03-R reconstructs that argument and the stopping rule. In the present study an additional arrival leaves every rate unchanged. This nests a sharp zero for completed waiting in a stationary market. Its purpose is to measure how far dated outcomes can depart from that zero even with no congestion.
+
+Calendar conditions matter directly in work on displacement. Davis and von Wachter (2011) use administrative earnings histories to compare losses in different aggregate conditions. Farber (2017) examines employment, hours and earnings in the Displaced Workers Survey. A subsequent job in our calculation need only be visible at one monthly interview. A person re-employed immediately at half the previous wage would do well on our primary outcome. A comparison of discounted earnings can therefore disagree with it. Local spillovers, a distinct mechanism studied in Germany by vom Berge and Schmillen (2023), can affect residents outside the initially displaced firms.
+
+The second alternative is composition. Elsby, Hobijn and \c{S}ahin (2015) show why movements through nonparticipation matter for labour-market fluctuations. Kudlyak and Lange (2018, Table 3.1) condition on earlier statuses. Hall and Kudlyak (2020) and Ahn, Hobijn and \c{S}ahin (2023) address latent heterogeneity. The latter study uses incomplete histories with signals of twelve hidden states. A new dismissal, a long search and a temporary absence can produce different hazards even if each respondent is classified as unemployed today.
+
+\subsection{What we add to those comparisons}
+Borowczyk-Martins and Pacini (2024) study when cross-sections identify transitions. Here we grant the analyst the observed one-step fractions. We ask what survives when those fractions are preserved and the allocation of work across histories changes. The exercise joins three tests. An exact identity isolates the source of a signed mean gap. A convex feasibility calculation asks whether even the most favourable distribution of loss dates can match a different survey outcome. A final construction holds fixed the one-step inputs and searches for the smallest allowed change in a specific history rule that can reverse a peak ordering. These tests use different restrictions. A success at one stage cannot validate the others.
+
+\newpage
+\section{An observed calendar and a hypothetical population}
+\subsection{The nine series}
+Let $F_{ij,t}$ denote the estimated number in state $i$ last month and state $j$ this month. States are employment $E$, unemployment $U$ and outside the labour force $N$. We use the US Bureau of Labor Statistics Current Population Survey (CPS) research series, seasonally adjusted, thousands of persons in the civilian noninstitutional population aged 16 and over. About three quarters of sampled households overlap in successive months (BLS, research series notes). Neither a matched pair nor a seasonally adjusted flow table constitutes an observed five-year individual history.
+
+The FRED tables accessed 14 December 2026 span February 1990 to November 2026. Of $442\times9=3{,}978$ cells, 3,960 are reported. All nine cells are missing for each of October and November 2025. We use January 1995 through September 2025, a contiguous post-redesign history of 369 months. The subsequent observations are preserved. We return to the interruption in a separate exercise. Destination months index
+\begin{equation}
+ P_{ij,t}=\frac{F_{ij,t}}{\sum_{k\in\{E,U,N\}}F_{ik,t}},\qquad
+ Q_t=\begin{pmatrix} P_{UU,t}&P_{UN,t}\\P_{NU,t}&P_{NN,t}\end{pmatrix}.
+ \label{eq:rows}
+\end{equation}
+Each origin has strictly positive mass. Inflows from outside the survey universe and departures from it are excluded. The reference population is conditional on those destinations. Pooling means summing flows over dates before division. It weights dates with larger origin stocks more heavily. The first letter of a flow code identifies the previous state.
+
+\subsection{Transport assumptions}
+For the first calculation give every artificial entrant the same next-state probabilities as other people in the current state at that date. This deliberately strong assumption discards previous occupation, spell length, recalls and the reason for job loss. The schedule has no effect on the original market. Income support, job creation, training and relocation may all help explain the observed rows. Their responses to a change of schedule are frozen. The hypothetical contingent is best understood as a small group facing the quoted opportunities. Scaling the answers to the whole labour force would require a separate argument about equilibrium.
+
+\newpage
+\section{Two clocks and four losses}
+\subsection{Time since entry}
+At the interview in calendar month $b$ an entrant moves from employment into $U$. The loss month counts. At age $a=0$ the live row vector is $z_{b0}=(1,0)$. At subsequent ages
+\begin{equation}
+ z_{ba}=z_{b,a-1}Q_{b+a},\qquad
+ S_b(a)=z_{ba}\I,\qquad V_b(H)=\sum_{a=0}^{H-1}S_b(a).
+ \label{eq:survival}
+\end{equation}
+A mass leaving this two-state set has reached its first observed job and drops out of the wait forever. For the stock calculation define $S_b(a)=0$ outside $[0,H-1]$. This convention closes observation at age $H$ without asserting that anyone found work then. $S_b(H-1)$ is survival at the final interview. $V_b(H)$ is a restricted mean in monthly observations, an approximation to months waited. Employment starting and ending between interviews goes undetected. Summing the two components separately gives time in $U$ and in $N$ while waiting.
+
+\subsection{Time since the policy starts}
+Fix the first slow date $s$. Let $d_i$ be the fraction entering at offset $i$, $0\leq i<60$, with $\sum_i d_i=1$. Calendar stock at offset $t$ and total exposure are
+\begin{align}
+ W_t(d)&=\sum_{i=0}^{59}d_i S_{s+i}(t-i),\\
+ L(d)&=\sum_{t=0}^{58+H} W_t(d)=\sum_{i=0}^{59}d_i V_{s+i}(H).
+ \label{eq:area}
+\end{align}
+The second equality follows by summing finite nonnegative masses in cohort order. It is a check on both implementations. With $H=60$ there are 119 calendar observations. The peak $\max_t W_t$, the terminal snapshot $W_{59}$ and the cumulative exposure $\sum_{t=0}^{59}W_t$ through the last slow arrival answer three further questions. We compare the maxima even if they occur on different dates.
+
+For a distinct outcome, retain all later returns and subsequent losses. Propagate the difference $e_U-e_E$ through the full $P$ matrices, starting at entry, where $e_j$ is the row vector concentrated on $j$. Sum its $U$ and $N$ components over the same ages. This excess nonemployment compares two initial statuses and permits a worker initially in $E$ to lose employment later. It is neither an observed earnings effect nor a measure of all unemployment in the market.
+
+\newpage
+\section{What follows before looking at the calendar}
+Give each of 60 months weight $1/60$ under slow entry. In the main comparison allocate $1/12$ to each offset 24 through 35 and zero elsewhere under fast entry. Both centroids are 29.5. The difference in weights, $a_i$, is $4/60$ inside the central block and $-1/60$ elsewhere. Let $G_s$ be the difference in restricted mean waits, fast minus slow. All applications below keep this direction.
+
+\begin{prop}[No response to additional entrants]
+If each cohort has a schedule-independent survival profile, the slow stock path is the average of the five paths obtained by assigning the full mass in turn to the five consecutive twelve-month blocks. The five mean gaps sum to zero. A time-invariant survival profile, common across entry months, makes each mean gap zero and puts the slow peak weakly below every block peak.
+\end{prop}
+\begin{proof}
+The five block schedules average to the slow schedule at every offset. Equation~\eqref{eq:area} gives both linear identities. With a common profile, the five paths are translations with the same maximum on the calendar covering all follow-up. The maximum of their average is at most that common maximum. Equivalently, survival decreases with age, so the maximum during a uniform $d$-month release is the average of the first $d$ survival values, extended by zeros beyond observation. Once new entries cease the stock cannot increase. Shortening $d$ weakly raises this average.
+\end{proof}
+
+For arbitrary dated profiles, convexity of the maximum only bounds the slow peak by the \emph{average} of block peaks. A particular block can have a smaller maximum. Choose an employment transition certain at the next observation for each entrant during a central block, but no employment transition in the first 24 dates of the slow release. Its early stock can then accumulate to $24/60$ while the fast peak is $1/12$. One common calendar implements the example. Restrictions beyond linearity are needed to explain a universal peak result within any chosen set of dates.
+
+\statement{Exposure accounting}{Let $D_t=\sum_{i\le t}d_i$ be the fraction released by date $t$. Then $\sum_{t=0}^{59}D_t=60-\sum_i i d_i$. The centred schedules both give 30.5. Sharing the start instead gives 54.5 for the fast schedule, sharing the end 6.5. This is cumulative entry exposure. A technology or output index would require its own mapping.}
+
+\newpage
+\section{Curvature across cohorts}
+Consider first a labour market in which the expected wait increases by the same amount as each month passes. Putting the entire release into the middle year changes the dispersion of entry dates but preserves their mean. Expected waiting is unchanged. A local adverse episode near the middle can instead hurt many more fast entrants. An episode near either edge can be more costly for the slow release.
+
+\begin{prop}[Exact timing kernel]
+Write $v_i=V_{s+i}(H)$ and $\Delta^2 v_j=v_{j+1}-2v_j+v_{j-1}$. Then
+\begin{align}
+ G_s&=\sum_{i=0}^{59} a_i v_i=-\sum_{j=1}^{58}\kappa_j\Delta^2 v_j,\label{eq:kern}\\
+ \kappa_j&=-\sum_i a_i(i-j)_+
+ =\frac1{60}\sum_{i=24}^{35}\sum_{d\in\{12,24\}}(d-|i-j|)_+ .\nonumber
+\end{align}
+The coefficients are symmetric, positive and sum to 144. They reach six at $j=29,30$. Convex cohort waits imply a weakly shorter mean wait under compression. Concave waits imply a weakly longer one.
+\end{prop}
+\begin{proof}
+Every finite sequence satisfies
+\[
+ v_i=v_0+i(v_1-v_0)+\sum_{j=1}^{58}(i-j)_+\Delta^2 v_j .
+\]
+Its two affine terms vanish under $a$. Alternatively group the five blocks around each central $i$. Multiplying the gap by 60 gives the sum, over $i$ and $d$ above, of $2v_i-v_{i-d}-v_{i+d}$. Telescoping successive first differences yields the triangular weights. Each triangle sums to $d^2$, giving $12(12^2+24^2)/60=144$. Reflection around 29.5 preserves their sum. Direct substitution or subtraction at neighbouring indices gives the two central maxima.
+\end{proof}
+
+For $v_i=i^2$ the gap is $-288$ in the units of this artificial sequence. The sign pertains to the curvature of the \emph{expected wait by date of entry}. Every wait already integrates up to 59 future transitions. No assumption about the curvature of an aggregate matching function is involved. The same identity applies to a linear calendar payoff with cohort values defined using a common discount date. Present-value weights then change those values and can break the zero even under constant physical transitions.
+
+\newpage
+\section{The 251 comparisons}
+A complete 60-observation life is available for 310 entry dates. Sixty consecutive entry dates are required for a schedule. The resulting starts run from January 1995 through November 2015. The last hypothetical entrant arrives in October 2020. Some follow-up extends into the recent AI era. No entry is a measured generative-AI displacement. The chosen clock makes this a historical comparison of mechanisms.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[clock,ymin=-.8,ymax=.85,ytick={-.6,-.3,0,.3,.6},ylabel={Difference in months}]
+\zeroaxis
+\cchart{a}{gap}{effects}
+\addplot[only marks,mark=*,mark size=2pt,coral] coordinates {(117,-.6246199) (143,.7083577)};
+\node[font=\sffamily\footnotesize,text=coral,anchor=east] at (axis cs:114,-.62) {Oct 2004};
+\node[font=\sffamily\footnotesize,text=coral,anchor=west] at (axis cs:146,.71) {Dec 2006};
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Mean waiting to first observed work. Above zero, entrants in the compressed year wait longer on average. Every point includes 60 observations per entrant. Horizontal labels refer to the first slow month. Source for the calendar figures and tables throughout is the BLS CPS flow vintage in \file{data/manifest.csv} and our calculations.}
+\end{center}
+
+\noindent The mean gap across starts is $-0.009$ month and the median is $-0.064$. These numbers conceal protracted stretches of both signs. Artificially repeating the monthly experiment 251 times does not yield 251 independent observations. Consecutive comparisons overlap on 118 of the 119 calendar dates and share 59 of the 60 origin months. A conventional test treating starts as independent would manufacture precision.
+
+A funding authority can care about relatively small gaps even when the series averages nearly to zero. The largest positive and negative gaps span about 1.33 months per entrant. For illustration, a gap of one tenth of a month across 10,000 otherwise identical entrants means 1,000 extra monthly observations without a recorded return. This is a unit conversion. It requires unchanged transition rates at the larger scale. Whether those observations generate payments depends on programme rules.
+
+\newpage
+\section{A shorter wait with a larger peak}
+\noindent The two starts below achieve the extreme signed wait differences. In each panel solid teal denotes the five-year schedule and dashed orange its middle year. Everyone receives equal follow-up, including those arriving just before date 60. Vertical units are percentages of the complete artificial group.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=1 by 2,vertical sep=1.25cm},stock,height=5.35cm]
+\nextgroupplot[title={A\quad October 2004 start}]
+\cchart{a}{slow}{early}
+\cchart{b}{fast}{early}
+\nextgroupplot[title={B\quad December 2006 start},xlabel={Calendar observation}]
+\cchart{a}{slow}{late}
+\cchart{b}{fast}{late}
+\end{groupplot}
+\end{tikzpicture}
+\captionof{figure}{Monthly share still waiting. The final fast arrival occurs on date 36. The fast stock can subsequently fall below the slow stock well before everyone has found employment.}
+\end{center}
+
+\begin{center}\small
+\tabfit{lrrrrrr}{&\multicolumn{2}{c}{Slow peak}&\multicolumn{2}{c}{Fast peak}&\multicolumn{2}{c}{Mean wait}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Start & Date & \% & Date & \% & Slow & Fast\\\midrule
+\rows exhibits/peaks.tex
+}
+\captionof{table}{Two separate maxima and the areas under each path in months.}
+\end{center}
+
+\noindent In the first comparison the fast group arrives from October 2006 to September 2007. In the second the fast group arrives from December 2008 to November 2009. Each places much more weight on a different part of the business cycle. A peak large enough to matter for service capacity can coincide with a smaller or larger total loss of time. It does not identify a change in opportunities caused by other people entering.
+
+\newpage
+\section{When the reporting deadline decides the result}
+If the analyst observes only the first five calendar years, the last slow entrant contributes exactly one observation. The last fast entrant contributes 25. At that deadline a larger proportion of fast entrants have already found work. The slow comparison still has many people who have barely started searching.
+
+\begin{center}\small
+\tabfit{lrrrrrr}{Outcome & Min. & Median & Mean & Max. & $<0$ & $>0$\\\midrule
+\rows exhibits/main.tex
+}
+\captionof{table}{Fast minus slow, centred 12 against 60, all 251 starts. Durations in months per entrant. Stocks in percentage points (pp) of all entrants. Last age uses age 59 for each worker. Date 60 is the common calendar deadline.}
+\end{center}
+
+\noindent Measured on that one date, the fast waiting stock is lower in every start. Accumulated through that date, the fast schedule has produced more waiting in every start. With full age coverage the negative gaps reappear. For each path let $T$ be waiting still to be observed after the deadline. An exact reconciliation is
+\[
+ G_s = \underbrace{\sum_{t=0}^{59}\big[W_t(d^f)-W_t(d^s)\big]}_{\text{difference seen by date 60}}
+       + T(d^f)-T(d^s).
+\]
+In December 2006 the first term is $+1.870$ months and the full difference is $+0.708$. The extra unobserved slow waiting reduces the gap by about $1.161$ months. Rates and schedules are unchanged across these summaries.
+
+\subsection{Why the other rows matter}
+At a given start the differences in $U$ and $N$ add exactly to the first-wait difference. Their individual extrema and medians need not add, since taking a median or an extremum changes the operator. The excess comparison restores returns and losses for both initial states. It can be small even when a person waits a long time, for example when the initially employed comparison group also loses jobs frequently. Looking only at a stock at the final age suppresses all earlier differences in hardship.
+
+\newpage
+\section{Move the block or change the endpoint}
+\subsection{Which months are compared?}
+Let $H$ denote interviews per entrant, $d$ the length of the shorter release and placement the shared feature of the two calendars. The 251 starts remain fixed for all horizons so changes in the set of dates cannot drive the comparison. At a common start the compressed release puts more weight on early dates, and at a common end it puts more weight on late dates. Each change introduces a first-order timing term in addition to curvature. For a cohort sequence with slope $\lambda$, the extra signed term is $\lambda(d-60)/2$ at common start and its negative at common end.
+
+\begin{center}\small
+\tabfit{rrlrrrrrrr}{$H$ & $d$ & Shared & Min. & Median & Mean & Max. & $<0$ & $>0$ & Peak min.\\\midrule
+\rows exhibits/clock.tex
+}
+\captionof{table}{Waiting gaps in months. Final column gives the smallest peak difference in points of the cohort. The first three lines change the observation length. The other lines vary placement and compression.}
+\end{center}
+
+\noindent A twelve-month release starting with the slow path has more positive comparisons than negative ones, but the mean is negative. An unusually unfavourable interval avoided by earlier entry can have greater magnitude than many smaller gaps in the other direction. The reverse pattern appears when the two releases end together. For a shared midpoint, extending the horizon from six to sixty observations increases the absolute extremes. Later opportunities continue to contribute to the calculation.
+
+There are no ten- or twenty-year slow schedules in this table. Extending both the release and the follow-up of the last entrant to twenty years would require 479 consecutive months. A shorter horizon would fit more dates but change the question. The long-horizon experiments in the research programme must therefore declare a different support or a projected transition law.
+
+\newpage
+\subsection{Which event counts as success?}
+Scale the probabilities of reaching $E$ from $U$ and $N$ jointly by one half or by one and a half at every date. Allocate the remaining probability in proportion to the initial nonemployment destinations. Every resulting probability lies in $[0,1]$. These changes are deliberately large. No reported AI search tool is assigned either effect.
+
+\begin{center}\small
+\tabfit{lrrrrrrr}{Rule & Min. & Median & Mean & Max. & $<0$ & $>0$ & Opposite\\\midrule
+\rows exhibits/rules.tex
+}
+\captionof{table}{Changing the law or the measured endpoint. Opposite counts strict reversals against the observed-calendar computation. All 251 pooled gaps are zero. Excess allows any number of subsequent jobs.}
+\end{center}
+
+\noindent Holding the entire kernel fixed at pooled values gives about 10.278 monthly observations of waiting per entrant for every placement and both schedules at the main horizon. Altering the two job probabilities together changes the level substantially. For the December 2006 start the slow mean rises from 11.60 to 23.26 with half the chance of a job and falls to 6.87 with the higher probabilities. The timing difference retains its positive sign in each case. A large level response need not make the policy contrast fragile.
+
+A change in the definition of success poses a different problem. If the counter stops at any departure from $U$, nonparticipation is scored like a job. This changes 25 signs. It could approximate the administrative question of how long someone stays on a particular register under a suitable coverage rule. It gives a poor interpretation of finding work. The unrestricted excess comparison changes 23 signs. It subtracts a counterfactual in which the same person starts with employment and can experience subsequent shocks.
+
+\statement{A useful measurement priority}{Record the reason a claim ends, a verified start in work and later separations. Follow those who leave search. Even the sign of the measured contrast can depend on which of these events the data system calls success.}
+
+\newpage
+\section{Which probabilities account for the sign?}
+\noindent Denote by $p_{jt}$ the probability of a job next month from status $j$ and by $s_{jt}$ the probability of next being in $U$ conditional on no job, for $j=U,N$. Express each dated row in $E,U,N$ order as
+\begin{equation}
+ (p_{jt}, (1-p_{jt})s_{jt}, (1-p_{jt})(1-s_{jt})).
+ \label{eq:coords}
+\end{equation}
+There is positive probability of no job throughout. The entire $E$ row drops out of the first-wait recursion. Varying a coordinate means replacing its complete pooled series by its observed calendar series. Let $v(S)$ be the resulting signed gap when the coordinates in set $S$ have been introduced. $v(\varnothing)=0$. For each start compute all sixteen vertices and average marginal increments over the 24 orders, as in the Shapley decomposition discussed by Shorrocks (2013).
+\[
+ \phi_j=\sum_{S\subseteq J\setminus\{j\}}
+ \frac{|S|!(3-|S|)!}{4!}\,[v(S\cup\{j\})-v(S)],\quad
+ J=\{p_U,p_N,s_U,s_N\}.
+\]
+Here $j$ labels a series. In each order the increments telescope. Their average sums to the full gap. The order range describes interaction with the other inputs.
+
+\begin{center}\small
+\tabfit{lrrrrrr}{ &\multicolumn{4}{c}{251 starts}&\multicolumn{2}{c}{188 material}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}
+Series & Mean $|\phi|$ & Leads & Agrees & Both signs & Leads & Agrees\\\midrule
+\rows exhibits/channels.tex
+}
+\captionof{table}{Largest absolute contribution, agreement with the sign of the complete gap, and orders yielding both signs for the same series. Material denotes $|G_s|\geq0.10$ month. Absolute values are in months.}
+\end{center}
+
+\noindent Job finding from $U$ leads in 197 starts. This result is fairly insensitive to pooling dates. A reference ending in December 2007 gives 199 and changes the leader on three dates. Moving only $p_U$ agrees with the overall direction in 241 starts, including 187 of 188 material cases under the full reference. These are comparisons of artificial combinations of observed and fixed rates. A single economic disturbance can change all four.
+
+\newpage
+\subsection{Three starts and an objection}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,xmin=1,xmax=60,xtick={1,12,24,36,48,60},xlabel={Entry month in the five-year release},ylabel={Mean wait in months},height=6.0cm,width=.96\linewidth,legend pos=north west]
+\fill[fog] (rel axis cs:.398,0) rectangle (rel axis cs:.602,1);
+\cchart{a}{early}{cohorts}
+\addlegendentry{October 2004}
+\cchart{b}{late}{cohorts}
+\addlegendentry{December 2006}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Wait by month of entry. Compare the mean on the shaded central twelve months with the mean across the entire curve. Each starting date gives its own calendar.}
+\end{center}
+
+\begin{center}\small
+\tabfit{lrrrrrrr}{Start & $p_U$ & $p_N$ & $s_U$ & $s_N$ & Whole $U$ & Whole $N$ & Full\\\midrule
+\rows exhibits/contributions.tex
+}
+\captionof{table}{Two separate decompositions, in months. Add the four individual terms or the two whole-row terms. March 1999 is the only material exception to the direction of the job probability from U alone.}
+\end{center}
+
+\noindent A different coding uses the probability of remaining in the same state followed by the chance of a job conditional on leaving that state. Both factorizations exactly reproduce each dated row and its reference. Yet the meaning of changing one series while holding another fixed differs. For December 2006 the $+1.147$ and $-0.478$ terms from unemployment become about $+0.323$ for work among movers and $+0.350$ for persistence. The origin of the largest individual term switches on 44 dates. The reviewer's objection rules out interpreting the largest component as a unique primitive economic cause.
+
+In March 1999 the job probability from $U$ in isolation gives $+0.016$ month. With all channels active the result is $-0.127$. Conditional allocation between $U$ and $N$ accounts for much of the reversal under the first coding.
+
+\newpage
+\subsection{A decomposition invariant to coding within a row}
+Define two players, the complete row out of unemployment $A$ and the complete row out of nonparticipation $B$. Denote their pooled complements as before. Averaging over which row moves first gives
+\begin{equation}
+ \Phi_A=\tfrac12[v(A)-v(\varnothing)+v(A\cup B)-v(B)].
+\end{equation}
+Each of the four values is invariant under a change in the internal coordinates. The larger term in absolute value is $\Phi_A$ for 191 of the 251 starts and 161 of the 188 material comparisons. The corresponding mean absolute terms across all starts are 0.218 and 0.043 month.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[clock,height=5.7cm,ylabel={Contribution in months},legend pos=north west]
+\zeroaxis
+\cchart{a}{u}{blocks}
+\addlegendentry{From U}
+\cchart{b}{n}{blocks}
+\addlegendentry{From N}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Contributions when each complete row moves together. At each date the two values sum to the signed difference in Figure 1.}
+\end{center}
+
+\noindent Why not just add the two original components? Define the interaction on $S$ by $d_S=\sum_{T\subseteq S}(-1)^{|S|-|T|}v(T)$. Inclusion--exclusion gives $v(T)=\sum_{S\subseteq T}d_S$. Under a random order each member receives $1/|S|$ of the interaction because each is equally likely to enter last. Under row grouping, every mixed interaction is split equally. With two members per row the only disagreement occurs for triples. If $D_{ab}$ sums interactions with $a$ members of $A$ and $b$ of $B$, then
+\[
+ \sum_{j\in A}\phi_j-\Phi_A=(D_{21}-D_{12})/6 .
+\]
+The largest absolute discrepancy is 0.003592 month under the main coding. It is small here. In the alternate coding with the earlier reference the distinction changes the leading origin on one date.
+
+\newpage
+\section{How much selection could remove the sign?}
+The job-finding probability for a displaced worker passing through $N$ can differ from that for a retiree, student or long-term carer in the same monthly total. Hold the $U$ row fixed. Let a marginal displaced cohort face any $N$ row within total variation $\rho$ of the observed row. Write $\tv(p,q)=\frac12\sum_j|p_j-q_j|$. The ambiguity set is separate by cohort and age. At the same birth month the two schedules use \emph{the same} row.
+
+\subsection{Sharp pointwise bounds}
+Set the value at the last interview to one in both live states, zero in employment. At each earlier date, for $N$ and next vector $h=(0,h_U,h_N)$, take
+\[
+ 1+\min_{q\in\Delta^2,\,\tv(q,P_{N\cdot,t+1})\le\rho} qh
+ \quad\text{or}\quad
+ 1+\max_{q\in\Delta^2,\,\tv(q,P_{N\cdot,t+1})\le\rho} qh .
+\]
+Here $\Delta^2$ is the probability simplex over three outcomes. For $U$ take one plus the expectation under the observed row. To maximize, move mass from the lowest reward to the highest until the budget is exhausted or all remaining mass is at a maximizer. An exchange from a less profitable pair to a more profitable feasible pair weakly improves any alternative. Reverse the ordering to minimize. Because a subsequent choice is available separately at each age and state, backward induction attains both optima.
+
+Write the resulting lower and upper starting waits as $\ell_i,u_i$. The largest contrast for a given start is
+\[
+ \sum_{i:a_i>0}a_i u_i+\sum_{i:a_i<0}a_i\ell_i .
+\]
+Exchange the two endpoints for the minimum. This step uses the \emph{net} schedule weight for overlapping cohorts. Maximizing fast and minimizing slow in isolation would implicitly give the same cohort two different laws. The displayed bound is attainable because no constraint here couples different entry dates. The finite product of the row sets is connected and the payoff is continuous, so all values between the endpoints are also feasible. A different start can require a different allocation of the same uncertainty.
+
+\newpage
+\subsection{An adversarial change and a common change}
+\begin{center}\small
+\tabfit{rrrrr}{Radius (pp)& Negative only & Includes zero & Positive only & Median width\\\midrule
+\rows exhibits/radii.tex
+}
+\captionof{table}{Sharp pointwise intervals across 251 starts. Radius is per transition from N in probability points. Width is in months. Zero means the direction cannot be made strict throughout the allowed set.}
+\end{center}
+
+A move of one tenth of one percentage point of probability mass on each relevant transition makes the interval include zero in 124 starts. The 126th ordered critical radius is bracketed by 0.101548 and 0.101555 percentage point. Monotonicity under set enlargement permits bisection. At one point, zero belongs to every interval. The construction can help early cohorts and hurt central entrants, then change direction when the weights change. Exposure to many successive transitions compounds these small adjustments.
+
+A worker might move closer to measured unemployment without a different rule for each entry group. To represent that alternative let
+\[
+ P'_{N\cdot,t}=(1-\lambda)P_{N\cdot,t}+\lambda P_{U\cdot,t}
+\]
+for all dates, schedules and ages. The number of strict reversals is 18, 16, 14 and 13 for $\lambda=0.25,0.50,0.75,1$. There is no monotone ordering of signed gaps in general. Even complete substitution need not overturn the calendar result because it changes both schedules in related ways.
+
+\subsection{Which restriction is plausible?}
+A common shift can be a better description of one administrative reclassification applied at all dates. A cohort-specific shift could reflect industry composition, local shutdowns, recalls or changing allocation of childcare. Neither sensitivity identifies an empirical distance from the published rows. In particular, the pointwise calculations permit a cohort with an arbitrarily small effect on the population. We next ask how much can change when we require explicit compensation within every observed row.
+
+\statement{Interpretation}{The small critical radius is the cost of losing a guaranteed sign under a particularly permissive class of selection rules. It is not a measurement-error estimate for the CPS.}
+
+\newpage
+\section{Forecasting a row does not validate a history}
+\subsection{A rolling test on the same vintage}
+The first comparison freezes the pooled January 1995--December 2017 matrix and contrasts it with pools ending at the preceding month. Each forecast uses only earlier dated observations in the saved vintage. Newly realised months enter subsequent forecasts. Monthly estimation errors, revised seasonal factors and release timing limit a real-time interpretation.
+
+\begin{center}\small
+\tabfit{lrrrrrr}{ & 2018--19 & 2020--21 & Later & All & RMSE & Six cells\\\midrule
+\rows exhibits/loss.tex
+}
+\captionof{table}{One-month errors in percentage points, 93 dates to September 2025. First four numeric columns give mean absolute error for $U$ to $E$. RMSE is its root mean squared error. Final column averages absolute error equally across the six U and N cells and dates.}
+\end{center}
+
+\noindent No single pool minimizes the loss in every period. The trailing twelve months perform best in the first two years, the previous month in 2020--21 and the trailing three in the last 45 months. The comparison between 1.736 and 1.779 points for the full span is small relative to the difference from the fixed rule. These are losses on a specified sequence of dates. Adjacent dates share both economic shocks and predictors.
+
+\subsection{A separate retrospective forecast protocol}
+WP03-C-H1 fixes training through December 2007. The evaluator had access to the protocol, metadata and training observations. Others in the project had already used the full vintage. On 213 origins the fixed matrix gives 4.656 points of absolute error on the next job probability from $U$, compared with 1.242 for a three-month pool. For the restricted twelve-observation wait on 203 origins the errors are 0.600 and 0.152 months. Each forecast path is frozen at origin. Its eventual target is itself a function of the realised aggregate rows.
+
+Both the three- and twelve-month pools clear the prespecified improvements of 0.5 point and 0.10 month over the fixed rule. An expanding regression with a fixed ridge penalty clears none of the four corresponding hurdles against those two pools. Its mean wait error of 0.148 month comes close to the best rolling rule. Predictability of aggregates leaves the initial status and subsequent experience of a dismissed worker unresolved.
+
+\newpage
+\section{An external restriction from displaced workers}
+\subsection{Fit a joint distribution, allowing the dates to vary}
+The January 2024 Displaced Workers Survey (DWS) provides a different outcome. BLS reports 2.578 million people aged 20 and older who lost or left a job of at least three years' tenure in 2021--23 for qualifying economic reasons. These include closures and moves, insufficient work and positions or shifts abolished. Of this group 65.7\% were employed, 16.1\% unemployed and 18.2\% outside the labour force in the survey month. The denominator of each number is the full displaced group. Whether a job had ever been found is a different question.
+
+For each of 36 loss months $m$, initial state $j$ and assignment delay $l=0,1$, form the row
+\begin{equation}
+ x_{mj}^{(l)}=e_j P_{m+l+1}\cdots P_T,\qquad
+ \mathcal H_l(J)=\operatorname{conv}\{x_{mj}^{(l)}:m\in M,\ j\in J\}.
+ \label{eq:hull}
+\end{equation}
+Here $M$ is the wave's loss window, $T$ is the survey date and an empty product leaves the state unchanged. Continuing after employment permits another loss. Each nonnegative mixture summing to one corresponds to some distribution of loss dates and initial states. Conversely, conditioning on those two variables places any such population endpoint in the hull. No distribution of dates within the loss window was imposed.
+
+Given survey shares $y$ divided by their sum, consider the two distances
+\begin{align}
+ d&=\min_{x\in\mathcal H}\tv(y,x),\\
+ \alpha&=\min\{a\in[0,1]: y=(1-a)x+a z,\ x\in\mathcal H,\ z\in\Delta^2\}.
+\end{align}
+The second asks how much has to be assigned a completely unrestricted endpoint, leaving a compliant remainder. An unrestricted exception can stand for age, a different history or another unmodelled feature. It has no immediate interpretation as the number choosing job-to-job moves.
+
+A fit is only a compatibility statement. A failure is informative about the joint assumptions. Different ages and tenure, adjustment of the monthly flows, recall and measurement error, selection of an initial status and heterogeneous hazards can each contribute. The DWS and the base flows also share the CPS system.
+
+\newpage
+\subsection{The geometry of a failed prediction}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,xmin=20,xmax=100,ymin=0,ymax=52,xtick={20,30,...,100},
+xlabel={Employed among displaced workers (\%)},ylabel={Unemployed (\%)},height=8.45cm,width=.96\linewidth]
+\addplot[blue!65,thick,fill=blue!7] table[x=e,y=u,col sep=comma]{exhibits/boundaryEU.csv};
+\addplot[sea,very thick,fill=sea!15] table[x=e,y=u,col sep=comma]{exhibits/boundaryU.csv};
+\addplot[blue,only marks,mark=*,mark size=.65pt] table[x=e,y=u,col sep=comma]{exhibits/pointsEU.csv};
+\addplot[sea,only marks,mark=*,mark size=1pt] table[x=e,y=u,col sep=comma]{exhibits/pointsU.csv};
+\addplot[coral,only marks,mark=*,mark size=2pt] table[x=e,y=u,col sep=comma]{exhibits/targets.csv};
+\addplot[coral,thick,densely dashed] coordinates {(50.1554326,16.1)(65.7,16.1)};
+\node[font=\sffamily\small,sea] at (axis cs:39.2,29){U};
+\node[font=\sffamily\small,blue] at (axis cs:70,6.2){E or U};
+\node[font=\sffamily\footnotesize,coral,anchor=south east] at (axis cs:34,14){65+};
+\node[font=\sffamily\footnotesize,coral,anchor=south] at (axis cs:55.3,17.2){55--64};
+\node[font=\sffamily\footnotesize,coral,anchor=south] at (axis cs:65.7,17.2){All 20+};
+\node[font=\sffamily\footnotesize,coral,anchor=south west] at (axis cs:74.5,17.3){25--54};
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{January 2024 reported shares (orange) against feasible mixtures for 36 loss months. Assignment at loss, unrestricted transitions thereafter. The omitted N share is the residual. The horizontal line shows one shortest adjustment for the aggregate in total variation. The geometry uses a simplex metric, not Euclidean distance in this plot.}
+\end{center}
+
+\begin{center}\footnotesize
+\tabfit{lrrrrrrrrr}{Age & 000s & E & U & N & $d_U$ & $\alpha_U$ & $d_{EU}$ & $d_{EUN}$ & $d_{U,1}$\\\midrule
+\rows exhibits/targetfit.tex
+}
+\captionof{table}{Shares and exception fractions in percent. Minimum distances in percentage points. Only the last column delays initial assignment by one month. Groups fitted separately. The N share for ages 20--24 is unavailable in the source and is not filled with a zero. Source is BLS, 29 August 2024, Table 1.}
+\end{center}
+
+\noindent The 55--64 group passes three separate checks using the ranges of E, U and N for immediate unemployment entry. It misses their joint restriction by 5.14 points. A single set of date weights must explain all three outcomes. The oldest group remains outside even the E-or-U hull but can be fitted if starting in N is allowed. These calculations give identical dated rows to age groups with very different retirement possibilities.
+
+\newpage
+\subsection{A reproducible lower bound without an optimizer}
+Choose any reward vector $r$ with components between zero and one and write $c=\max_{x\in\mathcal H}xr$. Its value is the maximum of the scores at the original finite set of endpoints. For any $x$ in the hull,
+\[
+ yr-c\leq(y-x)r\leq\sum_{i:y_i>x_i}(y_i-x_i)=\tv(y,x).
+\]
+For any mixture with an unrestricted share $a$, $yr\leq(1-a)c+a$. If $c<1$ this proves $\alpha\geq(yr-c)/(1-c)$. Equality requires a feasible mixture as well as a separating direction. In a three-outcome simplex, the largest absolute coordinate difference equals total variation, since on at least one side of a nonzero difference there is only one coordinate.
+
+\subsection{January 2024 in numbers}
+For immediate unemployment, take the first and last loss dates' endpoints $x_1,x_{36}$. Set $r=(1,w,0)^\top$ and equalize their scores with
+\[
+ w=\frac{x_{1E}-x_{36E}}{x_{36U}-x_{1U}}=0.73455245\ldots .
+\]
+A backward recursion for the reward verifies that all 36 scores are at most $c=0.61981727\ldots$. The survey gives $yr=0.77526294\ldots$. The difference of 0.15544567 is attainable. Put 69.7551\% of the losses in January 2021 and the rest in December 2023. The mixture is approximately $(0.501554,0.161,0.337446)$. Moving 15.5446 points of mass from $N$ to $E$ exactly matches the target up to displayed precision.
+
+For the exception question, put 45.3343\% of the compliant population on the first date and the remainder on the last. Allocate every exception to employment. The fraction needed is 40.8871\%, attaining the second lower bound. The two optimizations have different weights and legitimate differences in scale.
+
+\statement{Interpretation of the certificate}{We have given the model complete freedom to choose the loss dates, including concentrating them on two distant months. Even that concession cannot remove the discrepancy for immediate unemployment. The extreme dates certify a bound. They are not inferred dates of actual dismissals.}
+
+\newpage
+\subsection{Is 2024 special?}
+\begin{center}\small
+\tabfit{lrrrrrrrr}{ & &\multicolumn{3}{c}{At survey (\%)}&\multicolumn{2}{c}{Lag zero}&\multicolumn{2}{c}{Lag one}\\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Survey & 000s & E & U & N & U & E or U & U & E or U\\\midrule
+\rows exhibits/waves.tex
+}
+\captionof{table}{Adults 20 and over, prior tenure at least three years, qualifying displacement in the preceding three calendar years. Last four columns give minimum TV distances in points. Each wave permits its own date weights. BLS releases and revised survey estimates are identified in \file{historical/targets.csv} and \file{validation/targets.csv}.}
+\end{center}
+
+\noindent Allowing only $U$ at loss fails in all 13 waves, from 11.31 to 16.14 points. Allowing $E$ as an initial state admits a zero discrepancy in every January survey. A worker can change jobs without appearing unemployed on a monthly observation. In February 2000 the extra interval after December leaves a 0.735 point miss. Delaying the assigned initial status by one month removes this last discrepancy for the two-state model. An unrestricted $E,U,N$ start with that delay fits January surveys mechanically. A December loss can be assigned directly to the desired interview state.
+
+Reported shares sometimes sum to 99.9 or 100.1. For each wave divide by the printed total to define a point. A conservative allowance for any nearest-tenth rounding of three shares subtracts 0.05 point plus the largest shift from normalization. The immediate-$U$ discrepancies still exceed 11.19 points. Where a two-state lag-zero fit is exact we also check each vertex of the rounding box intersected with the simplex. All fit there, hence their convex hull fits.
+
+The calculations treat reported levels as fixed inputs. These allowances address display precision. They do not capture the survey design, revisions to the rates or uncertainty about recall. Adjacent waves also cover overlapping loss years. We make no sampling-based claim that a population model has been statistically rejected.
+
+\newpage
+\section{Who returned to work and later left?}
+A different use of the February 1998 survey rules out several easy explanations. Hipple (1999, Tables 5 and 9) examines losses from January 1995 to December 1996. Even the most recent loss precedes the interview by fourteen months. We could recover this two-year selection. The original comparable three-year estimate remains missing from the panel above.
+
+\subsection{Reconcile the two margins}
+Table 9 puts 82.5\% of 2,238 thousand displaced workers in employment, 5.1\% in $U$ and 12.4\% in $N$. Table 5 reports 1,923 thousand who had found a new job, including 1,804 thousand currently in $E$, 51 in $U$ and 69 in $N$, all in thousands. The components add to one thousand more than the reported total. Intersecting the rounding intervals for $U+N$ and for total less $E$ gives 119--120 thousand who found work and were no longer employed. For the group reporting fewer than five weeks without work the corresponding count is 33--34 thousand.
+
+Under nearest-thousand counts and nearest-tenth shares, Table 9 implies at least 1,844.819 thousand currently employed. This exceeds the highest compatible count in the other table by more than 40.3 thousand. Missing reports of weeks, coverage and what qualifies as finding a new job can all matter. Assigning all people missing from Table 5 to never having worked again would contradict the two tables under common coverage.
+
+If the $U,N$ rows in Table 5 nest inside the corresponding Table 9 cells, the fraction of those out of work at interview who had previously returned is at least
+\[
+ \frac{119}{0.1755\times2{,}238.5}=0.302909\ldots .
+\]
+At least 87.766\% then had some employment including the survey month. These are conditional nesting bounds.
+
+\subsection{No rescue through direct entry alone}
+Even allowing all three initial states, assignment at loss yields at most 75.770\% in $E$ or $U$ by interview. The separating score $(1,1,0)$ is maximized at $E$ in December 1996. The published 87.6\% misses by 11.83 points. One month of delay still leaves over ten points. Losing access to a very recent displacement limits the role of initial status. Differences in population and period preclude an isolated causal effect of the delay.
+
+\newpage
+\section{Two missing months and a strong timing restriction}
+\subsection{A fourteenth wave}
+The January 2026 survey covers qualifying 2023--25 losses. BLS (27 August 2026, Table 1) reports 3.324 million displaced workers aged 20 or older with at least three years of prior tenure. Shares of 66.1, 18.3 and 15.7 percent sum to 100.1. Normalization gives 66.034\% in employment, outside the interval rounding to 66.1. We use both the scaled point and the entire nearest-tenth set, a triangle with vertices subtracting 0.05 percentage point from two printed shares.
+
+The gross flows for October and November 2025 are missing. Initially leave both matrices completely free. Write $D,J$ for the observed December and January matrices. Let $b,c$ denote the masses first assigned $U$ in December and January. Let $w$ be the November state masses of everyone assigned by November. The target must satisfy
+\begin{equation}
+ y=(wD+b e_U)J+c e_U,\quad w\I+b+c=1,\qquad w,b,c\geq0 .
+\end{equation}
+At lag zero $c=0$ and $b$ is the December loss share. At lag one $c$ is that share. The two clocks imply disjoint ranges.
+
+\begin{center}\small
+\tabfit{rlrrr}{Lag & Target & December min. & December max. & Least peak\\\midrule
+\rows exhibits/concentration.tex
+}
+\captionof{table}{Sharp percentage shares of losses. Least peak minimizes the largest weight of any single loss month. Earlier transitions remain common across all cohorts.}
+\end{center}
+
+\noindent For a cap $k$ per month, let $m=34-l$ count losses leading to assignment before November, with $l$ the delay. The extra restrictions $b,c\leq k$, $w_E+w_N\leq mk$ and $w\I\leq(m+1)k$ suffice. Put $\min(k,w_U)$ into unemployment in November and spread the rest of $w$ uniformly over the earlier dates. Choose every November row equal to the residual composition where needed. The common matrix implements it irrespective of earlier states. Twice the uniform cap, $2/36$, fails both clocks. For lag one the nearest rounding-set miss is just 0.052 point, vulnerable to measurement error.
+
+\newpage
+\subsection{The smallest missing-row adjustment}
+Now limit each missing row to a common TV radius $r$ about its counterpart in $B$, the matrix pooling observed September and December flows by origin. The two missing matrices can differ. This section concerns immediate assignment to $U$ and the \emph{scaled point} only. It gives an exact refinement suggested by a first numerical reconstruction. Let $e,u,n$ be the rows of $DJ$ and $q$ the U row of $J$. Solve
+\[
+ y=\alpha e+\beta u+(1-\alpha-\beta)q .
+\]
+The smallest feasible radius can be expressed with these weights as
+\begin{equation}
+ r_* = 1-B_{UE}-\sqrt{\frac{\beta}{\alpha+\beta}}=0.22829349\ldots .
+ \label{eq:break}
+\end{equation}
+
+\begin{proof}[Attainment and necessity for these data]
+At $r_*$ assign mass $\alpha+\beta$ to September and the rest to December 2025. With $s=1-B_{UE}-r_*$ choose the $U$ row $(1-s,s,0)$ in each missing month. In November let those already employed remain so. The other rows can take their reference values. The September group then reaches November with shares $(1-s^2,s^2,0)$, giving the stated target after $D,J$ and the December entrants.
+
+For the converse take the column
+$f=((q_U-y_U)/(y_E-q_E),1,0)^\top$. It gives $yf=qf$ and $ef>uf>nf$. A backward check with rational arithmetic bounds each earlier cohort separately. At the upper radius bracket every date except September and December scores strictly below $yf$. Close to the bound the ordering of continuation rewards makes it optimal for $U$ to move mass from $N$ and then from $U$ into $E$. The maximum September score is $ef-(1-B_{UE}-r)^2(ef-uf)$, strictly increasing to $yf$. Smaller balls are nested. December alone gives $q\ne y$. At equality only the two indicated dates remain and the mixture is unique. The finite inequalities and the active range are checked by \file{persistence/review/certificate.py}.
+\end{proof}
+
+The required weights are 77.376\% and 22.624\%. They are properties of the frontier of a particular model. They are not estimates of when people lost work. As a scale check, hiding each October and November in 1995--2024 yields a largest row deviation of 6.065 points from the corresponding interpolation. This historical exercise imposes no credible upper bound for 2025.
+
+\newpage
+\section{Keep every rate, change who gets the job}
+\subsection{A five-state construction}
+The earlier selection stress allowed the small incoming group to depart from the reference rate. A harder test preserves even the aggregate row exactly. Construct a closed reference population $w_t=w_{t-1}P_t$ starting with the normalized origin counts for January 1995. The measured endpoints of successive tables need not coincide with the next measured origins. Their largest TV difference is below 0.109 point. The largest discrepancy between the propagated and measured endpoint is below 0.383 point. The maintained objects are the dated conditional rows. We do not claim to reproduce the entire sequence of measured stock levels.
+
+For each current nonemployment status $j$, let $R$ mean employed last month and $O$ mean otherwise. Define
+\[
+ r=\Pr(R\mid j_t)=\frac{w_{E,t-1}P_{Ej,t}}{w_{j,t}},\qquad
+ p=P_{jE,t+1},\qquad a=\Pr(R,E_{t+1}\mid j_t).
+\]
+Two given margins imply the exact range $L=\max(0,r+p-1)\leq a\leq U^*=\min(r,p)$. For $\theta\in[-1,1]$ take
+\begin{equation}
+ a=(1-|\theta|)rp+|\theta|
+ \begin{cases}U^*&\theta\geq0,\\ L&\theta<0.\end{cases}
+ \qquad h_R=a/r,\qquad h_O=(p-a)/(1-r).
+ \label{eq:theta}
+\end{equation}
+All relevant shares are interior. Give each group its indicated employment probability. Divide the remaining probability between $U$ and $N$ using the original conditional split. Keep the $E$ row unchanged. The states are $E,UR,NR,UO,NO$. Transitions from work to nonemployment enter $R$. All continued nonemployment enters $O$.
+
+\begin{prop}[Observational equivalence in the one-step rows]
+Every dated choice in equation~\eqref{eq:theta}, including different choices by origin, preserves the three-state conditional transition matrix of the propagated population at every date.
+\end{prop}
+\begin{proof}
+The mixture $rh_R+(1-r)h_O=p$ preserves the job probability. Proportional division of the residual preserves each of the other two cells. The next recent share comes solely from the unchanged employment row. Induction preserves both the reference masses and the reverse shares used at the next date.
+\end{proof}
+
+\newpage
+\subsection{How much reverses under one common rule?}
+An entrant displaced from employment arrives in $UR$. After a first unsuccessful transition the person has type $O$ until a job is found. At $\theta=0$ this construction reduces to the three-state calculation. At positive $\theta$ recent workers receive more of the available jobs. Longer spells can consequently face worse prospects. Only the first of these two changes favours a fresh entrant conditional on reaching the relevant observation.
+
+\begin{center}\small
+\tabfit{rrrrrrrr}{ & \multicolumn{2}{c}{Median wait}& &\multicolumn{3}{c}{Counts of starts}& Min. peak\\
+\cmidrule(lr){2-3}\cmidrule(lr){5-7}
+$\theta$ & Slow & Fast & Ties & Reverse & $>0.10$ & Shift & gap (pp)\\\midrule
+\rows exhibits/reversals.tex
+}
+\captionof{table}{One parameter for every date and both origins. Reversals are measured against the first-order calculation. The sixth column counts reversals ending more than 0.10 month on the opposite side of zero. Shift counts changes of at least 0.10 regardless of direction. Grid tolerance is $10^{-9}$. Medians are taken separately.\label{tab:flip}}
+\end{center}
+
+\noindent At $+1$, 23 gaps vanish because every affected entrant in those windows gets work on the first transition. A tie differs from a reversal. Restricting attention to endpoints would miss many changes. A search over the continuous rule finds 106 starts which can each change sign and at most 86 which can change together. The latter is attained near $\theta=0.98773$. Four gaps cross zero twice in the positive interior. For a strict reversal to an opposite gap above 0.10 month in magnitude the two counts are 35 and 33.
+
+Initializing the reference population at equal shares still gives 24 and 73 endpoint reversals. Reinitializing from each separate monthly table gives 24 and 70. This local version need not represent a single population. If the entrant is instead sampled anonymously from $U$, mixing recent and other workers, the linked calculation gives 4 and 54. The initial-status assumption carries real weight even after conditioning on unemployment.
+
+\newpage
+\subsection{How to distinguish a grid result from a bound}
+On either side of zero let $x=|\theta|$. Every transition row is affine in $x$. With 59 transitions left a wait is a polynomial of degree at most 59. A coarse grid can skip two nearby crossings. We therefore compute the entire curve through its coefficients in the Bernstein basis. In a backward recursion with $d$ transitions remaining let $B^{(d)}_i$ denote the two live values' coefficient at index $i$, with the calendar date suppressed. Starting with $B^{(0)}_0=\I$,
+\begin{equation}
+ B^{(d)}_i=\I+\frac{d-i}{d}Q_0 B^{(d-1)}_i+
+ \frac{i}{d}Q_{\mathrm{edge}} B^{(d-1)}_{i-1}.
+ \label{eq:bern}
+\end{equation}
+A term with zero multiplier is omitted. Here $Q_0,Q_{\mathrm{edge}}$ are the live matrices on the two ends of the signed half, at the current decision. The continuation advances one calendar month. Use the recent row at the initial decision for the entrant. Equation~\eqref{eq:bern} follows by multiplying degree $d-1$ basis functions by $(1-x)$ and $x$, respectively. Constant one has every coefficient equal to one.
+
+\subsection{Numerical certification}
+The coefficients bound all values because the nonnegative basis sums to one. Repeated subdivision at the midpoint tightens those bounds. Strict first-difference signs and opposite endpoint values certify a unique crossing. Exact endpoint contacts are recorded separately. The recursion starts from rational rates, brackets probabilities on a $10^{-24}$ grid and rounds each operation outward. Negative weights reverse the endpoints. The saved coefficients' common denominator after weighting is $60\times10^{24}$. We stop on an unresolved crossing at depth 35.
+
+For the tolerance comparison two pairs of crossing intervals overlapped near $+1$ in a first sweep. We retained that failure. For each cluster an upper bound counts entries before exits and then applies the known net change. A value attained between clusters supplies a lower bound for the maximum simultaneous count. A separate implementation converts a backward recursion in ordinary powers, using forty-digit decimal arithmetic. Its agreement supports the implementation. The outward bounds carry the certification.
+
+\statement{Two orders of choice}{Counting all $s$ for which some $\theta$ changes the sign gives 106. Choosing one $\theta$ first and counting the most signs it can change gives 86. Treating each start separately grants the analyst extra information.}
+
+\newpage
+\subsection{Does memory repair the survey fit?}
+Optimize a single $\theta$ against the largest status discrepancy across the thirteen complete waves. Each wave keeps its own unknown date mixture. Write $D_w(\theta)$ for its minimum TV error and solve
+\[
+ \min_{\theta\in[-1,1]}\max_w D_w(\theta).
+\]
+For a candidate parameter, attainable mixtures bound the minimum from above. On an interval use a separating score for any one wave and propagate the largest reachable reward backward, relaxing the common parameter to separate choices within that interval by date and state. This enlargement raises attainable rewards, thereby giving a conservative lower bound on the discrepancy. Subdivide only if an interval could improve the candidate. Detailed mixtures and leave-one-wave fits are in \file{persistence/pooled.csv} and \file{mixtures.csv} in the same folder.
+
+With $UR$ entry the minimum largest error lies between 5.90267 and 5.90274 points. Allowing for rounding still leaves a lower bound of 5.85267. The feasible parameter near $+0.460$ assigns the January 2010 target's entire loss mass to September and December 2009. Leaving out January 2010 reduces the minimax discrepancy to about 3.42 points. Allowing direct employment at loss brings the all-wave error to 0.06701--0.06711 point. Omitting either February 2000 or January 2010 then permits an exact fit to the remaining waves. Ordinary measurement uncertainty could dominate so small a gap.
+
+\subsection{A test of histories beyond the fitted moments}
+Kudlyak and Lange (2018, Table 3.1, printed p.~35) give job-finding rates for 18 three-month histories ending in nonemployment. Take the 1994--2016 column and allow half a percentage point on each side for printing. With common date weights within a group, a single prediction for the group must miss one extreme by at least half the range less that allowance. For current $N$ the range is 2--39\%, a residual of at least 18 points.
+
+Splitting by employment last month still requires at least 11 points. Keeping the exact last status gives seven. Keeping employment indicators at the two prior dates gives four. These last two partitions are not nested. The observed table is a weighted linked CPS history sample. Its relationship to the adjusted gross flows needs testing in its own right.
+
+\newpage
+\subsection{Can different calendar weights save the simple rule?}
+A group observed mainly in a strong month can have a high reported job-finding rate even if its members face the very same law as everyone else at each date. We therefore give each published history its own most favourable date. Extend the comparison to 278 current months between December 1993 and January 2017, permitting a buffer around the published window. This deliberately generous check crosses the redesign boundary and uses a separate initialization.
+
+Suppose a stratum accounts for share $s_t$ of a given current status and the total chance of a job in that status is $p_t$. Even giving every available job to this stratum can supply at most
+\[
+ \min(1,p_t/s_t).
+\]
+For $E$--$U$--$N$ the reported rate is 25\%. The maintained model treats everyone now outside the labour force and without a job last month alike. The best monthly rate for that whole stratum is 6.120\% in August 2001. No reweighting of dates closes this discrepancy. To check how much error the argument tolerates, allow both $p_t$ to rise and $s_t$ to fall by a common absolute amount $\delta$. For a desired lower edge $h=0.245$ a necessary condition is
+\[
+ \delta\ \geq\ \min_t\frac{(h s_t-p_t)_+}{1+h}.
+\]
+This is 13.82 points for this example. Using the exact last status removes this particular failure. The $E$--$N$--$N$ history still misses by at least 10.24 points under that richer rule.
+
+\subsection{What this rules out}
+An observed linked history contains information about the allocation of jobs that the two margins in equation~\eqref{eq:theta} cannot supply. The calculation challenges the equality of risks within the specified strata if the two sources are transportable. The margins differ in matching, sample definition, weighting and seasonal treatment. Errors in the joint measurement system can also break that equality. None of these tests licenses interpretation of the high-$\theta$ examples as fitted descriptions of actual workers.
+
+\statement{Role of the counterexample}{The family answers a logical question about what a table of paired transitions can establish. It fails as a comprehensive model of the longer histories. Keeping both results matters when interpreting the peak experiment that follows.}
+
+\newpage
+\section{When can the peak ordering reverse?}
+\subsection{One constant rule}
+Let $G^{\max}_s(\theta)$ denote the difference between the maximum fast and maximum slow stocks. Table~\ref{tab:flip} shows positive minima on the coarse grid. A positive value at nine parameters cannot establish positivity between them.
+
+A uniform lower bound is available. For any given nonemployment path the chance of surviving the first step declines weakly with $\theta$, since a new $UR$ entrant has a higher chance of work. All subsequent nonemployment factors rise weakly because this entrant has become type $O$. On a cell $[a,b]$ a lower envelope uses $b$ on the first step and $a$ thereafter. Interchange the endpoints to bound survival from above. Sum the inequalities over paths and cohorts. A lower bound for the fast maximum minus an upper bound for the slow maximum applies even if the peak dates differ.
+
+A cover of 243 cells, after evaluating 484 cells, gives a strictly positive minimum. Combining this with an attainable pair of paths yields the outward interval
+\[
+ 4.5860\pp\ \leq\ \min_{s,\theta}100G^{\max}_s(\theta)\ \leq\ 4.5961\pp .
+\]
+The upper example starts in November 2004. The peaks occur in October 2007 under compression and October 2009 under slow entry. This is much smaller than the first-order minimum of 27.008 points, yet the sign survives the entire family with a common parameter.
+
+\subsection{Allow the same rule to change with the calendar}
+Assign $\theta=+1$ on exactly the twelve current months from which newly displaced fast entrants make their first transitions and $-1$ on every other date. Apply this one calendar to both schedules and to the reference population. Repositioning it separately for each start yields 251 negative gaps. Their magnitudes run from 4.46 to 13.40 points. Fix the positive block instead at the dates of the first, middle or last comparison and the reversal counts become 2, 4 and 2.
+
+The distinction is essential. A damaging sequence of conditions can be selected for each proposed rollout. No single sequence in that example defeats the peak ordering for every rollout. The next question is how far a rule must depart from conditional independence before \emph{even one} reversal becomes feasible.
+
+\newpage
+\subsection{A threshold with a defined unit}
+Let $\Theta_b$ consist of calendars with $|\theta_{jt}|\le b$ in equation~\eqref{eq:theta}. Allow two classes. The \emph{separate} class permits a different choice for $U$ and $N$ each month. The \emph{common} class requires the two to coincide within each month. Each calendar applies to both release schedules, all their entry cohorts and the background population. For a margin $m\ge0$ in fractions of the complete displaced cohort define
+\begin{equation}
+ b_m=\inf\{ b : \exists\,s,\ \theta\in\Theta_b,\quad
+       G^{\max}_s(\theta)<-m\}.
+ \label{eq:inf}
+\end{equation}
+The strict event need not hold at its infimum. A budget of 0.6 allows up to 60 percent of the distance from independence to the relevant feasible overlap endpoint at each decision. It has no direct interpretation in jobs, percentage points of a job-finding rate or the speed of technological adoption.
+
+\begin{center}\small
+\tabfit{lrrrr}{Control & Margin (pp)& Lower & Upper & Witness start\\\midrule
+\rows exhibits/limits.tex
+}
+\captionof{table}{Certified bounds on the smallest budget allowing a peak reversal at some start. Lower endpoints exclude the event throughout the admissible set. Upper endpoints have a verified strict example. Bounds rounded outwards.}
+\end{center}
+
+The separate control class contains the common class. Its lower thresholds are consistent with this nesting. The strict reversal examples in the two classes have different timing. For May 2015 the fast peak occurs in April 2018, the slow peak in April 2020. For January 2005 the dates are December 2007 and December 2009.
+
+One upper example for a common control clears zero by less than $10^{-9}$ of the displaced group. It would count as a tie under the earlier grid convention. We therefore report strict inequalities, a separate one-point requirement and independent bracketing for both sides of the old numerical tolerance. Only the first two are displayed above. Computational precision concerns the chosen numbers and equations. It cannot compensate for a weak empirical case for the required calendar.
+
+\newpage
+\subsection{Proof strategy for the lower endpoints}
+The complete finite proof and integer certificates are in \file{adverse/proof.md}, \file{cover.csv} and \file{threshold.csv} in that directory. We describe the separation that makes the calculation possible. Normalize arrivals on each active date to one. At the end multiply the fast stock by five and divide both stocks by sixty. With $x$ denoting two older survivor masses, every dated step before age truncation has the form
+\[
+ T_t(x)=c\,v_{R,t}+x_U v_{U,t}+x_N v_{N,t}.
+\]
+Here $c\in\{0,1\}$ is today's entry and $v$ contains the live components of each applicable row. The $R$ row is for a new $UR$ worker. The other rows apply after a previous nonemployment observation. Holding future decisions fixed, an increase in the initial state of nonnegative mass $q$ cannot decrease later coordinates or add more than $q$ to any later total.
+
+No one ages out before the last slow arrival. After each release ends its stock cannot increase. Evaluate the fast stock at its last arrival, offset 35, to lower-bound its maximum. For slow dates before 35 separate upper bounds on their stock and a lower bound at fast date 35 suffice on these data. For later dates there is a much tighter relation.
+
+Let $D$ be survivors at 35 from slow offsets 0--23 and $F$ those from 24--34, excluding the fresh entrant. The latter vector is \emph{identical} in both schedules in unscaled arrival units. Write $V(x)$ for the largest unscaled slow stock attainable between 35 and 59 from older vector $x$ at 35, including the new unit at 35. A lower bound in unscaled units is
+\[
+ B(D,F)=5(1+\|F\|_1)-V(D+F).
+\]
+For a fixed continuation and date the slow stock is affine with each slope between zero and one. Its maximum is convex, nondecreasing and one-Lipschitz in the one-norm. Consequently $B$ is jointly concave on nonnegative masses, decreasing weakly in $D$ and increasing in $F$. Adding $q$ units to the shared stock raises the bound by at least $4q$. This sign difference allows safe enlargement of $D$ and reduction of $F$ for the lower certificate. A separate attainable example is necessary for the upper endpoint.
+
+\newpage
+\subsection{Retaining the shared decisions}
+On each half of the control range the transition is affine in its control for fixed incoming state. At a given date the mass out of current $U$ still waiting next month is
+\[
+ c(1-a/r)+x_U\big[1-(p-a)/(1-r)\big].
+\]
+Its slope in the overlap $a$ equals $x_U/(1-r)-c/r$. The conditional destination split is fixed. With separate controls both surviving coordinates for this origin thus reach a bound at the same choice. There is no new $N$ arrival. For the old $N$ mass positive controls increase survival. These observations give coordinatewise upper and lower paths when a single component is being bounded.
+
+In offsets 24--34 the two schedules share decisions. For $D$ all workers are older. If $F_U\leq(1-r)/r$, raising the $U$ control helps enlarge $D$ while reducing $F$. When the inequality cannot be certified, retain all three $U$ choices $-b,0,b$ in the bound. Keep both $N$ endpoints. At partially specified paths, prune only if relaxing all remaining choices separately already proves the required inequality. The independent check also evaluates all $2^{11}$ remaining $N$ patterns at the limiting separate-control dates under its verified $U$ restriction.
+
+With a common decision for both origins the two coordinates can instead move in opposite directions. Keep an upper convex frontier whose convex combinations weakly dominate every reachable vector coordinatewise. For a lower frontier reverse that relation. Start from zero. For each retained vertex evaluate $-b,0,b$. Monotonicity for fixed controls and affine interpolation for fixed state preserve the envelope property. Remove dominated points and trim the inappropriate side of the two-dimensional convex hull by exact determinant signs. Apply directed outward rounding after the exact comparison. Concavity of $B$ then permits its lower bound to be checked at pairs of retained frontier points.
+
+\statement{A shortcut that fails}{The original difference of two maxima need not have its minimum at endpoint controls. The separate review constructs a finite example with positive values at both endpoints and zero control, yet a negative value at $28/33$ where two fast dates tie. We use a fixed reference date for the lower bound and check the full paths for each upper example.}
+
+\newpage
+\subsection{How much must the allocation of jobs change?}
+At the one-point budget with separate controls, the recent group's monthly chance of reaching work from $U$ in the constructed example ranges from 6.74 to 73.86 percent. The corresponding chance in the aggregate unemployment row ranges from 18.17 to 31.05 percent. To compare calendars, define the volume of jobs shifted using the current nonemployment origin shares $w_{jt}$. In each origin the two history groups have exactly offsetting probability mass changes. The fraction of all job arrivals from nonemployment reassigned is
+\begin{equation}
+ R_t=\frac{\sum_{j=U,N}w_{jt}|a_{jt}-r_{jt}p_{jt}|}
+ {\sum_{j=U,N}w_{jt}p_{jt}} .
+\end{equation}
+Count a shifted job once. Summing the absolute changes in both groups without division by two would double count it. Across 59 decisions the median value is 46.69\% in the separate one-point example. In the common example it is 9.61\%, with a maximum of 72.18\%. Minimizing the maximum permitted movement toward an endpoint can require more reallocations in total.
+
+\subsection{Move beyond the worst date}
+Holding the decisions at their original calendar dates, with zero controls outside, each just-sufficient example crosses its required margin for only one of 251 starts. Aligning the one-point patterns separately with each release gives 32 negative gaps with separate controls and 15 with common controls. Only one per class clears the full point. The endpoint calculation is a worst case by construction.
+
+The 2009 and 2020 peak dates suggested an additional exclusion after seeing them. Restrict the set to the 158 starts whose 60 release months avoid 2008, 2009 and 2020. The one-point infimum rises to roughly 0.63450 and 0.82120 respectively. In the common-control example starting in January 2010 the slow peak is in November 2014, one observation before the last slow arrival. Substituting the last date for the maximum could change the answer.
+
+\minor{The exclusion concerns release dates. It does not purge every follow-up period of recession exposure. We retain the primary all-start results, including the adverse cases. See \file{adverse/calendar-note.md} and \file{adverse/exclusion-result.csv}.}
+
+\newpage
+\section{What would identify a cost of speed?}
+\subsection{A disagreement that can be tested}
+For a fixed set of displaced workers index the exposure to other searchers by a market-specific schedule $D$. Write $V_{s+i}(D)$ for the expected restricted wait of the same entrant in each potential market and $D_0$ for an unchanged opportunity path. Add and subtract two reference sums to obtain the exact identity
+\begin{align}
+ L_f-L_s
+ &=\sum_i (d_i^f-d_i^s)V_{s+i}(D_0)\\
+ &\quad+\sum_i d_i^f[V_{s+i}(D_f)-V_{s+i}(D_0)]\nonumber\\
+ &\quad-\sum_i d_i^s[V_{s+i}(D_s)-V_{s+i}(D_0)].\nonumber
+\end{align}
+The first term is the calendar benchmark. The two response terms can embody congestion, vacancy creation, substitution across job applicants or an improved matching service. The decomposition requires a common definition of the workers. If adoption changes which tasks survive and who is displaced, the identity for a fixed group must be supplemented with a composition term. Neither changing the calendar weights nor improving the fit of a population row identifies that term.
+
+\subsection{Design of a discriminating comparison}
+Consider cohorts entering the same commuting zone and occupation in the same month. A feasible design would randomize programme start slots across otherwise equivalent applicants in multiple markets and vary the fraction offered earlier slots by market. Observe all eligible workers before invitations. Retain no-shows and rejected applicants. Measure new verified employment, hours, earnings and repeat separation at fixed intervals. Link vacancies, employer responses and training slots. Follow searchers outside the programme in the affected markets.
+
+At fixed calendars, improved outcomes for invitees coupled with losses for other searchers would be consistent with reordering an existing queue. More durable starts across both groups alongside additional vacancies would favour expansion. Employer anticipation, leakage between commuting zones and exits from the survey can invalidate this contrast. Random slot allocation alone identifies an offer effect under its actual saturation. It does not identify a shift in total job destruction or an effect of AI adoption. Those require a separate source of variation.
+
+\newpage
+\subsection{Where selection and feedback enter}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,
+  bx/.style={draw=sea!50,fill=fog,rounded corners=3pt,text=ink,align=center,font=\sffamily\small,minimum height=.98cm,text width=3.55cm},
+  obs/.style={bx,draw=blue!50,fill=blue!5}, ar/.style={-Stealth,slate,thin}]
+\node[bx] (d) at (0,0) {Prior demand and\\expected technology};
+\node[bx] (l) at (5,0) {Loss dates and\\affected workers};
+\node[bx] (c) at (10,0) {Other searchers\\and available places};
+\node[bx] (h) at (0,-2.1) {Work history, care\\and attachment};
+\node[bx] (v) at (5,-2.1) {Vacancies, applications\\and matching};
+\node[bx] (j) at (10,-2.1) {First job, hours and\\subsequent loss};
+\node[obs] (s) at (0,-4.2) {Continued response\\and status reporting};
+\node[obs] (y) at (5,-4.2) {Recorded employment\\history};
+\node[obs] (n) at (10,-4.2) {Later labour demand\\and search};
+\draw[ar] (d)--(l);\draw[ar] (l)--(c);\draw[ar] (d)--(v);
+\draw[ar] (l)--(v);\draw[ar] (c)--(v);\draw[ar] (h)--(v);
+\draw[ar] (h)--(s);\draw[ar] (v)--(j);\draw[ar] (s)--(y);
+\draw[ar] (j)--(y);\draw[ar] (j)--(n);
+\end{tikzpicture}
+\captionof{figure}{Timing of selected pathways. Prior demand can influence adoption and recruitment together. Labour demand in a later period feeds subsequent vacancies. Conditioning on continued response or realised vacancies can change the estimand. Arrows are candidate mechanisms.}
+\end{center}
+
+In an observational version, announced closures may prompt the best connected workers to leave early. Matching on realised employment after the announcement strips out part of the adjustment. A regional demand shock may cause both dismissals and a hiring freeze. Dating exposure by a public model release can misdate private adoption. These issues call for pre-announcement histories, several pre-periods, independent administrative outcomes, market-level treatment variation and explicit treatment of moves. The nine monthly series used here contain none of the employer identifiers needed for that design.
+
+\subsection{What can travel across borders?}
+The stock identity and the decomposition travel when states and time definitions do. The US hazard paths do not establish a benchmark for informal work, short jobs missed between interviews, migration or the treatment of nonparticipants elsewhere. In the companion quarterly study WP03-Q, the timing of entry can change the sign even on a common US source. Contrasting South African, European and city histories then requires explicit handling of missing quarters, population definitions and the frequency of observation. No welfare ordering of countries follows from these contrasts.
+
+\newpage
+\section{Conclusion}
+A higher peak and a longer average wait are different propositions. In a stationary linear market the average effect of compression is exactly zero with equal follow-up. In a dated linear market a common-midpoint comparison removes a trend, leaving a precisely weighted sum of changes in the slope of expected waiting. On the US calendar the mean contrast takes both signs. A five-year reporting cutoff would conceal all 145 negative completed comparisons.
+
+Most of the first-order contrasts receive a larger contribution in absolute value from the transitions out of unemployment than from those out of nonparticipation. Which one rate deserves the most credit depends on how we specify the intervention. And the aggregate transitions fail to reproduce the status of long-tenured displaced workers under immediate unemployment entry. A change to the initial condition can rescue many fits, at the cost of very broad freedom over initial states and dates.
+
+The sharpest distinction is between the statistical record and the assumptions required to follow people. The same aggregate conditional rows accommodate many histories. In the specified family one fixed rule can reverse 86 of the 251 waiting comparisons at once. The peak survives a common, constant history rule. A sufficiently large, well-timed shift between people inside the measured states can reverse it. This is a threshold for a logical counterexample within a fixed model and dataset. It has no interpretation as a global critical rate of automation.
+
+For planning purposes the case for temporary capacity can exist even when the case for slowing adoption is weak. Extra staff for a peak, income support for a prolonged spell and restrictions on the rate of technological deployment have different costs and different beneficiaries. To rank those decisions one must observe the gains from the technology, effects on other searchers and employer responses. The calendar result is a benchmark against which those additional effects can be measured.
+
+\statement{What would change this assessment?}{Linked histories with actual loss dates, verified direct moves and repeated employment could sharply limit the feasible reallocations. Credible variation in how many other workers arrive in a market could reveal genuine congestion or expansion. An identified link from deployment to the timing and composition of dismissals would permit a separate technological counterfactual.}
+\minor{Links\quad \href{\gitroot/tree/main/studies/wp03-speed/calendar}{Current archive}\quad
+\href{\gitroot/tree/main/studies/wp03-speed/holdout}{Forecast protocol}\quad
+\href{\gitroot/tree/main/studies/wp03-speed/quarterly}{Quarterly evidence}\quad
+\href{\gitroot/tree/main/studies/wp03-speed/stopping}{Training capacity}}
+
+\newpage
+\appendix
+\section{Data, protocols and reproducibility}
+\record{A1\quad Inputs.}{Source calendar in \file{data/flows.csv}. All nine FRED series identifiers, units, update times, sources and date ranges appear in \file{data/manifest.csv}. Overlapping transcriptions required agreement. The BLS recent-month release dated 4 December 2026 agrees on the nine November cells. The 1994 redesign motivates the primary start. We preserve the 2025 interruption. No individually identifying information enters this calculation.}
+\record{A2\quad Sequence.}{The first protocol, \file{design.md}, identified the main outcome, clocks and initial forecast design after inspecting definitions and two early series. It precedes the main calculation. The $N$-row sensitivity followed review of the exit definition. Survey checks, memory rules and the mechanism decomposition were successive research questions informed by prior outputs. Each technical folder records the information available when the question was chosen. The common margin and exclusion tests have separate records. These are internal commitments. We claim no external registration.}
+\record{A3\quad Repetition.}{From this chapter run \file{python3 -B replay.py} then \file{sh build-paper.sh}. The first verifies inputs, runs the nested tests, checks the review calculations and compares 23 exhibit files. The second rebuilds the PDF with the shared series preamble. H1 has its own command and archives. The full study uses Python's standard library with assertions. PDF generation needs pdf\LaTeX{} with PGFPlots. Deterministic schedules and bounds need no pseudo-random seed.}
+\record{A4\quad Dependence and uncertainty.}{The 45,180 cases are $251\times 3$ lengths $\times 3$ placements $\times 4$ observation limits $\times 5$ rules. The eight measured outcomes describe the same cases. The selection intervals, rounding checks and adverse thresholds condition on the source values. They do not propagate household survey sampling variability. Comparisons of overlapping windows, waves and forecast horizons are descriptive. Power, size and correction across tests would require a specified repeated-sampling design.}
+\record{A5\quad Review.}{The first backward calculation checked 2,259 primary cells and 16 score rows. A separate attribution review checked 21,430 fields and changed the interpretation of the leading rate. A further implementation checked all 1,004 adverse lower-cover signs and 2,008 path applications. These are internal AI-assisted checks on shared inputs. The critique record distinguishes blind reconstruction from challenges added after comparison. External human verification remains open.}
+
+\newpage
+\section{Sources and comparison literature}
+\minor{The local source registers contain exact retrieval records and links to historical estimates. Titles below identify the version or contribution used. Several entries are working papers. Journal and working-paper versions of the same result supply one piece of evidence.}
+
+\record{BLS\quad Current Population Survey.}{US Bureau of Labor Statistics, \href{https://www.bls.gov/cps/cps_flows.htm}{research series on labour force status flows}, definitions and rotation. \href{https://www.bls.gov/web/empsit/cps_flows_recent.htm}{Recent months}, November 2026 check. Access via FRED, Federal Reserve Bank of St.\ Louis, 14 December 2026. Sources in the chapter's manifest.}
+\record{BLS\quad Worker displacement.}{\href{https://www.bls.gov/news.release/archives/disp_08292024.htm}{29 August 2024} and \href{https://www.bls.gov/news.release/archives/disp_08272026.htm}{27 August 2026}, Table 1 and technical notes. Earlier waves and page locations in \file{historical/targets.csv}. Revised 2000 and 2002 controls. The 2016 HTML note repeats old loss dates. The Table 1 note and Census supplement documentation, Attachment 7, PESD1, support 2013--15. See \file{historical/ledger.md}.}
+\record{Hipple, S. (1999).}{\href{https://www.bls.gov/opub/mlr/1999/07/art2full.pdf}{Worker displacement in the mid-1990s}. \emph{Monthly Labor Review}, July, Tables 5 and 9, pp.~20 and 25. Selected loss years.}
+\record{Cline, A. and B. Kaymak (2026).}{\href{https://doi.org/10.26509/frbc-ec-202626}{Job Finding and Unemployment in the Age of AI}. Federal Reserve Bank of Cleveland, \emph{Economic Commentary} 2026-26. Methods and Figure 2. Exposure contrasts.}
+\record{Levy Yeyati, E. (2026).}{\href{https://arxiv.org/abs/2611.38254v1}{Too fast to adjust}. arXiv 2611.38254v1. Finite adjustment and exit. The WP03-R supplement states the version, model equations and scope of the independent comparison.}
+\record{Davis, S. J. and T. von Wachter (2011).}{\href{https://www.nber.org/papers/w17638}{Recessions and the Costs of Job Loss}. NBER WP 17638. Abstract and opening discussion. Administrative earnings histories, 1974--2008.}
+\record{Farber, H. S. (2017).}{\href{https://doi.org/10.1086/692353}{Employment, Hours, and Earnings Consequences of Job Loss}. \emph{Journal of Labor Economics} 35(S1). Publisher abstract. US displaced-worker outcomes.}
+\record{vom Berge, P. and A. Schmillen (2023).}{\href{https://doi.org/10.1093/jeg/lbac026}{Effects of mass layoffs on local employment}. \emph{Journal of Economic Geography} 23, 509--539. Abstract. German establishment data.}
+
+\newpage
+\section*{Measurement and methods}
+\record{Elsby, M. W. L., B. Hobijn and A. \c{S}ahin (2015).}{\href{https://www.research.ed.ac.uk/files/18441968/EHS_Participation_Jan_2015.pdf}{On the importance of the participation margin for labor market fluctuations}. \emph{Journal of Monetary Economics} 72, 64--82. Manuscript and earlier FRBSF WP 2013-05. Participation, time aggregation and classification.}
+\record{Kudlyak, M. and F. Lange (2018).}{\href{https://www.frbsf.org/wp-content/uploads/wp2017-20.pdf}{Measuring heterogeneity in job finding rates among the non-employed using labor force status histories}. FRBSF WP 2017-20, January 22 version, Table 3.1, p.~35. Extraction and matching caveats in \file{persistence/sources.md}.}
+\record{Hall, R. E. and M. Kudlyak (2020).}{\href{https://www.frbsf.org/research-and-insights/publications/working-papers/2020/01/job-finding-and-job-losing-a-comprehensive-model-of-heterogeneous-individual-labor-market-dynamics/}{Job-Finding and Job-Losing}. FRBSF WP 2019-05, January 2020 landing record and abstract. Heterogeneous individual dynamics.}
+\record{Ahn, H. J., B. Hobijn and A. \c{S}ahin (2023).}{\href{https://doi.org/10.17016/FEDS.2023.031}{The Dual U.S. Labor Market Uncovered}. FEDS 2023-031. Model description of hidden states, transitions and emissions.}
+\record{Borowczyk-Martins, D. and D. Pacini (2024).}{\href{https://doi.org/10.1016/j.econlet.2024.111650}{Measuring labor market transitions with time series of cross sections}. \emph{Economics Letters} 237, 111650. Abstract and introduction.}
+\record{Shorrocks, A. (2013).}{\href{https://doi.org/10.1007/s10888-011-9214-z}{Decomposition procedures for distributional analysis}. \emph{Journal of Economic Inequality} 11, 99--126. Bibliographic record and abstract. The identities used here are derived in the text.}
+
+\subsection*{Search scope and audit}
+The targeted bibliography combines work on speed, transitions, employment histories and displacement surveys. The supplementary \file{literature.csv} records 135 returned items and direct reads, including repeated sources, inaccessible pages and secondary leads. Entries are retrieval records, not 135 separate studies. The companion technical records add dedicated survey and matching searches. This selection cannot exclude prior work using identical restrictions or economically important studies in other languages. The \file{claims.csv} register connects conclusions, saved arrays and the applicable qualifications.
+
+\end{document}

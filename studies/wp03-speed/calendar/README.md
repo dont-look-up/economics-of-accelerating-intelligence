@@ -1,4 +1,31 @@
-# WP03-C · Calendar conditions and time to the next job
+# A higher peak and a shorter wait
+
+WP03-C · Working draft 0.2 · 15 December 2026 UTC
+
+[English article](paper.pdf) · [LaTeX](paper.tex) · [German research summary](DE.md) · [Claim ledger](claims.csv) · [Data and literature](sources.md) · [Criticism and response](response.md)
+
+In every one of 251 historical US comparisons, concentrating the same hypothetical job losses in the middle year raises the maximum share waiting and raises the cumulative wait visible by date 60. Following every entrant for the same time changes the answer. In 145 starts the faster release then **shortens** mean waiting. This example holds opportunities fixed. It supplies a baseline for studying actual congestion and a test of how far one can use monthly flow data to infer job histories.
+
+## What the full paper adds
+
+- **A test of the explanation.** At a common midpoint the timing contrast removes levels and linear trends across entry months. An [exact curvature and rate decomposition](attribution/README.md) attributes the larger whole-row term to transitions out of unemployment in 191 starts. The leading individual rate depends on how the same rows are factored.
+- **When transport fails.** A [separate 1998 selection](earlier/README.md) and the [2026 interruption](interruption/README.md) challenge the admissible timing. In the latter, even two completely free missing matrices cannot reconcile the normalized target with a diffuse loss calendar under immediate unemployment entry. This is a demand of the model, not a reconstruction of actual losses.
+- **Who receives the jobs?** [Different histories with the same rows](persistence/README.md) reverse 86 waiting signs at once under a fixed allocation rule. Even the smallest peak gap in that family exceeds 4.58 points of the hypothetical cohort. Allowing an allocation rule to vary over time gives a [precisely defined counterexample](adverse/README.md) including the smallest budget at which some peak can reverse.
+- [Quarterly evidence](../quarterly/README.md) and the [H1 retrospective forecasts](../holdout/README.md) are linked analyses with separate protocols. US results share the same monthly inputs. The [training capacity model](../stopping/README.md) allows a different mechanism.
+
+## Reproduce the complete chapter
+
+From this directory in a series checkout with Python 3.11 or later, assertions enabled, and pdfLaTeX with the packages in the shared preamble, run
+
+    python3 -B replay.py
+    sh build-paper.sh
+    cmp paper.pdf build/paper.pdf
+
+The first command uses the standard library and runs the numerical exercises, the internal reconstruction tests and exhibit checks. The second compiles the paper twice. The final comparison is specific to the reference TeX environment. The program needs the sibling traces for WP03-C-H1 and WP03-Q. No external survey microdata or network access is needed. See [the program](replay.py) for independent subcommands.
+
+## The original calendar results
+
+The five numbered observations below belong to the initial record. Later technical folder IDs, such as C4 on memory and C6 on mechanism attribution, refer to the sequence of extensions. Use the distinct C.01–C.19 identifiers in the claim ledger to map the article.
 
 What changes when the same number of displaced workers enter the same sequence of labor markets over twelve months or five years? This is a **conditional transport exercise**. It uses actual US gross flows and artificial displacements. It estimates no effect of AI. Read the [design](design.md), [selection amendment](selection-design.md), [independent backward recursion](review/review.md), [external target failure](validation/paper.md) and [German summary](DE.md).
 
@@ -10,9 +37,9 @@ What changes when the same number of displaced workers enter the same sequence o
 
 **C4.** In a retrospective test, pooling three months yields U-to-E mean absolute error of 1.736 percentage points, versus 1.779 for the previous month, 2.052 for twelve months and 3.718 for the fixed training matrix. The best rule varies across subperiods. This checks predictability of aggregate rows. A separate [joint restriction](validation/paper.md) fails on the 2024 displaced-worker composition, with a 15.54 point gap in total variation even allowing any distribution of job-loss dates. Initial status matters. Do not transport the model to displaced workers without this qualification.
 
-**C5.** The [historical check](historical/README.md) applies that same joint restriction to twelve earlier biennial waves. Under immediate U entry, all twelve miss by 11.31 to 16.14 percentage points of total variation. Initial E or U admits an exact fit to the normalized composition in each January wave. February 2000 still misses by 0.74 point. The survey dates matter. See the [source ledger](historical/ledger.md) for revisions and the unrecovered 1998 target.
+**C5.** The [historical check](historical/README.md) applies that same joint restriction to twelve earlier biennial waves. Under immediate U entry, all twelve miss by 11.31 to 16.14 percentage points of total variation. Initial E or U admits an exact fit to the normalized composition in each January wave. February 2000 still misses by 0.74 point. The survey dates matter. See the [source ledger](historical/ledger.md) for revisions and the unrecovered original three-year 1998 target.
 
-## Offline reproduction
+## Reproduce just the initial calculations
 
 Use Python 3.11+ standard library in this directory. The checked environment used 3.14. Run
 

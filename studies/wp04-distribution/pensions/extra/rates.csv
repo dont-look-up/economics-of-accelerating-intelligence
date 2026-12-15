@@ -1,0 +1,4 @@
+ticker,isin,ex,record,pay,usd,schedule_page,source
+VOO,US9229083632,2025-09-29,2025-09-29,2025-10-01,1.740000,32,https://advisors.vanguard.com/investments/products/voo/vanguard-sp-500-etf?fromSearch=true&source=autosuggest
+VUG,US9229087369,2025-09-29,2025-09-29,2025-10-01,0.506800,14,https://advisors.vanguard.com/investments/products/vug/vanguard-morningstar-growth-etf
+VTV,US9229087443,2025-09-29,2025-09-29,2025-10-01,0.943300,48,https://advisors.vanguard.com/investments/products/vtv/vanguard-value-etf?showAdvisorDetail=true

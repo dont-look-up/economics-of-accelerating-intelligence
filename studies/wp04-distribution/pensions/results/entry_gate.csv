@@ -1,0 +1,5 @@
+scenario,shock,pay_average_uf,divisor,min_pension_uf,baseline_threshold_uf,changed_threshold_uf,crossing_width_uf,unrestricted_6_month_scale_uf
+system,-0.1,30,15,21,3780,3781.253408095,1.253408095,126
+system,0.1,30,15,21,3780,3778.747422588,1.252577412,126
+type_C_if_all,-0.1,30,15,21,3780,3783.853838467,3.853838467,126
+type_C_if_all,0.1,30,15,21,3780,3776.154003781,3.845996219,126

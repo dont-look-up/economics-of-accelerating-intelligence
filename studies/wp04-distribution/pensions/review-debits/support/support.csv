@@ -1,0 +1,7 @@
+cap5,measure,minimum,total,share,cells,holders,nodes,cost,cut,bound
+0,programmed25,1232081,1845878922,0.000667476607,1,Modelo.B,19,4,0,3
+0,programmed26,1489992,2028743283,0.000734440879,1,Modelo.B,17,4,0,3
+0,premium25,12061392,3892296673,0.003098785374,1,Capital.A,41,13,0,4
+1,programmed25,34684355,1845878922,0.018790157137,10,Capital.A+Capital.B+Cuprum.A+Habitat.A+Habitat.B+Modelo.A+Modelo.B+PlanVital.A+Provida.A+Provida.B,217,34,0,72
+1,programmed26,42111868,2028743283,0.020757613027,10,Capital.A+Capital.B+Cuprum.A+Habitat.A+Habitat.B+Modelo.A+Modelo.B+PlanVital.A+Provida.A+Provida.B,227,35,1,75
+1,premium25,395991215,3892296673,0.101737161442,14,Capital.A+Cuprum.A+Habitat.A+Modelo.A+Modelo.B+Modelo.C+Modelo.D+Modelo.E+PlanVital.A+PlanVital.B+PlanVital.C+PlanVital.E+Provida.A+Provida.B,185,66,2,21

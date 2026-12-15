@@ -1,0 +1,9 @@
+scope,cap,stress,maximum,condition,updates
+Habitat,0,0,3.164456584494,wrapper VOO,0
+Habitat,0,1,3.164458452096,wrapper VOO,0
+four,0,0,1.475714363158,wrapper VOO,0
+four,0,1,1.475726736993,wrapper VOO,0
+Habitat,0.050000000000,0,1.083830673217,"ceiling ('Habitat', 'A') VTV",0
+Habitat,0.050000000000,1,1.083831826406,"ceiling ('Habitat', 'A') VTV",0
+four,0.050000000000,0,1.083830673217,"ceiling ('Habitat', 'A') VTV",0
+four,0.050000000000,1,1.083831826406,"ceiling ('Habitat', 'A') VTV",0

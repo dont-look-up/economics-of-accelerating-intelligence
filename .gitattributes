@@ -34,3 +34,5 @@ studies/wp06-fiscal/banks/*.md whitespace=-blank-at-eof
 studies/wp06-fiscal/banks/paper.tex whitespace=-blank-at-eof
 # Preserve the initial scope digest issued before the WP07-R search.
 studies/wp07-innovation/research/scope.md whitespace=-blank-at-eof
+# Keep the original WP04-P calendar registration under its dated digest.
+studies/wp04-distribution/pensions/calendar.md whitespace=-blank-at-eof

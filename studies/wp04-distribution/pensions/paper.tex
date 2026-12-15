@@ -1,0 +1,596 @@
+\documentclass[11pt]{article}
+\input{../../../publications/v02/preamble.tex}
+\renewcommand{\draftdate}{15 December 2026}
+\hypersetup{pdftitle={Who can spend a supplier gain?},pdfauthor={The Economics of Accelerating Intelligence},pdfsubject={WP04-P. Retirement assets in Chile and Japan}}
+\paperhead{WP04-P\quad Distribution}{Retirement portfolios and the timing of household cash}
+\newcommand{\baseurl}{\gitroot/blob/main/studies/wp04-distribution/pensions}
+\newcommand{\file}[2]{\href{\baseurl/#1}{#2}}
+\newcommand{\res}[2]{\file{results/#1.csv}{#2}}
+\newcommand{\citekey}[1]{\mbox{\hyperref[ledger]{\textcolor{sea}{\textsf{\footnotesize[#1]}}}}}
+\newcommand{\sm}{\small\sffamily}
+\newcommand{\UF}{\mathrm{UF}}
+\begin{document}
+\opening{WP04-P \quad DISTRIBUTION}{Who can spend a supplier gain?}{Retirement assets in Chile and Japan when earnings fall}{Research draft 0.2\quad \draftdate}
+\noindent A worker can have a claim on a technology supplier without owning a single share directly. How much of a gain could reach that worker in the first six months after a job loss? We trace one listed supplier, NVIDIA, through three exchange-traded funds (ETFs) in Chilean retirement portfolios and through Japan's public reserve. Then we test each conversion needed to turn a position into a payment.
+
+\begin{figure}[h!]\centering
+\begin{tikzpicture}
+\begin{axis}[journal,width=.99\linewidth,height=5.45cm,ymin=0,ymax=1110,
+ xmin=-.15,xmax=6.15,xtick={0,1,2,3,4,5,6},
+ xticklabels={Dec 24,Mar 25,Jun 25,Sep 25,Dec 25,Mar 26,Jun 26},
+ ytick={0,250,500,750,1000},ylabel={USD million},
+ legend style={at={(0.5,1.04)},anchor=south,legend columns=2,draw=none,font=\small\sffamily,column sep=8pt}]
+\addplot[sea,very thick,mark=*,mark size=2pt] table[col sep=comma,x=idx,y=stock_mn]{results/exposure.csv};
+\addlegendentry{NVIDIA via three ETFs}
+\addplot[coral,thick,dashed,mark=square*,mark size=2pt] table[col sep=comma,x=idx,y=direct_mn]{results/exposure.csv};
+\addlegendentry{All direct foreign shares and ADRs}
+\end{axis}
+\end{tikzpicture}
+\caption{One indirect position exceeds an entire direct category in Chile. Each point is a quarter-end mark. The solid series assumes matched securities and proportional portfolio claims at net asset value. Other vehicles and hedges remain outside it. Sources \citekey{C1, U1--U6} and \res{exposure}{calculation}.}
+\end{figure}
+
+\noindent The indirect component is 6.24 to 21.56 times the direct category, yet a 10\% price gain on that component alone raises Chilean pension assets by only 2.90 to 4.37 basis points. Dividend receivables locate claims in portfolios that also record programmed withdrawals. What they say about holdings at the next close depends on turnover over \emph{one day}. Even full retention permits both above- and below-average exposure where withdrawals accrue.
+
+Japan's reserve held fewer shares in March 2026 than a year earlier as their yen value rose by 1.45 trillion. One pension account transferred more than its current profit and another transferred nothing despite a large gain. Neither a transfer nor a Chilean account gain is a household cash receipt. We find a sharp exception to a simple liquidity story. Under Chile's first emergency withdrawal, a higher balance could raise the final entitlement while nearly halving the first instalment.
+\statement{For a displaced worker}{Holding eligibility and other income fixed, the ordinary mandatory account adds no immediate withdrawal right. For a retiree already drawing down savings, annual conversion can defer most of the gain beyond the first year. Access, valuation and the incidence of job loss require separate evidence.}
+\minor{\statusline\par\file{README.md}{Evidence and code}\enspace$\cdot$\enspace\file{DE.md}{Deutsch}\enspace$\cdot$\enspace\file{claims.csv}{Claim register}. No estimate of an AI-caused return or of the number of displaced owners.}
+
+
+\clearpage
+\linespread{1.08}\selectfont
+\section{What must be true for a gain to reach a worker?}
+An equity claim can travel farther than a labour contract. An accelerator designer, a foundry and an equipment maker can sit in different countries. Their customers may compete with workers elsewhere. Foreign portfolios may thus share some upside internationally. Whether an affected family can rely on it is a question about the \emph{joint} distribution of rights and losses, and about the dates on which both become effective.
+
+Let $G_h>0$ be a household's cumulative earnings shortfall by month $h$, holding the job-loss path fixed across two price scenarios. For a specified old-age pension channel define
+\[
+  F_h=\frac{\sum_{s\le h}(c_s^{\,1}-c_s^{\,0})}{G_h}.
+\]
+Here $c_s$ is money available from that channel after any included fees and benefit offsets. For $0<F_h<1$ there is partial relief, for $F_h\ge1$ at least full replacement. A negative value deepens the gap. The underlying asset may rise in \emph{both} scenarios. Only their difference matters. A pension fund can receive a dividend while $F_h=0$.
+
+\subsection{Evidence needed for the numerator}
+A supplier's reported sales do not identify rents. Margins, competitors, investment and taxes intervene. Even higher profits can be priced in already. We therefore keep the issuer-price change $r$ external, including zero attribution to AI. Conditional on a fund's gross stake $S_i$, fixed currency and other marks, its gain is $rS_i$. With net fund equity $P_i$ and equal units, a balance $B_{ui}$ belonging to member $u$ changes by $B_{ui}rS_i/P_i$. Only a subsequent access rule gives a dated payment. A collective reserve requires a different equation because the member has no such portfolio units.
+
+This distinction separates our question from the role of capital returns in models of AI and inequality \citekey{L3}. Portfolio look-through work reconstructs ultimate foreign exposure behind fund domicile \citekey{L1,L2}. Bank data can link stock gains to spending \citekey{L4}, and Swedish records reveal heterogeneous consumption changes at retirement \citekey{L5}. Chilean research already studies pension withdrawals, later income, debt and the balance thresholds \citekey{L6--L8}. We ask what can be recovered prior to observing household links, using the accounting entries generated by the investments and payouts themselves.
+
+\subsection{Selection and evidential status}
+We chose the two arrangements and NVIDIA, TSMC and ASML \file{selection.md}{before targeted search}. The \file{design.md}{numerical plan} followed access screening. Several levels and reporting conflicts were visible then. Only NVIDIA supports the matched comparison. The manager, dividend-receivable and denominator investigations below followed observed anomalies. They are exploratory, with separate dated protocols. Both institutions are purposive cases. All intervals condition on identified margins or explicit scenarios. No observation is a random draw from global portfolios.
+
+Two cases discipline the analysis. A balance gain can leave current payments unchanged. A change in eligibility can also unlock existing assets and raise cash by more than the gain. Aggregate investment income cannot distinguish these cases.
+\minor{WP04-F2 studies household income, direct assets and hypothetical payouts. WP05-T5 separates production from supplier income. WP08-B follows financing and settlement. Their denominators cannot be pooled with these portfolio and account records.}
+
+
+\clearpage
+\section{A common stock behind Chile's foreign funds}
+Chile's Superintendencia de Pensiones (SP) reports assets held by the pension funds administered by AFPs. We use each quarter from December 2024 through June 2026. The direct line $D$ covers foreign shares and American depositary receipts (ADRs) across issuers. It is a deliberately demanding comparator. Equating it with direct NVIDIA shares would give the entire category to one company. It cannot cap indirect exposure.
+
+For each ETF $j$ take Chile's mark $X_j$ in USD million and multiply by $a_j$, NVIDIA common stock divided by total net assets of its legal fund series at the same date. If the ETF trades at a premium $\pi_j$ to its net asset value (NAV), use
+\[
+ S=\sum_{j\in J}\frac{X_ja_j}{1+\pi_j},\qquad
+ J=\{\mathrm{VUG},\mathrm{VOO},\mathrm{IVV}\}.
+\]
+The three are Vanguard Growth, Vanguard S\&P 500 and iShares Core S\&P 500. The benchmark takes $\pi_j=0$. We assume that each ETF class participates proportionally, Chile's labels identify these classes and valuation dates align. Two funds can own the same issuer. The member has both stakes. We never add the ETF or a fund subtotal to the underlying amount. Other pooled claims, lending, derivatives and hedges can add or offset exposure. $S$ measures a specified gross component.
+
+\begin{table}[h!]\centering
+\caption{Positions, scales and isolated price sensitivity. USD million except ratios and basis points (bp). One bp equals 0.01 percentage points.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Date & Total $T$ & Equity ETFs & $\sum_J X_j$ & $D$ & $S$ & $S/D$ & $10^4 S/T$ \\
+\midrule
+Dec 2024 & 186,405 & 26,440 & 8,118 & 68 & 618.43 & 9.09 & 33.18 \\
+Mar 2025 & 199,741 & 27,038 & 9,020 & 93 & 579.96 & 6.24 & 29.04 \\
+Jun 2025 & 212,885 & 30,136 & 10,878 & 48 & 911.14 & 18.98 & 42.80 \\
+Sep 2025 & 222,211 & 33,153 & 10,553 & 45 & 970.24 & 21.56 & 43.66 \\
+Dec 2025 & 239,311 & 35,467 & 10,274 & 66 & 971.07 & 14.71 & 40.58 \\
+Mar 2026 & 235,802 & 34,377 & 8,200 & 49 & 781.64 & 15.95 & 33.15 \\
+Jun 2026 & 254,140 & 39,688 & 8,052 & 64 & 754.92 & 11.80 & 29.71 \\
+\bottomrule
+\end{tabular*}
+\minor{SP \citekey{C1} Tables 3, 8 and 9, total assets on p.~3. Foreign equity ETFs only. US filings by \file{data/us_nport.csv}{accession} and \file{data/us_schedules.csv}{portfolio schedule}. The last column is exposure. Multiply it by the signed proportional stock change $r$ for the effect, fixing everything else.}
+\end{table}
+
+\noindent In September 2025 the matching amounts are $3{,}193$, $3{,}600$ and $3{,}760$ million. Their stock weights are 12.018\%, 7.972\% and 7.966\%. The respective stakes, USD 383.72, 286.98 and 299.54 million, each exceed $D=45$. Asking what share of reported pension assets those stakes could move gives a different perspective. A 10\% gain adds USD 97.02 million or 4.37 bp of total assets. The same loss subtracts that amount. Losing the position entirely costs 43.66 bp under this isolated experiment.
+
+Two exposed members with identical unit holdings in the same fund would share the same mark per unit. One might hold voluntary savings available for redemption while the other has only a restricted mandatory balance. Combining their rows would preserve every entry in this table and erase precisely the distinction needed for $F_h$.
+
+
+\clearpage
+\subsection{What a disclosure can identify}
+We selected the three consistently named US growth and S\&P 500 vehicles after seeing their March 2026 holdings. That choice favours support. It cannot tell us how much an unexamined dollar of Chilean foreign investment holds. The three together span 20.3--36.1\% of reported foreign equity ETFs. No match in the reviewed Vanguard Value (VTV) records establishes only a search outcome. We lack comparable positive matches for ASML and TSMC within the same panel. Different portfolio dates prevent substituting the technology and Taiwan vehicles into the continuous series \citekey{U7,U8}.
+
+The US crosswalk fixes the legal series, ETF class and common-stock identifier \texttt{US67066G1040}. Eighteen of 21 calculations use Form N-PORT investment value divided by net assets and reproduce the filed percentage. For VOO in June and September 2025 and IVV in June 2026, inaccessible position details led us to take \emph{both} numerator and denominator from that date's schedule of investments. All 21 have a schedule check. Filing lags of 56--59 days prevent interpreting the snapshots as contemporaneously known portfolios.
+
+For each date, matched filings imply the same stock price and the schedules reproduce it within amount rounding. The quantities and fund NAVs can still differ. For example, December 2024 VUG reports 234,107,791 NVIDIA shares in N-PORT versus 234,572,376 in the schedule. Reporting conventions, including trade-date treatment \citekey{U1}, matter. We do not assign this discrepancy to one cause. The later six-for-one Growth class split changes units, leaving aggregate fund participation invariant at the split \citekey{U2,U3}.
+
+\subsection{Tests of dominance and change}
+Permitting each position to use either source changes the system result by at most 0.041\%. Raising the ETF premium to 5\%, reducing every amount by one displayed unit where adverse, increasing the denominators and raising $D$ by USD 1 million leaves the weakest \emph{single} stake USD 86.39 million above $D$. Leaving out any one ETF leaves over USD 271.68 million of headroom. Under a uniform haircut, equality $S(1-b)=D$ requires $b$ between 83.96\% and 95.36\% depending on quarter. This addresses scale. A short position or a mistaken security match can still break the economic interpretation.
+
+Changes are more delicate. Splitting the interaction equally gives
+\[
+ \Delta S=\textstyle\sum_j\bar a_j\Delta X_j+\sum_j\bar X_j\Delta a_j
+\]
+at NAV, with bars denoting endpoint averages. The two sums oppose each other in four of six adjacent changes. From December to December, both contribute positively, USD 232.99 and 119.65 million. March to March, the vehicle amounts contribute $-22.44$ and the weights $+224.12$ million. Neither margin isolates returns. Prices, other holdings and flows can change both.
+
+The release tables themselves require care. Type sums for direct shares and ETFs differ by at most USD 1 million from system rows. In December 2025 the total printed for foreign assets in Table 8 repeats the \emph{Otros} subtotal, USD 3,075 million, USD 120,485 million below the overview. We retain the conflict, use the overview for system size and avoid this cell in constructing any denominator.
+\minor{\res{matched}{Position matches}, \res{displays}{rounding}, \res{omit}{omissions} and \res{changes}{complete changes}. A second implementation revisited at least one same-date source for every matched position. Some sponsor links roll forward. See the \file{review/sources.md}{source audit}.}
+
+
+\clearpage
+\section{Can we locate the gain in retiree portfolios?}
+Each Chilean fund has its own assets, separate from the administrator. Units share value within an AFP and type. Type C at one manager need not have the same return as type C elsewhere. In the arrangements studied, men from age 56 and women from 51 ordinarily cannot choose A for mandatory contributions or the voluntary \emph{affiliate} account. For programmed withdrawals, temporary pensions and certain partial disability cases, the ordinary choice for the relevant compulsory resources is C, D or E. There are transfer periods, a D default, surplus exceptions and other voluntary savings with wider choice \citekey{C12--C15}. We do not carry these rules through the new investment regime effective April 2027 \citekey{C11}.
+
+\subsection{A bound using only fund types}
+Let $C_t$ denote all foreign equity ETF dollars in type $t$. Place system ETF totals $X_j$ across the five types using $z_{tj}\ge0$, with $\sum_t z_{tj}=X_j$ and $\sum_j z_{tj}\le C_t$. Unknown ETFs fill the gaps. Include VTV as a fourth named demand consuming space. The three positive weights still define the objective. How much of $S$ can lie in $G=\{\mathrm C,\mathrm D,\mathrm E\}$?
+
+Without further restrictions, order the three vehicles by decreasing $a_j$. Fill $G$ until its capacity is exhausted or all three are placed. An exchange of a higher-weight dollar outside for a lower-weight one inside cannot reduce the objective. The minimum follows by maximizing outside. The unweighted residual fills the remaining space, and convex combinations attain every intermediate value.
+
+In six quarters the resulting share spans \textbf{0--100\%}. In June 2025 the three demands total 10,878 and $G$ has only $7{,}807+2{,}388+334=10{,}529$ million of room. At least 349 must lie outside. The upper bound falls to 97.195\% of the issuer component. The lower bound stays zero.
+
+\subsection{How an attractive restriction fails}
+Stress each named ETF separately at 5\% of type assets, motivated by the approved-vehicle limit in c.19 \citekey{C7--C10}. These aggregated constraints omit manager detail, exceptions and precise regulatory valuation. With assets inferred from foreign equity dollars and percentages, June 2025 now gives 2.175--97.195\%, still spanning one half. Even an outer full-unit display stress gives 2.107--97.301\%. The critical ceiling for putting everything in A and B is 5.337\%, with VOO binding. At 10\% the lower endpoint returns to zero.
+
+Grouping all Vanguard vehicles under one 5\% limit instead would give a positive lower bound every quarter with the four named vehicles. But adding the disclosed technology ETF in December 2025 gives USD 11,511 million against only 10,985.34 million of room, $\sum_t\min(C_t,0.05H_t)$ for assets $H_t$. Monthly asset shares give 10,976.79. Even favourable full-unit rounding leaves a shortfall above USD 483 million. Reject this grouping as a universal description of the margins.
+Why is the aggregate bound so wide? For September 2025, A and B together have ETF capacity 21,877 and C through E have 11,277. Either side can absorb the entire 10,553 of measured vehicles. Other ETF dollars can fill the remaining cells in each case. This is an exact observational equivalence given the two sets of totals. It would disappear with security-level inventory by manager and type.
+\minor{\res{allocation}{All type endpoints}, \res{threshold}{exact critical caps}, \res{brand}{provider contradiction}, \res{rounding}{display intervals}. Position limits here test an assignment model. They are unsuitable for a compliance finding.}
+
+\clearpage
+\section{Where programmed withdrawals accrue}\label{debits}
+The C--E split would be more useful if retirement activity were confined to those types. We tested this implication in a follow-up using six managers' fund financial statements for September 2026, including their September 2025 comparatives \citekey{M1--M10}. We saw Capital's postings before fixing the multi-manager calculation. These are retrospective nine-month windows, January through September. The six are Capital, Cuprum, Habitat, Modelo, PlanVital and Provida.
+
+\begin{table}[h!]\centering
+\caption{Even types A and B record programmed withdrawals. Reported accruals, CLP billion. Each type aggregates six managers. Premiums are transfers for annuity purchase.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Programmed withdrawals}&\multicolumn{2}{c}{Annuity premiums}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Type & 2025 & 2026 & 2025 & 2026\\
+\midrule
+A & 19.203 & 23.538 & 79.583 & 87.394 \\
+B & 22.957 & 27.998 & 581.873 & 768.039 \\
+C & 653.436 & 719.171 & 1,461.043 & 1,795.341 \\
+D & 860.343 & 968.768 & 1,075.679 & 1,438.764 \\
+E & 289.940 & 289.270 & 694.118 & 769.116 \\
+\midrule
+All & 1,845.879 & 2,028.743 & 3,892.297 & 4,858.654 \\
+A and B share & 2.284\% & 2.540\% & 16.994\% & 17.606\% \\
+\bottomrule
+\end{tabular*}
+\minor{Changes in fund equity, codes 30.540.10 and 30.540.40 \citekey{M2}. Totals before rounding. The portfolio date linked to holdings below is 30 September 2025. See \res{accruals}{cells} and \res{ab}{shares}.}
+\end{table}
+
+\noindent Every A and B cell has a positive debit in \emph{both} years, even after subtracting one CLP thousand per entry. A rule assigning all such entries to C--E is empirically false. The amounts in A and B are small relative to all reporting managers' programmed withdrawals, much larger as a share of premiums. Treating both flows as identical exposure weights could change a distributional comparison.
+
+Account 30.540 records benefits as they accrue against fund equity. The manual permits multiple source accounts. Its related subaccount also records adviser charges, subsequent transfers to the administrator and possible reversals \citekey{M2,M3}. These lines cannot separate voluntary balances, eligible excesses, transfers in progress or settlement dates. A posting in A establishes neither a breach nor an unrestricted withdrawal right for a younger worker.
+
+\subsection{Missing and inconsistent statements}
+We could not retrieve a comparable Uno filing. The six linked managers represent 98.27\% of September 2025 and 97.67\% of September 2026 monthly assets \citekey{C2}. Coverage of benefit amounts is unknown. The seven benefit items sum exactly in all 60 cells. Closing fund equity differs across the two statements by CLP 1,000 in Cuprum C for 2025. All 2025 gross assets fit the monthly reports at half-unit precision. In 2026 five cells fail, three pass at one full unit and Cuprum D and E remain higher by CLP 262.126 and 228.515 million. We leave the source disagreement open and keep the 2026 weights as a separate timing test.
+
+
+\clearpage
+\section{Jointly placing assets and withdrawal activity}
+What fraction of assets is tied to the supplier \emph{where programmed withdrawals accrue}? Index each of 35 manager and type pairs by $i=(m,t)$. Let $W_i$ be programmed debits and $V_i$ premium debits from the 2025 window. Both sets of weights cover 30 reporting portfolios $\mathcal R$. Given an allocation $z$ at the September close, define
+\[
+ S_i(z)=\sum_{j\in J}a_j z_{ij},\quad
+ R(W,D;z)=10^4\sum_{i\in\mathcal R}
+ \frac{W_i}{\sum_{l\in\mathcal R}W_l}\frac{S_i(z)}{D_i}.
+\]
+$D_i$ is either gross assets $H_i$ or net fund equity $P_i$. These bp measure how much exposure a dollar of accrued obligations encounters if assigned the closing portfolio of its reporting cell. At net equity, equal units give an economic rationale for the denominator. Neither version measures the exposure of the balance that financed a past payment. It could already have been sold.
+
+\subsection{Restrictions that the data can actually satisfy}
+Place all six identified September equity ETFs, including VTV, iShares Taiwan and a small-cap fund. Only three enter $S_i$. Require
+\[
+ \sum_i z_{ij}=X_j,\qquad 0\le z_{ij}\le U_{ij},\qquad
+ \sum_j z_{ij}+o_i\le L_i,\qquad
+ \sum_{i\in t}\Big(\sum_j z_{ij}+o_i\Big)=C_t
+\]
+with $o_i\ge0$ the unnamed residual. Baseline $L_i=H_i$, $U_{ij}=X_j$. A separate ceiling sets $U_{ij}=\min(X_j,0.05H_i)$. Use the monthly Uno assets as genuine room, without assigning it a zero actual debit. Scale the local-currency assets by a common CLP 961.2402 per dollar from the two system totals. The type totals sum to USD 33,154 million against 33,153 for the system. The program conditions on the type margins.
+
+One could try to narrow $L_i$ to the foreign equity line 10.250.30 plus \emph{all} foreign excess, securities on loan and loan excess. Yet even allowing Uno its full gross size, types A through D fall short by USD 740, 1,644, 1,251 and 641 million respectively. The six named ETFs alone fit. Completing the ETF residual fails. Favourable display errors plus a 5\% lower peso-per-dollar conversion still leave a USD 2,767 million shortfall. A common expansion $\min(H_i,L_i+\delta H_i)$ requires $\delta\ge 0.03484019$ at displayed values, with B binding.
+
+Adding 10.250.20 instead restores feasibility. Labels differ across the HTML, the PDFs and the reporting manual. A successful numerical fit cannot identify the proper instrument classification. We carry gross room as an explicit relaxation and report the wider accounting category separately.
+The constraint is visible without fitting an objective. B must absorb USD 10,721 million in ETFs. Even its expanded four-line room is only 9,076.68. Unused E room cannot be moved across fund types. Looking only at a consolidated system total, or allowing residual ETF dollars to disappear, would miss the relevant constraint.
+\minor{\res{debit_support}{Portfolio room}, \res{scope_fit}{infeasible cells}, \file{review-debits/sources.md}{coding audit} and \file{review-debits/first/feasibility.csv}{independent cut checks}. No result assumes that all assets are actually invested in ETFs.}
+
+\clearpage
+\subsection{One portfolio for two kinds of debit}
+With positive fixed denominators both $R$ and $R(W,H;z)-R(V,H;z)$ are linear in the same unknown holdings. A minimum-cost flow gives the endpoints. Reversing the sign gives a maximum. Residual-network prices certify the objective, and mixtures give every interior value. The proof and the treatment of zero reported coverage appear in Appendix~\ref{app}.
+
+\begin{table}[h!]\centering
+\caption{September 2025. Sharp bp intervals for the specified margins. One allocation must serve both channels within each contrast.}
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Assumption & Programmed, gross & Programmed, net & Gross difference\\
+\midrule
+Gross room & $0.38$ to $99.53$ & $0.39$ to $100.78$ & $-39.16$ to $43.64$\\
+Plus 5\% per ETF & $2.11$ to $75.18$ & $2.13$ to $76.21$ & $-22.66$ to $19.76$\\
+Wider five-line room & $0.45$ to $84.17$ & $0.45$ to $85.32$ & $-38.31$ to $25.70$\\
+Equal mix within type & $2.47$ to $70.98$ & $2.50$ to $71.96$ & $-27.19$ to $13.83$\\
+\bottomrule
+\end{tabular*}}
+\minor{The difference subtracts premium-weighted from programmed-weighted gross exposure. Five-line and equal-mix rows start from the gross case without the cap. \res{debit_overlap}{Complete results} include later weights.}
+\end{table}
+
+\noindent The reference, 43.66 bp of system assets, remains inside all four gross ranges. Under gross room, premium weighting by itself gives 1.29--75.26 bp. Subtraction of independent extrema would yield $[-74.88,98.24]$, permitting incompatible portfolios. The joint calculation removes much of this ambiguity, yet either sign remains possible. Applying 2026 programmed weights to 2025 marks changes the first gross interval to 0.45--102.78 bp. That is a timing sensitivity only.
+
+Uniform portfolio composition across managers is strong. In the accessible February 2019 item 21, type C at Capital reported VOO at 0.14\% of assets and Cuprum at 0.73\% \citekey{C4--C6}. Even adverse display error leaves 0.57 percentage points. We have no basis for transferring that gap to 2025.
+
+The \res{debit_witness}{endpoint portfolios} explain why the intervals are so different from a system average. In the gross minimum, only Modelo A and B among reporters receive a measured stake, worth USD 241.67 and 300.16 million. Uno absorbs the remainder. At the opposite extreme, Cuprum C alone holds a USD 631.58 million stake and contributes 45.81 bp. The other three contributing portfolios are Cuprum E, PlanVital D and Provida D. Both constructions place every other ETF dollar. Neither accounts for where the units stood when individual withdrawals were made.
+
+\subsection{How widespread must positive exposure be?}
+Let $A$ be the share of reporting programmed accruals in cells with $S_i>0$. At one extreme all cells can hold some. At the other, giving Uno its full room allows \emph{one} reporting cell, Modelo B, to carry every remaining measured vehicle. The minimum $A$ is $1{,}232{,}081/1{,}845{,}878{,}922=0.06675\%$. Under the 5\% ceiling ten reporting A or B cells suffice and the minimum becomes 1.87902\%. These portfolios are mathematical witnesses. No evidence identifies them as the true allocation. Crucially, positive aggregate overlap can arise even with zero measured exposure in reporting C--E cells.
+\minor{\res{touch}{Support bounds} and \res{touch_witness}{complete placements}. Independent adverse rounding still certifies a gross intensity above 0.26 bp in the first row. This is a portfolio result. It counts no people.}
+
+
+\clearpage
+\section{A receivable narrows the gap by one day}
+Can the concentrated placements survive evidence outside the portfolio tables? An exploratory search of the financial notes located a dated obligation. Three Vanguard ETFs went ex-dividend with a record date of 29 September 2025. The pension funds' quarter closed on 30 September. Payment was due 1 October \citekey{U11--U13,U17--U19}. A sale after entitlement could leave the dividend in the accounts while removing the position from the closing inventory.
+
+\subsection{Linking four managers without inferring the missing three}
+Note 4 in Habitat's comparative statement identifies the three ETFs, dollars, pesos, payment date and all five fund types \citekey{M7}. Cuprum and Modelo provide identifier matches in pesos. PlanVital provides names. In the wider version we assume these peso entries refer to the same event \citekey{M6,M8,M9}. All 20 cells have a positive VOO entry. We use neither Capital's provider-only label nor Provida's aggregate, and exclude a Modelo IVV line from a different year. Uno remains unobserved \citekey{M1,M5,M10}.
+
+\begin{table}[h!]\centering
+\caption{Checking the units. Record-date equivalents repriced at the 30 September mark. The last two columns give USD million under full retention at gross distributions.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ETF & USD paid per unit & Price, USD & Price checks & Habitat & Four managers \\
+\midrule
+VOO & 1.7400 & 612.38 & 2 & 1,137.64 & 2,439.50\\
+VUG & 0.5068 & 479.61 & 4 & 867.58 & 1,842.71\\
+VTV & 0.9433 & 186.49 & 2 & 760.70 & 1,567.92\\
+\bottomrule
+\end{tabular*}
+\minor{\file{extra/rates.csv}{Issuer rates}, \file{extra/class_marks.csv}{contemporaneous holdings of other investors} \citekey{U14--U16} and \res{entitlement_amount}{conditional amounts}. The pre-split VUG rate belongs to the pre-split units.}
+\end{table}
+
+\noindent For each ETF, independent investors' dollar amounts divided by quantities admit exactly one common price in cents allowing half a dollar of valuation rounding. This reconstructs an external mark. The Chilean valuation convention and ETF-class NAV remain open. For example, USD 1,050,568.50 at USD 1.74 implies 603,775 VOO units in Habitat A, worth USD 369.74 million at that mark. This is a distribution by the ETF. The money can reflect the entire portfolio.
+
+All 15 Habitat dollar amounts fit whole units at gross rates to the nearest cent. Common receipt factors 90\%, 85\% and 70\% each fail a joint whole-unit check even with half a millionth of a dollar of rate latitude. A separate consistency test fails too. Allowing half a cent on each dollar amount and half a thousand pesos on each local amount requires a common conversion rate both above 961.240028 and below 961.239976. At least 0.51665 thousand of maximum local error is needed. A full thousand suffices. Intermediate rounding and alternative bases remain possible. We use Habitat's dollar observations directly.
+
+\subsection{A second, independent limit on the interpretation}
+If each entitlement reflects a common fraction $f$ of the published rate and units are fully retained, the implied amounts scale by $1/f$. The four VOO notes alone require $f\ge2{,}439.496/3{,}600\simeq0.678$. A full feasible placement at that endpoint proves it is tight for these margins. Adding the 5\% cap raises the minimum to 0.92265, now from Habitat A's \emph{VTV} position. Omitting a vehicle with no measured issuer weight would miss this restriction. This is a consistency test under fixed units, prices and mapping, with no tax conclusion.
+\minor{\res{whole_shares}{Integer checks}, \res{cash_fx}{currency intervals}, \res{entitlement_limit}{limits} and \file{review-debits/review.md}{independent reconstruction}.}
+
+\clearpage
+\subsection{How much turns on keeping the units?}
+Let $d_{ij}$ be the attributed receivable in dollars, using 961.24 CLP per dollar where needed. Let $b_j$ be the gross distribution per unit and $p_j$ the closing price. If the entries refer solely to this event, each unit accounts for at most $b_j$ and at least proportion $\rho$ of the implied units remains at the close, impose
+\[
+ z_{ij}\ \ge\ \rho\,\frac{d_{ij}p_j}{10^6 b_j}.
+\]
+This lower restriction permits additional purchases. It can fail for pooled or duplicate receivables, different classes or conversion methods, or insufficient retention. A record-date claim alone gives $\rho=0$ as the guaranteed floor. Full retention is a demanding test.
+
+\begin{figure}[h!]\centering
+\begin{tikzpicture}
+\begin{axis}[journal,width=.91\linewidth,height=6.8cm, xmin=0,xmax=101,
+ ymin=.5,ymax=6.5,xtick={0,20,40,60,80,100}, ytick={1,...,6},
+ xlabel={Programmed-debit-weighted exposure, gross bp},
+ yticklabels={{Four, 100\% + cap},{Four, 100\%},{Four, 50\%},{Four, 1\%},{Habitat, 100\%},{No floor}},
+ ymajorgrids=false,xmajorgrids=true, axis y line*=left]
+\addplot[coral,thick,dashed] coordinates {(43.66300548,.5) (43.66300548,6.5)};
+\addplot[only marks,mark=none,mark size=0pt,mark options={draw=none,fill=none},sea,error bars/.cd,x dir=both,x explicit,error bar style={sea,line width=2.3pt},error mark=|,error mark options={rotate=0,mark size=3pt,line width=1pt,sea}]
+ table[x=center,y=row,x error=radius,col sep=comma]{results/intervals.csv};
+\end{axis}
+\end{tikzpicture}
+\caption{Sharp intervals for the retained fractions shown. The dashed line marks 43.66 bp of system assets. The last row adds a 5\% ceiling on each named ETF per portfolio. Each segment spans feasible endpoints, with no probability assigned. \res{entitlement_overlap}{Source calculations}.}
+\end{figure}
+
+\noindent At $\rho=1$ for all four managers, C--E hold 18.16--75.29\% of the component. Gross debit-weighted exposure narrows to 11.87--75.74 bp and net exposure to 12.03--76.69 bp. A full-digit adverse cash conversion, 5\% lower marks and a common ETF premium or discount up to 5\% widen the gross range to 10.76--81.21 bp. A different stress adds the 5\% placement ceiling and gives 12.76--62.81 bp at central prices.
+
+With just 1\% retained, a positive position must already touch 55.23\% of reported programmed accruals under the four-manager match, yet gross intensity may be only 0.50 bp. This is the key separation. \emph{Where} the claim occurs is much easier to establish under continuity than \emph{how large} it is. The reporting portfolios still do not identify any particular retiree's exposure or any displaced worker's account.
+
+The narrower event match matters too. At full retention using Habitat alone, the C--E range is 10.41--90.31\% and $A$ must reach 28.16\%. Adding the 5\% cap lifts this minimum to 28.31\%. With zero guaranteed retention the receivables impose no new limit on closing holdings. A single day of trades or custodian balances would decide which of these restrictions deserves weight.
+
+
+\clearpage
+\section{Japan's reserve holds the same stock}
+The Government Pension Investment Fund (GPIF) lists foreign equities across mandates. The fiscal years ending in March 2025 and March 2026 provide two observations on the same security as the Chilean ETF exercise. This is a second claim on the issuer. It confers no individual right to sell a pro rata share of the reserve.
+
+\begin{table}[h!]\centering
+\caption{The distinction between units, valuation and the denominator. Monetary amounts in JPY billion except where shown.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+ & 31 Mar 2025 & 31 Mar 2026\\
+\midrule
+NVIDIA shares & 133,573,033 & 130,365,850\\
+NVIDIA value (rank) & 2,165.0 (3) & 3,617.2 (1)\\
+Equity list, foreign & 59,191.8 & 70,993.9\\
+Foreign equities, allocation table & 61,918.8 & 74,356.9\\
+Trust assets & 249,782.1 & 293,643.7\\
+Stock as \% of foreign list & 3.658 & 5.095\\
+Stock as \% of trust assets & 0.867 & 1.232\\
+Effect of 10\% gain, trust bp & 8.668 & 12.318\\
+\bottomrule
+\end{tabular*}
+\minor{Government Pension Investment Fund (GPIF) \citekey{J1--J6}. The lists cover 3,676 and 4,007 securities. The asset allocation tables have different coverage and accrued items. We convert the first report from units of 100 million yen. See \res{securities}{dates} and \res{jp_changes}{decomposition}.}
+\end{table}
+
+\noindent Shares fell 2.401\%. Let $q$ be shares and $p$ the implicit yen price. The JPY 1,452.2 billion increase equals $\bar p\Delta q+\bar q\Delta p=-70.49+1{,}522.69$ billion. Holding either endpoint's units fixed instead gives repricing of 1,541.19 or 1,504.18 billion. These are changes in marked stocks. Purchases, sales, distributions and the dates of trades remain unobserved.
+
+The contemporaneous US holdings imply prices of USD 108.38 and 174.40. GPIF references of 149.54 and 159.09 yen per dollar leave the implied holdings 162.46 and 160.90 million yen below the respective GPIF marks. With exact US prices and half a displayed unit allowed in the FX and yen entries, the first residual still exceeds tolerance by 40.08 million. Allowing half a cent on prices, or one unit on FX and yen, fits both. An indicative midpoint split assigns 1,344.49 billion to the dollar price and 178.19 billion to FX, with a small residual. Different closes may matter.
+
+The eighth-ranked 2026 line for TSMC is 122,376,373 shares worth JPY 1,075 billion. In 2025 the tenth line was 565.1 and TSMC was absent from the top ten. If the same security would be ranked as one line both years, its increase is at least 509.8 billion allowing half-unit rounding. Other share classes or depositary claims invalidate an issuer-wide inference. ASML remains unresolved. We could not verify a complete machine-readable inventory.
+
+A direct numerical comparison with Chile is deliberately incomplete. The same isolated 10\% gain in March 2026 raises the Japanese trust by JPY 361.72 billion, or 12.32 bp, versus 3.31 bp for the three Chilean vehicles relative to system assets. The first uses a published security total and the second measures only a subset of an indirect channel. Other positions could reverse this apparent ordering. No ranking of national risk follows.
+
+\clearpage
+\section{The reserve's return, remittance and cash}
+A gross investment gain could in principle be distributed, retained or offset by costs. Which occurred? GPIF's Japanese legal-entity and pension accounts allow an exact reconciliation \citekey{J4--J10}. Define net profit $N$, treasury remittance for the pension special account $T_r$, entrusted principal $I$ and redeemed principal $E$. Then
+\[
+ \Delta\text{retained earnings}=N-T_r,\quad
+ \Delta\text{principal}=I-E,\quad
+ \text{net outward}=T_r+E-I.
+\]
+
+\begin{table}[h!]\centering
+\caption{A profitable year can have a negative net outward transfer. Flows in JPY billion. FY2025 ends in March 2026.}
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+FY & Account & $N$ & $T_r$ & $E$ & $I$ & Gross out & Net out\\
+\midrule
+2024 & Employees & 1,603.46 & 0 & 210 & 2,415.62 & 210 & $-2,205.62$\\
+& National & 82.18 & 320.2 & 10 & 248.79 & 330.2 & $81.41$\\
+& Both & 1,685.64 & 320.2 & 220 & 2,664.41 & 540.2 & $-2,124.21$\\
+\addlinespace
+2025 & Employees & 39,391.80 & 0 & 0 & 3,190.59 & 0 & $-3,190.59$\\
+& National & 1,940.79 & 703.4 & 10 & 34.58 & 713.4 & $678.82$\\
+& Both & 41,332.59 & 703.4 & 10 & 3,225.17 & 713.4 & $-2,511.77$\\
+\bottomrule
+\end{tabular*}}
+\minor{All calculations use native yen before rounding. \res{pension_accounts}{Account flows}, \res{trust}{trust reconciliation} and \res{entity_checks}{26 checks} including profit, capital, cash and cash recovery.}
+\end{table}
+
+\noindent The National account remitted 389.6\% of FY2024 profit, drawing down retained earnings by JPY 238.02 billion. The Employees account remitted zero in FY2025 despite profit of JPY 39.39 trillion. No common contemporaneous payout fraction can explain these cases. GPIF describes transfers with reference to accumulated earnings and execution of the special account budget \citekey{J2,J3}. A remittance finances the system. The accounts do not earmark a stock's appreciation for an individual pension.
+
+The trust bridge provides a separate check. Add gross investment income and cash placed into trust to its opening assets, then subtract investment recoveries and operating receipts from trust. Omitting the latter overstates the closing balance by exactly JPY 61,098,694,734 and 52,927,078,981 respectively. Including them leaves zero residual. Cash recovery equals $E+T_r$ in each year. The legal entity's closing cash was just JPY 21.7 and 24.8 million. It is a poor proxy for securities the trust can sell.
+
+\subsection{Which reserve?}
+GPIF's gross returns of 0.71\% and 16.47\% compare with 0.66\% and 16.22\% after costs in the ministry accounts. The allocation tables include preliminary special-account balances, giving JPY 257.4 and 299.8 trillion. Final combined balances are 260.1 and 302.6 trillion, with FY2025 combined return 15.86\% \citekey{J1,J2,J11,J12}. Combining those vintages would create a spurious flow.
+
+The distinction matters even inside one fiscal year. GPIF shows JPY 5,520.3 billion of income returns for FY2025 alongside a gross gain of 41,399.5 billion including other returns. Remitting 703.4 billion is neither distributing the income-return line nor transferring a fixed share of the reported mark. A reserve may sell some winners to buy other assets, while benefits are financed from current contributions.
+
+
+\clearpage
+\section{Which cash can move, and for whom?}
+\subsection{What a corporate distribution pays}
+The supplier is economically relevant to AI, but the accounting units differ even within the issuer. NVIDIA reported USD 68.127 billion of sales, USD 62.3 billion of Data Center revenue and USD 42.960 billion of GAAP net income in its fourth quarter of fiscal 2026 \citekey{U9}. Data Center is a broad market category. Neither its sales share nor the profit margin identifies AI rents or the share of an equity revaluation caused by AI.
+
+A declared dividend is easier to price, harder to assign. At 31 March 2026 the Chilean indirect mark is equivalent to 4.482 million NVIDIA shares at USD 174.40. GPIF's list reports 130.366 million. Fix those units counterfactually at two record dates and assume gross receipt without costs, offsets or currency conversion.
+\begin{table}[h!]\centering
+\caption{Gross issuer distributions under a fixed-unit assumption. USD million.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrr@{}}
+\toprule
+Record date & Pay date & USD per share & Chile via ETFs & GPIF \\
+\midrule
+11 Mar 2026 & 1 Apr 2026 & 0.01 & 0.045 & 1.304\\
+4 Jun 2026 & 26 Jun 2026 & 0.25 & 1.120 & 32.591\\
+\bottomrule
+\end{tabular*}
+\minor{NVIDIA \citekey{U9,U10} and \res{cash_rate}{fixed units}. The first record date precedes the holdings date and the second follows it. Neither actual entitlement is established.}
+\end{table}
+
+\noindent Even the larger rate is only 14.33 bp of the March \emph{stock} price. A matching drop in ex-dividend value leaves total wealth unchanged. Fund distributions, reinvestment, withholding and timing intervene before a member could see a change. Applying both the full cum-dividend price return and the payment would count it twice.
+
+\subsection{Japan's immediate and deferred incidence}
+For a person already receiving the Japanese public pension, hold pension law, prices, pay history and employment fixed. A separate GPIF mark has no coefficient in the published annual revision. In April 2026 price growth of 3.2\% exceeded net wage growth of 2.1\%. The wage reference and adjustments of $-0.2$ and $-0.1$ percentage points produced increases of 1.9\% for basic and 2.0\% for earnings-related pensions. Payment usually covers the preceding two months on the 15th of even months. Thus the April revision normally first appears in June \citekey{J16--J18}.
+
+Under this controlled comparison the direct extra payment remains zero after a gain or loss. An actual job loss could end an earnings-related suspension or trigger an application for contribution relief. Exemption and postponement differ in how they credit future amounts \citekey{J19,J20}. Those changes can affect households independently of portfolio returns.
+
+Over time the reserve bears the mark first. A full loss on the March 2026 line removes 123.18 bp of trust assets. Japan's financing framework reviews roughly a century of balances at least every five years and uses reserves within a contribution and adjustment framework \citekey{J13--J15}. Future benefits, taxes, contributions or reserve drawdown could absorb consequences. No unique allocation among cohorts follows from the immediate zero.
+
+\clearpage
+\subsection{Chile's account and the first unchanged payments}
+In Chile the holder of compulsory savings generally cannot withdraw simply because work ends. The unemployment account and solidarity financing have separate portfolios. From May 2025 the unemployment contribution-gap insurance also reaches individual-account benefit recipients. Its pension contribution goes to the fund \citekey{C16,C24,C25}. A worker can therefore receive unemployment support and continue accumulating retirement assets with zero new spendable money from a supplier gain.
+
+Eligibility changes the calculation. Programmed withdrawal leaves savings invested for the member. An immediate life annuity transfers capital to an insurer promising a monthly amount fixed in Chile's indexed unit, the \emph{Unidad de Fomento} (UF). After transfer, the original AFP holding has no mechanical effect on the contracted amount. Mixed contracts require splitting the two pieces. Terminal illness, survivor claims, eligible surplus and voluntary balances have separate rules \citekey{C16,C17,C26}.
+
+\subsection{A payment equation with a calendar}
+For the ordinary programmed case, the annual amount uses the relevant balance and capital needed per unit of annual pension, paid in twelve instalments. SP specifies annual recalculation in the calendar month of accrual, using fund-unit and UF values from the second prior business day and the technical rate at recalculation. Family changes and qualifying new resources can trigger extraordinary recalculation \citekey{C18,C19}. The relevant boundary is the valuation cutoff, which can precede the deposit.
+
+Take an incremental balance $\Delta B$ that persists, with fixed divisor $d$, no later return and no eligibility or benefit adjustment. Let $\ell$ monthly payments remain unchanged before the first reset. Set $m=(h-\ell)_+=12n+v$ with $0\le v<12$. Then the extra gross cash by month $h$ is
+\[
+ C_h=\Delta B\,\lambda(h,\ell,d),\qquad
+ \lambda=1-(1-1/d)^n\big(1-v/(12d)\big).
+\]
+Each full year removes $1/d$ of the balance then remaining. Each of the next $v$ payments uses the same last reset. For the first six and twelve months, possible lags $0,\ldots,12$ give fractions from zero to $1/(2d)$ and $1/d$. A gain immediately after the valuation cutoff can miss the entire first payment year.
+
+\begin{table}[h!]\centering
+\caption{Illustrative extra payments as a percentage of a persistent unit gain, $d=15$.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Unchanged payments & 6 months & 12 months & 24 months & 60 months\\
+\midrule
+0 & 3.33 & 6.67 & 12.89 & 29.18\\
+6 & 0 & 3.33 & 9.78 & 26.65\\
+12 & 0 & 0 & 6.67 & 24.12\\
+\bottomrule
+\end{tabular*}
+\minor{The \res{annual}{full grid} includes $d=10,15,20$. These are artificial divisors. Longer horizons hold the rules fixed beyond known reforms. Neither the divisor nor the lag distribution is estimated. The lower endpoint can include zero even during a year of positive asset returns.}
+\end{table}
+
+
+\clearpage
+\subsection{Putting a price shock next to lost earnings}
+Give a hypothetical Chilean household 1,000 UF in a programmed account at $d=15$ and a loss of 30 UF per month of household earnings. Assign the March 2026 system weight solely for scale. A 10\% stock gain adds 0.33148 UF of wealth. A reset before the next payment adds 0.01105 UF over six months, or 0.00614\% of the 180 UF gap. Six unchanged payments leave $F_6=0$. A loss with identical timing reverses both changes. Holding an annuity instead eliminates this marginal payment effect after purchase.
+
+One can insert the September 2025 manager ranges only under stronger assumptions. Suppose the share of \emph{base} pension payments for a new period in each portfolio equals its share of past accrued debits. Suppose also all these accounts have equal-unit exposure, reset immediately, and face fixed divisors and no offsets. Then aggregate payments change by $rR(W,P;z)$ bp. With $r=0.10$ the no-retention interval is 0.039--10.078 bp, against 1.203--7.669 bp under full four-manager retention. Delaying every reset by six months can reduce either six-month response to zero. This comparison uses the change relative to \emph{scheduled pensions}. It gives no ratio to any observed wage loss.
+
+\subsection{Four ways the example can break}
+\record{Conversion.}{At reset the new payment divided by the old is $(1+s)/(1+g)$ if $s$ is the balance gain and $g$ the divisor change. A 1\% increase in the divisor reverses the small gain above and lowers the monthly pension by 0.0532 UF. An offset in public support would alter disposable income again. The reference pension and pension base have their own rules \citekey{C22,C23}. SP also describes optional adjustments for low programmed pensions \citekey{C17}.}
+
+\record{Charges.}{With a simultaneous extra debit $f$ per unit paid, substitute $(1+f)/d$ for $1/d$ and divide the resulting fraction by $1+f$. At 1.25\%, a rate illustrated by Capital in early 2026 \citekey{C20,M4}, the first-year gross increment at fixed $d$ is unchanged but 60-month cash falls from 29.175 to 29.127\% of the gain.}
+
+\record{Reversal.}{If the gain reverses before reset with units intact, it vanishes. After twelve adjusted payments, the extra 0.02210 UF is already distributed. Restoring prices after pro rata unit sales leaves no residual difference in this example. Paying from a cash buffer with the affected shares intact instead leaves a deficit of 0.02210 UF.}
+
+\record{Eligibility.}{The early-retirement tests include 70\% of relevant average earnings and 12 UF \citekey{C21}. With 30 UF, $d=15$ and all else satisfied, the synthetic threshold is $21\times12\times15=3{,}780$ UF. The gain above can move a balance within 1.253 UF below the line into eligibility. Six immediate payments at the threshold would release 126 UF of existing wealth. The number crossing and the processing time are unknown.}
+\noindent Two additional margins are outside this exercise. A lender extending more unsecured credit after a wealth gain could raise short-run resources but also raises future repayments. A household able to reduce voluntary saving could spend more without a pension distribution. Neither route follows from the size of a restricted account.
+\minor{\res{account}{Balance paths}, \res{conversion}{conversion}, \res{reversal}{reversals} and \res{entry_gate}{eligibility tests}.}
+
+
+\clearpage
+\section{When higher wealth can reduce the first payment}
+Chile's first exceptional pandemic withdrawal provides an observed change in legal access. It predates the supplier portfolios above. We use it to test the shape and timing of an actual rule, never to backcast contemporary holdings. Law 21.248 and SP's operational instructions allowed a one-off request with maximum, for eligible balance $B$ in UF,
+\[
+ W(B)=\min\{B,\max[35,\min(0.1 B,150)]\}.
+\]
+For a request $w\le35$ the operational schedule prescribed payment within ten business days. For $w>35$ half was due within ten business days of application and the rest within thirty business days of the first payment \citekey{X1,X2}. Hold unit and UF values fixed here.
+
+\begin{figure}[h!]\centering
+\begin{tikzpicture}
+\begin{axis}[journal,width=.95\linewidth,height=6.8cm,xmin=290,xmax=440,ymin=14,ymax=47,
+ xtick={300,325,350,375,400,425},ytick={15,20,25,30,35,40,45},
+ xlabel={Balance in indexed units (UF)},ylabel={Request paid, UF},
+ legend style={anchor=south,at={(0.5,1.025)},legend columns=2,draw=none,font=\small\sffamily,column sep=12pt}]
+\addplot[sea,very thick] coordinates {(290,35) (350,35) (440,44)};
+\addlegendentry{Eventual maximum}
+\addplot[coral,thick,dashed] coordinates {(290,35) (350,35)};
+\addlegendentry{First payment alone}
+\addplot[forget plot,coral,thick,dashed] coordinates {(350,17.5) (440,22)};
+\addplot[forget plot,color=coral,only marks,mark=*,mark size=2pt] coordinates {(350,35)};
+\addplot[forget plot,color=coral,only marks,mark=*,mark options={fill=white},mark size=2pt] coordinates {(350,17.5)};
+\draw[slate,thin,densely dotted] (axis cs:350,18.5) -- (axis cs:350,34);
+\node[anchor=west,font=\footnotesize\sffamily,text=slate] at (axis cs:353,27.5){One payment becomes two};
+\end{axis}
+\end{tikzpicture}
+\caption{The request maximum is continuous. The first payment jumps at 350 UF of balance. Filled and open points indicate the value at the threshold and its right limit under full requests.}
+\end{figure}
+
+\noindent Starting at $B=350$, a 1\% gain raises the maximum from 35 to 35.35, yet cuts first cash from 35 to 17.675 UF. The same sign reversal occurs from 349. If fraction $\theta$ of the second amount has arrived, cash at the new maximum equals $17.675(1+\theta)$. It recovers the baseline at $\theta=0.980198$. This is a timing comparison, not a claim that a fractional transfer is standard.
+
+A borrower facing an imminent bill might prefer 99\% of the new maximum. That gives 34.9965 immediately and sacrifices 0.3535 UF of eventual cash. A continuously chosen 35 would preserve initial cash exactly. The operational instruction instead specified integer percentages 1--100 and ruled out a later request for the remainder, superseding a conflicting early communication \citekey{X2--X5}. Actual redemption values can change. Holds and earlier settlement matter. SP's August and September updates and the October report show why deadlines alone cannot date the household receipt \citekey{X10--X12}.
+
+\clearpage
+\subsection{What can the published bands identify?}
+At 25 June 2021 the first-withdrawal release counted 10,836,205 applicants. Of them, 67,699 lack classified balances, including 66,397 survivor beneficiaries. SP reports some balances at holder rather than beneficiary level. The paid count is 10,724,924. The 111,281 gap at the cutoff does not count outstanding second instalments \citekey{X6}. For pending or inconsistent cases the release describes imputations using prior month-end information.
+
+\begin{table}[h!]\centering
+\caption{Published groups and the counterfactual \emph{maximum} schedule. Slopes and elasticities are interior derivatives holding the policy fixed.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrcrr@{}}
+\toprule
+Balance, UF & Persons & Mean CLP & $W$ & $W'$ & $BW'/W$\\
+\midrule
+Below 35 & 2,337,465 & 393,195 & $B$ & 1 & 1\\
+35 to 350 & 4,539,267 & 1,005,074 & 35 & 0 & 0\\
+350 to 1,500 & 3,168,073 & 2,094,885 & $0.1B$ & 0.1 & 1\\
+Above 1,500 & 723,701 & 4,270,673 & 150 & 0 & 0\\
+\bottomrule
+\end{tabular*}
+\minor{SP Ficha 25 Tables 8--9 \citekey{X6}. Peso figures describe requested amounts. The first group records depletion at withdrawal, allowing later new contributions. No allocation of exact knot observations is assumed.}
+\end{table}
+
+\noindent Conditional on correct segment membership and no mass at knots, the classified-person average $W'$ is 0.246485. The corresponding average of individual elasticities is 0.511263. The slope of the first segment alone receives a weight of 21.706\% among classified persons, against 21.57\% across all applicants. A later positive balance does not undo a recorded depletion. Letting missing cases range between zero and one yields 0.244945--0.251192 and 0.508069--0.514316 across applicants. These statistics weight each person once. Neither is the elasticity of \emph{total} maximum requests.
+
+For a common proportional balance change, that elasticity is $Q/(Q+K)$. $Q$ is total maximum value on the two sloping segments. $K$ is 35 and 150 times their respective flat-segment counts, totalling 267,429,495 UF. Sloping-segment counts alone allow $Q$ between 110,882,555 and 557,022,225 UF in the closure. Thus aggregate elasticity spans 0.2931--0.6756. With all missing cases admitted, an outer range is 0.2854--0.6796. If each observed request is no greater than the corresponding maximum and the CLP means cover all those counts at rates no higher than the largest daily UF, the classified lower endpoint rises to 0.4876.
+
+Simply weighting individual elasticities by count times reported mean CLP would give 0.4968, or 0.4096 for first payments under the full-request convention. Such weights confound UF valuation dates and choices. The following evidence directly challenges the premise that everyone requested the maximum.
+\minor{\res{local}{Local derivatives}, \res{max_schedule}{value envelopes}, \res{paid}{payment comparison} and \res{overlap}{subset stress}. Any quarter of applicants could in principle be entirely in flat or entirely in responsive bands, absent further sorting information.}
+
+
+\clearpage
+\subsection{A restriction the capped requests fail}
+For a full 150 UF request valued at par, even the lowest daily UF over 30 June 2020 to 25 June 2021 implies CLP 4,298,866.50. Starting the window at the 30 July opening gives the same bound \citekey{X4,X8,X9}. The reported mean, 4,270,673, is smaller. Now allow each valuation to fall 1\% below the daily minimum and permit another peso of individual error. The mean alone fits. The median does not fit \emph{jointly} with it.
+
+Let $n=723{,}701$, $k=(n+1)/2$, $L$ the lower amount and $D$ the smallest median consistent with display precision. At least $k$ observations are weakly above $D$. If the two summaries cover the same people, the mean must satisfy
+\[
+ \bar w\ \ge\ L+\frac{k}{n}(D-L)
+   =4{,}278{,}065.20\ \text{CLP approximately},
+\]
+where $L=4{,}255{,}876.835$ and $D=4{,}300{,}253.50$. Even the upper displayed mean, 4,270,673.50, fails. The analogous 35 UF test passes. If integer-percentage choices alone explain the discrepancy, each departure can lower the support floor by at most $0.99\times150\times28{,}659.11\times0.99$ pesos. At least 1,270 records must then depart from a full draw. At par without the added error the bound is 4,913. These are conditional incompatibilities, without an inference of payment error.
+
+\subsection{Could different denominators rescue full requests?}
+A smaller \emph{common} set cannot solve the problem. At least half of any conventional median sample lies at or above the median. With distinct sets, overlap can be much smaller. The independent \file{review/denominator.md}{order-statistic proof} allows omissions and even-sized midpoint medians. Under the 1\% and one-peso stress, retaining the entire median sample requires at least 180,845 omissions from the mean. Retaining the full mean sample requires at least 241,090 from the median. Even equally large, differently selected samples require 103,334 omissions from each. Two-moment constructions attain these limits.
+
+For intuition, let $s$ records supply the mean and $u$ records supply the median. At least $k'=\max(0,s+\lceil u/2\rceil-n)$ mean records must reach $D$. A necessary condition is $k'/s\le (4{,}270{,}673.5-L)/(D-L)\approx 0.33343$. Testing the two central values as well when $u$ is even sharpens this counting argument. No independence assumption between samples is used.
+
+The overall request ledger gives a scale comparison. At the stated CLP 731.10 per dollar, the displayed USD 20,944 million and mean CLP 1,413,671 would imply 4,457--4,980 count omissions if \emph{only} the mean denominator differed from the total count, allowing ordinary rounding. Under a nested common omission mechanism even concentrating every one of these in the cap band cannot bridge the gap just found. The statistics could use unrelated subsets, different valuation times or imputed amounts. Coverage loss is a hypothesis to test, never an observed deletion.
+\minor{\res{cap_test}{Cap stress}, \file{review/extra/denominators.csv}{attaining examples} and \res{effective_totals}{overall reconciliation}. The cap argument assumes valid segment membership, comparable currency bases and the stated valuation interval.}
+
+\clearpage
+\subsection{A second reconciliation and a timing bound}
+Request counts by affiliation add exactly. Weighting their means gives CLP 1,413,776.58, or 105.58 above the printed mean, outside one-peso joint rounding. Taking all classified means at face value and subtracting survivor requests would leave a \emph{negative} amount for the remaining 1,302 missing cases. For the balance ratios, classified weighting gives 40.114\%, compatible with SP's 40.1\% but outside the companion paper's 40.2\% under the same group definitions and precision \citekey{X6,X7}.
+
+Could varying effective counts reconcile status and administrator margins? Separate count and peso constructions share 510 candidate omission counts from 4,464 to 4,973. We constructed an integer cross-table for \emph{one} example, 4,719. It matches the selected count and money margins, without imposing the balance-band medians or establishing the actual omissions. Paid records are a countercheck. Their status means fit rounding, but Uno alone would require at least 8,866 omissions against a national maximum of 1,975 under the same dollar-total logic. Even a full unit on each display and 0.01 on FX leave 7,622 against 2,383. A common denominator adjustment cannot repair all the releases. Type E offers a separate discrepancy. USD 3,550 million of 20,944 million implies 16.95\%, while the displayed fund split gives 16.6\%. The test inverts $(T-\epsilon_T)/(\mu+\epsilon_\mu)\le n_{\rm eff}\le(T+\epsilon_T)/(\mu-\epsilon_\mu)$ for a total $T$ in pesos, mean $\mu$, integer count and the respective display tolerances. It assumes nonnegative omissions within disjoint groups.
+
+\begin{table}[h!]\centering
+\caption{Maximum-schedule sensitivity using only the classified counts. Infimum and supremum of mean change, UF per classified applicant.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Balance shock & First cash alone & Both payments\\
+\midrule
+$-1\%$ & $-0.4946$ to $5.1485$ & $-0.7656$ to $0$\\
+$-0.1\%$ & $-0.0495$ to $5.1485$ & $-0.0766$ to $0$\\
+$+0.1\%$ & $-7.3768$ to $0.0296$ & $0$ to $0.0664$\\
+$+1\%$ & $-7.3768$ to $0.2937$ & $0$ to $0.6597$\\
+\bottomrule
+\end{tabular*}
+\minor{For shock $r$, split each balance band at the knots and the knots divided by $1+r$. The change is affine between cuts. Evaluate both one-sided limits. \res{finite_by_band}{Segment results} and \res{finite}{totals}.}
+\end{table}
+
+\noindent The early lower bound stays fixed for positive shocks because a large number of balances can sit arbitrarily close to 350 UF. For a 1\% gain, 182,543 crossings would suffice to make aggregate first cash fall even against the largest possible increases elsewhere. Each crossing costs at least 17.325 UF in first cash. The largest possible increases total 3,162,542.08 UF. The crossing threshold exceeds 4\% of the 35 UF plateau. Assuming full draws \emph{in this plateau only}, its reported 27\% median ratio permits at most 2,269,633 upward crossings. Two constructions matching the 35.7\% mean ratio and the median allow zero or exactly that many. The adverse mean endpoint tightens to $-3.6884$ UF, still negative. We cannot infer how many actually crossed.
+
+The ratio examples put one person at 27\%, half of the rest at 20\% (or 10.005\%), and the final group at about 51.4\% (61.395\%) to match the mean. The implied balance is $35$ divided by the ratio as a fraction. Only the second construction puts the low-ratio group close enough to 350 to cross after a 1\% gain.
+\minor{\res{status}{Status means}, \res{unclassified}{survivor residual}, \res{moment_witness}{joint construction}, \res{crossers}{crossing tests} and \res{plateau_examples}{ratio examples}. These are conditional rule experiments. They do not estimate realised cash changes.}
+
+
+\clearpage
+\section{Who ultimately bears the change?}
+A large foreign stock position is compatible with little immediate wage insurance. That conclusion rests on several separate findings. The identified Chilean component is small relative to all pension assets, even though the direct line is a misleading measure of its scale. Ordinary access depends on eligibility. Among recipients already drawing pensions, conversion dates can dominate short-run cash. A collective reserve spreads financial consequences across the public balance sheet and future cohorts.
+
+The converse also matters. Direct holdings can badly understate a worker's exposure to a common downside. Job loss can coincide with a fall in the same securities that back future pensions. A Chilean member retaining the units bears the loss first, subject to later transfers and offsets. An annuitant with a fixed UF contract relies instead on the insurer's promise. Japan's fund can absorb a loss without changing the next pension payment, while reducing assets available to meet future obligations. No current transfer is needed for a welfare effect.
+
+\subsection{The missing joint observation}
+For eligible claimants, write a first-period cash effect as
+\[
+ \sum_{u,i}\underbrace{\mathbf 1\{u\text{ loses earnings}\}}_{\text{incidence}}\qquad
+ \underbrace{B_{ui}\lambda_{ui}(1-\tau_{ui})}_{\text{balance and conversion}}\qquad
+ \underbrace{r S_i/P_i}_{\text{portfolio shock}},
+\]
+with fixed spending rules, proportional offset $\tau_{ui}$ and no eligibility crossings. Under those restrictions the required weights are affected members' reset-adjusted balances. Past accruals $W_i$ are a proposed comparison, not measurements of those weights. With no information connecting job losses to holdings, assigning all losses to ineligible households is observationally equivalent to assigning some to exposed pensioners. One allocation gives zero and the other can give positive or negative cash according to the mark. No independence assumption follows from the foreign location of the issuer.
+
+\subsection{What would change this conclusion?}
+First, dated manager inventories, settlement conventions and lending records could replace the retention assumption and invalidate extreme placements. A public detailed series for the relevant dates would take precedence over the inferred range. Second, protected linkage of pension units, contribution source, eligibility, employment exits, reset dates, other beneficiaries and payments would identify the weights. A useful timing test compares otherwise similar recipients on opposite sides of a pre-set valuation cutoff, verifying no jump in pre-shock earnings, holdings or voluntary switching. A predictable shock, endogenous timing or extraordinary recalculation would undermine that comparison.
+
+Third, household bank receipts and debt service could reveal anticipatory relief or crowd-out. Fourth, an identified price surprise attributable to changed supplier rents would be needed to turn our assumed $r$ into an AI effect. The same news could also affect wages, exchange rates and policy. Tracing that joint response requires a different design from holding the job-loss path fixed.
+
+\clearpage
+\appendix
+\section{Certificates for the placement bounds}\label{app}
+\subsection{Continuous objectives}
+For completeness take any lower restrictions $\ell_{ij}$, including zero. Subtract each floor from the corresponding named demand, edge ceiling, cell room and type total. Denote the resulting nonnegative capacities by primes. Feasibility of all remaining named flows is equivalent to the following inequalities for every nonempty subset $K$ of the named ETFs,
+\[
+ \sum_{j\in K}X'_j\ \le\
+ \sum_t\min\left(C'_t,\,
+       \sum_{i\in t}\min\left(L'_i,\sum_{j\in K}U'_{ij}\right)\right).
+\]
+Indeed place the source, wrappers in $K$, and the cheapest choices of cells and types on one side of a cut. The excluded demands cross directly, and each type contributes either its outgoing capacity or the sum of the cheaper cell cuts. Minimizing over all $K$ yields the maximum flow. The unlabelled residual can always complete the allocation provided that total named demands do not exceed total ETF amounts and $\sum_{i\in t} L_i\ge C_t$ for every type. Floors cancel in the last test. The separate provider exercise inserts a capacity for each provider within type, changing the corresponding cut.
+
+The linear objective uses per-dollar costs $a_j W_i/(D_i\sum W)$ for reporting cells and zero for unreported cells, multiplied by $10^4$. We also take signed differences of costs. After clearing rational denominators we augment along minimum-cost paths. A feasible solution with no negative-cost residual cycle is optimal since any flow difference decomposes into cycles. The implementation checks primal balance, dual prices and equal objectives. Feasible dollars are continuous. Integer security lots and undisclosed investment constraints could narrow this set.
+
+\subsection{Which reporting portfolios must be occupied?}
+The positive-support objective is discrete. Without receivable floors let $M$ contain all non-reporters plus the chosen reporting cells. With cap $k>0$ their assets must obey
+\[
+ \sum_{i\in M}H_i\ge\max\left(\sum_{j\in J} X_j,\ \max_{j\in J}X_j/k\right).
+\]
+Without a cap keep the first term. Minimize the associated sum of debits over this relaxed cover by splitting 30 candidates into two groups, enumerating their subsets and combining with minimum-cost suffixes. A separate branch search agrees. Then forbid the measured vehicles elsewhere and solve the full placement problem. A successful completion at that lower cost proves sharpness for these data.
+
+With floors, first include compulsory cells. For each measured subset bound how much residual demand must use optional cells after compulsory and unreported cells exhaust available room. The cheapest cover for each subset gives a lower bound. The strongest such bound is attained by a verified completion in the reported cases. To check all cells can be touched, give each optional cell at least one dollar of IVV and re-solve. No inference on a material minimum holding follows from positivity.
+
+
+\clearpage
+\section{Evidence and internal review}\label{ledger}
+The \file{evidence/locators.csv}{source ledger} resolves every key below to a primary document, table or paragraph. The \file{sources.md}{reading guide} gives dates, units, archive limitations and reuse terms. Links lead to the issuing institutions or the reproducible evidence package.
+
+\subsection{Primary records}
+\record{C1--C11.}{Superintendencia de Pensiones, Chile. \href{https://www.spensiones.cl/portal/institucional/594/w3-propertyvalue-10090.html}{Quarterly investment reports}, monthly investment and return tables, issuer archive item 21, investment regime c.19 and effective dates. Comisión Clasificadora de Riesgo, approved foreign ETFs. Seven dates in \file{data/cl_system.csv}{the release index}.}
+\record{C12--C26.}{Biblioteca del Congreso Nacional de Chile, DL 3500, arts.~23, 33, 35, 65 and 68. SP, \emph{Compendio de Normas del Sistema de Pensiones}, pension applications, fund assignment and programmed withdrawal. SP and AFC Chile, unemployment and exceptional access.}
+\record{M1--M10.}{SP, reporting instructions and accounts manual. Six managers' \file{extra/managers.csv}{September 2026 fund statements}, comparative balances and flows, notes on foreign dividends. AFP Capital, first-quarter 2026 schedule of commissions.}
+\record{U1--U19.}{SEC \href{https://www.sec.gov/about/forms/formn-port.pdf}{Form N-PORT} and dated security schedules, iShares, Vanguard and other investors' filings. NVIDIA \file{extra/dividends.csv}{FY2026 Q4 and FY2027 Q1 releases}. Vanguard \href{https://investor.vanguard.com/content/dam/retail/publicsite/en/documents/taxes/DIVDAT_012025.pdf}{distribution calendar}, sponsor histories, security identifiers and price checks.}
+\record{J1--J20.}{Government Pension Investment Fund (GPIF), \href{https://www.gpif.go.jp/en/performance/annual_report_fiscal_year_2024.pdf}{FY2024} and \href{https://www.gpif.go.jp/en/performance/annual_report_fiscal_year_2025.pdf}{FY2025} annual reports, \file{data/jp_accounts.csv}{Japanese pension accounts} and entity statements. MHLW pension finance and settlements. Japan Pension Service, \href{https://www.nenkin.go.jp/section/faq/jukyu/seido/kyotsu/gakukaitei/201906031.html}{April 2026 revision}, payment cycle and contribution relief.}
+\record{X1--X12.}{Chile, Law 21.248. SP, Oficio 13609, \href{https://www.spensiones.cl/portal/institucional/594/articles-14611_recurso_1.pdf}{Ficha estadística 25}, Documento de Trabajo 67 and payment updates. Servicio de Impuestos Internos, UF conversion windows.}
+
+\subsection{Related research}
+\record{L1--L3.}{Della Corte, Federico and Felettigh (2018), \href{https://www.bis.org/ifc/events/ifc_9thconf/DellaCorte.pdf}{Italian fund positions}, IFC. IMF, CPIS Guide, 3rd ed., para.~6.52. Rockall, Mendes Tavares and Pizzinelli (2025), \href{https://doi.org/10.5089/9798229006828.001}{AI Adoption and Inequality}, IMF WP 25/68.}
+\record{L4--L5.}{Andersen, Johannesen and Sheridan (2024), \href{https://doi.org/10.1257/aeri.20230382}{Dynamic Spending Responses to Wealth Shocks}, AER Insights. Kolsrud, Landais, Reck and Spinnewijn (2024), \href{https://doi.org/10.1257/aer.20221426}{Retirement Consumption and Pension Design}, AER.}
+\record{L6--L8.}{Inzunza and Madeira (2025), \href{https://doi.org/10.1017/S1474747225000058}{Chilean pension withdrawals and reform}, JPEF. Banco Central de Chile, IEF technical notes 2023 S1, pp.~27--29. Cerletti, Cortés, Larraín and Toro (2025), \emph{Debt and Liquid Wealth}, research presentation.}
+
+\minor{The \file{review/review.md}{first reconstruction} and \file{review-debits/review.md}{manager reconstruction} used separate code and shared inputs. The same internal AI reviewer ran both, with primary outputs withheld at the initial stages. Later checks followed disclosure. No external peer review. \file{response.md}{Criticism and response} and \file{README.md}{offline replication}.}
+\end{document}

@@ -1,0 +1,5 @@
+denominator,version,published_pct,weighted_pct,display_lo_pct,display_hi_pct,compatible
+known,release,40.1,40.113828984,40.089392131,40.138265837,1
+known,companion,40.2,40.113828984,40.089392131,40.138265837,0
+all_zero_missing,release,40.1,39.863218544,39.838934359,39.887502728,0
+all_zero_missing,companion,40.2,39.863218544,39.838934359,39.887502728,0

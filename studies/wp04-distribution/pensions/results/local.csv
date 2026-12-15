@@ -1,0 +1,6 @@
+metric,known,all_low,all_high
+slope_by_person,0.246484731,0.244944822,0.251192304
+elasticity_by_person,0.511262937,0.50806883,0.514316313
+elasticity_by_value_stylised,0.496805754,0.49323798,0.500419407
+depletion_share,0.21706493,0.215708821,0.221956303
+early_elasticity_by_value_stylised,0.409609822,0.405299814,0.415822042

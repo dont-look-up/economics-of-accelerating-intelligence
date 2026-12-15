@@ -1,0 +1,17 @@
+kind,status,n,mean_clp,median_clp,mean_pct,locator
+filed,All,10991784,,,,SP Table 1
+classified,All,10966972,,,,SP Figure 2 note 1
+requested,active,10111732,1396578,1003393,40.7,SP Table 3
+requested,pending_pension,17955,2531564,2374985,23.2,SP Table 3
+requested,pensioner,640121,1627137,1017001,30.6,SP Table 3
+requested,survivor,66397,1673744,1054069,,SP Table 3
+requested,All,10836205,1413671,1003393,40.1,SP Table 3
+paid,active,10009467,1402864,1014709,,SP Table 13
+paid,pending_pension,17797,2608770,2539666,,SP Table 13
+paid,pensioner,634406,1634781,1020713,,SP Table 13
+paid,survivor,63254,1672475,1039013,,SP Table 13
+paid,All,10724924,1420173,1015409,,SP Tables 12-13
+working_paper,active,10129687,1398589,,,WP67 p15
+working_paper,pensioner,640121,1627137,,,WP67 p15
+working_paper,survivor,66397,,,,WP67 p15
+working_paper,All,10836205,,,40.2,WP67 pp15 and 22 text

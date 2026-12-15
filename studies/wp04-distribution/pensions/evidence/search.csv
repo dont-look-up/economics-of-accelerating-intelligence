@@ -1,0 +1,348 @@
+query,utc_date,hits,terms
+1,2026-12-15,7,site:spensiones.cl inversión indirecta AFP Nvidia Chile acciones emisor subyacente extranjero fondos pensiones diciembre 2025
+2,2026-12-15,6,"site:spensiones.cl AFP ""NVIDIA"" fondos de pensiones acciones inversión extranjera informe 2025"
+3,2026-12-15,10,site:spensiones.cl informe inversiones y rentabilidad fondos pensiones diciembre 2025 renta variable extranjera fondos A B C D E Chile pdf
+4,2026-12-15,10,site:spensiones.cl informe inversión en el extranjero desagregada vehículo emisor fondos de pensiones diciembre 2025 inversión indirecta
+5,2026-12-15,10,site:gpif.go.jp 2025年度 業務概況書 保有銘柄 外国株式 NVIDIA GPIF 2026年3月末
+6,2026-12-15,10,site:gpif.go.jp 2024年度 業務概況書 株式　保有銘柄 外国株式 エヌビディア　TSMC
+7,2026-12-15,10,site:gpif.go.jp GPIF annual report FY2025 portfolio foreign equities market value number shares NVIDIA March 2026
+8,2026-12-15,10,site:gpif.go.jp GPIF 2025 pension reserve pension benefit contributions withdrawal cash flow pension special account realized unrealized
+9,2026-12-15,10,"site:spensiones.cl ""Diciembre de 2025"" inversiones en el extranjero fondos de pensiones DICIEMBRE 2025 Fondos mutuos exterior"
+10,2026-12-15,10,"site:spensiones.cl ""Diciembre de 2024"" inversiones en el extranjero fondos de pensiones DICIEMBRE 2024 AFP"
+11,2026-12-15,10,"site:spensiones.cl ""Fondos de Pensiones"" exposición emisor final extranjero Apple Microsoft desagregada acciones mayores 2025"
+12,2026-12-15,10,"site:spensiones.cl ""Diciembre 2025"" informe mensual fondos pensiones cartera extranjero Chile pdf"
+13,2026-12-15,10,"site:spensiones.cl ""retiros"" 10% afiliados Primer retiro monto saldo más de 35 UF 150 UF Chile estadisticas 2020 informe"
+14,2026-12-15,10,site:spensiones.cl Chile retiro programado anual monto recálculo pensión edad cesantía retiros fondo pensiones obligatoria fondo
+15,2026-12-15,4,site:spensiones.cl 2025 2026 inversiones extranjero AFP instrumento fondos acciones ETF indirecta vehículos por emisor Chile
+16,2026-12-15,10,site:spensiones.cl cartera agregada fondos pensiones diciembre 2025 extranjero emisor acciones fondos de inversión cuota acciones extranjeras indirecta
+17,2026-12-15,0,"site:spensiones.cl ""INVERSIÓN DE LOS FONDOS DE PENSIONES"" ""CUARTO TRIMESTRE 2025"" ""VANGUARD"" renta variable"
+18,2026-12-15,3,"site:spensiones.cl ""Inversión de los Fondos de Pensiones"" ""PRIMER TRIMESTRE 2025"" NVIDIA VANGUARD"
+19,2026-12-15,1,"site:spensiones.cl ""Principales emisores de instrumentos de renta variable"" ""diciembre de 2025"" VANGUARD AFP"
+20,2026-12-15,10,site:spensiones.cl SP informes trimestrales Inversión de los Fondos de Pensiones trimestre diciembre 2025 marzo 2025
+21,2026-12-15,10,"site:vanguard.com March 31 2026 Vanguard Growth ETF NVIDIA ""VUG"" fact sheet pdf"
+22,2026-12-15,8,"site:vanguard.com ""Vanguard S&P 500 ETF"" NVIDIA ""March 31, 2026"" investments VOO percent fund assets"
+23,2026-12-15,9,"site:ishares.com ""as of Mar 31, 2026"" ""IVV"" NVIDIA fact sheet holdings ETF pdf"
+24,2026-12-15,0,"site:ishares.com ""as of Mar 31, 2026"" ""EWT"" Taiwan semiconductor pdf factsheet"
+25,2026-12-15,10,site:sec.gov 20260331 Vanguard Growth Index Fund NVIDIA March 31 2026 Schedule of Investments NPORT-P VUG value
+26,2026-12-15,10,site:sec.gov 20260331 Vanguard 500 Index Fund NVIDIA March 31 2026 Schedule of Investments
+27,2026-12-15,10,"site:sec.gov ""iShares Core S&P 500 ETF"" ""March 31, 2026"" NVIDIA Schedule of Investments"
+28,2026-12-15,10,"site:sec.gov ""iShares MSCI Taiwan ETF"" Taiwan Semiconductor ""March 31, 2026"" schedule of investments"
+29,2026-12-15,10,"site:spensiones.cl/portal/institucional/594/ ""Inversión de los Fondos de Pensiones"" ""trimestre"" 2025 ""2024"" pensiones"
+30,2026-12-15,5,"site:spensiones.cl ""Inversión Trimestral"" fondos pensiones Informes periódicos inversion trimestral estudios centro documentos 2025"
+31,2026-12-15,2,"site:spensiones.cl ""Distribución de la inversión extranjera"" ""marzo de 2025"" fondos pensiones títulos índices financieros"
+32,2026-12-15,9,"site:spensiones.cl ""Cartera total de los Fondos de Pensiones"" ""diciembre de 2025"" cuarto trimestre"
+33,2026-12-15,0,"site:spensiones.cl ""iShares"" ""VANGUARD"" ""trimestre 2025"" emisor instrumentos renta variable extranjera marzo"
+34,2026-12-15,1,"site:spensiones.cl ""Inversión de los Fondos de Pensiones"" ""Segundo Trimestre 2026"" Chile"
+35,2026-12-15,1,"site:spensiones.cl ""SP"" ""Tercer Trimestre 2026"" inversiones informes trimestral fondos pensiones"
+36,2026-12-15,10,"site:spensiones.cl ""Cartera de inversiones por tipo de fondo"" marzo 2025 emisiones ETFA"
+37,2026-12-15,2,"site:sec.gov/Archives/edgar/data/1100663 ""March 31, 2026"" ""S000004310"" iShares core S&P 500 nport"
+38,2026-12-15,10,"site:sec.gov ""S000004310"" 2026-03-31 2026 Form NPORT-P IVV March 2026"
+39,2026-12-15,10,"site:sec.gov ""iShares MSCI Taiwan ETF"" NPORT-P 2026-03-31 EWT Inc Form reports 2026-06"
+40,2026-12-15,10,"site:sec.gov/Archives/edgar/data/930667 ""Taiwan"" ""March 31, 2026"" Fund iShares MSCI Taiwan holdings schedule of investments Taiwan semiconductor"
+41,2026-12-15,10,"site:ishares.com ""iShares Core S&P 500 ETF"" ""Schedule of Investments"" 2026 March 31 IVV NVIDIA Corp value net assets"
+42,2026-12-15,6,"site:blackrock.com iShares March 31 2026 ""iShares Core S&P 500 ETF"" ""NVIDIA Corp."" schedule of investments shares value"
+43,2026-12-15,0,"site:ishares.com ""iShares MSCI Taiwan ETF"" ""Taiwan Semiconductor"" ""Mar 31, 2026"" fund factsheet EWT"
+44,2026-12-15,0,"site:ishares.com ""EWT"" ""Taiwan Semiconductor Manufacturing"" ""March 31, 2026"" portfolio holdings allocations"
+45,2026-12-15,1,"site:spensiones.cl/portal/institucional/594 ""Fondos de Pensiones"" ""Trimestral"" ""Rentabilidad Mensual"" informes inversión trimestral valor"
+46,2026-12-15,10,"site:spensiones.cl/portal/institucional/594 ""Inversión"" ""Fondos de Pensiones"" ""trimestral"" estadísticas Estudios Inversiones reportes vigentes"
+47,2026-12-15,10,"site:spensiones.cl/portal/institucional/594/w3-propertyvalue ""Inversión de los Fondos de Pensiones"""
+48,2026-12-15,8,"site:spensiones.cl/portal/institucional/594 ""fondos de pensiones primer trimestre de 2025"" cartera trimestre activos rentabilidad trimestral"
+49,2026-12-15,10,"""INVERSIÓN DE LOS FONDOS DE PENSIONES"" ""CUARTO TRIMESTRE"" ""2025"" SPensiones Chile inversiones reportes AFP"
+50,2026-12-15,10,"""INVERSIÓN DE LOS FONDOS DE PENSIONES"" ""PRIMER TRIMESTRE"" ""2025"" superintendencia previsional Chile AFP SP pdf"
+51,2026-12-15,10,"site:spensiones.cl ""inversiones de los fondos de pensiones"" cuarto trimestre 2025 diversificación Chile fondos mutuos"
+52,2026-12-15,10,"site:spensiones.cl ""Variación"" ""Diciembre de 2025"" Inversiones trimestral Informe financiero Fondos pensiones SP febrero 2026"
+53,2026-12-15,10,"site:spensiones.cl ""Fondo Tipo A"" ""Pensionados"" menores de 50 retiro programado multifondos B C D E obligatorias 2026 Chile"
+54,2026-12-15,10,"site:spensiones.cl ""pensionados"" elegir ""fondos"" restricciones edad retiro programado C D E excepciones excedentes"
+55,2026-12-15,10,site:bcn.cl DL 3500 articulo 23 fondos tipo A B pensiones retiro programado obligatorias 2025 Chile
+56,2026-12-15,10,"site:spensiones.cl 2026 2027 fondos generacionales abril cambio multifondos edad ""traspaso"" fondos AFP Chile"
+57,2026-12-15,10,"site:spensiones.cl inversiones título representativo de índices accionarios fondos de pensiones límite por emisor ""5%"" AFP inversión extranjero régimen"
+58,2026-12-15,10,"site:spensiones.cl ""títulos representativos de índices financieros"" ""5%"" emisor valor fondo extranjero ETF pensiones limites por instrumento Chile"
+59,2026-12-15,10,"site:spensiones.cl Chile ""cesantía"" ""retirar"" ahorros previsionales obligatorios solo pensión fondos puedo AFP desempleado"
+60,2026-12-15,10,site:spensiones.cl Fondo pension cuenta capitalización individual cotizaciones obligatorias valor cuota cuándo puede retirar fondos cesante
+61,2026-12-15,10,site:spensiones.cl estadísticas distribución número y saldo cuentas de capitalización individual tipo de fondo tramo saldo por edad diciembre 2025 Chile
+62,2026-12-15,10,"site:spensiones.cl ""Saldo"" ""tipo de Fondo"" Cuentas capitalizacion saldo pensionados retiro programado tramo edad 2026 2025 fondos activos C D E valor UF"
+63,2026-12-15,10,site:spensiones.cl Ficha Estadística previsional diciembre 2025 saldo distribución fondos edad pensionados tipo fondo cotizantes Estadistica mensual afiliados
+64,2026-12-15,10,"site:spensiones.cl ""Saldo"" ""Cuentas"" ""Cotizaciones Obligatorias"" fondos de pensiones sexo edad cotizantes evolución informe saldo 2025 mediana"
+65,2026-12-15,10,site:gpif.go.jp 2025年度 損益計算書 決算 年金特別会計 納付金 運用収入 年金 国庫納付金 年金積立金管理運用
+66,2026-12-15,10,site:gpif.go.jp 2025年度 財務諸表 厚生年金 令和7年度 年金特別会計への納付 2026年
+67,2026-12-15,10,site:mhlw.go.jp 令和7年度 年金特別会計 年金積立金管理運用独立行政法人 年金財政 決算 令和8年 積立金
+68,2026-12-15,10,site:gpif.go.jp 投資収益 年金給付 直接 年金 積立金 一時的 年金額 損失 増減 影響
+69,2026-12-15,10,site:mhlw.go.jp 2026年 年金額 改定 賃金 物価 マクロ経済スライド 令和８年度 年金額 改定例
+70,2026-12-15,10,site:nenkin.go.jp 老齢厚生年金 年金額 受給要件 平均標準報酬 支給開始 65歳 日本年金機構
+71,2026-12-15,10,site:mhlw.go.jp pension reserve fund benefits pension benefits formula valuation Japan GPIF 2024 actuarial verification macroeconomic slide projected income
+72,2026-12-15,10,site:gpif.go.jp annual report 2025 transfer to pension special account deposits withdrawals payment GPIF cash flow Ministry annual Japan
+73,2026-12-15,10,site:nenkin.go.jp 失業 免除 特例保険料 納付猶予 年金額 影響 日本年金機構
+74,2026-12-15,10,site:nenkin.go.jp 令和8年4月 受給 隔月 支払 年金 支給日 2ヶ月 15日 日本年金機構
+75,2026-12-15,9,"site:spensiones.cl ""primer retiro"" ""35 UF"" número de personas saldo 350 1500 retiro efectivo primer retiro 10% afiliados 2020"
+76,2026-12-15,6,"site:spensiones.cl ""primer retiro"" ""150 UF"" ""35 UF"" saldo distribución monto 2020 julio retiros tipo afiliados primer retiro hogares 2021"
+77,2026-12-15,10,"site:spensiones.cl ""Efectos"" ""primer retiro"" afiliados saldo 35 150 10% 2020 UF total distribución afiliados retiro primer 2021"
+78,2026-12-15,3,"site:spensiones.cl ""35 UF"" ""primer pago"" Ley 21.248 pago segunda cuota 2020 30 días hábiles solicitud Oficio SPensiones"
+79,2026-12-15,6,"site:spensiones.cl ""150 U.F."" 35 UF instrucciones primer retiro cálculo cuota 10% solicitudes plazo 2020 oficio N°"
+80,2026-12-15,10,site:bcn.cl ley 21248 retiro 10% 35 UF plazo 30 días 2020 pensiones
+81,2026-12-15,10,"site:spensiones.cl ""primer retiro de fondos"" desembolsos solicitudes pagos julio 2021 personas AFP cifras primer proceso retiros completado"
+82,2026-12-15,10,"site:spensiones.cl ""retiro"" 2020 montos pagados en UF retiraron ""35"" AFP encuesta 10% tramo saldos afiliados"
+83,2026-12-15,10,site:bcentral.cl Chile retiros previsionales AFP 35 UF 10% saldo tramo primer retiro porcentaje retirado Chile evidencia administrativa
+84,2026-12-15,10,"site:spensiones.cl ""retiro del 10%"" simulación 2020 saldo tramo 35 UF saldo máximo 2020 primer retiro monto junio exposición retiro fondos"
+85,2026-12-15,10,Chile pension withdrawals causal effect threshold 35 UF 350 retirement AFP labor supply liquidity slow payment Chile 2020 regression kink 10% funds
+86,2026-12-15,10,Chile pension withdrawals cash timing share early withdrawal balances UF threshold first withdrawal account Chile 2020 35 UF payment consumption evidence study
+87,2026-12-15,7,"site:sec.gov/Archives/edgar/data ""S000002842"" ""2024-12-31"" ""Vanguard Growth Index Fund"" ""VUG"" NPORT-P filing detail"
+88,2026-12-15,8,"site:sec.gov/Archives/edgar/data ""S000002839"" ""2024-12-31"" ""Vanguard 500 Index Fund"" ""VOO"" NPORT-P filing detail"
+89,2026-12-15,1,"site:sec.gov/Archives/edgar/data ""S000004310"" ""2024-12-31"" ""iShares Core S&P 500 ETF"" ""IVV"" NPORT-P filing detail"
+90,2026-12-15,1,"site:sec.gov/Archives/edgar/data ""S000002842"" ""2025-03-31"" ""Vanguard Growth Index Fund"" ""VUG"" NPORT-P filing detail"
+91,2026-12-15,1,"site:sec.gov/Archives/edgar/data ""S000002839"" ""2025-03-31"" ""Vanguard 500 Index Fund"" ""VOO"" NPORT-P filing detail"
+92,2026-12-15,9,"site:sec.gov/Archives/edgar/data ""S000004310"" ""2025-03-31"" ""iShares Core S&P 500 ETF"" ""IVV"" NPORT-P filing detail"
+93,2026-12-15,2,"site:sec.gov/Archives/edgar/data ""S000002842"" ""2025-06-30"" ""Vanguard Growth Index Fund"" ""VUG"" NPORT-P filing detail"
+94,2026-12-15,3,"site:sec.gov/Archives/edgar/data ""S000002839"" ""2025-06-30"" ""Vanguard 500 Index Fund"" ""VOO"" NPORT-P filing detail"
+95,2026-12-15,4,"site:sec.gov/Archives/edgar/data ""S000004310"" ""2025-06-30"" ""iShares Core S&P 500 ETF"" ""IVV"" NPORT-P filing detail"
+96,2026-12-15,5,"site:sec.gov/Archives/edgar/data ""S000002842"" ""2025-09-30"" ""Vanguard Growth Index Fund"" ""VUG"" NPORT-P filing detail"
+97,2026-12-15,5,"site:sec.gov/Archives/edgar/data ""S000002839"" ""2025-09-30"" ""Vanguard 500 Index Fund"" ""VOO"" NPORT-P filing detail"
+98,2026-12-15,2,"site:sec.gov/Archives/edgar/data ""S000004310"" ""2025-09-30"" ""iShares Core S&P 500 ETF"" ""IVV"" NPORT-P filing detail"
+99,2026-12-15,10,"site:sec.gov/Archives/edgar/data ""S000002842"" ""2025-12-31"" ""Vanguard Growth Index Fund"" ""VUG"" NPORT-P filing detail"
+100,2026-12-15,10,"site:sec.gov/Archives/edgar/data ""S000002839"" ""2025-12-31"" ""Vanguard 500 Index Fund"" ""VOO"" NPORT-P filing detail"
+101,2026-12-15,1,"site:sec.gov/Archives/edgar/data ""S000004310"" ""2025-12-31"" ""iShares Core S&P 500 ETF"" ""IVV"" NPORT-P filing detail"
+102,2026-12-15,1,"site:sec.gov/Archives/edgar/data ""S000002842"" ""2026-03-31"" ""Vanguard Growth Index Fund"" ""VUG"" NPORT-P filing detail"
+103,2026-12-15,1,"site:sec.gov/Archives/edgar/data ""S000002839"" ""2026-03-31"" ""Vanguard 500 Index Fund"" ""VOO"" NPORT-P filing detail"
+104,2026-12-15,8,"site:sec.gov/Archives/edgar/data ""S000004310"" ""2026-03-31"" ""iShares Core S&P 500 ETF"" ""IVV"" NPORT-P filing detail"
+105,2026-12-15,4,"site:sec.gov/Archives/edgar/data ""S000002842"" ""2026-06-30"" ""Vanguard Growth Index Fund"" ""VUG"" NPORT-P filing detail"
+106,2026-12-15,7,"site:sec.gov/Archives/edgar/data ""S000002839"" ""2026-06-30"" ""Vanguard 500 Index Fund"" ""VOO"" NPORT-P filing detail"
+107,2026-12-15,2,"site:sec.gov/Archives/edgar/data ""S000004310"" ""2026-06-30"" ""iShares Core S&P 500 ETF"" ""IVV"" NPORT-P filing detail"
+108,2026-12-15,10,"site:sec.gov/Archives/edgar/data/36405 ""2026-06-30"" ""Vanguard Growth Index Fund"" NPORT-P"
+109,2026-12-15,9,"site:sec.gov/Archives/edgar/data ""2026-06-30"" Form NPORT-P ""S000002842"" 36405 ""Vanguard"" 2026-08"
+110,2026-12-15,2,"site:sec.gov ""2026-06-30"" ""S000002842"" ""0000036405-26-"" ""Growth"" ""NPORT-P"" June VUG"
+111,2026-12-15,2,"site:sec.gov ""Vanguard Value Index Fund"" ""VTV"" ""2026-03-31"" ""NPORT-P"""
+112,2026-12-15,10,"site:sec.gov ""iShares MSCI Taiwan"" EWT ""2026-03-31"" NPORT-P"
+113,2026-12-15,10,"site:sec.gov ""Vanguard Information Technology Index Fund"" VGT ""2026-03-31"" NPORT-P"
+114,2026-12-15,10,"site:sec.gov ""VUG"" ""Vanguard Growth Index Fund"" 2026 June 30 financial statements report ""NVIDIA"" shares 2026"
+115,2026-12-15,0,"site:sec.gov/Archives/edgar/data ""000003640525000125"" ""NVIDIA"" NPORT Vanguard 500 Index Fund ""67066G104"""
+116,2026-12-15,0,"site:sec.gov ""000003640525000238"" ""NVIDIA"" Vanguard 500 index September 30 2025"
+117,2026-12-15,0,"site:sec.gov ""000207169126019760"" ""NVIDIA"" ""iShares Core"" 2026-06-30"
+118,2026-12-15,6,"site:sec.gov/Archives/edgar/data/36405/ ""Vanguard 500 Index Fund"" ""June 30, 2025"" ""NVIDIA Corp."" total net assets"
+119,2026-12-15,10,"site:sec.gov/Archives/edgar/data/1100663/ ""iShares Core S&P 500 ETF"" ""June 30, 2026"" Nvidia Net assets investments"
+120,2026-12-15,10,"site:sec.gov/Archives/edgar/data ""S000002840"" ""2024-12-31"" NPORT-P ""Vanguard Value Index"""
+121,2026-12-15,3,"site:sec.gov/Archives/edgar/data ""S000002840"" ""2025-03-31"" NPORT-P ""Vanguard Value Index"""
+122,2026-12-15,5,"site:sec.gov/Archives/edgar/data ""S000002840"" ""2025-06-30"" NPORT-P ""Vanguard Value Index"""
+123,2026-12-15,7,"site:sec.gov/Archives/edgar/data ""S000002840"" ""2025-09-30"" NPORT-P ""Vanguard Value Index"""
+124,2026-12-15,10,"site:sec.gov/Archives/edgar/data ""S000002840"" ""2025-12-31"" NPORT-P ""Vanguard Value Index"""
+125,2026-12-15,9,"site:sec.gov/Archives/edgar/data ""S000002840"" ""2026-06-30"" NPORT-P ""Vanguard"""
+126,2026-12-15,10,"site:sec.gov ""Vanguard Information Technology Index Fund"" ""VGT"" ""NPORT-P"" series"
+127,2026-12-15,10,"site:sec.gov ""iShares MSCI Taiwan"" ""EWT"" ""NPORT-P"" series"
+128,2026-12-15,10,"site:sec.gov/Archives/edgar/data/36405/ ""Vanguard 500 Index Fund"" ""December 31, 2024"" ""NVIDIA Corp."" N-CSR Schedule investments"
+129,2026-12-15,10,"site:sec.gov/Archives/edgar/data/36405/ ""Vanguard 500 Index Fund"" ""December 31, 2025"" ""NVIDIA Corp."" N-CSR Schedule investments"
+130,2026-12-15,10,"site:sec.gov/Archives/edgar/data/36405/ ""Vanguard 500 Index Fund"" ""June 30, 2026"" ""NVIDIA Corp."" N-CSRS Schedule investments"
+131,2026-12-15,2,"site:ishares.com ""iShares Core S&P 500 ETF"" ""March 31, 2025"" ""NVIDIA"" schedule Financial Statements iShares Trust annual"
+132,2026-12-15,2,"site:ishares.com ""iShares Core S&P 500 ETF"" ""September 30, 2025"" ""NVIDIA"" schedule Financial Statements iShares Trust semi annual"
+133,2026-12-15,10,"site:sec.gov ""iShares Core S&P 500 ETF"" ""March 31, 2025"" ""NVIDIA"" N-CSR schedule financial statements 1100663"
+134,2026-12-15,10,"site:sec.gov ""iShares Core S&P 500 ETF"" ""September 30, 2025"" ""NVIDIA"" N-CSRS schedule financial statements 1100663"
+135,2026-12-15,10,"site:sec.gov form N-PORT filing instructions trade date settlement basis ""net asset"" investment companies"
+136,2026-12-15,10,"site:sec.gov 2026 fiscal year 10-k NVIDIA ""dividends"" ""Data Center"" compute revenue includes AI NVIDIA common stock"
+137,2026-12-15,10,site:investor.nvidia.com NVIDIA March 2026 $0.01 dividend record date March 2026 quarterly results
+138,2026-12-15,10,site:vanguard.com VUG benchmark change Vanguard Morningstar growth index changes VTV 2026 date old name
+139,2026-12-15,10,site:spensiones.cl regimen de inversion fondos pensiones límites inversión por emisor títulos representativos indices financieros 5% limites 2025
+140,2026-12-15,10,"site:spensiones.cl ""Cartera"" ""Fondos de Pensiones"" ""Instrumentos Financieros"" detalle emisor AFP inversión extranjero descargar datos mensuales"
+141,2026-12-15,10,"site:spensiones.cl ""Carteras de Inversión"" ""Fondos de Pensiones"" archivo instrumentos AFP detalle valores CUSIP"
+142,2026-12-15,7,"site:spensiones.cl ""VANGUARD GROWTH"" ""VANGUARD"" marzo 2026 ETFA A B C D E acciones Titulos instrumentos por fondo"
+143,2026-12-15,10,"site:spensiones.cl ""Régimen de Inversión de los Fondos de Pensiones"" actualizado 2026 2025 modificaciones 5% títulos representativos por emisor"
+144,2026-12-15,6,"site:spensiones.cl ""c.19"" ""límite máximo"" ""títulos representativos de índices"" 2026 2025 régimen fondos de pensiones por emisor"
+145,2026-12-15,1,"site:ccr.cl ""Vanguard Index Funds"" ""Vanguard Growth ETF"" títulos representativos de índices financieros 2025 aprobados fondos de pensiones Chile"
+146,2026-12-15,0,"site:ccr.cl ""iShares Core S&P 500 ETF"" ""Vanguard S&P 500 ETF"" marzo 2026 inversiones extranjeras Chile"
+147,2026-12-15,2,"site:gpif.go.jp ""NVIDIA CORP"" ""2025年3月末"" 外国株式 全保有銘柄 GPIF エヌビディア"
+148,2026-12-15,0,"site:gpif.go.jp ""2026年3月末"" ""外国株式"" ""NVIDIA CORP"" 年金積立金 全保有銘柄 csv GPIF"
+149,2026-12-15,10,site:gpif.go.jp 保有全銘柄 外国株式 保有銘柄一覧 2024 2025 xml CSV 令和7年度
+150,2026-12-15,10,site:gpif.go.jp 第25条 第18条 積立金 国庫納付 令和7年度 厚生年金 国民年金 前事業年度 決算額
+151,2026-12-15,10,site:mhlw.go.jp 令和6年度 年金積立金の運用報告書 収益額 年金特別会計 249.8兆円
+152,2026-12-15,10,site:gpif.go.jp 第25条 国庫納付 何割 使う 年金の給付 収益 現金 決算 ルール
+153,2026-12-15,9,"site:spensiones.cl ""retiro"" ""retiro parcial"" primer retiro 10% de pensiones cifras monto máximo porcentaje personas 35 UF"
+154,2026-12-15,10,site:bcentral.cl retiro primer 10% fondos pensiones solicitaron menos máximo personas ley 21.248 según saldo
+155,2026-12-15,7,"""Cartera de Inversiones"" ""Fondo Tipo A"" instrumentos extranjeros detalle cartola carteras AFP valores emisor 2026 descargar SP Chile"
+156,2026-12-15,3,"site:spensiones.cl ""Carteras"" estadisticas ""por instrumento"" ""por AFP"" inversión sistema pensiones cartera CD mensual archivo descargar datos"
+157,2026-12-15,10,"site:spensiones.cl ""Carteras de Inversión de los Fondos de Pensiones"" ""Base"" instrumentos extranjeros 2026 datos abiertos descarga zip"
+158,2026-12-15,10,"site:spensiones.cl ""Cartera"" ""Desagregada"" AFP fondos de pensiones emisor instrumento datos abiertos consulta"
+159,2026-12-15,10,"site:spensiones.cl ""Fondos de Pensiones"" obligación publicar cartera inversión desagregada AFP instrumento emisor sitio web 4 meses ley artículo 26"
+160,2026-12-15,6,"site:spensiones.cl cálculo límites inversión ""c.19"" emisor extranjero fondo mutuo ""títulos representativos de índices"" cada fondo 5% limites por administrador"
+161,2026-12-15,9,"site:spensiones.cl ""títulos representativos de índices"" ""por emisor"" mismo administrador inversión extranjera ""ETFA"" límite 5% fondo"
+162,2026-12-15,10,site:spensiones.cl ley 21419 PGU monto saldo retiro programado pensión base autofinanciada referencia saldo 2026 pago edad cálculo 65 años
+163,2026-12-15,10,"site:spensiones.cl ""retiro programado"" ""12"" capital necesario unitario saldo cuota mensual fórmula CNU pensionados cálculo UF recálculo pensión"
+164,2026-12-15,10,"site:spensiones.cl ""cálculo"" ""retiro programado"" ""recalculo extraordinario"" 2026 tasa destino saldo monto umbral variación rentabilidad"
+165,2026-12-15,10,"site:spensiones.cl ""AFP"" ""retiro programado"" comision por pago de pensión porcentaje 2026 calculo retiro programado"
+166,2026-12-15,10,"site:bcentral.cl ""Unidad de Fomento"" reajustable IPC valor diario pesos definición 2020 2021"
+167,2026-12-15,1,"site:spensiones.cl ""retiro"" ""retiros parciales"" primer retiro ley 21248 porcentaje del máximo 2020 2021 primera cuota ""35 UF"""
+168,2026-12-15,3,"site:spensiones.cl ""35 UF"" ""una sola cuota"" ""retiro"" primer 2020 ley 21.248 pago instrucciones modificación 2020 AFP oficio"
+169,2026-12-15,0,"site:spensiones.cl ""retiro"" ""35 UF"" ""pagos"" 2020 primera cuota 10% retiros parciales ""por una sola vez"" AFP oficio julio 29"
+170,2026-12-15,9,"site:spensiones.cl ""retiro parcial"" 2020 ""AFP"" retiro máximo autorizado ley 21.248 2020 modificación julio una vez"
+171,2026-12-15,1,"site:spensiones.cl ""dos cuotas"" ""35 UF"" ""primer retiro"" ""10 días"" 2020 pagos separación efectiva segundo pago porcentaje"
+172,2026-12-15,0,"site:spensiones.cl ""primer retiro"" ""pagado en una sola"" ""solicitudes"" 35 uf pagos primer retiro en dos cuotas 2020 septiembre AFP más 35 UF"
+173,2026-12-15,0,"site:spensiones.cl ""segundo pago"" ""primer retiro"" fechas pagos 2020 agosto primer pago segundo pago plazos segundo retiro fondos 35 UF"
+174,2026-12-15,6,"site:spensiones.cl ""menor al máximo"" 10% ""retiro"" 2020 porcentaje solicitudes parciales 35 uf AFP 2020 monto pago"
+175,2026-12-15,10,"retiro fondos pensiones Chile 35 UF ""una sola cuota"" ""dos cuotas"" estudio discontinuidad plazo primer pago AFP 350UF"
+176,2026-12-15,10,"Chile pension early withdrawals timing evidence ""installments"" ""350 UF"" ""35 UF"" pension withdrawal consumption payments"
+177,2026-12-15,10,"site:spensiones.cl desembolso primer retiro ""días"" fechas de pago 2020 ""primera cuota"" promedio por AFP segunda cuota 2020 disponibilidad pago"
+178,2026-12-15,10,"site:spensiones.cl cartera 2026 ""instrumento y AFP"" cartera desagregada inversion extranjero"
+179,2026-12-15,0,"site:spensiones.cl ""Cartera de Inversión Desagregada"" ""2026"" ""Por emisor"" Marzo"
+180,2026-12-15,10,"site:sii.cl ""UF 2020"" Unidad de fomento valores todos los meses junio julio diciembre enero 2020"
+181,2026-12-15,7,"site:sii.cl ""UF 2021"" valores enero junio Unidad de Fomento 2021 todos meses"
+182,2026-12-15,0,"site:spensiones.cl ""OFICIO ORDINARIO"" ""35 UF"" ""Ley N° 21.248"" ""una sola cuota"" porcentaje 1% a 99% retiro parcial 2020 13609"
+183,2026-12-15,2,"site:spensiones.cl retiro ""1% a 99%"" ""retiro parcial"" 2020 35 UF saldo primer retiro una sola cuota Chile AFP octubre 2020 2021 ley 21248"
+184,2026-12-15,6,"site:spensiones.cl ""Oficio Ordinario N° 13.609"" 2020 modifica retiro 10% primer retiro ""pago"" 35UF SP modificaciones plazos"
+185,2026-12-15,10,"site:spensiones.cl primer retiro pago de la segunda cuota 2020 ""agosto"" ""septiembre"" personas recibieron pagos completos 35 UF plazo primera cuota"
+186,2026-12-15,0,"site:spensiones.cl ""primer retiro"" ""dos pagos"" ""un solo pago"" ""35 UF"" primera cuota pagos 2020 AFP segunda cuota septiembre"
+187,2026-12-15,6,"site:spensiones.cl ""primera cuota"" ""retiro"" 2020 personas recibieron segundo pago plazo pensiones ""días hábiles"" total liquidado primero"
+188,2026-12-15,8,"site:spensiones.cl primer retiro ""porcentaje"" ""retiro parcial"" solicitudes quienes porcentaje máximo 2020 2021 datos pagos"
+189,2026-12-15,6,"site:spensiones.cl ""retiro parcial"" ""puede"" 35 UF mínimo 10% fondos julio 2020 podrá retirar menos de 35 UF pagos"
+190,2026-12-15,10,"site:spensiones.cl ""saldo"" ""retiro programado"" ""por tipo de fondo"" patrimonio pensionados monto millones por AFP fondo A B C D E 2025 2026 estadistica"
+191,2026-12-15,10,"site:spensiones.cl ""pensionados"" ""saldo"" ""Fondos Tipo"" ""renta temporal"" 2026 saldo acumulado patrimonio cuentas A B C D E AFP monto "
+192,2026-12-15,10,"site:spensiones.cl ""saldo de las cuentas"" ""retiro programado"" ""Tipo de Fondo"" 2025 marzo fondos de pensiones valor total C AFP"
+193,2026-12-15,10,site:spensiones.cl boletin estadistico afiliados pensionados C D E saldo por tipo fondo al 31 de marzo 2026 cantidad pensionados renta temporal
+194,2026-12-15,10,"site:spensiones.cl D.L. 3500 propiedad patrimonio independiente Fondo de pensiones cuotapartes ""cuotas"" inversión tipo de fondo valor cuota 2025 afiliados"
+195,2026-12-15,10,site:spensiones.cl retiro programado recálculo anual monto sólo saldo obligatoria tipo fondo C D E rentabilidad seguros de vida Fondo de Pensiones
+196,2026-12-15,8,"site:spensiones.cl ""Inversión de los Fondos de Pensiones"" cartera desagregada bases en archivos XML estadistica mes julio 2026 extranjero emisión listado 21"
+197,2026-12-15,5,"site:spensiones.cl 2026 ""Cartera Desagregada"" inversión en el extranjero ""por emisor"" instrumento AFPS marzo datos XML"
+198,2026-12-15,0,"site:spensiones.cl ""Ahorro"" ""Cartera"" ""Fondo de Pensiones"" ""Chile"" ""por Gestor"" monto ""ETF"" inversión indirecta por emisor 2026 AFP"
+199,2026-12-15,2,"site:spensiones.cl ""ARTÍCULO 26"" ""composición de la cartera"" ""meses"" retraso desagregada información fondo mensual detalle"
+200,2026-12-15,10,"site:spensiones.cl 2026 ""monto de la pensión"" ""retiro programado"" comisión AFP porcentaje pago pensión comisiones retiros programados rentas temporales"
+201,2026-12-15,10,site:spensiones.cl seguro de cesantia requisitos acceder beneficios 2026 cuenta individual cesantia fondos de pensiones separados
+202,2026-12-15,9,"site:spensiones.cl ""Unidad de Fomento"" ""IPC"" reajustabilidad valores diarios índices reajuste mensual UF"
+203,2026-12-15,8,"site:spensiones.cl ""trabajadores técnicos extranjeros"" ""devolución"" imposiciones Chile 18.156 cuenta cotizaciones AFP requisitos"
+204,2026-12-15,10,"site:spensiones.cl ""enfermo terminal"" ""renta temporal"" 12 meses excedente libre disposición cuenta obligatoria requisitos"
+205,2026-12-15,10,"site:spensiones.cl ""pensiones"" ""lagunas previsionales"" seguro de cesantia Cuenta Individual aporte AFP 10% 2026 Ley 21.735 cubre cesantes trabajadores"
+206,2026-12-15,10,site:afc.cl seguro de lagunas previsionales monto cotización 10% saldo cesantía reforma abril 2026 pension AFP desempleo
+207,2026-12-15,10,"site:spensiones.cl ""pensión anticipada"" requisitos financiamiento 70% 12 UF 2026 retiro programado saldo trabajadores AFP pensiones legales"
+208,2026-12-15,10,site:spensiones.cl derechos jubilación retiro programado afiliados pensiones vejez 60 años mujeres 65 hombres retiro programado anticipo 2026 Ley 21.735
+209,2026-12-15,10,"site:spensiones.cl ""fondos generacionales"" ""retiro programado"" pensionados 2027 abril fondo asignado ley 21735 pensionados renta temporal"
+210,2026-12-15,10,"site:spensiones.cl ""pensión autofinanciada de referencia"" ""PGU"" monto según previsional pensión base descuento pensiones 2026 tabla monto Ley21.735"
+211,2026-12-15,10,site:gpif.go.jp unrealized losses reduced benefits annual adjustment CPI wages Japanese pensions FAQ 2026
+212,2026-12-15,10,site:nenkin.go.jp 年金額 令和8年度 マクロ経済スライド 改定率 2026 物価 賃金 改定 厚生年金 国民年金
+213,2026-12-15,10,site:mhlw.go.jp 年金制度 2026 積立金 財政検証 5年 マクロ経済スライド 2024 国民年金 厚生年金 財源
+214,2026-12-15,10,site:nenkin.go.jp 退職 失業 支払い 年金保険料 低下 就職 給付 免除 国民年金 払い戻し 老齢年金
+215,2026-12-15,10,site:spensiones.cl AFP saldo 'Retiro programado' por AFP y tipo de fondo pensiones 2026 cuentas activos pasivos estadística
+216,2026-12-15,10,site:spensiones.cl saldo cuentas capitalización individual tipo fondo según AFP condición pensionados marzo 2026 A B C D E
+217,2026-12-15,10,site:spensiones.cl estadística monto patrimonios AFP tipo de fondo marzo 2026 desagregada por AFP 'Fondos de Pensiones' A B C D E
+218,2026-12-15,10,site:spensiones.cl cuentas individuales retiro programado saldo por tipo fondo pensiones C D E saldo marzo 2026 pensionados
+219,2026-12-15,7,"site:spensiones.cl cierre de cartera marzo 2026 ""Vanguard Growth"" ETF 2025 inversiones AFP detalle ISIN"
+220,2026-12-15,10,site:spensiones.cl/apps/carteras/ genera_desagregada_xsl 2026 VANGUARD GROWTH ETF
+221,2026-12-15,10,site:spensiones.cl 'ETFA' cartera de fondos de pensiones por emisor e instrumento 2026 AFP SP Chile 202603
+222,2026-12-15,4,site:spensiones.cl generacion desagregada cartera 202603 spensiones 2026 fondos Chile retiro Programado cartera inversiones extranjeras archivo descargar
+223,2026-12-15,10,pension wealth intended consumption retirement accounts employer stock consumption workers eligibility age wealth effects causal evidence stock wealth household pension lock-in
+224,2026-12-15,10,site:nber.org stock wealth illiquid retirement accounts shock consumption wealth effect housing pension windfalls households
+225,2026-12-15,10,site:bcentral.cl early pension withdrawal Chile evidence spending debt savings households informal default withdrawal minimum kink Chile
+226,2026-12-15,10,site:bcentral.cl pension investment equity home country shock Chile AFP large pension withdrawals liquidity stock foreign assets fire sales
+227,2026-12-15,10,site:aeaweb.org households retirement asset price stock exposure risk retirement wealth effects administrative evidence consumption
+228,2026-12-15,10,site:gpif.go.jp pension fund investment risk sharing pooled Japan Financial verification macroeconomic slide reserve contribution rates stock risk benefits
+229,2026-12-15,10,site:imf.org firm ownership AI labor household capital stock pension savings incidence capital inequalities
+230,2026-12-15,10,site:oecd.org OECD pension investment individual choice losses falling markets defined contribution glide paths pension funds deaccumulation risk
+231,2026-12-15,10,site:nber.org wage labor stock covariance defined contribution portfolios displaced job loss idiosyncratic earnings retirement target date fund allocation
+232,2026-12-15,10,site:documents.worldbank.org Chile retirement withdrawals defined contribution pensions account withdrawal pandemic policy estimates public finance PGU damage
+233,2026-12-15,10,look-through investment funds pension ETFs foreign exposure ownership double counting fund-of-funds statistical manual IMF OECD CPIS securities home bias
+234,2026-12-15,10,site:bis.org look through investment fund shares ultimate investor home country pension funding fund domiciles pass through
+235,2026-12-15,10,site:spensiones.cl términos condiciones uso información reproducción citar fuente derechos reservados Superintendencia Pensiones Chile
+236,2026-12-15,4,site:spensiones.cl 'reproducción' 'fuente' publicaciones derecho autor uso contenido sitio SP datos
+237,2026-12-15,10,site:gpif.go.jp サイトポリシー 著作権 利用規約 引用 数値 年金積立金管理運用独立行政法人 ご利用
+238,2026-12-15,10,site:gpif.go.jp/en copyright disclaimer use of information reproduction GPIF reports
+239,2026-12-15,10,site:sec.gov developer EDGAR company data copyrighted public domain company filings restrictions
+240,2026-12-15,10,site:sii.cl condiciones uso tablas datos UF derechos reservados sitio internet derechos propiedad intelectual
+241,2026-12-15,10,site:bcn.cl licencia leyes información normas textos legislación Chile Creative Commons uso textos legales fuente
+242,2026-12-15,10,site:nenkin.go.jp 利用規約 引用 著作権 コンテンツ 再利用 サイトポリシー
+243,2026-12-15,10,site:spensiones.cl manual de cuentas 30.540.10 'Retiros programados' Estado variación patrimonial fondo pensiones UF cargo pago saldo
+244,2026-12-15,10,site:spensiones.cl 'Retiros Programados' 'Beneficios' giro retiro programado cargo cuenta fecha pagada rebajas cápitulo VI cuenta 20.210.10 fallecimiento descuentos
+245,2026-12-15,10,site:spensiones.cl pago de pensiones 'retiro programado' Fondo Tipo A cambio fondo saldo exceda requisitos AFP pagos pensionados B
+246,2026-12-15,10,site:spensiones.cl opción de fondos de pensiones Pensionados retiro programado A y B ahorro previsional voluntario cotizaciones adicionales afiliado voluntario normas traspaso
+247,2026-12-15,0,site:spensiones.cl 'AFP UNO' Estados Financieros Fondos de Pensiones '30/09/2026' variación patrimonial retiro programado
+248,2026-12-15,0,"site:afpuno.cl ""septiembre"" 2026 estados financieros fondos de pensiones AFP UNO pdf 30 09 2026 estados complementarios"
+249,2026-12-15,7,site:spensiones.cl 'Septiembre 2026' patrimonio fondos de pensiones valor fondos SUPERINTENDENCIA AFP A B C D E archivo millones
+250,2026-12-15,10,site:spensiones.cl 'septiembre 2025' patrimonio valor fondos de pensiones AFP A B C D E millones Fondo A B
+251,2026-12-15,3,"site:spensiones.cl/portal/institucional/ ""Septiembre de 2026"" ""Fondo Tipo A"" ""Fondo Tipo E"" 30 patrimonio"
+252,2026-12-15,10,site:spensiones.cl '30 de septiembre de 2026' 'Fondos de Pensiones' monto fondos valor de los Fondos Chile CIFRAS
+253,2026-12-15,7,site:spensiones.cl '30.540.10' UNO 2026 SEPTIEMBRE fondos de pensiones UN202609.pdf
+254,2026-12-15,10,"site:uno.cl 30 septiembre 2026 ""fondos de pensiones"" estados financieros AFP UNO reporte comparativo trimestre"
+255,2026-12-15,0,site:spensiones.cl 'Valores de Cuota' AFP patrimonio valores Septiembre 2026 '30-09-2026' 30/09 Fondo C
+256,2026-12-15,10,site:spensiones.cl estado financiero CUARTO trimestral AFP Fondos UNO 2025 2026 'estado de variación patrimonial' revisado septiembre
+257,2026-12-15,1,"site:spensiones.cl '30.540' ""Administradora de Fondos de Pensiones Uno"" 2025 fondos memoria administrador 2025"
+258,2026-12-15,10,site:spensiones.cl/inf_estadistica/iftfp/ 2026/09 septiembre AFP 202609 UNO 'retiros programados'
+259,2026-12-15,10,AFP UNO chile 'estados financieros' 'fondos' septiembre 2025 informe septiembre 2025 UNO S.A. FECU pensiones
+260,2026-12-15,10,site:spensiones.cl/inf_estadistica/iftfp/2025/09/ AFP UNO 30.540.10 2025
+261,2026-12-15,10,"site:spensiones.cl/apps/loadEstadisticas/ ""AFP UNO"" 63 202509 ""Retiros Programados"" 1.2 estado variación fondos"
+262,2026-12-15,6,"site:uno.cl ""Estados Financieros"" fondos pensiones memoria 2025 septiembre"
+263,2026-12-15,10,AFP UNO Chile 30 septiembre 2025 estados financieros ″estado de variación patrimonial″ fondos de pensiones
+264,2026-12-15,0,site:afpcuprum.cl septiembre 2026 'Fondos' 'ajuste' estados financieros 30.09.2026 fondos Cuprum SP cifras en miles más conservador
+265,2026-12-15,10,site:spensiones.cl 2026 'Cuprum' septiembre diferencia valor de los fondos revalorización D E error
+266,2026-12-15,10,site:spensiones.cl 'instrumentos' 'ETFA' clasificación códigos manual inversiones extranjeros 10.250.30 fondo mutuo 10.250.20
+267,2026-12-15,6,site:docs.uno.cl/docs/Estados-Financieros/ 30 septiembre 2025 2026 fondos de pensiones 2025 Estado de Variación Patrimonial
+268,2026-12-15,8,site:uno.cl septiembre 2025 'ESTADO DE VARIACIÓN PATRIMONIAL DE LOS FONDOS DE PENSIONES' UNO 30-09-2025
+269,2026-12-15,0,"site:spensiones.cl/apps/loadEstadisticas/ ""cuadroid=63&idu=51"" ""202609"" AFP UNO retiros"
+270,2026-12-15,10,site:spensiones.cl/inf_estadistica/iftfp/2026/09/ UNO 644.018 Capital AFP 30.540.10
+271,2026-12-15,5,AFP UNO administradora Chile fondos pensiones 30.09.2026 30.09.2025 capitalización patrimonio estados complementarios 'fondos de pensiones' site:cmfchile.cl
+272,2026-12-15,10,"site:spensiones.cl 'Pensión' ""retiros programados"" pago 65 monto primer cálculo reajuste 12 anualidad capital necesario unidades Saldo cuenta"
+273,2026-12-15,0,site:vanguard.com 'VOO' '09/30/2025' 'Dividend' '09/26/2025' VOO September 2025 distribution per share
+274,2026-12-15,10,site:vanguard.com 'VUG' '09/30/2025' 'Dividend' September 2025 Growth ETF distribution per share payment
+275,2026-12-15,0,site:vanguard.com 'VTV' '09/30/2025' 'Dividend' '09/26/2025' Value ETF distribution September 2025
+276,2026-12-15,10,site:ishares.com 'IVV' 2025 Sep distribution ex date September 2025 dividend USD
+277,2026-12-15,10,site:investor.vanguard.com VOO VUG distribution schedule September 2025 dividends record date etf
+278,2026-12-15,10,site:advisors.vanguard.com vanguard 2025 dividends final September distribution yield ETF VOO VUG VTV
+279,2026-12-15,10,Vanguard VOO VUG VTV dividend 'September 2025' per share $ ETF gross payouts 9/30/25 stock exchange notifications ISIN
+280,2026-12-15,10,site:sec.gov Vanguard Index Funds Growth ETF Growth ETF Shares September 30 2025 NAV September 2025 per share VUG
+281,2026-12-15,10,"site:sec.gov Vanguard 500 Index Fund 'September 30, 2025' ETF shares NAV net asset value Class VOO net assets"
+282,2026-12-15,10,site:vanguard.com VUG VOO VTV price 09/30/2025 Historical NAV price ETF share September 30 2025 NAV Growth
+283,2026-12-15,10,site:spensiones.cl US9229083632 US9229087369 US9229087443 VANGUARD INDEX FUNDS VANGUARD GROWTH ISIN
+284,2026-12-15,10,site:nyse.com US9229083632 US9229087369 Vanguard Growth VUG ISIN ETF NYSE ARCA
+285,2026-12-15,10,site:bmv.com.mx 'VUG' US9229087369 split 2026 dividendo septiembre 2025 aviso
+286,2026-12-15,10,site:bmv.com.mx 'VOO' US9229083632 dividendo septiembre 2025 aviso Q3
+287,2026-12-15,10,site:bvl.com.pe 'VOO' Vanguard US9229083632 dividend 2025 september pagos ex date
+288,2026-12-15,10,site:bvl.com.pe VUG Vanguard Growth ETF dividendo 2025 septiembre reparto
+289,2026-12-15,10,"""VUG"" ""September 2025"" pay date September 30 2025 dividend per share Growth Vanguard $ Sep 26 2025 September 2025"
+290,2026-12-15,10,"""VOO"" ""September 30, 2025"" per share dividend distributes Vanguard 2025 cash VOO September 26 2025"
+291,2026-12-15,10,"""VTV"" 'Sep 30, 2025' Vanguard Value dividends Sep 26 2025 VTV record cash"
+292,2026-12-15,10,"site:bmv.com.mx/docs-pub/sicderec 30/09/2025 ""VUG"" 2025 SEPTIEMBRE ""US9229087369"""
+293,2026-12-15,0,"site:bmv.com.mx/docs-pub/sicderec ""30/09/2025"" ""VOO"" ""VANGUARD S&P 500 ETF"" US9229083632"
+294,2026-12-15,0,"site:bmv.com.mx/docs-pub/sicderec ""30/09/2025"" ""VTV"" US9229087443"
+295,2026-12-15,10,"site:vanguard.com VOO ""09/30/2025"" market price end september 30 2025 NAV per share"
+296,2026-12-15,10,"site:vanguard.com VUG ""09/30/2025"" Growth ETF NAV September 30, 2025 closing price"
+297,2026-12-15,10,"site:sec.gov VUG US9229087369 ""Vanguard Growth ETF"" ""September 30, 2025"" price shares value aggregate 13F"
+298,2026-12-15,10,"site:sec.gov ""Vanguard Growth ETF"" ""September 30, 2025"" Schedule of investments shares $ mutual fund portfolio ticker"
+299,2026-12-15,10,"site:sec.gov ""Vanguard S&P 500 ETF"" ""September 30, 2025"" dollar price Schedule investments Shares Fair value issuer"
+300,2026-12-15,8,"site:sec.gov ""Vanguard Value ETF"" ""September 30, 2025"" dollar price Schedule investments shares fair value"
+301,2026-12-15,10,site:vanguard.com 'VTV' Vanguard Value ETF '09/30/2025' Income distribution share per dividend 2025 advisors
+302,2026-12-15,10,site:vanguard.com '2025' dividend tax breakdown VUG VTV VOO per quarter September 2025 ordinary dividends fund details
+303,2026-12-15,0,"site:advisors.vanguard.com/investments/products/vug ""10/01/2025"" ""$"" ""09/29/2025"" VUG NAV"
+304,2026-12-15,0,"site:advisors.vanguard.com VUG ""10/01/2025"" ""09/29/2025"" growth ""Vanguard Growth ETF"" 2025 Income"
+305,2026-12-15,10,"site:advisors.vanguard.com/investments/products/voo ""10/01/2025"" ""09/29/2025"" ETF income"
+306,2026-12-15,2,"site:advisors.vanguard.com/investments/products/vtv ""10/01/2025"" ""$0.943300"" VTV"
+307,2026-12-15,10,"VUG dividend payout history US 'Sep 29, 2025' dividend Oct 1, 2025 VUG amount before split"
+308,2026-12-15,0,site:bmv.com.mx 'US9229087369' '01/10/2025' monto bruto VUG dividendo por acción
+309,2026-12-15,1,site:sec.gov 'Vanguard Growth ETF' '478.48' September 30 2025 'Shares' fair value Schedule investments September 30 2025 VUG 922908736
+310,2026-12-15,0,site:sec.gov 'Vanguard Value ETF' '186.49' 2025-09-30 US9229087443 market value share N-PORT
+311,2026-12-15,10,site:sec.gov/Archives/edgar/data/ '922908736' '2025-09-30' PART C value USD shares Vanguard Growth ETF September 2025 filing
+312,2026-12-15,10,site:sec.gov/Archives/edgar/data/ '922908363' '2025-09-30' PART C value USD shares Vanguard S&P 500 ETF September 2025 filing
+313,2026-12-15,10,site:sec.gov/Archives/edgar/data/ '922908744' '2025-09-30' PART C value USD shares Vanguard Value ETF September 2025 filing
+314,2026-12-15,6,"site:sec.gov ""Vanguard Growth ETF"" ""Vanguard Value ETF"" ""September 30, 2025"" ""Schedules"" securities schedule common shares investment"
+315,2026-12-15,3,"site:vanguard.com VOO VUG VTV NAV ""September 30, 2025"" ""$478"" price at nav per share"
+316,2026-12-15,10,VUG '2025-09-30' 'ETF' daily price NAV share closing price post split Vanguard historical ETF returns premium discount NAV October
+317,2026-12-15,10,site:advisors.vanguard.com vug 0.506800 10/01/2025 09/29/2025 dividend vanguard morningstar growth
+318,2026-12-15,10,site:advisors.vanguard.com/investments/products/vug VUG $0.506800 Income Vanguard Growth ETF dividend
+319,2026-12-15,0,"site:vanguard.com ""0.5068"" VUG Vanguard Growth 2025 September dividend October 1"
+320,2026-12-15,3,"site:sec.gov/Archives/edgar/data/ ""922908736"" ""09/30/2025"" ""Vanguard Growth"" NAV portfolio statement equity"
+321,2026-12-15,3,"site:sec.gov/Archives/edgar/data/ ""922908744"" ""09/30/2025"" ""Vanguard Value"" schedule common equity"
+322,2026-12-15,3,"site:sec.gov/Archives/edgar/data/ ""922908363"" ""09/30/2025"" ""Vanguard S&P 500"" portfolio 13F USD amount"
+323,2026-12-15,0,"site:sec.gov/Archives/edgar/data/ ""922908736"" ""September 30, 2025"" ""Vanguard Growth"" asset 13F stock holdings 478"
+324,2026-12-15,6,"site:vanguard.com 'Vanguard Growth ETF' 'September 30, 2025' NAV price fund shares $478.50 trading performance nav premium discount report"
+325,2026-12-15,7,"site:vanguard.com 'Vanguard S&P 500 ETF' 'September 30, 2025' NAV fund price VOO $612 market historical fact sheet"
+326,2026-12-15,6,site:institutional.vanguard.com filetype:pdf September 30 2025 Vanguard ETF shares dollar NAV prices $612.38
+327,2026-12-15,10,"site:advisors.vanguard.com ""2025"" growth etf historical premiums discounts chart VUG 9/30/2025"
+328,2026-12-15,10,"site:sec.gov/Archives/edgar/data/ ""Vanguard Growth ETF"" ""2025-09-30"" 478 market filing 13f"
+329,2026-12-15,8,"site:sec.gov ""922908736"" 2025-09-30.xml shares 2025 09 30 13F VANGUARD INDEX FDS"
+330,2026-12-15,1,"site:advisors.vanguard.com ""VUG"" ""RECORD DATE"" ""10/01/2025"" distribution schedule Export distribution data Income tax center capital gains vanguard ETF"
+331,2026-12-15,1,site:vanguard.com VUG pay Income distribution data '$0.506800' ex-dividend 2025
+332,2026-12-15,10,site:advisors.vanguard.com VUG fund dividends date record 10/01/2025 income record ex payable distribution
+333,2026-12-15,10,"site:sec.gov/Archives/edgar/data/ ""2025-09-30"" ""Vanguard Growth ETF"" shares 478.4 N-PORT fund September 'VALUSD' US9229087369"
+334,2026-12-15,10,"site:sec.gov/Archives/edgar/data/ ""2025-09-30"" Vanguard Growth ETF 922908736 13F XML GR ETF class asset market values 3Q25"
+335,2026-12-15,1,"site:sec.gov/Archives/edgar/data/ ""Sep 30 2025"" 13F VANGUARD ""922908736"" VANGUARD INDEX FDS ETF value 20250930"
+336,2026-12-15,10,"site:sec.gov/Archives/edgar/data/ ""2025-09-30"" ""Vanguard Growth ETF"" schedule quarterly investments shares growth etf 2025 september USD stock 478"
+337,2026-12-15,10,"site:sec.gov/Archives/edgar/data/ 'September 30, 2025' Vanguard growth ETF Vanguard Value ETF NPORT-EX shares fair value equity holdings "
+338,2026-12-15,10,"site:sec.gov/Archives/edgar/data/ 'September 30, 2025' 'Vanguard Growth ETF' mutual fund report of holdings market value number of shares"
+339,2026-12-15,10,"Vanguard growth ETF 'September 30, 2025' quarterly holdings investments VUG Vanguard Growth fair value number of shares growth ETF VTV and VOO Vanguard mutual funds"
+340,2026-12-15,10,"site:imf.org/en/publications/wp/issues ""AI adoption and inequality"" capital inequality worker asset ownership wages Gini"
+341,2026-12-15,10,"site:imf.org ""AI Adoption and Inequality"" capital returns stocks authors complementarity savings labour displacement Chile pension ownership"
+342,2026-12-15,10,site:aeaweb.org 'Retirement Consumption and Pension Design' 10.1257 average effect wealth consumption savings pension differences payout
+343,2026-12-15,10,site:nber.org labour income stock return covariance households displaced job human capital stock allocation evidence 'Where to Invest' unemployment risk
+344,2026-12-15,7,"site:bis.org ""Looking through cross-border positions in investment funds"" italy investor official paper securities ownership Della Corte Federico"
+345,2026-12-15,9,"site:spensiones.cl/portal/institucional/594 ""atribución"" ""información"" reproducción datos derechos autor sitio regulación uso público Fuente datos estadísticos"
+346,2026-12-15,7,"site:gpif.go.jp September 2025 investment mandate foreign equities ""valuation"" exchange rates WMR bases methodology stock valuation instruments"
+347,2026-12-15,10,site:sec.gov 'public information' Copyright EDGAR published filings reproduction reuse annual reports filings 'public domain'

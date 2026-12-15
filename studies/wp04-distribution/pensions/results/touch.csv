@@ -1,0 +1,5 @@
+cap,width,min_h_mn,min_reporter_k,cost_k,denominator_k,necessary_share_pct,count,restricted_feasible,max_share_pct,cells
+0,0,10553,6453565970,1232081,1845878922,0.066747661,1,1,100,Modelo_B
+0,1,10550,6450631565,1232080,1845878952,0.066747605,1,,,Modelo_B
+0.05,0,75200,68594862028,34684355,1845878922,1.879015714,10,1,100,Capital_A Capital_B Cuprum_A Habitat_A Habitat_B Modelo_A Modelo_B PlanVital_A Provida_A Provida_B
+0.05,1,75180,68575306673,34684345,1845878952,1.879015141,10,,,Capital_A Capital_B Cuprum_A Habitat_A Habitat_B Modelo_A Modelo_B PlanVital_A Provida_A Provida_B

@@ -1,0 +1,33 @@
+# WP04-P · Manager-level overlap after seeing the postings
+
+15 December 2026 UTC. Separate exploratory extension to [statements](statements.md). I have examined all linked filings, seen positive programmed pension accruals for all managers in A and B, and transcribed the statements. I know the earlier system and type results, September 2025 manager and type assets and the scale of the Capital balance-sheet categories. The overlap bounds and the sums across managers have not yet been computed. This is a descriptive test of sorting across portfolios, motivated by the failure of a blanket exclusion. It cannot recover a cohort, an average portfolio owned by the displaced, or a pension response. No sample significance.
+
+## Population, dates and scale
+
+The manager financial statements currently linked by SP cover 6 firms at end-September 2026 with comparative September 2025, both January through September. The publicly reported movement in wealth for accrued programmed retirement, line 30.540.10, is a flow over the period. Use the end-September 2025 snapshot for the equity via VUG, VOO and IVV. The matched September 2025 portfolio is the only one overlapping both data sources exactly. For this cross-section use the release's 2025 comparative and **all** 30 manager × type programmed amounts. Separately evaluate 2026 January–September accruals against the same earlier snapshot as a check of reweighting after that date. No inference that 2026 portfolios remained fixed. Use annuity premiums as a contrast, a transfer to insurers, not a liquidity measure. Never add these to programmed pension accruals to get recipients.
+
+Let i=(manager,type) index all 35 portfolios. Use SP monthly Table 1 September 2025 total (CLP million) divided by quarter-end system total (USD million) as a common CLP/USD scale. Define H_i (USD million) from 10.000 total assets in CLP thousand divided by 1000 and this scale, substituting September 2025 monthly asset marks only for the five Uno portfolios without linked statements. Check all available totals against monthly values. Define P_i by the same conversion on 20.400 total patrimonio where observed. A balance sheet's net fund equity differs from gross assets. W_i from 30.540.10 is in CLP thousand. In a statistic for the six reporting managers only, the other manager has coefficient zero by definition, while it remains a feasible place to hold investments. Do not assign Uno zero pension activity. Report coverage in assets. Gross investment marks are a separate denominator from private net wealth.
+
+## Test
+
+Use the primary September 2025 issuer weights a_j and ETF dollar values X_j from design.md and blind.md. The requested result can also be reconstructed with only the three named wrappers. The separately named VTV, EWT and small cap instrument have no target weight. Retain them as named competitors in the main implementations below to check feasibility. This convention concerns which component is traced. It does not set an omitted security exposure to zero. Let q_ij be each dollar placement and S_i the sum of q_ij a_j over the three core wrappers. For denominator D_i define
+
+    R(W,D) = sum_over_observed W_i S_i / D_i  divided by  sum_over_observed W_i .
+
+The main statistic is R(programmed 2025,H). Report basis points on the underlying asset scale and 10% isolated price perturbations, both signs. First test whether a zero gross overlap is feasible, then whether the all-asset simple benchmark S / T in design.md is inside the set. Check the same statistic using P (net account denominator) on the observed set only. Repeat with programmed 2026 weights and annuity premiums of 2025. Bound the difference R(programmed 2025,H) minus R(premiums 2025,H) using the *same placements*. A marginal weight on observed outgoing accounting entries does not imply a right to marginal cash. Gross flows cover a period while the assets are a snapshot. They can belong to people who have already exited and may differ in their source accounts.
+
+## Restrictions
+
+Nonnegative q, full placement by wrapper, and in each type t at most SP quarterly Table 8 aggregate ETFA mark C_t. Other ETFs can fill remaining capacity without additional restrictions. Include these variants.
+
+1. Manager capacity equal to H_i, no wrapper cap.
+2. The same with each named q_ij bounded by 5% of H_i. This stress requires dating, denominator and scope assumptions. It cannot show a legal violation.
+3. For reporters use the lesser of H_i and (10.250.30 + 10.290.50 + 10.280 + 10.290.80) converted as above. This tests whether an envelope based on the broad foreign equity line, all foreign excess, lending and foreign loan excess can accommodate the positions. Include all because investments net of excess and loans can be separately reported. It is an outer capacity restriction conditional on compatible scope, including the implicit FX conversion. The HTML balance-sheet captions and current Compendio differ. Verify the code in the corresponding PDF. Do not force this scenario if coverage or dates fail. For Uno keep H_i. Test with and without the per-wrapper 5% cap.
+
+A variant is infeasible if the total ETF row cannot fit, even if individual named assignments fit. Document the residual placement check. Also provide a benchmark using proportional placement within type by H_i under the first scheme to gauge the value of preserving manager heterogeneity. Resolve a gross-versus-net ambiguity by denominator sensitivity, rather than interpreting accounting assets as a person's balance. Report explicit feasible extrema and optimality checks. If needed widen display units or challenge the scope assumptions.
+
+## Conditional cash interpretation
+
+One additional, strong experiment replaces the observed retirement base by synthetic contemporaneous claims with the same nominal amounts by cell. If annual recalculation scaled every eligible payment proportionately with P_i, all claims had current balances in the charging cell, all reset at the shock date and fees, benefit offsets and other inputs were fixed, an isolated fractional mark r would give an aggregate fraction r R(W,P). This is a scale illustration using reported weights. Real balances, dates, households, prior distribution of accounts within each cell and settlement cannot be read from the margins. Compare a late or no reset and possible eligibility discontinuity. Keep exposure as the primary interpretation.
+
+Independent reviewer requested from the original inputs, the four new tables, this note and the previous protocols without these results. The initial independent check did not cover these links.

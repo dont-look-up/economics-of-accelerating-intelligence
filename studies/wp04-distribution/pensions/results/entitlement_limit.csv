@@ -1,0 +1,9 @@
+source,cap,width,maximum_factor,binding,min_common_receipt_if_unchanged
+Habitat,0,0,3.164456584,etf:VOO,0.316010024
+Habitat,0,1,3.164458452,etf:VOO,0.316009837
+Habitat,0.05,0,1.083830673,cell:Habitat-A-VTV,0.922653349
+Habitat,0.05,1,1.083831826,cell:Habitat-A-VTV,0.922652367
+AllFour,0,0,1.475714363,etf:VOO,0.677637912
+AllFour,0,1,1.475726737,etf:VOO,0.67763223
+AllFour,0.05,0,1.083830673,cell:Habitat-A-VTV,0.922653349
+AllFour,0.05,1,1.083831826,cell:Habitat-A-VTV,0.922652367

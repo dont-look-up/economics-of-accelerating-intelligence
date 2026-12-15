@@ -1,0 +1,9 @@
+ticker,quantity,usd,fund,source
+VOO,2100,1285998,Goldman Sachs Buffered S&P 500 Jan/Jul,https://www.sec.gov/Archives/edgar/data/1046292/000141036825027899/NPORT_58EV_81407988_0925.htm
+VOO,2200,1347236,Goldman Sachs Buffered S&P 500 Mar/Sep,https://www.sec.gov/Archives/edgar/data/1046292/000141036825027899/NPORT_58EV_81407988_0925.htm
+VUG,480,230213,Tactical Growth Allocation,https://www.sec.gov/Archives/edgar/data/1843263/000200032425004470/tfa-nportex_093025.htm
+VUG,1020,489202,TFA Alphagen Growth,https://www.sec.gov/Archives/edgar/data/1843263/000200032425004470/tfa-nportex_093025.htm
+VUG,6513,3123700,FundX Aggressive,https://www.sec.gov/Archives/edgar/data/1602508/000113322825013154/fit-efp18633_ncsr.htm
+VUG,9513,4562530,FundX Conservative,https://www.sec.gov/Archives/edgar/data/1602508/000113322825013154/fit-efp18633_ncsr.htm
+VTV,2026,377829,Tactical Growth Allocation,https://www.sec.gov/Archives/edgar/data/1843263/000200032425004470/tfa-nportex_093025.htm
+VTV,980,182760,TFA Alphagen Growth,https://www.sec.gov/Archives/edgar/data/1843263/000200032425004470/tfa-nportex_093025.htm

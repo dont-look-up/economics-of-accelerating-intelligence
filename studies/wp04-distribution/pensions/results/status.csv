@@ -1,0 +1,4 @@
+version,persons,printed_mean,reconstructed_mean,weighted_difference_clp,compatible_nearest_peso
+requested,10836205,1413671,1413776.578484903,1144070106,0
+paid,10724924,1420173,1420173.681595692,7310062,1
+pooled_active,10129687,1398589,1398589.777227668,7873073,1

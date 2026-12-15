@@ -1,0 +1,9 @@
+# Correction of the initial timing check
+
+After recording the original numerical digest `b73ad1b4ff630e9eab5fa400dcbe86d09f773be492fe2dfcc25c49f466165fd2` and before receiving any other calculation, the analytical derivation exposed a mistake in `before.md`. With fixed V only total and exposed positive peaks necessarily occur at T. Ordinary applicants can still be increasing at T. The initial program had detected the interior turning point and then overwritten the ordinary peak with the value at T in the algebraic case.
+
+For g=G(T), x=X(T), the ordinary deviation after T is g l−x l² where l declines from one to zero. Its maximum has l=min(1,g/(2x)). The date is T+[g(1−l)−2B log(l)]/(hB). The corrected program uses this expression and checks that the level agrees with the independently located numerical maximum. A regression test now checks a late ordinary peak on the 12-month fixed schedule.
+
+The preliminary timing diagnostics also revealed resolution-dependent reported dates on very flat ramps. The old algorithm applied the improvement tolerance sequentially to the running maximum, allowing sub-tolerance changes to accumulate unevenly. The corrected algorithm finds the actual maximum over all tested candidates, then reports the earliest candidate within 10⁻¹⁴ of that maximum except when the analytical date is known. Near-peak date ranges now include the derivative roots and any exact extremum, as well as grid endpoints, within 10⁻¹⁰ of the maximum. They are a numerical sensitivity check. The stock, integral and accounting equations are unchanged.
+
+The entire original code and all its tables remain in `superseded/` with their original design and numerical digests. Those tables are historical evidence of the correction and are excluded from the corrected comparison. The initial computation can be recreated there using `python3 -B paths.py --save PATH` with a new output directory.

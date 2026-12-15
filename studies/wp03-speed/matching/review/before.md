@@ -1,0 +1,5 @@
+# Numerical conventions recorded before the path run
+
+Use the six-stage Cash–Karp weights of order five in the Python standard library implementation in `field.py`. The adaptive rule here concerns successive complete runs. If any primary level, life integral or component diagnostic changes by at least 10⁻⁹ between the first two resolutions, halve again. Keep the final resolutions in the comparison. The minimum is 16 steps per month. No substep crosses a change of forcing. The omitted tail target is 10⁻¹¹ stock-months.
+
+Use 42 bisection steps when a derivative changes sign inside a step. Retain a candidate when its value improves by more than 10⁻¹⁴. In the two algebraic cases analytical monotonicity pins positive peaks at T, including paths whose near-flat ramp makes their date numerically indistinguishable from many earlier months. For the identically zero ordinary path keep date zero. To show timing sensitivity retain the first and last sampled times within 10⁻¹⁰ of each peak on the finite calculation grid. These two dates do not assert that all intervals between them qualify. The repeated consistency test of derivative events is numerical.

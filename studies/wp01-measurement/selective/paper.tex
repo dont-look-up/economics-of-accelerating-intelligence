@@ -1,0 +1,494 @@
+\documentclass[11pt,a4paper]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\renewcommand{\draftdate}{15 December 2026}
+\ifdefined\pdfcompresslevel\pdfcompresslevel=9\pdfobjcompresslevel=3\fi
+\hypersetup{pdftitle={Can forecasts guide AI access?},pdfsubject={Selective permission in a randomized software trial}}
+\paperhead{WP01\enspace / \enspace S}{Selective AI access \enspace / \enspace Research draft 0.2}
+\captionsetup{hypcap=false}
+\newcommand{\lead}[1]{\par\smallskip\noindent{\sffamily\bfseries\color{sea}#1}\enspace}
+\newcommand{\sect}[1]{\clearpage\section{#1}}
+\newcommand{\refsrc}[2]{\href{#1}{#2}}
+\newcommand{\tabstart}{\par\smallskip\noindent\begin{minipage}{\linewidth}\sffamily\small\renewcommand{\arraystretch}{1.24}}
+\newcommand{\tabend}{\end{minipage}\par\smallskip}
+\newcommand{\chart}[2]{\par\smallskip\noindent\begin{minipage}{\linewidth}\centering#1\par\captionof{figure}{#2}\end{minipage}\par\medskip}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\pr}{\mathbb{P}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\la}{\underline}
+\newcommand{\up}{\overline}
+\newcommand{\rp}[1]{{\sffamily\small\color{blue}[#1]}}
+\setlength{\parskip}{3pt plus .8pt}
+\linespread{1.15}
+\input{build/exhibits.tex}
+\begin{document}
+\opening{WP01-S \enspace / \enspace 0.2}
+{Can forecasts guide AI access?}
+{Choosing which software tasks to assist when average time rises}
+{Research draft \enspace / \enspace \draftdate}
+
+\noindent A developer predicts that AI will shorten a task by at least a fifth. Should a team act on that prediction? A randomized experiment offers a rare test. Before learning whether AI would be allowed, experienced contributors estimated completion time both ways. They then worked on real issues in familiar repositories.
+
+\lead{What the records show.} An independent implementation of Becker et al.\ reproduces an 18.84\% increase in the fitted measure of implementation time when AI was allowed. The raw arithmetic mean rose 33.67\%. We evaluate a fixed rule granting access on the 130 of 246 issues predicted to save at least 20\%. With a four-hour cap per issue and the source review-time convention, the rule costs an estimated 9.35 minutes per issue against universal denial and saves 11.54 against universal permission. Both comparisons become uncertain under reassignment.
+
+\lead{What remains unknown.} The two observed time distributions can be paired so that anywhere from zero to 70.7\% of issues save at least a fifth. Allowing unrecorded review time to vary raises the upper endpoint to 75.8\%. These are exact bounds for empirical marginals. Accounting for assignment uncertainty and 25 unlabelled early block assignments leaves the incidence unrestricted under our conservative procedure.
+
+\lead{A warning about apparently informative subgroups.} On initial time alone, conditioning on developer gives an apparent minimum of 16.3\% substantial winners. In an exact calibration with zero gains on every issue, the same statistic averages 19.9\%. Small cells can produce the appearance of precisely the heterogeneity a targeting rule would need.
+
+\statement{Decision}{These data do not establish that the forecast rule saves five minutes per issue against both alternatives. A useful next trial would directly randomize access policies and measure the complete cost of accepted work.}
+\minor{One early-2025 experiment, 16 experienced contributors, 246 released completed issues. Task-level permission and self-reported implementation time. No inference to a country, employment or current tools.}
+\minor{\statusline\quad Public design and code, external checksum-pinned data.}
+
+\sect{A practical question about individual gains}
+
+A team deciding whether to buy tool access faces at least three questions. How long does the average task take under each regime? On how many tasks would the tool save meaningful time? Can anyone identify enough of those tasks \emph{in advance} to make selective access worthwhile? Even perfect knowledge of the first answer can leave the other two unresolved.
+
+Consider two equally frequent tasks. Under denial they take 60 and 180 minutes. With permission the two durations are 90 and 210 minutes. Both arrangements below have a 30-minute average cost of permission. Changing how the outcomes line up across tasks changes the value of assigning access well.
+
+\tabstart
+\captionof{table}{Two possible worlds with identical arm distributions. Illustrative minutes.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Matching & Task A, $0\to1$ & Task B, $0\to1$ & Save $\geq20\%$ & Ideal saving\\
+\midrule
+Same ranks & $60\to90$ & $180\to210$ & 0 of 2 & 0\\
+Opposite ranks & $60\to210$ & $180\to90$ & 1 of 2 & 45\\
+\bottomrule
+\end{tabular*}
+\tabend
+
+\noindent In the second world, access for task B alone saves 90 minutes on that task, or 45 per issue over the pair. Observing the full time distribution in each arm still leaves the matching unknown. Nor does access to a forecast establish that B can be found. Its practical value depends on performance under a rule someone could implement.
+
+\subsection*{What an experiment with forecasts adds}
+
+The early-2025 METR trial \rp{1--2} elicited forecasts for both access conditions before permission was randomized. That makes it possible to study a decision based on recorded beliefs without treating a retrospective opinion as a predictor. The original paper already analyzes differences by forecast tertile in Figure~18. Here we ask how a fixed, fully specified access rule compares with either uniform regime. We separately bound the share of large individual gains and the savings a selector with perfect information could achieve.
+
+The distinction matters for the economics of adoption. An employer can lose from universal deployment while having a reason to search for a better routing decision. How much it could rationally spend on that search depends on the available information, the distribution of potential time savings and the value attached to long tasks. The trial measures one input to such a decision. It gives no direct measure of software quality-adjusted revenue or the incidence of gains between owners and workers.
+
+\lead{Unit of evidence.} This paper reuses the same experiment discussed in the series' field evidence review. A synthesis should count it once. All new calculations below concern this release and the tools, participants and tasks it contains.
+
+\sect{How permission was assigned and time recorded}
+
+\lead{Work and recruitment.} The researchers recruited experienced contributors to large open-source projects. Participants knew their repositories well. They received training, access to Cursor Pro and USD~150 per hour for participation. Developers submitted lists of real issues, typically spanning minutes to hours. The instructions encouraged tasks shorter than four hours. Forecasts covered work without AI and with AI used to the developer's best ability \rp{1, sections 2 and G}.
+
+\lead{Assignment.} The treatment allowed any eligible AI tool, including the choice to use none. Controls were asked to refrain. In a manually labelled recording subset the authors observed no AI interaction in 16.4\% of 44 allowed issues and some use in 3 of 54 disallowed ones \rp{1, C.3.2}. Recording availability and classification limit any extrapolation. We study permission throughout. The available evidence does not support inferring a treatment effect among those who would comply.
+
+The study began with 25 assignments made in blocks and moved to simulated fair coins \rp{1, E.3}. The file lacks both block labels and assignment chronology. We allow those 25 assignments to be arbitrary in the primary uncertainty calculation. All 16 developers appear in both arms.
+
+\tabstart
+\captionof{table}{Release audit. Means are minutes per issue. $f_0,f_1$ are forecasts.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+ & & & & & \multicolumn{3}{c}{Review entries}\\
+\cmidrule(l){6-8}
+Permission & Issues & $f_0$ & $f_1$ & Initial & Blank & Zero & Mean if seen\\
+\midrule \BaseRows \bottomrule
+\end{tabular*}
+\tabend
+
+\lead{A consequential distinction.} Self-reported minutes to submit a change form the initial component. The review component measures the developer's work responding to feedback. For a completed issue a blank and a reported zero have different meanings. There are 16 blanks and 109 explicit zeros. Appendix C.3.4 discusses 27 issues awaiting review in its account of imputation. The release does not say how that set maps to the blanks. All four public revisions inspected agree on assignments, both forecasts, initial times and review entries. We can reproduce the public routine on the 16 blanks. We cannot recover the status of the other issues from the discussion alone.
+
+\minor{Source for this and subsequent empirical exhibits is the anonymized public release in [2], fixed at revision 7ff2d767. The data describe valid completed issues. Self-reported effort excludes time spent by other reviewers and time waiting for review.}
+
+\sect{Reproducing the central estimate}
+
+Write $D_i=1$ for permission. Let $T_i$ equal initial minutes plus review minutes, replacing a missing review by its observed arm mean, including zeros. Following the original specification, fit
+\[
+ \log T_i=\alpha+\beta D_i+\gamma\log f_{0i}+\epsilon_i.
+\]
+The independent implementation first removes the linear prediction from the intercept and $\log f_0$ from each of $\log T$ and $D$. Regressing the first residual on the second gives $\hat\beta=0.172608$ and $\exp(\hat\beta)-1=18.84\%$. Three standard error calculations match the published repository's point and six interval endpoints to within 0.0005 on the proportional scale.
+
+\tabstart
+\captionof{table}{Source specification. The intervals use the normal reference in the public code.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Uncertainty estimator & SE of log coefficient & 95\% interval for change (\%)\\
+\midrule \PrecisionRows \bottomrule
+\end{tabular*}
+\tabend
+
+\subsection*{Why the arithmetic mean gives a different answer}
+
+Mean completed time is 100.61 minutes without permission and 134.49 with it. The raw change of 33.67\% is consistent with the source's separate ratio estimate in Figure~13. The permitted issues also had a higher mean forecast without AI. Controlling for that forecast and working on the log scale changes the comparison. In the fitted model the ratio of conditional arithmetic means at forecast $f$ equals
+\[
+ e^\beta\,
+ \frac{\E[e^\epsilon\mid D=1,f_0=f]}{\E[e^\epsilon\mid D=0,f_0=f]} .
+\]
+The original Appendix D notes a sufficient independence condition for cancellation. A common, finite exponential residual mean at each $f$ would suffice. Without it, exponentiation reports the fitted multiplicative contrast. The observed raw ratio additionally averages over two realized forecast distributions. We keep both results visible.
+
+\lead{Precision.} For clustered uncertainty we sum scores by developer and apply the finite factor $(16/15)(245/243)$. A $t_{15}$ reference instead of the normal gives $[0.25,40.88]\%$. Dropping each developer in turn, refilling blanks and refitting gives point estimates between 15.1\% and 24.5\%. These calculations diagnose leverage and a choice of reference distribution. They cannot turn the 16 recruited contributors into a random draw of software workers.
+
+\sect{What a team can choose}
+
+Let $T_0,T_1>0$ be potential initial plus review minutes on the \emph{same} issue under denial and permission. A well-defined pair requires a stable task and acceptance standard. Each observed issue supplies at most one of the two. Three objects distinguish technological possibility from a decision based on forecasts.
+
+\lead{Substantial gain.} The primary incidence is $p=\pr(5T_1\leq4T_0)$. This is a 20\% reduction in time, including equality. An issue falling from 100 to 80 qualifies, while a fall from 20 to 17 does not. The unit is a fraction of issues. Counting people or weighting by hours produces different quantities.
+
+\lead{Perfect information.} Define $C_z=\min(T_z,240)$ as minutes charged against a four-hour budget. The cap limits the value of an overrun in this exercise. Let
+\[
+  G=\E(C_0-C_1)_+,\qquad L=\E(C_1-C_0)_+,\qquad
+  B=G-L=\E(C_0-C_1).
+\]
+A selector observing both potential costs could save $G$ relative to never allowing AI. It could save $L$ relative to always allowing it. The gain over the better constant decision is therefore $\min(G,L)$. These are gross benchmarks. Tool fees, training, routing costs and errors can reduce net value. A cap can make two tasks above four hours equal even when one is much slower. We also report uncapped results where finite.
+
+\lead{A decision available before work.} Our fixed rule is $P_i=\ind\{5f_{1i}\leq4f_{0i}\}$. Give permission only when the developer forecasts a reduction of at least a fifth. For a fixed list of issues its savings against denial and full access, respectively, are
+\[
+   V_0=\E[P(C_0-C_1)],\qquad
+   V_1=\E[(1-P)(C_1-C_0)].
+\]
+By construction $V_0-V_1=B$, $V_0\leq G$ and $V_1\leq L$. Each $V$ is a difference of arm-specific means of observable products. Identifying a rule's expected return requires less than recovering who individually benefits.
+
+\lead{Decision criterion.} Before estimation we chose five minutes per submitted issue as the minimum meaningful saving against \emph{each} uniform alternative. On a one-hour issue that is one minute in twelve. It is a stated preference for this comparison. The study supplies no common market value of a minute.
+
+\statement{Maintained condition}{Forecasts must remain available with the same meaning under the rule. If respondents change estimates to obtain preferred access once the cutoff becomes known, the trial cannot identify that new policy.}
+
+\sect{How many issues could gain a fifth?}
+
+For now, take the two empirical arm distributions as fixed marginals. Use mass $1/110$ on each control and $1/136$ on each permitted issue. A coupling specifies how that mass could be paired. It need not pair rows one for one. In particular the same support point can contribute to several pairs.
+
+Set $X=4T_0$ and $Y=5T_1$. Write $F_W(t)$ for the share of $W$ at or below $t$, and $F_W(t^-)$ for the share strictly below. The event of interest is $Y\leq X$. The smallest and largest feasible fractions are
+\begin{equation}
+ p_{\rm lo}=\sup_t [F_Y(t)-F_X(t^-)]_+,\qquad
+ p_{\rm hi}=1-\sup_t [F_X(t)-F_Y(t)]_+ .\label{eq:bounds}
+\end{equation}
+These are discrete marginal bounds of the type studied in \rp{4--5}. The left limit in the lower bound matters whenever a duration repeats.
+
+\subsection*{A calculation that fits on one line}
+
+A control duration at or below 110 minutes requires an allowed duration at or below 88 minutes to save a fifth. With arm-mean filling, 84 of 110 control issues are in the first set and 64 of 136 permitted issues in the second. Consequently at least $84/110-64/136$ of all mass cannot meet the saving criterion. The upper endpoint is
+\[
+            1-\left(\frac{84}{110}-\frac{64}{136}\right)=0.70695.
+\]
+Checking every threshold confirms that this cut binds. Maximizing failures separately gives a lower endpoint of zero. The same two distributions therefore admit a pairing with no substantial gains and one with a majority of substantial gains.
+
+\lead{Unrecorded reviews.} Give missing permitted reviews zero time and missing control reviews arbitrarily large time. Both choices favor meeting the threshold. The same cut now contains 80 controls and 66 permitted issues. The best-case fraction is $1-(80/110-66/136)=0.75802$. Reversing the choices yields the least favorable bound. An arbitrarily long missing review is a sensitivity limit. It does not assert that review work actually continued indefinitely.
+
+\lead{Sharpness.} On finite supports, the cumulative excess in \eqref{eq:bounds} is exactly the mass that must remain unmatched. The constructive matching argument appears in Appendix A. These extrema use empirical distributions separately normalized in each arm. A full population of 246 paired counterfactuals is a different target. Its inference requires a model of assignment.
+
+\sect{What perfect selection could be worth}
+
+A 20\% success count does not tell a manager how much time is at stake. Saving 15 minutes on a short task and losing a day on a long one enter that count asymmetrically. To measure minutes, let $F_z$ denote the distribution of $T_z$ and let the budget be $c$ minutes. Integrating the event that only the control still consumes time gives
+\[
+ G(c)=\int_0^c\pr(T_1\leq u<T_0)\,du.
+\]
+At each $u$, the integrand lies between $[F_1(u)-F_0(u)]_+$ and $\min\{F_1(u),1-F_0(u)\}$. Pairing low durations with low durations attains all lower endpoints at once. Pairing low with high attains all upper endpoints. Appendix A proves both statements. The analogous bounds for $L$ exchange the arm labels.
+
+\tabstart
+\captionof{table}{Contribution to ideal savings, minutes per issue in each hour of the budget.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Arm means} & \multicolumn{2}{c}{Any missing review time}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Budget segment & Lower & Upper & Lower & Upper\\
+\midrule \AreaRows \bottomrule
+\end{tabular*}
+\tabend
+
+\noindent With the original filling rule, the four segments sum to 0.10--43.54 potential minutes saved per issue against denial. The second hour contributes about 20.65 of the 43.54 optimistic minutes. Under an adverse pairing, very little of the available time can be recovered. Even the ideal selector's value relative to denial can fall short of the five-minute hurdle.
+
+\tabstart
+\captionof{table}{Bounds using fixed observed marginals, with a four-hour cap on minutes.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Review convention & $p$ (\%) & $G$ & $L$ & $B$\\
+\midrule \PointRows \bottomrule
+\end{tabular*}
+\tabend
+
+\minor{Any review permits all nonnegative durations where the review field is blank. The 0--60 restriction applies only to blanks. Initial time discards all review work. Positive $B$ favors permission. Endpoints for different quantities need not describe one common pairing.}
+
+\sect{Would the fixed rule improve on both alternatives?}
+
+Among the 130 issues meeting the forecast cutoff, 57 received denial and 73 permission. The remaining 116 split 53 and 63. To estimate $V_0$ we subtract the permission-arm mean of $P C$ from its denial-arm mean, including zeros on other tasks. For $V_1$ we reverse the order and replace $P$ by $1-P$.
+
+\lead{Cost per submitted issue.} With arm-mean review filling, the estimated four-hour budget charges are 90.18 minutes under denial, 99.52 under the rule and 111.06 under full access. Subtracting before rounding gives $V_0=-9.35$ and $V_1=11.54$ minutes. Eligibility is $130/246$. The break-even fee against denial, measured in minutes per newly permitted issue, is $V_0/(130/246)=-17.69$. A positive fee cannot recover the descriptive time cost. An improvement in quality or a separate benefit might.
+
+\lead{A different weighting check.} The eligible share differs across arms. Compare costs within eligibility groups and reweight by their shares among all 246 issues. The two standardized contrasts become $-7.52$ and $13.42$ minutes. These use the same estimated subgroup weights in both arms. Contrasts in the first calculation instead use each arm's own realized shares.
+
+\tabstart
+\captionof{table}{Missing-review sensitivity of rule savings, minutes per submitted issue.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Arm products} & \multicolumn{2}{c}{Standardized groups}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Blank reviews & vs.\ denial & vs.\ full & vs.\ denial & vs.\ full\\
+\midrule \PolicyRows \bottomrule
+\end{tabular*}
+\tabend
+
+\lead{Interpretation.} Both weighting schemes put the rule between the two uniform alternatives over this missing-review range. This is a statement about these samples. It can change with the assignment of issues. Leaving one developer out at a time, the filled $V_0$ ranges from $-18.35$ to $-5.50$ minutes. Combining a deletion with favorable missing-review choices can put that estimate as high as $+2.02$. The corresponding filled comparisons against full access vary between $6.29$ and $14.90$.
+
+\statement{What this comparison cannot do}{The forecasts describe intended use under an access condition. The intervention only permits use. The calculation evaluates a fixed offer rule under stable behavior. It does not estimate anyone's skill or the return to a different rule optimized on the same tasks.}
+
+\sect{Why smaller groups can look more informative}
+
+A pairing across two developers may be implausible. It is natural to retain the developer, forecast decision or both when matching distributions. We first normalize the two empirical distributions separately inside each cell. We then average the resulting endpoints with weights proportional to the number of released issues in cells observed in both arms.
+
+\tabstart
+\captionof{table}{Within-cell bounds, with arbitrary missing reviews. $G$ and $B$ are minutes.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Group & Cells & Issues & $p$ (\%) & $G$ & $B$\\
+\midrule \CellRows \bottomrule
+\end{tabular*}
+\tabend
+
+The conditional rows differ in more than one respect. They constrain the matching, change the weights of observations within an arm and sometimes exclude an issue for lack of overlap. Their population analogues would narrow as valid common information was added. In these data they need not be nested. Even when all 246 issues remain, the marginal mean contrast can change because the empirical cell mix differs by arm.
+
+\lead{Where comparison fails.} Four of 29 developer-by-forecast groups contain only one arm. Their six issues involve four contributors. With missing reviews unrestricted, letting those issues contribute anywhere between zero and one to incidence gives a full-sample outer range of 18.3--54.4\%. Allowing zero to 240 minutes of ideal savings on them gives 10.88--46.57 minutes.
+
+The independent reconstruction retains the observed side of each one-arm cell. When only denial is observed, a selector can save at most that cell's upper mean cost under denial. When only permission is observed, at most 240 minus its lower mean cost under permission is available. This tightens 46.57 to 42.79 minutes. It leaves the sampling problem intact.
+
+\lead{What a positive lower endpoint means here.} If the two cell distributions were population distributions, some high gains would be unavoidable. But one exceptionally short issue on the allowed side and one long one on the disallowed side can create such a finding entirely by the luck of assignment. With few issues per developer, the distinction is quantitatively important.
+
+\statement{A useful diagnostic}{Ask what this same empirical statistic would report if no issue benefited and the inputs were divided into cells of the sizes actually observed. The next page answers that question under a specified hypothetical allocation.}
+
+\sect{What if every individual effect were zero?}
+
+This diagnostic was added after observing positive within-cell empirical lower endpoints. Its procedure was recorded before calculating its results. It uses \emph{initial} time alone, which is present on all issues. Fix each observed initial duration as the potential time in both conditions. Then the true share saving a fifth is exactly zero. Hold the arm totals in each group fixed and reassign labels uniformly and independently across groups.
+
+\chart{\PlaceboPlot}{Empirical minimum share saving at least a fifth, percent. Orange shows the observed statistic. Blue shows the exact mean and one standard deviation under the hypothetical zero-effect allocation. The bars describe variation in the statistic, with true incidence fixed at zero.}
+
+\noindent The developer-specific calculation gives 16.32\% in the observed assignment. Its mean under this zero-effect exercise is 19.92\% with a standard deviation of 3.92 percentage points. With forecast groups added and restricted to 240 comparable issues, the corresponding numbers are 22.49\%, 25.01\% and 4.16 points. The group-specific statistic rises when we refine the grouping even though the true individual effect in this exercise stays fixed.
+
+\lead{Mechanism.} Consider a cell with two different durations, 40 and 100 minutes, and one assigned issue per arm. If the shorter one is assigned permission, the empirical marginals force a substantial gain on the only possible match. If the longer one receives permission, they force none. The average apparent minimum is 50\% under fair assignment. Both issues can have identical potential durations under either choice.
+
+\lead{Limits.} This construction illustrates sampling distortion. The trial used a mixture of block and coin assignments. The observed initial times need not have arisen under zero effects, and conditioning within forecast groups changes the allocation experiment. We neither subtract the calibration means as bias corrections nor interpret them as a test of the study's average effect. Appendix C gives an exact counting algorithm. No simulation or choice of random seed is involved.
+
+\sect{Allowing for the assignment we did not observe}
+
+Consider the finite list of released issues. For design-based uncertainty, hold their potential effort, reporting, forecast rule and membership fixed under reassignment. Allow arbitrary similarities between a developer's outcomes. What must be independently randomized is the later permission draw. Conditional on the number of permissions in the fair subset, every placement of those labels on its fixed outcome ranking has the same probability.
+
+\chart{\IncidencePlot}{Share of issues saving at least 20\%, percent. Above the dashed line are exact limits for fixed empirical distributions. Below are simultaneous 95\% outer projections for the finite list under stated assignment assumptions. All four lower endpoints are zero.}
+
+\noindent We construct a simultaneous band for the distribution of each potential duration, plus the two products in each arm needed by the rule. The resulting six orderings share a total 5\% error budget. Counting admissible label sequences gives the integer cutoff in each band. This approach relates to finite-population confidence bands \rp{6} and design-based work on individual effects \rp{7--8}. Appendix B shows how the calculation includes 25 unknown block assignments.
+
+\lead{What widens the result.} Under the additional assumption that all 246 were independently assigned, arbitrary missing reviews leave an incidence projection of 0--96.3\%. The registered procedure allowing for the 25 early assignments yields 0--100\%. This is a consequence of the precision of this procedure. It does not establish that every incidence is equally likely, or that no possible method could exclude an endpoint.
+
+\lead{A strong assumption about a changing list.} The same developer can learn from earlier permitted work, reprioritize tasks, alter a later forecast or change how effort is recorded. Any of these can break the fixed-list argument. Conditioning on completion can also induce selection after assignment. If such departures matter, the projections should be read as conditional diagnostics. They cannot guarantee coverage for a policy changing the sequence of work.
+
+\sect{How much precision does the rule need?}
+
+Five minutes of savings per issue against each uniform alternative is a demanding decision margin. Even allowing only measured review blanks to vary, the descriptive contrast against denial falls below zero. Assignment variation makes the distinction between the two baselines much less informative.
+
+\chart{\PolicyPlot}{Savings from the fixed rule, minutes per submitted issue. Positive favors the rule. Orange dots use arm-mean reviews. Green spans arbitrary review minutes for blanks at fixed empirical marginals. Blue shows the refined simultaneous outer projection, including 25 unlabelled block assignments.}
+
+\tabstart
+\captionof{table}{Original 95\% outer projections. $b$ counts arbitrary assignments. Only $p$ is in percent.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Review & $b$ & $p$ & $G$ & $V_0$ & $V_1$\\
+\midrule \CIrows \bottomrule
+\end{tabular*}
+\tabend
+
+\lead{A refinement from the independent check.} Each issue outside the eligibility group contributes zero to its product under \emph{both} regimes. Retaining all those zeros at every threshold and respecting the same hidden block count in both arms sharpens the main $V_0$ projection to $[-65.81,54.64]$ and $V_1$ to $[-46.19,63.06]$. The upper endpoint for ideal savings falls from 92.80 to 89.00. The decision is unchanged.
+
+\lead{Resolution.} For a two-sided 5\% test at 80\% power, a normal approximation to the difference of two independent means at the observed counts gives $(1.96+0.842)\sigma\sqrt{1/110+1/136}$. At standard deviations of 0.5 for a binary outcome or 120 minutes for a four-hour budget, this is 18.0 percentage points or 43.1 minutes. These illustrative values use high variances and omit multiplicity and dependence. The calculation gives no power guarantee for an unobserved fraction of individual gains.
+
+\sect{Review work and selection into completion}
+
+What if the 16 blanks reflected systematic differences in review work? Refit the source regression with fixed replacements of zero or one hour by arm. Alternatively use only initial submissions. The point estimate stays positive, although several clustered $t$ intervals include zero.
+
+\tabstart
+\captionof{table}{Changes in duration, percent. Replacement pairs give missing minutes in the order disallowed / allowed. The last column refers to the fitted log contrast.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Review handling & Fitted change & Raw change & Cluster $t_{15}$, 95\%\\
+\midrule \ReplRows \bottomrule
+\end{tabular*}
+\tabend
+
+\noindent Appendix C.3.4 reports roughly 14\% and 23\% in discussing the two asymmetric replacements. The public file reproduces both magnitudes. Assigning the hour to controls gives the smaller increase. Assigning it to allowed issues gives the larger. We identify the direction explicitly because the ordering of the accompanying text can be read the other way.
+
+\lead{A different missingness problem.} The paper reports 13 unfinished assigned issues, seven disallowed and six allowed, and discusses 24 other intentional drops. We ask how sensitive a bounded target would be if the desired frame included 13 or 37 additional cases. Leave their effects unconstrained within the arithmetic limits. This does not presume a measured completion time on an abandoned task.
+
+\tabstart
+\captionof{table}{Worst-case mixtures. The additions are hypothetical. Marginals remain fixed for the released cases.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Review & Added & Total & Max.\ $p$ (\%) & $G$, min & $B$, min\\
+\midrule \OmitRows \bottomrule
+\end{tabular*}
+\tabend
+
+\minor{Adding just the 13 cases can move the unrestricted-review upper bound for $B$ across zero. This checks sensitivity to the target population. The actual complete assignment register is unavailable. We do not assume monotone selection or recover an always-completer effect \rp{11}.}
+
+\sect{Different thresholds, different budgets}
+
+A forecast rule can fail for two reasons. It may admit issues with little scope for improvement, or it may deny access to tasks where the tool would have paid off. Raising a cutoff can alter both errors. We hold the decision fixed at 20\% for the main analysis and show neighboring cutoffs without choosing the best performer.
+
+\tabstart
+\captionof{table}{Changing the threshold for both incidence and forecast eligibility. The policy columns use arm means for review gaps and a four-hour budget.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+Cut (\%) & Eligible & $p$, filled (\%) & $p$, any review (\%) & $V_0$, min & $V_1$, min\\
+\midrule \EstimandRows \bottomrule
+\end{tabular*}
+\tabend
+
+Even the least demanding positive threshold can be informative about the role of ties. At a strictly positive time saving, the empirical bounds with arm-mean reviews are 1.6--82.4\%. At 10\% the lower endpoint is only 0.3\%. At the primary and 30\% thresholds it is zero. The share of large gains can therefore be small even if marginal differences rule out identical outcomes everywhere under a fixed-distribution interpretation.
+
+\tabstart
+\captionof{table}{Changing the time budget at the primary threshold. Minutes per issue.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Any missing review time} & \multicolumn{2}{c}{Arm means}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Cap & $B$ & $G$ & $V_0$ & $V_1$\\
+\midrule \SensitivityRows \bottomrule
+\end{tabular*}
+\tabend
+
+\lead{Whose clock?} With complete accounting for overtime, an unrestricted missing review can dominate the mean. At the other extreme, a short cap assigns no value to time saved after that limit. The choice depends on the operation. The four-hour result is a measure of demand on a specific time budget. It would be inappropriate to multiply it directly by a national wage bill.
+
+\lead{A link to capacity.} If a fixed set of tasks arrives at once, an extra minute on a slow issue can displace attention to other work. If arrivals are dispersed, it may have little immediate cost. Identifying that queueing channel would require arrival times, dependencies, parallel work and a measure of acceptable completion. None is recovered from the minutes here.
+
+\sect{What evidence would change the decision?}
+
+\lead{From assignment to selection.} The average, the value of the forecast rule and the potential value of perfect information answer different economic questions. Research on treatment choice studies how observable variables can improve on uniform treatment \rp{9}. Work on individualized decisions also asks how much benefit can possibly remain beyond the best common alternative \rp{10}. In the present setting a considerable potential gain remains compatible with the empirical distributions. A forecast rule can still do worse than denial. Buying additional information only makes economic sense if it can help capture enough of that potential.
+
+\lead{A different future trial.} Randomize the policy a work team actually faces. One arm receives no permission, one full permission and one permission under a specified forecast rule. Lock comparable work queues in advance. Collect forecasts before revealing the assigned policy. In a separate, disclosed-policy phase, test whether predictions shift when eligibility depends on them. Distinguish cross-task learning from one-off task assistance through repeated blocks with recorded assignment probabilities and order. Varying a policy by team or block requires enough independent units at that level.
+
+Measure hours through acceptance, human review, later defects and the cost of rework. Record abandoned or reassigned tasks under a predefined completion standard. Keep a fixed queue to isolate time on comparable work and a second, open queue to observe which new jobs appear. A pilot should estimate the variance of team-level contrasts and carryover. Size the study for the smaller of the two expected policy advantages relative to a justified operational margin, with adjustment for the two comparisons and attrition. Reserve a fresh period or organization for any rule search.
+
+\lead{External validity.} The follow-up designers describe changes in pay, recruitment, concurrent work and which issues participants offered \rp{3}. These are sufficient reasons to avoid interpreting successive samples as a clean technology trend. The current records lack country weights, local tool costs, worker alternatives and a comparable panel of emerging-market firms. Neither global coverage nor application to current models follows from a public repository.
+
+\statement{Conclusion}{Forecasts offer a decision variable worth testing. Here the fixed rule lies between the uniform alternatives in the descriptive comparison. The uncertainty analysis cannot establish its advantage over both. The strongest caution is that subgroup matching can suggest substantial winners even in a design with none.}
+
+\appendix
+\sect{Constructing the sharp empirical bounds}
+
+\begin{prop}
+For two positive finite empirical distributions with equal mass per observation within an arm, \eqref{eq:bounds} gives the exact endpoints of the share saving a fifth. The two integrated endpoints in Section 6 give the corresponding exact minimum and maximum gross ideal saving, separately from incidence.
+\end{prop}
+
+\begin{proof}
+Represent the two distributions by lists of common length $M$, the least common multiple of the two arm sizes. Repeat every observation $M/n_z$ times. All possible assignments of the resulting equal masses are feasible couplings. Bounds derived from the marginal restrictions apply even to fractional couplings.
+
+For a success, each $X\leq t$ needs a partner $Y\leq t$. Thus at least $[F_X(t)-F_Y(t)]_+$ of the mass must fail. Sort the lists increasingly. Match the smallest remaining $X$ to the smallest remaining $Y$ if $Y\leq X$. Otherwise drop that $X$. A drop is compulsory at that stage. An available match is safe because if the smallest $Y$ had been paired with a larger $X$, the other partner of the smallest $X$ would fit that larger $X$ as well. At each cut, the number of dropped controls is exactly the largest positive excess of processed controls over eligible partners so far. This attains the upper endpoint.
+
+For a failure, each $Y\leq t$ needs an $X<t$. Interchange the lists, retaining a strict match condition. The largest cumulative deficit is $[F_Y(t)-F_X(t^-)]_+$ maximized over $t$. This proves the lower endpoint, including at atoms.
+
+For savings take $U$ uniform on $(0,1)$ and use generalized inverses $T_z=F_z^{-1}(U)$. The event $T_1\leq u<T_0$ then has probability $[F_1(u)-F_0(u)]_+$. Replacing $U$ by $1-U$ only for $T_0$ makes the probability $\min\{F_1(u),1-F_0(u)\}$. These are the smallest and largest possible overlaps of two events with the given probabilities. Integration preserves both extrema since each construction works for all cuts.
+\end{proof}
+
+\lead{Intervals.} Each success indicator and each positive saving is nondecreasing in the control duration and nonincreasing in the permitted duration. Moving every missing review to the appropriate endpoint therefore gives the extremum over completions of the observed marginals. For an unbounded review the upper or lower limit can use an arbitrarily large finite value. Positive savings without a cap can then have an infinite supremum. The software uses exact rational masses and decimal inputs for matching.
+
+\sect{Simultaneous bands for a partly hidden design}
+
+Let $N=246$, $b=25$ and $m=N-b$. For one of the six fixed potential outcome orderings, break any ties deterministically before assignment. On the fair part, condition on $h$ issues assigned the relevant arm. Let $s_k$ count that arm among the first $k$ ranks. The fair labels are then uniform over $\binom mh$ strings. For an integer $d$, count strings within the two-sided band using
+\[
+ R_0(0)=1,\quad
+ R_k(s)=\ind\{|ms-hk|\le d\}\{R_{k-1}(s)+R_{k-1}(s-1)\},
+\]
+with all invalid states zero. Select the smallest $d$ for which $120R_m(h)\ge119\binom mh$. The probability of failure is at most $1/120$ for this ranking. Ties can only lower the chance of a crossing at an observable cut.
+
+\lead{What an observed count implies.} Let $a$ be the number in this arm, $g$ the unknown number of them in the block set and $h=a-g$. Suppose $s$ observed values are at or below $t$, of which $j$ belong to those $g$ rows. The fair count is $r=s-j$. For the unknown number $k$ of fair potential outcomes through $t$, the band and elementary counting imply
+\[
+\max\!\left(r,\left\lceil\frac{mr-d}{h}\right\rceil\right)\le k\le
+\min\!\left(m-h+r,\left\lfloor\frac{mr+d}{h}\right\rfloor\right).
+\]
+Here $h>0$ for every feasible split. Add $j$ on the left and $j+b-g$ on the right for full-population counts. Optimize over $\max(0,s-h)\le j\le\min(g,s)$ and feasible $g$. Invert at the observed lower and upper values to get bands on each order statistic. Use $[0,\infty)$ as the closure for unknown durations and $[0,240]$ for products.
+
+\lead{Shared information.} For each arm rank $T_z$, $PC_z$ and $(1-P)C_z$. The six bands cover jointly with probability at least $1-6/120$. Their projections need no independence across outcomes. If a product has $K$ structural zeros, of which $J$ are observed in this arm, its population count at any nonnegative cut is at least $K+s-J$. This observation sharpens the first calculation, which only set the first $K$ quantiles to zero.
+
+We also recompute contrasts for a common hidden split $(g_0,g_1)$ with $g_0+g_1=b$ before taking the union. The true conditional set is always included. The bands can still be wide because many constraints on paired outcomes are relaxed.
+
+\sect{Exact calibration in small groups}
+
+For a cell with $n_1=h$ permissions and $n_0=l$ controls, suppose both potential times equal the observed initial time $q_i$. Equation~\eqref{eq:bounds} implies that the empirical minimum under any reassignment is the largest nonnegative value of
+\[
+ \frac{l\,\#\{D_i=1,\ 5q_i\leq t\}
+       -h\,\#\{D_i=0,\ 4q_i<t\}}{hl}.
+\]
+The indicator of a success is weak, so ties require adding the first count at a cut before subtracting the second.
+
+\subsection*{Counting all allocations without expanding them}
+
+Sort two events per issue. When $4q_i$ arrives, branch on whether that issue receives permission. A control lowers the numerator by $h$. When $5q_i$ arrives, a permitted issue raises it by $l$. At tied times process all second events first. Within equal durations keep the same order of labels at both events. Drop states unable to achieve exactly $h$ permissions.
+
+The first and second event lists have the same internal ordering because both are increasing functions of $q_i$. Hence a first-in, first-out queue suffices to remember the labels awaiting a second event. Let $a$ count first events seen so far, $v$ the number assigned permission among them, and $w$ the number of permissions still in the queue. The current numerator is
+\[
+                 l(v-w)-h(a-v).
+\]
+It is enough to retain $v$, the active label queue and the peak numerator. Merge equal states by adding their integer multiplicities. At the end the sum of multiplicities must be $\binom{h+l}{h}$. The peak histogram gives the exact mean and variance of the statistic in that cell.
+
+\lead{Across cells.} Write $w_j$ for the group's share of comparable issues. Under independent conditional permutations across groups the weighted statistic has mean $\sum_j w_j\mu_j$ and variance $\sum_j w_j^2\sigma_j^2$. We use 16 groups for the first calculation and 25 with both arms for the second. An independent implementation counted allocation multiplicities at each distinct duration and obtained the same results.
+
+\lead{Scope.} Positive apparent minima arise because a discrete empirical arm distribution can overrepresent short or long issues. This construction does not assume that zero effects generated the experiment. It illustrates why a positive empirical lower bound cannot by itself validate economic targeting.
+
+\sect{A directional test of the upper endpoint}
+
+After seeing the main projection, we recorded an exploratory question. How much of the high-incidence tail can a direct one-sided procedure exclude? This is related to bounded-null randomization tests \rp{7--8}. It is evaluated separately from the original family.
+
+Within a fair subset let there be $h$ allowed and $l=m-h$ disallowed. Set $X=4T_0$ and $Y=5T_1$. Let $D^*$ be the maximum over $t$ of
+\[
+ h\,\#\{\text{control},X\le t\}-l\,\#\{\text{allowed},Y\le t\}.
+\]
+If at most $r$ issues fail to save a fifth, let $K$ count failures assigned permission. Replacing $Y$ by $X$ for the permitted arm decreases the displayed difference by at most $lK$ at any cut. The common $X$ ranks then give the bound
+\[
+ D^*\le U+lK,\qquad U=\max_k(hk-ms_k).
+\]
+Under the null, $K$ is stochastically bounded by the number of marked items in $h$ draws without replacement from $m$ items, of which $\min(r,m)$ are marked. No independence between $K$ and $U$ is required.
+
+For each $r$ and split, use the smallest $q_U(1-a)+l q_K(0.95+a)$ over $a=0,0.001,\ldots,0.05$. The quantiles depend on design counts and the null only. The union bound controls the error at the chosen split of the budget. Omitting the smallest controls and largest permitted observations minimizes the statistic for a given number removed from each arm. Use the least favorable review endpoints. Retain the smallest nonrejected $r$ across possible block allocations.
+
+\tabstart
+\captionof{table}{Directional 95\% outer limit. The last column uses $K\le\min(r,h)$ directly.}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Review & $b$ & Min.\ failures & Max.\ gains & Upper (\%) & Simple (\%)\\
+\midrule \DirectRows \bottomrule
+\end{tabular*}
+\tabend
+
+\minor{The main case stays unrestricted. The other rows impose full fair assignment or treat imputed records as fixed for reference. This exploratory exercise was selected after the registered run. It supplies no additional confirmatory test.}
+
+\sect{Audit record and data access}
+
+\lead{Why this study.} The search prioritized randomized interventions with primary, publicly accessible labor outcomes and initially targeted Africa, Asia and Latin America. The record in \texttt{selection.md} explains why an official release with issue-level timings and both prior forecasts was selected. The search located other important studies, including Kenyan business evidence, but did not establish comparable, verifiable access to all their primary records here. This is a targeted reanalysis. The screen estimates neither the frequency nor the average size of AI productivity effects.
+
+\lead{Timing and independence.} The trial result and the original analysis were known. The work plan for this secondary analysis was \href{https://github.com/dont-look-up/economics-of-accelerating-intelligence/commit/bc79fd872fadcbc25dd891e44b57060bac2e5122}{posted before estimation}. It specified outcomes, thresholds, confidence procedures, sensitivities, replication tolerance and stopping criteria. The first eleven tables are fixed separately. The two exploratory exercises in Appendices C and D were specified after those tables were seen. The sharper use of forecast zeros and common block counts came from review. None of these additions changes the original decision rule.
+
+A separate internal calculation began from the design, source description and pinned data. Its first outputs were fixed before comparison. It used different numerical methods for regression, matching and interval projection. The first pass and post-disclosure work are separately documented in \texttt{review/}. Reconciliation covers 17 tables including the later checks. These calculations share the same data, protocol and AI-supported environment. They are neither independent data collection nor human peer review.
+
+\lead{Reproduction.} The \href{\gitroot/tree/main/studies/wp01-measurement/selective}{chapter archive} provides original Python code, a checksum-pinned input route, comparison tables, a source log, the independent calculation and a German summary. No individual observations or author code accompany the archive. On first use, run \texttt{python3 -B replicate.py --fetch} with access to the public source. A cached private input permits an offline rerun. The option \texttt{--audit} checks aggregate identities, file integrity and finite examples without re-estimating from the original records.
+
+\lead{Remaining limits.} The raw source is public at inspection but its repository displays no explicit redistribution license. We verified the fixed file through the GitHub connection. Live downloads depend on the provider. The authors' original package was inspected for specifications and targets. All reported computations use new code. We neither re-identify contributors nor link tasks to repositories.
+
+\minor{Verification date \draftdate. Source and generated files are separated in the archive. A changed input digest stops estimation. Any future replacement of the trial requires a new data version and decision protocol.}
+
+\clearpage
+\section*{Sources and related work}
+\minor{Section and appendix references in the trial discussion follow [1]. Links lead to original records, working papers and journal publications.}
+\small
+\record{[1]}{Becker, J., N. Rush, B. Barnes and D. Rein (2025).
+\refsrc{https://arxiv.org/abs/2507.09089v2}{Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity}. arXiv 2507.09089, v2, 25 July. Sections 2--3, Figure 13, Figure 18, Table 5 and Appendices C--G. The \refsrc{https://metr.org/Early_2025_AI_Experienced_OS_Devs_Study-paper.pdf}{provider copy} is also checked on the imputation discussion.}
+
+\record{[2]}{METR (2025). \refsrc{https://github.com/METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs/tree/7ff2d7670235f531dff77eff58355bd77392f396}{Anonymized issue release and core regression}. Commit 7ff2d767, \texttt{data\_complete.csv}, README and calculation script. File hashes, access and field definitions accompany this paper.}
+
+\record{[3]}{METR (2026). \refsrc{https://metr.org/blog/2026-02-24-uplift-update/}{We are Changing our Developer Productivity Experiment Design}. Provider update, 24 February. Evidence about changing recruitment, task selection and time measurement.}
+
+\record{[4]}{Fan, Y. and S. S. Park (2010).
+\refsrc{https://doi.org/10.1017/S0266466609990168}{Sharp bounds on the distribution of treatment effects and their statistical inference}. \emph{Econometric Theory} 26, 931--951.}
+
+\record{[5]}{Zhang, Z. and T. S. Richardson (2025).
+\refsrc{https://arxiv.org/abs/2405.08806v2}{Bounds on the distribution of a sum of two random variables. Revisiting a problem of Kolmogorov with application to individual treatment effects}. arXiv 2405.08806, v2. Endpoint and atom conventions.}
+
+\record{[6]}{Frey, J. (2009). \refsrc{https://doi.org/10.1016/j.csda.2009.04.020}{Confidence bands for the CDF when sampling from a finite population}. \emph{Computational Statistics \& Data Analysis} 53, 4126--4132.}
+
+\record{[7]}{Caughey, D., A. Dafoe, X. Li and L. Miratrix (2023).
+\refsrc{https://doi.org/10.1093/jrsssb/qkad080}{Randomisation inference beyond the sharp null. Bounded null hypotheses and quantiles of individual treatment effects}. \emph{Journal of the Royal Statistical Society, Series B} 85, 1471--1491.}
+
+\record{[8]}{Du, J. and X. Li (2026). \refsrc{https://arxiv.org/abs/2611.00607}{Sharp Design-based Inference for Quantiles of Individual Treatment Effects}. arXiv 2611.00607. Recent working paper on rank tests and sharp marginal bounds.}
+
+\record{[9]}{Kitagawa, T. and A. Tetenov (2018).
+\refsrc{https://doi.org/10.3982/ECTA13288}{Who Should Be Treated? Empirical Welfare Maximization Methods for Treatment Choice}. \emph{Econometrica} 86, 591--616.}
+
+\record{[10]}{Galanter, N., M. Carone, R. C. Kessler and A. Luedtke (2024).
+\refsrc{https://doi.org/10.1093/aje/kwae040}{Can the potential benefit of individualizing treatment be assessed using trial summary statistics alone?} \emph{American Journal of Epidemiology} 193, 1161--1167.}
+
+\record{[11]}{Lee, D. S. (2009).
+\refsrc{https://doi.org/10.1111/j.1467-937X.2009.00536.x}{Training, wages, and sample selection. Estimating sharp bounds on treatment effects}. \emph{Review of Economic Studies} 76, 1071--1102.}
+\end{document}

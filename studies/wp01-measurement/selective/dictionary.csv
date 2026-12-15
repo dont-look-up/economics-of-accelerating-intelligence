@@ -1,0 +1,218 @@
+file,field,unit,definition
+external data_complete.csv,dev_id,anonymous key,Developer cluster identifier
+external data_complete.csv,issue_id,anonymous key,Unique issue number without known chronological meaning
+external data_complete.csv,predicted_time_no_ai,minute,Pre-assignment time estimate without AI
+external data_complete.csv,predicted_time_ai_allowed,minute,Pre-assignment time estimate with AI
+external data_complete.csv,prior_task_exposure_1_to_5,ordinal,Optional 1–5 prior familiarity. Excluded.
+external data_complete.csv,external_resource_needs_1_to_3,ordinal,"Optional score, 1 extensive external material through 3 complete from memory. Excluded."
+external data_complete.csv,ai_treatment,indicator,Assignment. 1 allowed 0 disallowed.
+external data_complete.csv,initial_implementation_time,minute,Developer time before submission for review
+external data_complete.csv,post_review_implementation_time,minute,Developer response to review. Blank is distinct from observed zero.
+tables/cells.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/cells.csv,by,name,Grouping for empirical marginal matching
+tables/cells.csv,groups,count,Number of groups in target or calibration
+tables/cells.csv,groups_both,count,Number of groups with both arms
+tables/cells.csv,overlap_n,issue,Issues in cells with both arms
+tables/cells.csv,omitted_n,issue,Issues in one-arm cells
+tables/cells.csv,developers_with_omissions,count,Developers with any unsupported cell
+tables/cells.csv,developers_without_overlap,count,Developers excluded in full by overlap rule
+tables/cells.csv,share_lo,fraction,Lower endpoint of fraction saving at least threshold
+tables/cells.csv,share_hi,fraction,Upper endpoint of fraction saving at least threshold
+tables/cells.csv,gain_lo,minute per issue,Lower endpoint of gross ideal savings against denial
+tables/cells.csv,gain_hi,minute per issue,Upper endpoint of gross ideal savings against denial
+tables/cells.csv,loss_lo,minute per issue,Lower endpoint of gross time loss under full access
+tables/cells.csv,loss_hi,minute per issue,Upper endpoint of gross time loss under full access
+tables/cells.csv,net_lo,minute per issue,Lower endpoint of signed savings under full access against denial
+tables/cells.csv,net_hi,minute per issue,Upper endpoint of signed savings under full access against denial
+tables/cells.csv,outer_share_lo,fraction,Lower full target outer endpoint of fraction saving at least threshold allowing all unsupported cells
+tables/cells.csv,outer_share_hi,fraction,Upper full target outer endpoint of fraction saving at least threshold allowing all unsupported cells
+tables/cells.csv,outer_gain_lo,minute per issue,Lower full target outer endpoint of gross ideal savings against denial allowing all unsupported cells
+tables/cells.csv,outer_gain_hi,minute per issue,Upper full target outer endpoint of gross ideal savings against denial allowing all unsupported cells
+tables/cells.csv,outer_loss_lo,minute per issue,Lower full target outer endpoint of gross time loss under full access allowing all unsupported cells
+tables/cells.csv,outer_loss_hi,minute per issue,Upper full target outer endpoint of gross time loss under full access allowing all unsupported cells
+tables/cells.csv,outer_net_lo,minute per issue,Lower full target outer endpoint of signed savings under full access against denial allowing all unsupported cells
+tables/cells.csv,outer_net_hi,minute per issue,Upper full target outer endpoint of signed savings under full access against denial allowing all unsupported cells
+tables/cells.csv,repooled_share_lo,fraction,Lower pooled endpoint on same overlap for fraction saving at least threshold
+tables/cells.csv,repooled_share_hi,fraction,Upper pooled endpoint on same overlap for fraction saving at least threshold
+tables/cells.csv,repooled_gain_lo,minute per issue,Lower pooled endpoint on same overlap for gross ideal savings against denial
+tables/cells.csv,repooled_gain_hi,minute per issue,Upper pooled endpoint on same overlap for gross ideal savings against denial
+tables/cells.csv,repooled_loss_lo,minute per issue,Lower pooled endpoint on same overlap for gross time loss under full access
+tables/cells.csv,repooled_loss_hi,minute per issue,Upper pooled endpoint on same overlap for gross time loss under full access
+tables/cells.csv,repooled_net_lo,minute per issue,Lower pooled endpoint on same overlap for signed savings under full access against denial
+tables/cells.csv,repooled_net_hi,minute per issue,Upper pooled endpoint on same overlap for signed savings under full access against denial
+tables/critical_values.csv,arbitrary,issue,Assignments excluded from fair-coin assumption
+tables/critical_values.csv,arbitrary_allowed,issue,Allowed in arbitrary subset
+tables/critical_values.csv,fair,issue,Assumed independent fair assignments
+tables/critical_values.csv,fair_allowed,issue,Allowed among fair assignments
+tables/critical_values.csv,d,integer path statistic,Minimum critical maximum absolute fair prefix deviation after integer scaling
+tables/critical_values.csv,paths_total,count,Possible label paths at fixed fair arm count
+tables/critical_values.csv,paths_before,count,Paths inside the band one integer below cutoff
+tables/critical_values.csv,paths_in_band,count,Paths inside selected band
+tables/critical_values.csv,achieved,fraction,Exact per-ordering band coverage before accounting for ties
+tables/directional.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/directional.csv,arbitrary,issue,Assignments excluded from fair-coin assumption
+tables/directional.csv,n,issue,Number of released issues
+tables/directional.csv,at_least_below_threshold,issue,Directional minimum failures of saving criterion
+tables/directional.csv,at_most_meeting_threshold,issue,Directional maximum successes
+tables/directional.csv,incidence_upper,fraction,Upper share satisfying time criterion under method of this file
+tables/directional.csv,deterministic_k_upper,fraction,Directional upper share using worst-case failure count among permitted
+tables/directional_splits.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/directional_splits.csv,arbitrary,issue,Assignments excluded from fair-coin assumption
+tables/directional_splits.csv,arbitrary_allowed,issue,Allowed in arbitrary subset
+tables/directional_splits.csv,score,integer path statistic,Observed lower bound on one-sided rank discrepancy after block removal
+tables/directional_splits.csv,max_control_minus_allowed,fraction,Maximum normalized control minus permitted CDF on scaled time
+tables/directional_splits.csv,u950,integer path statistic,One-sided assignment bridge 95th percentile
+tables/directional_splits.csv,simple_min_failures,issue,Directional lower count using worst-case assignments of all failures
+tables/directional_splits.csv,min_failures,issue,First nonrejected failure count
+tables/directional_splits.csv,previous_bound,integer path statistic,Critical value at previous failure count. Empty if zero failures retained.
+tables/directional_splits.csv,critical_at_r,integer path statistic,Combined critical value at first nonrejection
+tables/directional_splits.csv,u_error_per_1000,per thousand,Selected one-sided bridge tail budget
+tables/directional_splits.csv,k_quantile,issue,Hypergeometric upper quantile of permitted failures at first nonrejection
+tables/directional_splits.csv,u_quantile,integer path statistic,Bridge quantile at chosen tail split
+tables/marginals.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/marginals.csv,threshold,percent,Minimum percentage reduction. 0 denotes strict improvement.
+tables/marginals.csv,cap,minute,Time budget. +inf removes cap
+tables/marginals.csv,share_lo,fraction,Lower endpoint of fraction saving at least threshold
+tables/marginals.csv,share_hi,fraction,Upper endpoint of fraction saving at least threshold
+tables/marginals.csv,gain_lo,minute per issue,Lower endpoint of gross ideal savings against denial
+tables/marginals.csv,gain_hi,minute per issue,Upper endpoint of gross ideal savings against denial
+tables/marginals.csv,loss_lo,minute per issue,Lower endpoint of gross time loss under full access
+tables/marginals.csv,loss_hi,minute per issue,Upper endpoint of gross time loss under full access
+tables/marginals.csv,net_lo,minute per issue,Lower endpoint of signed savings under full access against denial
+tables/marginals.csv,net_hi,minute per issue,Upper endpoint of signed savings under full access against denial
+tables/null_calibration.csv,by,name,Grouping for empirical marginal matching
+tables/null_calibration.csv,overlap_n,issue,Issues in cells with both arms
+tables/null_calibration.csv,groups,count,Number of groups in target or calibration
+tables/null_calibration.csv,true_under_null,fraction,True incidence under deterministic zero-effect construction
+tables/null_calibration.csv,empirical,fraction,Observed lower endpoint of incidence on initial-only times
+tables/null_calibration.csv,mean_under_null,fraction,Conditional relabeling mean of empirical lower endpoint
+tables/null_calibration.csv,sd_under_null,fraction,Conditional relabeling standard deviation
+tables/omissions.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/omissions.csv,basis,name,Fixed empirical marginals or the original finite-list outer projection
+tables/omissions.csv,released,issue,Observed completed list size
+tables/omissions.csv,added,issue,Hypothetical additions
+tables/omissions.csv,target_n,issue,Released plus hypothetical additions
+tables/omissions.csv,share_lo,fraction,Lower endpoint of fraction saving at least threshold
+tables/omissions.csv,share_hi,fraction,Upper endpoint of fraction saving at least threshold
+tables/omissions.csv,gain_lo,minute per issue,Lower endpoint of gross ideal savings against denial
+tables/omissions.csv,gain_hi,minute per issue,Upper endpoint of gross ideal savings against denial
+tables/omissions.csv,loss_lo,minute per issue,Lower endpoint of gross time loss under full access
+tables/omissions.csv,loss_hi,minute per issue,Upper endpoint of gross time loss under full access
+tables/omissions.csv,net_lo,minute per issue,Lower endpoint of signed savings under full access against denial
+tables/omissions.csv,net_hi,minute per issue,Upper endpoint of signed savings under full access against denial
+tables/omit_one_developer.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/omit_one_developer.csv,estimand,name,Output varied when a developer is omitted and arm means refitted
+tables/omit_one_developer.csv,rounds,count,Omit-one-developer runs
+tables/omit_one_developer.csv,minimum,same as estimand,Smallest value across developer omissions
+tables/omit_one_developer.csv,maximum,same as estimand,Largest value across developer omissions
+tables/projection.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/projection.csv,arbitrary,issue,Assignments excluded from fair-coin assumption
+tables/projection.csv,paths,count,Simultaneous marginal orderings
+tables/projection.csv,family_coverage,fraction,Nominal simultaneous confidence level
+tables/projection.csv,share_lo,fraction,Lower endpoint of fraction saving at least threshold
+tables/projection.csv,share_hi,fraction,Upper endpoint of fraction saving at least threshold
+tables/projection.csv,gain_lo,minute per issue,Lower endpoint of gross ideal savings against denial
+tables/projection.csv,gain_hi,minute per issue,Upper endpoint of gross ideal savings against denial
+tables/projection.csv,loss_lo,minute per issue,Lower endpoint of gross time loss under full access
+tables/projection.csv,loss_hi,minute per issue,Upper endpoint of gross time loss under full access
+tables/projection.csv,net_lo,minute per issue,Lower endpoint of signed savings under full access against denial
+tables/projection.csv,net_hi,minute per issue,Upper endpoint of signed savings under full access against denial
+tables/projection.csv,vs_never_lo,minute per issue,Lower endpoint of forecast rule savings against denial
+tables/projection.csv,vs_never_hi,minute per issue,Upper endpoint of forecast rule savings against denial
+tables/projection.csv,vs_always_lo,minute per issue,Lower endpoint of forecast rule savings against full access
+tables/projection.csv,vs_always_hi,minute per issue,Upper endpoint of forecast rule savings against full access
+tables/refined.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/refined.csv,arbitrary,issue,Assignments excluded from fair-coin assumption
+tables/refined.csv,order,name,Use marginal CDF envelopes first or project within a shared hidden split
+tables/refined.csv,share_lo,fraction,Lower endpoint of fraction saving at least threshold
+tables/refined.csv,share_hi,fraction,Upper endpoint of fraction saving at least threshold
+tables/refined.csv,gain_lo,minute per issue,Lower endpoint of gross ideal savings against denial
+tables/refined.csv,gain_hi,minute per issue,Upper endpoint of gross ideal savings against denial
+tables/refined.csv,loss_lo,minute per issue,Lower endpoint of gross time loss under full access
+tables/refined.csv,loss_hi,minute per issue,Upper endpoint of gross time loss under full access
+tables/refined.csv,net_lo,minute per issue,Lower endpoint of signed savings under full access against denial
+tables/refined.csv,net_hi,minute per issue,Upper endpoint of signed savings under full access against denial
+tables/refined.csv,vs_never_lo,minute per issue,Lower endpoint of forecast rule savings against denial
+tables/refined.csv,vs_never_hi,minute per issue,Upper endpoint of forecast rule savings against denial
+tables/refined.csv,vs_always_lo,minute per issue,Lower endpoint of forecast rule savings against full access
+tables/refined.csv,vs_always_hi,minute per issue,Upper endpoint of forecast rule savings against full access
+tables/regressions.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/regressions.csv,n,issue,Number of released issues
+tables/regressions.csv,developers,count,Developers represented
+tables/regressions.csv,beta,log minute difference,Coefficient of assignment in log-time regression
+tables/regressions.csv,log_transform,fraction,exp of permission coefficient minus one
+tables/regressions.csv,classical_se,log minute difference,Classical OLS standard error
+tables/regressions.csv,classical_lo,fraction,Classical OLS transformed 95% lower endpoint
+tables/regressions.csv,classical_hi,fraction,Classical OLS transformed 95% upper endpoint
+tables/regressions.csv,hc3_se,log minute difference,HC3 leverage corrected standard error
+tables/regressions.csv,hc3_lo,fraction,HC3 leverage corrected transformed 95% lower endpoint
+tables/regressions.csv,hc3_hi,fraction,HC3 leverage corrected transformed 95% upper endpoint
+tables/regressions.csv,cluster_se,log minute difference,Developer cluster corrected standard error
+tables/regressions.csv,cluster_lo,fraction,Developer cluster corrected transformed 95% lower endpoint
+tables/regressions.csv,cluster_hi,fraction,Developer cluster corrected transformed 95% upper endpoint
+tables/regressions.csv,cluster_t_lo,fraction,Developer cluster with t15 reference transformed 95% lower endpoint
+tables/regressions.csv,cluster_t_hi,fraction,Developer cluster with t15 reference transformed 95% upper endpoint
+tables/regressions.csv,mean_0,minute,Control arm arithmetic mean under stated review convention
+tables/regressions.csv,mean_1,minute,Permitted arm arithmetic mean under stated review convention
+tables/regressions.csv,raw_ratio,fraction,Mean permitted time over mean control time minus one
+tables/replication.csv,quantity,name,Source README point or normal-reference endpoint
+tables/replication.csv,displayed,fraction,Published rounded result
+tables/replication.csv,recovered,fraction,Reimplemented value
+tables/replication.csv,abs_difference,fraction,Absolute display discrepancy
+tables/replication.csv,tolerance,fraction,Preregistered display tolerance
+tables/resolution.csv,benchmark,name,Binary proportion or capped minutes
+tables/resolution.csv,sd,benchmark unit,Illustrative standard deviation per issue
+tables/resolution.csv,se,benchmark unit,Normal independent two-arm benchmark standard error
+tables/resolution.csv,mde_normal_80_two_sided_05,benchmark unit,Normal two-sided 5% minimum detectable difference at 80% power under stated benchmark
+tables/sample.csv,assigned,indicator,Permission indicator. Zero disallowed one allowed.
+tables/sample.csv,issues,issue,Released issue count in arm
+tables/sample.csv,developers,count,Developers represented
+tables/sample.csv,forecast_missing,issue,Missing permitted-time forecasts
+tables/sample.csv,f0_mean,minute,Mean predicted time without permission
+tables/sample.csv,f1_mean,minute,Mean predicted time with permission
+tables/sample.csv,initial_mean,minute,Initial time arithmetic mean
+tables/sample.csv,review_missing,issue,Blank post-review entries
+tables/sample.csv,review_zero,issue,Reported zero post-review minutes
+tables/sample.csv,review_mean,minute,Observed review-time mean including explicit zeros
+tables/sample.csv,optional_missing,issue,Blank optional external resource needs scores
+tables/sample.csv,optional_outside_scale,issue,Recorded external-resource scores outside 1–3
+tables/selector.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/selector.csv,threshold,percent,Minimum percentage reduction. 0 denotes strict improvement.
+tables/selector.csv,cap,minute,Time budget. +inf removes cap
+tables/selector.csv,n,issue,Number of released issues
+tables/selector.csv,eligible,issue,Number satisfying forecast decision threshold
+tables/selector.csv,eligible_rate,fraction,Eligible share of all issues
+tables/selector.csv,vs_never_n0,issue,Count assigned 0 among eligible issues
+tables/selector.csv,vs_never_n1,issue,Count assigned 1 among eligible issues
+tables/selector.csv,vs_never_lo,minute per issue,Lower endpoint of forecast rule savings against denial
+tables/selector.csv,vs_never_hi,minute per issue,Upper endpoint of forecast rule savings against denial
+tables/selector.csv,vs_never_std_lo,minute per issue,Lower standardized endpoint of forecast rule savings against denial at pooled forecast group weights
+tables/selector.csv,vs_never_std_hi,minute per issue,Upper standardized endpoint of forecast rule savings against denial at pooled forecast group weights
+tables/selector.csv,vs_always_n0,issue,Count assigned 0 among ineligible issues
+tables/selector.csv,vs_always_n1,issue,Count assigned 1 among ineligible issues
+tables/selector.csv,vs_always_lo,minute per issue,Lower endpoint of forecast rule savings against full access
+tables/selector.csv,vs_always_hi,minute per issue,Upper endpoint of forecast rule savings against full access
+tables/selector.csv,vs_always_std_lo,minute per issue,Lower standardized endpoint of forecast rule savings against full access at pooled forecast group weights
+tables/selector.csv,vs_always_std_hi,minute per issue,Upper standardized endpoint of forecast rule savings against full access at pooled forecast group weights
+tables/selector.csv,cost_limit_lo,minute per issue,Lower endpoint of time-equivalent break-even fee against denial per newly permitted issue
+tables/selector.csv,cost_limit_hi,minute per issue,Upper endpoint of time-equivalent break-even fee against denial per newly permitted issue
+tables/selector.csv,never_lo,minute per issue,Lower endpoint of expected cost with no access
+tables/selector.csv,always_lo,minute per issue,Lower endpoint of expected cost with full access
+tables/selector.csv,selected_lo,minute per issue,Lower endpoint of expected cost under forecast rule
+tables/selector.csv,never_hi,minute per issue,Upper endpoint of expected cost with no access
+tables/selector.csv,always_hi,minute per issue,Upper endpoint of expected cost with full access
+tables/selector.csv,selected_hi,minute per issue,Upper endpoint of expected cost under forecast rule
+tables/witness_areas.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/witness_areas.csv,from_minutes,minute,Lower budget boundary
+tables/witness_areas.csv,to_minutes,minute,Upper budget boundary
+tables/witness_areas.csv,low_contribution,minute,Area contributing to minimum gross ideal saving
+tables/witness_areas.csv,high_contribution,minute,Area contributing to maximum gross ideal saving
+tables/witness_cuts.csv,review,name,Review handling. arm_mean fills within assigned arms including observed zeros. initial ignores review. unbounded and to60 allow 0 to infinity or 0 to 60 on blanks. r0/r1 are fixed replacements in minutes.
+tables/witness_cuts.csv,control_cut,minute,Control time at binding incidence threshold
+tables/witness_cuts.csv,permission_cut,minute,Eight tenths of the control cut
+tables/witness_cuts.csv,control_at_most,issue,Control count through control_cut
+tables/witness_cuts.csv,control_n,issue,Control group size
+tables/witness_cuts.csv,permission_at_most,issue,Permitted count through permission_cut
+tables/witness_cuts.csv,permission_n,issue,Permitted group size
+tables/witness_cuts.csv,unmatched,fraction,Control mass lacking a qualifying counterpart at binding cut
+tables/witness_cuts.csv,incidence_upper,fraction,Upper share satisfying time criterion under method of this file

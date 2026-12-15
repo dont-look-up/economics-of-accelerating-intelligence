@@ -1,0 +1,5 @@
+review,arbitrary,n,at_least_below_threshold,at_most_meeting_threshold,incidence_upper,deterministic_k_upper
+unbounded,25,246,0,246,1.0000000000,1.0000000000
+unbounded,0,246,14,232,0.9430894309,0.9471544715
+arm_mean,25,246,4,242,0.9837398374,0.9837398374
+arm_mean,0,246,25,221,0.8983739837,0.9227642276

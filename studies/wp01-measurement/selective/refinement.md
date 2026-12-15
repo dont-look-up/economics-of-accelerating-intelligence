@@ -1,0 +1,9 @@
+# Review refinement · Structural zeros and a common block split
+
+On 15 December 2026 the independent internal reconstruction reported a narrower confidence projection for the selector. Its numerical results were disclosed before this reconciliation. This is a post-review analytical improvement, with no claim of registration before seeing the findings.
+
+In the original calculation the first K population quantiles of a policy product were set to zero, where K is the number of issues for which that product vanishes by the forecast rule. This preserves coverage but leaves slack above rank K. If j of the observed arm products are zero and a observations are at most some t ≥ 0, then at least K + a − j population products are at most t. The K structural zeros and the a − j observed positives are disjoint. Intersecting the original lower CDF limit with this deterministic inequality can only improve precision. The unknown count of permitted assignments in the block also has to agree between the two arms. A projection for each possible allocation followed by the union respects that constraint. Taking a union of marginal CDF bands first was a valid relaxation.
+
+`tables/projection.csv` is unchanged. `tables/refined.csv` repeats both missing-review and both assignment scenarios with fully used zeros, then with fully used zeros and a shared split. All use the original six bands and 95% budget, with no data-dependent relaxation of a critical value. Only the unbounded-review analysis under the 25 unlabelled assignments is the main conditional procedure. All-fair and filled-review projections are references. These interval refinements do not identify the hidden labels or any individual effect.
+
+The independent verifier showed the opportunity. The present implementation adds the mandatory observations directly when merging order statistics. The original and refined figures are shown together to expose the size and direction of the change.

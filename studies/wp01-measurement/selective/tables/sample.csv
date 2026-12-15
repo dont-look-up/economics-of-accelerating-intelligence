@@ -1,0 +1,3 @@
+assigned,issues,developers,forecast_missing,f0_mean,f1_mean,initial_mean,review_missing,review_zero,review_mean,optional_missing,optional_outside_scale
+0,110,16,0,106.1818181818,82.7818181818,90.9000000000,7,53,9.7087378641,36,0
+1,136,16,0,116.0588235294,87.1323529412,119.5404411765,9,56,14.9448818898,51,1

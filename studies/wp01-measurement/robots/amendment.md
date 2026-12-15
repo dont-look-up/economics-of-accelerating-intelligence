@@ -1,0 +1,12 @@
+# Exposure checks added on 14 December 2026 UTC
+
+Timing. After inspecting use rates and generating all base rankings, before computing concordance, completion bounds or unknown-answer minima. The May 2019 BLS hybrid of the 2010 and 2018 classifications and the historical exposure input do not align. Direct code matches cover under half of jobs in two software-intensive rows. The BLS hybrid workbook was inaccessible here. The largest omitted code, 15-1256, aggregates developers and software quality assurance analysts/testers. A title match would miss this code.
+
+Keep the original design as the reference. Add four diagnostics for both technologies, irrespective of sign.
+
+1. Restrict to rows with at least three quarters of employment matched. The cutoff is a round sensitivity choice. Also leave out both rows with less than half coverage.
+2. Where an unmatched code has one exact case-insensitive title match, transfer that occupational score on both technologies, excluding residual "all other" titles. Count each observed job once. As a separate additional scenario, proxy 15-1256 by the unweighted average of earlier application developers and systems software developers, 15-1132 and 15-1133. This is a stress test. It imposes the same mix in all industries and does not resolve testers' actual composition. Neither scenario is an official crosswalk.
+3. Allow all residual jobs in each row of the **original** design (including unpublished detailed cells) to have any mean between the observed minimum and maximum occupational score among jointly rated codes. Use the reported industry total, ignoring independent rounding. Return the pair signs forced under that restriction. Count which of these agree with observed use and which contradict, and combine with unresolved survey answers. Do not interpret these signs as tight simultaneous bounds on a rank coefficient.
+4. Use outer display-rounding envelopes of ±0.05 percentage point per input. This allows rows to vary independently of the adding-up restriction. For the two robotics questions stress a common target base with marginal total-variation distances of 0 and 5 percentage points per question. Both are assumptions. No uncertainty interval from sample design is available from the point tables alone.
+
+The same matched set, formulas and published Appendix B check still apply. Full sample, all decompositions and alternate estimates will be retained.

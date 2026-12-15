@@ -1,0 +1,3 @@
+# Competing measurement choice · 14 December 2026 UTC
+
+After the main calculations and a first draft, recheck the environmental tiers in Legate-Yang and Massenkoff's public Anthropic release, first located during search A2. This is a secondary, post-result denominator comparison. Use all published row counts and the authors' approximate time-weighted shares. Report three nested rules covering any robot-capable environment, at least a structured human workplace and an unstructured environment. Hold all task rows in the denominator, including nonphysical work. Do not add economic or environmental assumptions to the original rank score. Do not substitute this study for the matched US employer measurement. The firm adoption data predate both robotics assessments.

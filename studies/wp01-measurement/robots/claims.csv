@@ -1,0 +1,21 @@
+id,paper_page,scope,claim_or_check,source,inputs,output,qualification
+R-C01,2,US employers 2016–18,About 2% of companies and 15.7% of employment at users imply a 9.1 employment ratio,R14 p3,published percentages in text,paper.tex,Rounded earlier wave under common frame
+R-C02,3,US employers 2020–22,18 of 20 individual four-digit codes match 15.54% of firms,R01–R03 R05–R07,abs.csv exposure.csv,tables/coverage.csv,Selected codes
+R-C03,3 4,Manufacturing frame,206907 vs 206906 firms and 69 OES keys in 21 parents,R01–R03 R05–R07,manufacturing.csv manufacturing_totals.csv,audit/hierarchy.csv audit/coverage.csv,Broader groups overlap fine codes
+R-C04,4,Technical ranks,Both AI order checks agree and 306 robot orders survive rounding,R05–R07,robot_weights.csv pinned archive,exposure.csv audit/manufacturing_ranks.csv audit/ability_rounding.csv,Unresolved variant count and rating model uncertainty
+R-C05,5 7,Detailed list,AI 107 vs 45 and robots 116 vs 36 plus one tie each,R01–R03 R05–R07,abs.csv exposure.csv,tables/association.csv audit/reconstruction.json,No independent-pair tests
+R-C06,6 7,Broad list,Robotics 66 vs 86 plus one tie,R01–R03 R05–R07,manufacturing.csv audit/manufacturing_ranks.csv,audit/descriptive.csv audit/broad.tex,Exploratory expansion
+R-C07,6 8,Robotics in manufacturing,Equal-occupation weighting flips 34 pairs to positive and five to negative,R01–R03 R05–R07,manufacturing.csv audit/manufacturing_ranks.csv,audit/coverage.csv,Different estimand
+R-C08,7,Specificity,232 of 280 mixed signed points from cross-sector comparisons,R01–R03 R05–R07,abs.csv exposure.csv,audit/labels.csv,Diagnostic of intended vs swapped order
+R-C09,8,Job and respondent selection,Coverage and response definition change the coefficient,R01–R03 R05–R07,abs.csv manufacturing.csv exposure.csv audit/manufacturing_ranks.csv,audit/descriptive.csv tables/sensitivity.csv,Alternative target and unmatched tasks
+R-C10,9,Weak order,Mixed robots need 49.67% cap for increasing and 90.57% for decreasing use,R01–R03 R05–R07,abs.csv exposure.csv,audit/weak.csv tables/witnesses.csv,Least monotone allocation
+R-C11,9,Common imputation,Robot signs preserved on common path,R01–R03 R05–R07,all rates and ranks,audit/common.csv,Equal fraction in every industry
+R-C12,10 11,Heterogeneous shares,Strict sign reversal thresholds depend on pair weights,R01–R03 R05–R07,all rates and ranks,audit/boundary.csv audit/bounds.csv audit/ties.csv,Nominal centers and separate endpoint analysis
+R-C13,11,Error budgets and missing jobs,All four missing-job intervals cross zero,R01–R03 R05–R07,all rates and forced orders,audit/bounds.csv audit/ranges.tex,Independent interval model
+R-C14,12,Task benchmark,5175 1208 and 105 rows pass the three nested rules,R17,task_tiers.csv,tables/task_thresholds.csv,Estimated task environment and time
+R-C15,12,Global stock,397901–440650 net additions,R08 R09,marginals.csv,tables/stock.csv audit/reconstruction.json,Nearest whole percentage point
+R-C16,12,US employer reports,At least 33.2 points both automation motive and no worker change,R03 R04,marginals.csv,tables/overlap.csv,Common weighted base only
+R-C17,13,Japan,Conditional sum changes from +0.250 to +0.015,R11 R11b,published.csv marginals.csv,audit/revision.csv,Common estimator and hours coverage
+R-C18,14,Productivity and trade,Seventeen-country and Mexican estimates have different exposures,R10 R13,published.csv,paper.tex,No pooling
+R-C19,14,Germany,Conditional implied correlations −0.710 versus +0.402,R12,published.csv,audit/revision.csv,Sum-consistent variance estimator and rounded SEs
+R-C20,15,Study proposal,Fixed-volume and wider effects require different data,R15 R16 R18,scope only,paper.tex,Research design without estimates

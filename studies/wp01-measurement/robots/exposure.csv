@@ -1,0 +1,19 @@
+code,title_oes,oes_jobs,published_detailed,suppressed_cells,matched_jobs,matched_soc,title_jobs,proxy_jobs,ai_rank,robots_rank,rob_variant_rank,rob_importance_rank,rob_all_codes_rank,ai_all_codes_rank,ai_published_rank,ai_equal_occ_rank,rob_equal_occ_rank,ai_title_rank,rob_title_rank,ai_proxy_rank,rob_proxy_rank,ai_forced_below,robots_forced_below
+3254,Pharmaceutical and Medicine Manufacturing,297240,294470,8,263120,137,268610,270620,3,15,15,14,15,3,3,11,9,3,15,3,15,,5411 5412 5418
+3342,Communications Equipment Manufacturing,81790,78850,6,48540,95,53320,61420,8,10,10,11,10,8,8,10,10,8,10,10,10,,
+3344,Semiconductor and Other Electronic Component Manufacturing,362450,357530,6,250500,135,259180,273980,6,14,14,15,14,6,6,7,13,6,14,6,14,,5411
+3345,"Navigational, Measuring, Electromedical, and Control Instruments Manufacturing",407070,404590,9,254330,161,268970,302250,7,13,13,13,13,7,7,6,14,7,13,7,12,,
+3364,Aerospace Product and Parts Manufacturing,520950,515580,7,392150,168,411310,440390,4,16,16,16,16,4,4,2,17,4,16,5,16,,5411 5412
+3391,Medical Equipment and Supplies Manufacturing,318540,314980,3,242730,166,247580,250540,2,18,18,18,18,2,2,3,16,2,18,2,18,,5411 5412
+3399,Other Miscellaneous Manufacturing,291610,288060,13,214520,166,220670,222310,1,17,17,17,17,1,1,1,18,1,17,1,17,,5411 5412
+5111,"Newspaper, Periodical, Book, and Directory Publishers",304620,302320,6,249720,112,256140,260880,11,7,7,7,7,11,11,14,4,11,6,11,5,,5411
+5112,Software Publishers,431780,427590,0,176610,91,239670,361990,16,2,2,3,2,16,16,17,2,16,4,16,6,,
+5411,Legal Services,1145940,1142180,18,1090520,90,1103010,1105090,17,1,1,1,1,17,17,18,1,17,1,17,1,3254 3342 3344 3345 3364 3391 3399 5111 5413 5414 5418 5419,
+5412,"Accounting, Tax Preparation, Bookkeeping, and Payroll Services",978200,971260,14,873630,140,896290,907530,18,3,3,2,3,18,18,15,3,18,2,18,2,3254 3344 3364 3391 3399 5414 5419,5411
+5413,"Architectural, Engineering, and Related Services",1497800,1491630,19,1282900,250,1332220,1369660,12,12,12,12,12,12,12,4,15,12,12,12,13,,5411
+5414,Specialized Design Services,144980,141320,19,123770,114,124840,125620,9,9,9,9,9,9,9,5,12,9,9,8,9,,5411
+5415,Computer Systems Design and Related Services,2173700,2166210,22,772710,191,1363400,1835580,15,4,4,5,4,15,15,16,5,14,7,15,7,,
+5416,"Management, Scientific, and Technical Consulting Services",1491510,1474820,16,1114250,284,1201610,1241470,14,5,5,4,5,14,14,13,7,15,3,14,3,,
+5417,Scientific Research and Development Services,707170,700740,12,546040,262,589650,619120,13,8,8,8,8,13,13,9,11,13,8,13,8,,5411
+5418,"Advertising, Public Relations, and Related Services",490210,487010,10,413930,130,421870,426810,10,6,6,6,6,10,10,8,6,10,5,9,4,,5411
+5419,"Other Professional, Scientific, and Technical Services",750470,744090,23,681660,204,691740,698780,5,11,11,10,11,5,5,12,8,5,11,4,11,,5411 5412

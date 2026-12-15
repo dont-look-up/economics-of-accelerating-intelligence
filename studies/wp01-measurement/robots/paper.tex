@@ -1,0 +1,445 @@
+\documentclass[11pt,a4paper]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}
+  {\input{preamble.tex}}
+\renewcommand{\draftdate}{15 December 2026}
+\hypersetup{pdftitle={Where do firms put robots to work?},pdfsubject={WP01-R. Occupational exposure, reported use and hours},pdfauthor={The Economics of Accelerating Intelligence}}
+\captionsetup{hypcap=false}
+\setlength{\parskip}{3pt plus .3pt}
+\renewcommand{\arraystretch}{1.19}
+\linespread{1.064}
+\newcommand{\linkroot}{\gitroot/tree/main/studies/wp01-measurement/robots}
+\newcommand{\tagged}[1]{\textcolor{sea}{\sffamily\small\bfseries #1}\enspace}
+\newcommand{\newsection}[1]{\clearpage\section{#1}}
+\newcommand{\src}[3]{\record{#1}{\href{#2}{#3}}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\makeatletter\let\rawinput\@@input\makeatother
+\begin{document}
+\paperhead{WP01-R \enspace / \enspace Embodied production}{Measurement \enspace / \enspace Research draft 0.2}
+\opening{WP01-R \enspace / \enspace Measurement}{Where do firms put robots to work?}{Occupational exposure, reported use and hours in production}{Draft 0.2 \enspace / \enspace \draftdate}
+
+\noindent\tagged{Abstract}
+Occupational exposure ranks the work that technology might affect. To see whether it also sorts employers by use, we pair historical US employment weights with two technical measures and the same survey questions on AI and robotics in 2020--22. Across 18 four-digit industries, robot exposure and the fraction of companies reporting use have a Kendall coefficient of $+.525$. Of the net 80 concordant pairs, 65 compare manufacturing with services. In an exploratory expansion to all 18 nonoverlapping groups in the survey's manufacturing breakdown, the coefficient is $-.131$. Giving each matched occupation one vote raises it to $+.249$. For AI the corresponding mixed and manufacturing estimates using jobs are $+.407$ and $+.475$.
+
+An exact ordering exercise separates ignorance about users from ignorance about jobs. The manufacturing robot coefficient stays negative if the same share of unknown responses in every row represents use. Allow that share to vary by industry and a positive sign becomes possible just above a cap of 6.44\% of each row's unknown mass. Even with responses fixed, plausible restrictions are needed on the occupations missing from the match. We report the restrictions and feasible reversals, without attaching sampling probabilities.
+
+\statement{Economic interpretation}{An industry can assign many people to tasks a machine could do and have few firms able to justify a production cell. Conversely, a single installation in a large plant can serve many workers. Neither margin alone measures the change in labor required per accepted unit.}
+
+\subsection*{What an international comparison can establish}
+The US exercise holds the two survey frames together. Separate evidence on global industrial robot stocks, productivity across seventeen countries and labor adjustment in Japan, Germany and Mexico changes the outcome or the unit. A Japanese revision illustrates the stakes. The implied sum of employment and mean-hours coefficients falls from $+.250$ to $+.015$ in two public manuscripts. Neither resolves the sign for the product. We end with a test that would measure paid time across the full production process.
+
+\minor{\statusline\quad Fixed industry lists, retrospective reconstruction, no external preregistration. The manufacturing expansion and uncertainty checks are exploratory. Data, source records and executable checks accompany this chapter.}
+
+\newsection{Which probability would a score predict?}
+
+Suppose a plant could automate a task performed every few minutes. Fixtures, testing, integration and operator training cost $F$ per period. The expected saving per accepted unit after exceptions and rework is $s$. At volume $Q$, adoption breaks even at $Qs=F$. If $s>0$, two plants doing the same task can be on opposite sides of that threshold. A change in fixtures may alter $F$ and $s$ jointly. The technical score supplies neither.
+
+Index firms by $f$ in industry $i$. Let $D_f$ indicate any use in processes, $H_f$ denote paid human hours, and $a_f\in[0,1]$ the fraction of those hours in activities touched by the equipment. Write $E_i$ for a firm-weighted mean in the target population. Three quantities often described as exposure are
+\[
+ p_i=E_i[D_f],\qquad
+ b_i=\frac{E_i[H_fD_f]}{E_i[H_f]},\qquad
+ c_i=\frac{E_i[H_fD_fa_f]}{E_i[H_f]}.
+\]
+The gap $b_i-p_i$ is $\operatorname{Cov}_i(H_f,D_f)/E_i[H_f]$. Even knowing $b_i$ gives only $0\le c_i\le b_i$ without a restriction on $a_f$. If average hours per adopting firm equal $m$ times those per other firm and $0<p_i<1$, then $b_i=mp_i/(1-p_i+mp_i)$. An unknown $m>0$ leaves every interior value possible. These are identities for true use in a common period. The empirical exercise has a report on use and separate employment weights.
+
+In an earlier US survey, about 2\% of firms used robotics in 2016--18 and 15.7\% of employment was at users [R14, p.~3]. The two rounded shares imply an average employment ratio of about $9.1$ under a common frame. This illustrates the size margin. Applying that ratio to a later wave, to every industry or to hours would require distinct evidence.
+
+\subsection*{The testable implication}
+If an occupational score alone orders the propensity of companies to report use, larger scores should come with weakly larger unconditional use rates. One inversion rejects the exact ordering at the displayed values. We also measure the balance of aligned and inverted comparisons, ask how a different set of firms changes it, and derive how little uncertainty suffices to change its sign. A positive balance can coexist with many failures of monotonicity.
+
+The score is a reconstruction using later technical assessments on earlier jobs. Reported production use predates the robot assessment. This is a retrospective comparison of measurements. It cannot establish forecasting skill, the productivity of a given installation or the effects of accelerating capability.
+
+\statement{Unit of comparison}{Each observation is an industry. No firm, worker or production record is linked across the surveys. The resulting comparisons concern ranks of industry aggregates.}
+
+\newsection{Two lists from one employer survey}
+
+\noindent The 2023 US Annual Business Survey asks about processes and methods during 2020--22 [R01--R03]. Robotics covers automatically controlled, reprogrammable multipurpose machines in industrial and service settings. General AI covers a broader technology family than contemporary generative assistants. A firm can use both. Testing without operational use, applicability without testing, inapplicability and an explicit unknown all remain in the denominator of each use rate.
+
+The published company totals are weighted estimates for eligible nonfarm for-profit employers. Industry follows dominant establishment payroll under 2017 NAICS. The statistical agency edits, imputes and weights responses. An explicit unknown in these tables is distinct from absence from the survey. We change only the published unknown mass when assessing hidden use.
+
+\subsection*{The initial comparison}
+Of twenty individually reported four-digit codes in both tables, 3253 and 3256 lack a separate occupation group and an AI benchmark. The remaining seven manufacturing and eleven service industries include publishing and professional, scientific and technical services. The two technology tables agree on the firm count for every selected row. Selection favors industries with detailed public reporting.
+
+\begingroup\captionof{table}{Coverage and use in the two frames}
+\centering
+{\small\setlength{\tabcolsep}{6.1pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+& &\multicolumn{2}{c}{AI (\%)} & \multicolumn{2}{c}{Robotics (\%)}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Population & Companies & Use & Unknown & Use & Unknown\\
+\midrule
+US, published &4\,937\,279&2.9&24.6&1.3&22.7\\
+Mixed list, 18 codes &767\,347&6.84&20.12&2.05&16.92\\
+\quad Services, 11 codes &738\,145&6.99&19.94&1.78&16.68\\
+\quad Manufacturing, 7 codes &29\,202&3.02&24.75&8.65&23.09\\
+\midrule
+Manufacturing, published &206\,906&1.9&23.1&8.3&21.0\\
+Broad list, 18 groups &206\,907&1.87&23.08&8.27&21.02\\
+\bottomrule
+\end{tabular}\par}
+\endgroup
+\minor{R01--R02. Computed percentages weight each displayed rate by its company count. The second decimal aids reconciliation. Independently rounded estimates need not add exactly.}
+\begingroup\rightskip=0pt\parfillskip=0pt plus 1fil
+\subsection*{A manufacturing comparison}
+The original codes cover 15.54\% of firms in the US frame and 14.11\% of manufacturing firms. After seeing the sector contrast, we expand manufacturing to all published nonoverlapping groups at the three-digit level, combining 313 through 316 as the survey does. The 18 groups recover all five response percentages within .04 percentage point in each table. Their firm counts sum to one above the headline estimate. These checks are consistent with the intended partition.
+
+The two lists overlap. They answer different descriptive questions and cannot be combined as independent observations. In particular, the move to broad manufacturing changes both the set of industries and how establishments are grouped.
+\par\endgroup
+
+\newsection{How jobs enter the ranking}
+
+\noindent\tagged{AI}
+Use the general occupational scores in Felten, Raj and Seamans [R05, Appendix A]. The authors link ten AI applications to human abilities. Their industry appendix provides an internal check on how we aggregate occupations. The published scores are inputs. We do not repeat the underlying elicitation.
+
+\noindent\tagged{Robotics}
+Take the 52 ability totals $r_a$ from Sartor, Seamans and Thompson [R06, Table 6]. These sum assessments of relatedness to sixteen robot capabilities. The authors use a language model across assigned perspectives. Ratings inherit the choice of capabilities, prompts, language and model. To hold the job definitions common, apply the totals to the historical O*NET ability file in R05. For occupation $o$, variant $v$ and ability $a$, denote importance by $I_{va}$ and level by $L_{va}$. Form
+\[
+ h_{oa}=\frac{1}{|V_o|}\sum_{v\in V_o}
+            \frac{I_{va}L_{va}}{\sum_b I_{vb}L_{vb}},
+ \qquad x^R_o=\sum_a h_{oa}r_a,\qquad
+ X^k_i=\frac{\sum_{o\in M_i}n_{io}x^k_o}{\sum_{o\in M_i} n_{io}} .
+\]
+Here $k\in\{A,R\}$, and $M_i$ contains numerical employment cells matched by occupation code to both measures. Normalizing before averaging variants gives each variant the same weight. A sensitivity pools the products before normalization. We compare orders separately within each list and technology.
+
+\subsection*{What the checks establish}
+The pinned archive contains 968 variants mapping to 774 six-digit occupations. The R05 text describes 832 variants. The archive filename and observation dates do not identify a precise O*NET minor release. R06 uses a later O*NET version. This reconstruction holds that difference out of the comparison by applying the later ability totals to earlier occupations. It therefore measures the historical job mix using later ratings.
+
+May 2019 employment comes from establishments [R07]. In manufacturing, 69 disjoint industry keys roll up to 21 three-digit codes. The largest absolute discrepancy from BLS parent totals is 20 jobs, within five jobs per rounded component and comparator. We retain full OES keys and use exact titles to resolve duplicate four-character labels in the R05 industry workbook. At the common employment weights all 18 AI ranks in each list agree with the corresponding benchmark.
+
+\statement{A narrow precision check}{Let $h_i$ average $h_o$ with industry job weights. If each printed $r_a$ differs from its underlying total by at most .005, the change in $X^R_i-X^R_j$ is bounded by $.005\|h_i-h_j\|_1$. All 306 within-list comparisons survive this perturbation. It leaves substantive rating errors and job coverage open.}
+
+\newsection{Where the mixed ranking gets its signal}
+
+\noindent The legal and accounting industries have the two highest AI scores. They report use at 3.2\% and 4.3\%. Software publishing ranks below both with use at 20.1\%. Robotics has a different contrast. All seven manufacturing codes report use above 6\%, and nine of the eleven service codes report use below 3\%.
+
+\begingroup
+\captionof{table}{The mixed list, with separate technical ranks, use and unknown answers}
+\centering\small
+\setlength{\tabcolsep}{3.1pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrrrr@{}}
+\toprule
+& & & & \multicolumn{3}{c}{AI} & \multicolumn{3}{c}{Robotics}\\
+\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Code & Industry & Firms & Jobs & Rank & Use & Unk. & Rank & Use & Unk.\\
+\midrule
+\rawinput audit/detail.tex
+\bottomrule
+\end{tabular*}\par\endgroup
+\minor{R01--R03, R05--R07. Jobs is the percentage of estimated industry employment entering both scores by direct code. Rank 18 denotes highest technical exposure. Use and unknown are percentages of firms. Labels shortened. The first seven codes are manufacturing.}
+
+\subsection*{The same comparison with two weights}
+For a pair $i<j$ let $s_{ij}=\sgn[(X_j-X_i)(u_j-u_i)]$, where $u$ is reported use. Sum weights $w_{ij}$ over $+1,-1,0$ to get $C,D,T$. No technical scores tie. Kendall's statistic with a correction for use ties is
+\[
+ \tau_b=\frac{C-D}{\sqrt{(C+D)(C+D+T)}}.
+\]
+With $w_{ij}=1$ this gives $+.407$ for AI and $+.525$ for robotics. Weighting by the product of firm counts gives $+.027$ and $+.656$. This second calculation samples industries as if drawing two firms independently, conditional on different industries. Both firms inherit their industry's use rate. The calculation cannot recover a correlation between individual adoption decisions and technical exposure.
+
+\newsection{A harder comparison within manufacturing}
+
+\noindent Computer and electronic products rank lowest on the reconstructed robot measure and report 12.1\% use. The combined textile, apparel and leather group ranks highest and reports 2.6\%. Plastics and rubber, at 16.9\%, and machinery, at 14.3\%, both exceed the manufacturing mean at very different technical ranks.
+
+\begingroup
+\captionof{figure}{All published manufacturing groups, sorted by robot exposure}
+\centering
+\input{audit/broad.tex}\par
+\endgroup
+\minor{R01--R03, R05--R07. Larger rank means higher exposure. Bars use a common zero. Jobs is the share of employment matched. * The AI use estimate for 326 carries a relative standard error flag above 50\%. Dropping that row raises the broad AI coefficient from $+.475$ to $+.519$.}
+
+\subsection*{An assumption that changes the sign}
+There are 66 concordant and 86 discordant robot pairs, with one tie. The coefficient of $-.131$ remains negative in each single deletion, from $-.199$ to $-.022$. Giving equal weight to each distinct matched occupation instead of each matched job changes the result to $+.249$. Of the discordant pairs, 34 become concordant, while five move the other way. The highest-ranked group drops from 18th to 8th and transport equipment rises from 8th to 14th.
+
+The job-weighted measure asks what kinds of abilities dominate employment. The equal-occupation variant is sensitive to which occupations appear at all, including small occupations. A company may find one specialized application worth buying even when few workers use it. That story is compatible with the reversal. Industry-level employment cannot reveal the distribution of those jobs across firms, and small job cells are also more exposed to suppression.
+
+\newsection{Can sector composition explain the match?}
+
+\noindent Manufacturing versus service comparisons supply 65 of the 80 net positive robot pairs and 49 of 62 for AI. Those 77 pairs account for half the comparisons and only 8.5\% of the firm-pair weight. With company weights the many service firms dominate. The robot coefficient within services rises to $+.638$, while the AI coefficient falls slightly below zero. The mixed result has different sources under the two weights.
+
+\begingroup
+\captionof{table}{Where the aligned and inverted comparisons arise}
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{AI} & \multicolumn{3}{c}{Robotics}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Comparison & $C/D/T$ & $\tau_b$ & Weighted & $C/D/T$ & $\tau_b$ & Weighted\\
+\midrule
+Mixed list &107/45/1& .407& .027&116/36/1& .525& .656\\
+\quad Manufacturing &16/4/1& .586& .740&9/12/0&$-.143$&$-.213$\\
+\quad Services &28/27/0& .018&$-.038$&36/18/1& .330& .638\\
+\quad Between &63/14/0& .636& .717&71/6/0& .844& .855\\
+\midrule
+Broad manufacturing &111/39/3& .475& .512&66/86/1&$-.131$&$-.172$\\
+\quad Four parents &5/1/0& .667& .530&3/3/0& .000&$-.171$\\
+\quad Other fourteen &57/32/2& .278& .315&41/50/0&$-.099$&$-.159$\\
+\quad Between &49/6/1& .775& .831&22/33/1&$-.198$&$-.195$\\
+\bottomrule
+\end{tabular*}\par\endgroup
+\minor{Counts give each pair one vote. Weighted columns use products of firm counts. The seven original manufacturing codes belong to 325, 334, 336 and 339. Only the signed counts add across strata.}
+
+At the original granularity, four robot comparisons fall inside the same three-digit parent. All four align. Across different parents, five align and twelve invert. In the broad list the four parents supply six comparisons, evenly split. The negative balance appears among the fourteen additional groups and between these and the original four. Holding a parent name fixed still changes the activities included. These comparisons do not isolate an aggregation effect.
+
+\subsection*{Would exchanging the labels work as well?}
+Let $a,r$ be the signs of the two exposure differences and $u,v$ the signs of AI and robot use differences for a pair. The advantage of the intended over the swapped assignment is $(a-r)(u-v)$. Of 153 mixed pairs, 14 have the same technical order and 54 more give no use contrast. Of the rest, 77 favor the intended assignment by four points, six favor the swap by four, and two use ties favor the swap by two. The net is 280 of a possible 612 points, of which 232 come from between sectors.
+
+Within sectors the advantage divided by four times the pair count is $.158$. In broad manufacturing it is $.170$ and with firm weights $.151$. Thus an index can fit its own technology better than the other while still sorting its own users poorly. No random exchangeability of labels is assumed.
+
+\newsection{Missing jobs and the decision to report use}
+
+\noindent The 2019 occupation survey combines classification vintages. Matching codes mechanically omits both numerical cells with no counterpart and employment hidden by suppression or aggregation. Across mixed industries, 8.99 million of 12.40 million estimated jobs enter directly (72.54\%). Broad manufacturing retains 10.14 million of 12.71 million (79.79\%). Equal coverage percentages would still leave open the duties of missing workers.
+
+\begingroup
+\captionof{table}{How the association changes with the definition of either variable}
+\centering\small\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Mixed list}&\multicolumn{2}{c}{Broad manufacturing}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Specification ($\tau_b$) & AI & Robots & AI & Robots\\
+\midrule
+Direct codes, employment weights & .407& .525& .475&$-.131$\\
+Add unique exact titles & .393& .590& .502&$-.157$\\
+Also proxy the developer group & .367& .603& .502&$-.144$\\
+Matched jobs at least 75\% & .127& .734& .182& .026\\
+Equal weights per distinct occupation & .341& .577& .436& .249\\
+Importance only in robot formula & ---& .577& ---&$-.092$\\
+\midrule
+Application possible & .490& .569& .542&$-.026$\\
+Use given application possible & .098& .451& .294&$-.216$\\
+Use given a determinate answer & .386& .542& .464&$-.137$\\
+\bottomrule
+\end{tabular*}\par\endgroup
+\minor{Equal industry-pair weights throughout. First block varies exposure or coverage with reported use fixed. Second block varies the response statistic with direct scores fixed. In the coverage row 11 mixed and 13 manufacturing industries remain.}
+
+Software publishers and computer systems design have 40.9\% and 35.5\% coverage. Removing both gives mixed coefficients of $.310$ and $.577$. Another check adds unique title matches after excluding residual titles. The proxy then assigns the combined developer and tester code 15-1256 the simple mean of older applications and systems software developer scores. This assumes a common mix, omits a separate tester contribution and supplies no official crosswalk. The two changes together raise mixed coverage to 86.9\%.
+
+For each industry let $A$ sum the shares reporting possible but untested, tested only and used. The last three rows compare $A$, $u/A$ and $u/(A+N)$ where $N$ is inapplicability. The factorization $u=A(u/A)$ is mechanical. Both the stated scope of the technology and selection into that response can vary with firm size, prior investment and awareness. In particular, the mixed AI ordering fits reported scope much better than conditional use. Rank statistics for the two factors need not multiply to the original coefficient.
+
+\statement{What if unmatched jobs differ?}{If the directly matched share is $m_i$ and an omitted mean lies anywhere in the common occupational range $[a,b]$, the full score lies in $m_iX_i+(1-m_i)[a,b]$. Only 19 AI and 18 robot comparisons are then forced in the mixed list. All 18 forced robot comparisons agree with use. The other 135 matter for the overall sign.}
+
+\newsection{What would it take to restore an ordering?}
+
+\noindent Let $u_i$ and $d_i$ be the printed use and unknown percentages. Treat them as fixed centers. Reassign a fraction $q_i$ of the latter to use, giving $y_i=u_i+q_i d_i$ with $0\le q_i\le q$. This imposes a ceiling on each industry's hidden users. It permits different fractions across industries. All determinate answers retain their status.
+
+\subsection*{A weak order is more demanding than a positive balance}
+Sort rows by increasing exposure. Every weakly increasing completion must clear every preceding observed use rate. The smallest one and its required cap are
+\[
+ y_i^*=\max_{j\le i}u_j,\qquad
+ q^*=\max_i\frac{y_i^*-u_i}{d_i}.
+\]
+Every $d_i$ here is positive. Since the running maximum is itself weakly increasing, this proves necessity and sufficiency whenever $q^*\le1$. It also minimizes the total company mass reassigned. Reverse the sorting to test the opposite direction.
+
+\begingroup
+\captionof{table}{Unknown answers needed for a complete weak ordering}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{Increasing use}&\multicolumn{3}{c}{Decreasing use}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+List and measure & Cap & Pooled & Binds & Cap & Pooled & Binds\\
+\midrule
+Mixed AI &83.25&37.02&5411&84.80&38.85&5413\\
+Mixed robotics &49.67&10.37&5414&90.57&72.79&5411\\
+Manufacturing AI &6.53&1.67&327&17.59&10.98&327\\
+Manufacturing robotics &58.37&28.52&313--16&72.04&32.65&312\\
+\bottomrule
+\end{tabular*}\par\endgroup
+\minor{Cap and pooled are percentages of unknown answers. Pooled equals $\sum_i F_i(y_i^*-u_i)/\sum_i F_i d_i$ for firm totals $F_i$. Binds names a row attaining the cap. The pooled share is specific to the least completion.}
+
+In the mixed robot comparison, scientific R\&D reports 8.6\% use. The next rank, specialized design, reports 1.0\% use and 15.3\% unknown. To clear that single hurdle requires $7.6/15.3=49.67\%$. Allowing .05 point of display error in both rates and the unknown share puts the outer limits for the binding cap at 48.86--50.49\%.
+
+\subsection*{When all unknown groups have the same use rate}
+If $q_i$ must be identical across rows, each pair can change sign only at an intersection of two lines $u_i+qd_i$. Evaluating those intersections, endpoints and one interior point per interval gives mixed robot $\tau_b$ between $.525$ and $.608$ and manufacturing robot $\tau_b$ between $-.137$ and $-.059$. The AI ranges are $[.020,.412]$ and $[.268,.503]$. Company weighting changes even this conclusion for mixed AI, whose range becomes $[-.103,.050]$.
+
+\newsection{Exact limits for changes of sign}
+
+\noindent For an industry-specific share with cap $q>0$, each use rate lies in $[l_i,h_i]=[u_i,u_i+qd_i]$. First impose distinct latent use rates. Draw an arrow $i\to j$ if $h_i\le l_j$. Every feasible strict order respects those arrows. The converse allows exact bounds even though many pairwise reversals cannot occur together.
+
+\begin{prop}
+With nondegenerate intervals, any permutation respecting all arrows is realized by some strictly increasing sequence of rates in that order.
+\end{prop}
+\begin{proof}
+Read the intervals in the proposed order and let $m_j$ be the running maximum of lower endpoints. If $m_j\ge h_j$, a preceding interval with lower endpoint at least $h_j$ must follow $j$, a contradiction. Choose $0<\epsilon<\min_j(h_j-m_j)/n$. The sequence $m_j+j\epsilon$ fits strictly inside every interval and increases.
+\end{proof}
+
+\subsection*{A weighted ordering problem}
+Set $a_{ij}=w_{ij}\sgn(X_j-X_i)$. For any remaining set $S$, if $j$ is last it must have no successor left in $S$. Its contribution to the signed numerator is the sum of $a_{ij}$ over the preceding rows. Starting from $L(\varnothing)=0$, compute
+\[
+ L(S)=\min_{j\in S\,:\,j\text{ has no successor in }S}
+ \left[L(S\setminus\{j\})+\sum_{i\in S\setminus\{j\}}a_{ij}\right].
+\]
+Maximizing gives the other extreme. The denominator is total pair weight for strict use rates. Interchanging fixed use and uncertain exposure gives the missing-job version, with a fixed correction for observed use ties. Its bounds assume independently assignable omitted means. Common occupations missing in several rows could restrict them further.
+
+\subsection*{Finding the critical cap}
+For hidden users the admissible orders expand when $q$ passes a positive ratio $(u_j-u_i)/d_i$. At equality the strict arrow remains. Search the sorted ratios for the first reversal and retain the attaining orders and values on either side. The proof above constructs numerical witnesses. A second program counts inversions from the opposite end and agrees on all fourteen original strict ranges.
+
+\statement{If latent rates can tie}{Below a critical cap, a reversal with ties would yield a strict reversal after an arbitrarily small increase, by breaking ties favorably. At each critical cap here only one rate has opposing endpoints. Interior members of a tie can move one at a time to the side that weakly improves the numerator. Enumerate remaining endpoint blocks, adding their pair weights against outsiders with the appropriate signs. Only mixed AI with company weights reverses at equality. The unweighted manufacturing robot numerator can reach zero there.}
+
+\newsection{Which signs survive measurement error?}
+
+\begingroup
+\captionof{figure}{Attainable endpoints under separate changes to the measurement assumptions}
+\centering
+\input{audit/ranges.tex}\par
+\endgroup
+\minor{\textcolor{blue}{\textbf{AI, upper dashed line}}\quad
+\textcolor{sea}{\textbf{Robotics, lower solid line}}\quad
+Equal industry weights. Endpoints bound $\tau_b$ under strict ordering of the varied measure. Lines span the extremes of a finite set. Intermediate values need not be attainable. Each row changes one source of uncertainty.}
+
+\noindent The first row allows each of the five survey percentages to vary by .05 point subject to nonnegativity and adding up to 100. Project a row onto use by intersecting its rounding interval with 100 minus the sum of the other four intervals. The next rows expand this projection by another .5 or 1 point each way, clipped to $[0,100]$. These are chosen error budgets for use. They have no confidence level. The .5-point case already permits a negative broad AI coefficient. A full point allows the broad robot sign to change as well.
+
+\begingroup
+\captionof{table}{Infimum cap permitting reversal of the reported sign with strict use rates}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Equal pairs}&\multicolumn{2}{c}{Firm-pair weights}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+List and measure & Exact & \% unknown & Exact & \% unknown\\
+\midrule
+Mixed AI & $31/250$ &12.40& $1/194$ &0.52\\
+Mixed robotics & $22/61$ &36.07& $13/159$ &8.18\\
+Manufacturing AI & $9/236$ &3.81& $5/118$ &4.24\\
+Manufacturing robotics & $13/202$ &6.44& $17/228$ &7.46\\
+\bottomrule
+\end{tabular*}\par\endgroup
+\minor{Unknown-share experiments hold printed values fixed. A strict reversal requires exceeding the exact boundary. Manufacturing robotics starts negative. The other three comparisons start positive.}
+
+The last row of the figure allows unrestricted unmatched means within the occupational range. Every interval crosses zero. Separate sensitivity exercises supply no joint probability of reversal. The point tables lack the sample-design covariance needed to estimate rank uncertainty, and industry pairs share observations. We therefore report no independent-pair significance test.
+
+\newsection{From tasks to installations to people}
+
+\noindent Three tempting conversions fail for different reasons. A task can require a different physical environment, a new machine can replace an old one, and automation within an establishment can coexist with unchanged staffing.
+
+\subsection*{A change of environment}
+Legate-Yang and Massenkoff [R17] classify task examples by where a robot can perform them. Their broadest positive tier allows a purpose-built cell. Increasing the requirement to a structured workplace designed for people and then to an unstructured environment gives nested counts.
+
+\begingroup
+\captionof{table}{A second technical benchmark, with all 18,796 task rows in the denominator}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Minimum environment & Rows & Row share & Estimated work time\\
+\midrule
+Purpose-built cell or above &5\,175&27.53\%&$\approx34\%$\\
+Structured human workplace or above &1\,208&6.43\%&$\approx11\%$\\
+Unstructured environment &105&0.56\%&$\approx1\%$\\
+\bottomrule
+\end{tabular*}\par\endgroup
+\minor{R17, public task data description and report, Figure 3. Of 7,594 physical rows, 2,419 fail even the broad rule. The final column sums the authors' rounded shares by employment and model-estimated time. The classification and time weights have not been independently validated here.}
+
+\subsection*{Net additions}
+IFR [R08] reports 603,307 industrial installations in 2025, up 11\%, and world operating stock $S=5{,}079{,}078$, up 9\%. If the stock rate $g$ rounds to the nearest percentage point, net additions $Sg/(1+g)$ are between 397,901 and 440,650 for integer stocks. Gross installations less net additions are then 162,657--205,406. This residual combines any retirements, reporting changes and timing differences. Earlier IFR documentation [R09] uses a service-life convention for much of the stock. We could not verify the full 2026 method. No flow is converted to hours.
+
+\subsection*{Motives and headcounts}
+US survey summaries [R04] report an automation motive for 50.8\% of robot users. Headcount reportedly rose for 9.5\% and fell for 8.1\%, a difference the Census Bureau describes as statistically unresolved. Assume a common weighted base and exhaustive headcount answers. Then unchanged staffing has mass 82.4\%, so at least $50.8+82.4-100=33.2$ points report both that motive and no change. The overlap with fewer workers ranges from zero to 8.1 points.
+
+The joint table and common respondent weights are unverified. If each question's target distribution lies within five points in total variation of its displayed distribution, also allowing .05 point of rounding per input, the lower bound for unchanged staffing jointly with the motive falls to $45.75+77.30-100=23.05$ points. Dropping the common-target restriction removes that guarantee. These are conditional overlaps of reports.
+
+\newsection{What happens to hours when employment rises?}
+
+\noindent\tagged{Japan}
+Adachi, Kawaguchi and Saito [R11, R11b] use differences in the industrial mix of robot applications and their price movements in a study covering 1978--2017. A commuting zone with employment concentrated in industries facing larger cost reductions receives a larger predicted exposure. Price movements linked to shocks in customer demand could compromise exclusion. For labor time, the key feature of their tables is that they report employment and mean weekly hours separately.
+
+\begingroup
+\captionof{table}{Japanese commuting zones, two versions of the same study}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Version & $n$ & Employment & Mean hours & Sum & SE limits\\
+\midrule
+May 2020, Table 10 &1\,453& $2.213$ & $-1.963$ & $+.250$& $.415$--$1.585$\\
+& & $(1.000)$ & $(.585)$ &&\\
+October 2022, Table 7 &1\,265& $1.943$ & $-1.928$ & $+.015$& $.432$--$1.472$\\
+& & $(.952)$ & $(.520)$ &&\\
+\bottomrule
+\end{tabular*}\par\endgroup
+\minor{Source coefficients in $100\,\Delta\log$ units per additional robot per thousand workers in the exposure measure. Parentheses give published standard errors. Each row uses the first two columns of the indicated table. The 2024 journal abstract does not verify these table values.}
+
+\subsection*{What can be inferred without the covariance?}
+With the same observations, weights, controls and instruments, a linear estimator applied to $100\Delta\log(L\bar h)$ yields the sum of coefficients from the two components. For standard errors $s_L,s_h$ and correlation $\rho$,
+\[
+ s^2=s_L^2+s_h^2+2\rho s_Ls_h,\qquad
+ |s_L-s_h|\le s\le s_L+s_h .
+\]
+Even at the smallest feasible standard error the absolute ratio is below $.603$ in 2020 and $.035$ in 2022. Neither reaches a conventional two-sided normal threshold. No correlation estimate is required for this limited conclusion.
+
+The two versions change the observation count and the point estimates. We cannot attribute the revision to one change or treat it as independent replication. Both tables label commuting-zone and year effects in their rows while their notes name industry and year effects. Equal column counts within each version do not establish identical samples. The calculation is conditional on common estimation, and the underlying hours measure uses categories.
+
+\statement{What the product measures}{Employment times mean hours represents total time only if the mean and the count cover the same worker population with compatible weights. Even then it measures a local total affected by scale, reallocation and entry. It does not isolate minutes saved at fixed output.}
+
+\newsection{Productivity, local adjustment and trade}
+
+\noindent\tagged{Seventeen economies}
+Graetz and Michaels [R10] study fourteen industries in 1993--2007. Their adoption measure ranks the change in robots per million hours on a weighted zero-to-one scale. In 238 country-industry cells the coefficient for the change in log value added per hour is $.64$ (SE $.22$) in least squares and $.99$ ($.39$) instrumenting with historically replaceable hours [Table 1, column 3]. If those hours also predict unrelated technical change, the instrument can load on it. Their separate aggregation attributes about .36 percentage point of annual productivity growth to robots. Total-hours estimates remain imprecise. A higher $Q/H$ does not separate numerator from denominator.
+
+\subsection*{An observed sum and the cost of ignoring covariance}
+In 402 German regions over 1994--2014, Dauth et al.\ [R12, Table 4B] instrument local exposure with installations in other high-income economies. Shared industry demand is a threat to the instrument's exclusion restriction. Manufacturing employment per population changes by $-.0479$ percentage point per robot per thousand workers in predicted exposure. The corresponding change outside manufacturing is $+.0563$ and the overall change is $+.0084$ percentage point. Entrant and incumbent estimates in Table 7 suggest fewer manufacturing entrants alongside greater retention at the same plant, with a different denominator.
+
+\begingroup
+\captionof{table}{Same German point estimates, different measures of uncertainty}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Standard error & Manufacturing & Other & Total & Implied $\rho$\\
+\midrule
+Shift-share & .030& .044& .031& $-.710$\\
+Clustered by 50 labor markets & .027& .046& .062& $+.402$\\
+\bottomrule
+\end{tabular*}\par\endgroup
+\minor{R12, columns 4, 7 and 1 with common controls. If the variance estimator respects addition, the correlation consistent with the rounded values equals $(s_{\rm total}^2-s_M^2-s_O^2)/(2s_Ms_O)$. The calculation illustrates why imposing zero correlation can mislead. Neither value is transferred to Japan.}
+
+\subsection*{Adoption in a customer's economy}
+For Mexico, Faber [R13, Table 1B, column 3] stacks changes in 1,805 commuting zones over 1990--2000 and 2000--15. Exposure to US adoption depends on export-producing jobs and import reliance. The estimated decadal change in employment per population is $-.58$ (.14) percentage point per unit of foreign exposure and $+.30$ (.24) per unit of domestic exposure. These variables have different constructions. International adoption and offshorability instruments require exclusion of other trade shocks. A local adjustment can occur with no local machine purchase.
+
+\statement{Transportability}{The four designs change the technology margin, population, period or outcome. Local employment, cross-country productivity and production hours answer different questions. A pooled slope would require a common treatment and a model of reallocation across the units.}
+
+\newsection{The observation that would connect use to hours}
+
+\noindent The US manufacturing comparison challenges a simple claim about ordering firms by technical opportunity. It leaves open the possibility that a robot measure predicts the intensity of use at a large plant. That hypothesis requires plant identifiers, machine utilization and worker time in a common window. The US Annual Survey of Manufactures [R18] describes plant counts of robots in operation, purchases and expenditure. Its unit and industrial definition differ from the employer questions. We have no joint observation of these outcomes.
+
+\subsection*{A fixed-output test}
+Define comparable batches by product, tolerances, delivery time, downstream error checks and volume agreed before assignment. Randomize the timing of access among production lines ready to use a cell, blocking on plant, product mix and baseline throughput. Record configuration, operator minutes, monitoring, remote intervention, maintenance, rework, outsourced labor and paid downtime. Allocate shared costs over a declared utilization horizon and vary that horizon. Include every eligible batch, including failures sent to a manual line.
+
+For assignment $z$ let $H(z)$ be total paid human time in scope and $Q(z)$ accepted units meeting the common standard. A system-level comparison is
+\[
+ \theta=\frac{E[H(1)]}{E[Q(1)]}-\frac{E[H(0)]}{E[Q(0)]},
+ \qquad E[Q(z)]>0.
+\]
+This ratio of totals retains zero-output shifts in the numerator. It can change through throughput as well as labor input. To estimate a fixed-output effect, follow each assigned batch to a common quantity accepted or a predefined failure horizon. Report noncompletion separately and bound remaining hours under explicit recovery assumptions. If no credible upper bound exists, leave that side open.
+
+\subsection*{From the line to the wider economy}
+Randomize at a higher level where lines share technicians or queues. Reconcile minutes to payroll and follow people moved off the line. Estimate the effect of assignment, report take-up separately and use uncertainty at the assignment level. Distinguish the transition from steady operation. At a wider boundary, measure orders shifted from suppliers or foreign plants as well as local entry, exit and overtime.
+
+The identity $H_1/H_0=(Q_1/Q_0)(h_1/h_0)$, with $h=H/Q$, makes the distinction exact. A 20\% decline in time per accepted unit and a 25\% volume increase leave total hours unchanged. Either change needs its own counterfactual. This is the link to the companion \href{\gitroot/tree/main/studies/wp01-measurement/field}{field chapter} on quality, rework and paid time.
+
+\statement{Conclusion}{The job-weighted robot score sorts the mixed list partly through differences between sectors. In manufacturing even the sign depends on how occupations count. The next empirical question is whether exposure predicts measured utilization and labor per accepted unit within comparable plants. This evidence cannot supply a global fraction of hours displaced.}
+
+\newsection{Sources and replication record}
+
+\noindent\small The \href{\gitroot/blob/main/studies/wp01-measurement/robots/sources.md}{source ledger} and \href{\linkroot/audit}{extension records} give versions, table locations, rights, exact searches, unsuccessful access and input checks. The records distinguish displayed estimates from calculations in this chapter. Links below identify the editions used.
+
+\subsection*{Employer surveys, employment weights and technical measures}
+\src{R01--R03}{https://ncses.nsf.gov/pubs/nsf25303}{NCSES and US Census Bureau. 2023 Annual Business Survey, data year 2022, NSF 25-303.}
+Tables \href{https://www.ncses.nsf.gov/pubs/nsf25303/assets/data-tables/tables/nsf25303-tab074.pdf}{74} and
+\href{https://www.ncses.nsf.gov/pubs/nsf25303/assets/data-tables/tables/nsf25303-tab080.pdf}{80}. Technical notes and
+\href{https://www2.census.gov/programs-surveys/abs/information/abs_2023.pdf}{ABS-1}, pp.~49--51, 57--58.
+\src{R04}{https://www.census.gov/library/stories/2025/09/technology-impact.html}{Arledge, R. (2025). Census Bureau's 2023 Annual Business Survey Provides Insight into Technology Adoption by Businesses.} Figures 1 and 4 and accompanying text.
+\src{R05}{https://doi.org/10.1002/smj.3286}{Felten, E., M. Raj and R. Seamans (2021). Occupational, industry, and geographic exposure to artificial intelligence.} \emph{Strategic Management Journal} 42, 2195--2217. \href{https://github.com/AIOE-Data/AIOE/tree/adca5fc2cd0e9a659ff05278b7fa7a53f4f324c1}{Public archive}.
+\src{R06}{https://arxiv.org/abs/2610.24267v1}{Sartor, S., R. Seamans and N. C. Thompson (2026). How exposed is work to robotics?} Preprint v1, equations 1--4 and Table 6. Adapted ability totals, \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+\src{R07}{https://www.bls.gov/oes/soc_2018.htm}{US Bureau of Labor Statistics. Occupational classification changes and May 2019 industry employment.} Source checks cover 18 detail codes and 21 manufacturing parents.
+
+\subsection*{Stocks and labor outcomes}
+\src{R08--R09}{https://ifr.org/img/worldrobotics/Executive_Summary_WR_2026_-_Industrial_Robots.pdf}{IFR (2026). World Robotics, Industrial Robots, executive summary, p.~15.} Earlier \href{https://ifr.org/img/worldrobotics/Sources___Methods_WR_2025_Industrial_Robots.pdf}{methods chapter}, sections 1.5--1.6 (2025).
+\src{R10}{https://doi.org/10.1162/rest_a_00754}{Graetz, G. and G. Michaels (2018). Robots at Work.} \emph{Review of Economics and Statistics} 100, 753--768. Author manuscript, Table 1 and p.~27.
+\src{R11 / R11b}{https://www.rieti.go.jp/jp/publications/dp/20e051.pdf}{Adachi, D., D. Kawaguchi and Y. U. Saito. Robots and Employment. Evidence from Japan, 1978--2017.} RIETI 20-E-051 and \href{https://daisukeadachi.github.io/assets/papers/robot_japan_latest.pdf}{October 2022 revision}. \href{https://doi.org/10.1086/723205}{Journal record}.
+\src{R12}{https://doi.org/10.1093/jeea/jvab012}{Dauth, W., S. Findeisen, J. Suedekum and N. Woessner (2021). The Adjustment of Labor Markets to Robots.} \emph{JEEA} 19, 3104--3153. Author manuscript, Tables 4 and 7.
+\src{R13}{https://doi.org/10.1016/j.jinteco.2020.103384}{Faber, M. (2020). Robots and reshoring. Evidence from Mexican labor markets.} \emph{Journal of International Economics}, 103384. Author manuscript, Table 1.
+\src{R14}{https://www2.census.gov/ces/wp/2022/CES-WP-22-12R.pdf}{Acemoglu, D. et al.\ (2022). Automation and the Workforce.} CES 22-12R, November revision.
+
+\subsection*{Other measurement choices}
+\record{R15--R16}{Eurostat (2022), ICT enterprise instrument, E1a--b. Statistics Canada (2024), \href{https://www150.statcan.gc.ca/n1/pub/22-20-0001/222000012024004-eng.htm}{2022 Survey of Advanced Technology}. Separate robot types in Europe and a different size frame in Canada preclude a direct substitution here.}
+\src{R17}{https://www.anthropic.com/research/what-work-can-robots-do}{Legate-Yang, R. and M. Massenkoff (2026). Can we predict the jobs robots will do?} Anthropic. \href{https://huggingface.co/datasets/Anthropic/EconomicIndex/blob/main/robot_exposure/README.md}{Task counts}, cumulative adaptation under CC BY 4.0.
+\src{R18}{https://www.census.gov/library/publications/2024/econ/2021-asm-robotic-equipment.html}{US Census Bureau. Annual Survey of Manufactures Industrial Robotic Equipment, 2018--2021.} Instrument scope only.
+\end{document}

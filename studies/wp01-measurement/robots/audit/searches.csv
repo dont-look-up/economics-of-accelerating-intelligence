@@ -1,0 +1,14 @@
+id,date_utc,query,retrieval_budget_tokens,returned_blocks,scope
+rr1,2026-12-15,Sartor Seamans Thompson how exposed occupations robotics 2026 robot adoption manufacturing industry validation useful ranking critique,3200,10,R06 methodology and validation
+rr2,2026-12-15,site:ncses.nsf.gov annual business survey 2023 manufacturing 2020-2022 technology robot adoption companies RSE imputed production tables robotics,3200,10,R01–R03 frame and public releases
+rr3,2026-12-15,site:census.gov manufacturing robots use 2023 Annual Business Survey automation headcount 2020–2022 robots company routing G.20,3200,10,R03–R04 motives and routing
+rr4,2026-12-15,US robotics 2019 robots use manufacturing adoption plant size robot count automation Annual Survey of Manufactures industry 2018 2021 data mismatch business survey,3200,10,R18 ASM alternative plant denominator
+rr5,2026-12-15,"""ASM Robotics.xlsx"" census.gov 2021 percent workers exposed percent plants by industry 3-digit naics 2018 2021 Table weighted plants",3200,0,R18 no returned blocks
+rr6,2026-12-15,"site:census.gov ""Percent"" ""workers exposed"" 2021 plants robots manufacturing industry 2021 2018 334 transportation equipment employment fraction",3200,10,R18 plant and employee coverage
+rr7,2026-12-15,"""ASM Robotics"" 2021 plant robot adoption by industry manufacturing share employees 2020 US computer electronics 334 industry robot weighted table pdf",3200,10,R18 search for comparable industrial use
+rr8,2026-12-15,"""Robots"" ""percent of plants"" ""workers"" Census 2018 industrial manufacturing US by industry table robot adoption transportation 2018 workers exposure machinery employment share survey",3200,10,R18 alternate plant disclosure
+rr9,2026-12-15,site:census.gov industrial robotic equipment 2022 Economic Census 'plants' manufacturing 6.4 employees percent professional data manufacturing,3200,10,R18 check later vintage
+rr10,2026-12-15,"site:ifr.org 2026 603,307 5,079,078 robots 2025 installations 2024 revised 2026 operating industrial stock methodology",3200,10,R08 global stock and installations
+rr11,2026-12-15,site:rieti.go.jp robots employment weekly hours mean table 10 2.213 1.963 Japan Adachi price instrument application revision occupational labor market robot,3200,10,R11 Japanese working paper
+rr12,2026-12-15,Japan robots Adachi hours worked 2024 Table 10 total change employment hours 1.963 2.213 criticism 2024 instrument adoption prices exposure pdf,3200,10,R11b October 2022 version and publication
+rr13,2026-12-15,Felten Raj Seamans occupational industry geographic exposure artificial intelligence 832 occupations 10 applications site:oar.princeton.edu,3200,10,R05 published occupational aggregation and application count

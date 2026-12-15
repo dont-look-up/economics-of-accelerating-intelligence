@@ -1,0 +1,45 @@
+table,page,code,industry,companies,not_applicable,applicable_untested,test_only,used,unknown,rse_over_50_columns
+74,1,US,All industries,4937279,61.7,8.5,2.3,2.9,24.6,
+74,1,MFG,Manufacturing industries,206906,65.2,8.3,1.5,1.9,23.1,
+74,1,3253,"Pesticide, fertilizer, and other agricultural chemicals",697,56.2,14.8,0.9,1.1,26.8,3
+74,1,3254,Pharmaceuticals and medicines,1694,51.6,13.0,2.4,3.1,29.9,3
+74,1,3256,"Soap, cleaning compound, and toilet preparation",1742,56.3,15.0,3.3,4.5,21.0,
+74,1,3342,Communications equipment,936,64.1,9.1,2.7,5.1,19.0,3
+74,1,3344,Semiconductor and other electronic components,2817,61.1,9.8,2.7,2.2,24.2,
+74,1,3345,"Navigational, measuring, electromedical, and control instruments",3515,54.6,12.5,3.9,5.7,23.3,
+74,1,3364,Aerospace products and parts,1020,60.0,7.5,2.6,4.8,25.0,3
+74,1,3391,Medical equipment and supplies,6640,59.1,9.1,1.5,2.9,27.4,
+74,1,3399,Other miscellaneous manufacturing,12580,63.3,8.6,2.3,2.2,23.6,
+74,2,5111,"Newspaper, periodical, book, and directory publishers",9126,44.8,19.0,6.0,6.0,24.4,
+74,2,5112,Software publishers,10081,23.2,22.0,13.2,20.1,21.5,
+74,2,5411,Legal services,153526,51.5,20.8,4.3,3.2,20.3,
+74,2,5412,"Accounting, tax preparation, bookkeeping, and payroll services",110730,52.8,17.5,3.2,4.3,22.3,
+74,2,5413,"Architectural, engineering, and related services",88611,58.5,14.5,3.8,2.8,20.4,
+74,2,5414,Specialized design services,29467,49.3,17.5,8.4,7.4,17.3,
+74,2,5415,Computer systems design and related services,98027,32.9,20.8,11.6,14.9,19.8,
+74,2,5416,"Management, scientific, and technical consulting services",148822,51.6,15.6,6.8,7.9,18.1,
+74,2,5417,Scientific research and development services,11451,48.8,14.3,4.2,11.1,21.6,
+74,2,5418,"Advertising, public relations, and related services",26409,44.2,15.8,10.1,11.4,18.5,
+74,2,5419,"Other professional, scientific, and technical services",51895,50.5,17.3,5.0,7.8,19.4,
+80,1,US,All industries,4937279,71.5,4.2,0.2,1.3,22.7,
+80,1,MFG,Manufacturing industries,206906,55.3,14.7,0.7,8.3,21.0,
+80,1,3253,"Pesticide, fertilizer, and other agricultural chemicals",697,50.2,14.5,0.0,9.3,25.8,
+80,1,3254,Pharmaceuticals and medicines,1694,49.9,15.5,1.2,6.5,26.9,3
+80,1,3256,"Soap, cleaning compound, and toilet preparation",1742,57.7,17.5,0.1,4.9,19.8,3
+80,1,3342,Communications equipment,936,62.0,10.4,5.1,8.9,13.8,2 3
+80,1,3344,Semiconductor and other electronic components,2817,52.1,11.7,1.0,14.5,20.7,
+80,1,3345,"Navigational, measuring, electromedical, and control instruments",3515,56.0,13.1,1.1,11.6,18.2,
+80,1,3364,Aerospace products and parts,1020,47.6,12.2,1.5,14.2,24.5,3
+80,1,3391,Medical equipment and supplies,6640,53.4,10.6,0.3,9.1,26.6,
+80,1,3399,Other miscellaneous manufacturing,12580,58.6,11.4,0.7,6.1,23.2,3
+80,2,5111,"Newspaper, periodical, book, and directory publishers",9126,76.9,2.2,0.1,0.4,20.5,3
+80,2,5112,Software publishers,10081,76.5,3.3,0.8,2.0,17.4,
+80,2,5411,Legal services,153526,82.9,1.0,0.1,0.1,15.9,3
+80,2,5412,"Accounting, tax preparation, bookkeeping, and payroll services",110730,78.4,2.8,0.1,0.4,18.3,
+80,2,5413,"Architectural, engineering, and related services",88611,70.1,5.6,0.6,7.0,16.6,
+80,2,5414,Specialized design services,29467,79.7,3.8,0.1,1.0,15.3,3
+80,2,5415,Computer systems design and related services,98027,75.0,5.1,1.2,2.3,16.3,
+80,2,5416,"Management, scientific, and technical consulting services",148822,79.3,2.7,0.5,1.1,16.4,
+80,2,5417,Scientific research and development services,11451,61.8,9.2,1.4,8.6,19.1,
+80,2,5418,"Advertising, public relations, and related services",26409,81.3,2.0,0.2,0.9,15.7,
+80,2,5419,"Other professional, scientific, and technical services",51895,73.4,7.7,0.4,1.4,17.1,

@@ -1,0 +1,12 @@
+source,item,value,unit
+R04,automation_motive,50.8,percent
+R04,more_workers,9.5,percent
+R04,fewer_workers,8.1,percent
+R08,installed_2025,603307,units
+R08,stock_2025,5079078,units
+R08,stock_growth_2025,9,percent
+R08,installation_growth_2025,11,percent
+R11,employment,2.213,log_points_per_exposure_unit
+R11,employment_se,1.000,log_points_per_exposure_unit
+R11,average_weekly_hours,-1.963,log_points_per_exposure_unit
+R11,average_weekly_hours_se,0.585,log_points_per_exposure_unit

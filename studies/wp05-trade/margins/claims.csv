@@ -1,0 +1,18 @@
+id,location,claim,evidence,calculation,limit
+T2-01,Section 1 and Table 1,Four country-industry contribution pairs in two releases,current.csv + inputs.csv + extract_manifest.csv,thresholds.csv,November 2024 observations provisional and earlier industry values search-only
+T2-02,Equation 1 and Proposition T2-B,Domestic value and substitution thresholds,current.csv,current_scenarios.csv + thresholds.csv,Single product with constant per-unit foreign requirement outside substitution
+T2-03,T2-A and Figure 1 and Table 3,India reverses rank when the same amount is divided by the old foreign block,current.csv,extension/capacity.csv + typeset.py,Price volume and foreign charge imposed
+T2-04,Section 3.1,Small demand changes overturn the one-fifth comparison,current.csv,extension/capacity.csv + test_extension.py,Post-result illustration at maximum possible replacement
+T2-05,Section 3.2,An invoice with half foreign content changes domestic value,current.csv,extension/capacity.csv + extension/decisions.csv,Consolidated chain with the entire invoice paid
+T2-06,Section 4 and Table 4,Private adoption can diverge from a domestic gain,current.csv,extension/decisions.csv,Common manual alternative and no comparable manual saving
+T2-07,Section 5 and Table 5,National gross US margin alone does not sign industry response,current.csv + margins.csv,sector_orders.csv + extension/marginal_sets.csv,Only the stated margins and destination-uniform inputs
+T2-08,T2-C and Appendices A and B,Two Israeli industries face one shared US margin,current.csv + margins.csv,buyer_bounds.csv + extension/joint.csv + extension/slopes.csv,Full substitution per destination and displayed data box
+T2-09,Section 6 and Table 6,RBI activity-specific US bounds rule out an all-US allocation,rbi_scope.csv + review/sources.md,extension/rbi_bounds.csv,Fiscal-year software estimates distinct from TiVA
+T2-10,Section 6.2,Two UK classification intervals differ in dollars,rbi_scope.csv,extension/scope_check.csv + compare_t3.py,Two unconstrained annual allocations in printed units
+T2-11,T2-D and Table 7,Residence can reverse the production result,current.csv,thresholds.csv + audit.py,Assumed claims and full payout for a single chain
+T2-12,T2-E and Tables 8 and 9,Israeli pay and employee income tax shares differ,jobs.csv + salary_checks.csv,incidence.csv + reconciliation.csv,Separate company classes and group mean losses
+T2-13,Section 9,Product scope and cash transfers affect interpretation,sources.md and references 7 to 10,Algebra in Section 9.3,Sufficiency requires stated household payment and transfer assumptions
+T2-14,T2-F and Table 10,Only national foreign levels permit a same-year check here,margins.csv,vintages.csv,February side only confirmed from indexed text
+T2-15,Appendix C,Class means permit zero tax loss under a mild cap,jobs.csv,Analytical bounds and test_extension.py,Post-result unrestricted within-class selection
+T2-16,Appendix D and Figure 2,Different editions and years cannot identify a trend,inputs.csv + current.csv,thresholds.csv,Older observations sensitive to search cache
+T2-17,Appendix D,T1 and T3 accounts arise as constrained cases,review/t3.csv and hypothetical inputs,test_extension.py + compare_t3.py,No matched transactions or empirical cost estimate

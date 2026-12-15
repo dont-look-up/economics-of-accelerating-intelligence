@@ -1,0 +1,42 @@
+import unittest
+from reproduce import calc, payroll, read, estimate, resident
+
+
+class Checks(unittest.TestCase):
+    def test_base(self):
+        for row in read('inputs.csv'):
+            D,F=float(row['D']),float(row['F'])
+            self.assertAlmostEqual(estimate(D,F,p=1,z=0)['delta'],0,delta=1e-10)
+            no,full=estimate(D,F),estimate(D,F,1)
+            self.assertLess(no['delta'],0)
+            self.assertGreater(full['delta'],0)
+            self.assertAlmostEqual(estimate(D,F,no['break_u'])['delta'],0,delta=1e-10)
+            self.assertAlmostEqual(estimate(D,F,k=full['break_k'],u=1)['delta'],0,delta=1e-10)
+            self.assertAlmostEqual(full['delta']-no['delta'],no['foreign_ai'],delta=1e-10)
+            self.assertAlmostEqual(resident(D,F,0,1,0,0,0,0,no['break_u']),0,delta=1e-10)
+            self.assertLess(resident(D,F,1,.8,.2,.2,0,0,1),0)
+            self.assertGreater(estimate(D,F,k=1.03)['delta'],0)
+
+    def test_intervals(self):
+        grid=list(calc())
+        self.assertEqual(len(grid),16)
+        for t in grid:
+            self.assertLess(t['min_delta'],t['delta'])
+            self.assertLess(t['delta'],t['max_delta'])
+            self.assertGreater(t['min_delta']*t['max_delta'],0)
+            if t['k']==.8:self.assertGreater(t['break_u'],1)
+
+    def test_wages(self):
+        a,b,c=list(payroll())
+        self.assertAlmostEqual(b['net_pay_loss_share'],.1,delta=1e-10)
+        self.assertLess(a['wage_bill_loss_share'],.1)
+        self.assertGreater(c['wage_bill_loss_share'],.1)
+        for x in read('jobs.csv'):
+            implied=12*float(x['monthly_tax_nis'])*float(x['jobs_thousands'])/1e6
+            self.assertAlmostEqual(implied,float(x['annual_tax_bn_nis']),delta=.05)
+
+    def test_infeasible(self):
+        with self.assertRaises(ValueError):estimate(20,.01,1)
+        with self.assertRaises(ValueError):resident(16,2,1,1,0,0,0,0,1.1)
+
+if __name__=='__main__':unittest.main()

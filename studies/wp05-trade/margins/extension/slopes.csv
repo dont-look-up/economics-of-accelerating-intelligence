@@ -1,0 +1,11 @@
+region,variable,bound,derivative
+both,D1,lower,0.030173395292
+both,F1,lower,0.093202236724
+both,D2,lower,0.052396159198
+both,F2,upper,-0.102087832505
+both,S,upper,-0.186899352581
+first,D1,lower,0.033746297719
+first,F1,lower,0.094950861675
+first,D2,lower,0.054092553389
+first,F2,upper,-0.117121394821
+first,S,upper,-0.190472255007

@@ -1,0 +1,30 @@
+# Search and data ledger · 14 December 2026
+
+## Frozen extracts
+
+OECD (2026), Trade in Value Added (TiVA), OECD ICIO, country notes. All three archived PDFs display February 2026 on the relevant page. In each, use **page 2, the sentence adjoining Figure 3c** and its denominator caption, year 2022. D and F are percentage points of each nation's total gross exports, in the order domestic and foreign value added. Input is manually transcribed published facts, no bar heights inferred. Source URLs accessed 14 December 2026.
+
+- IND [India](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/trade-in-value-added-country-notes_b71e7fb9/india_af59602f/d9085309-en.pdf#page=2). Computer and information. The 18.3-point information and communication number elsewhere on the page covers a broader grouping.
+- ISR [Israel](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/trade-in-value-added-country-notes_b71e7fb9/israel_19b2d8e1/e4291e28-en.pdf#page=2). Computer and information and professional and scientific.
+- CRI [Costa Rica](https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/trade-in-value-added-country-notes_b71e7fb9/costa-rica_12bc4b43/a52f5a90-en.pdf#page=2). Professional and scientific. No reliable printed pair for computer services in this note's text.
+- ISR-TAX [Israel Innovation Authority and Chief Economist Division, 2024](https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2024/08/Report-High-Tech-contribution-to-state-revenues-1.pdf). Search the section on salary and tax payments in Israeli and foreign high-tech companies. Diagram 15 and adjacent notes 26–27 (PDF p. 28) give 2020 jobs by ownership and cost-plus caveat, diagrams 16–17 (PDF p. 29) give salaries, tax per job and adjacent annual collections. Prefer diagram salary endpoints to rounded prose. No 2021 sector-definition counts from the appendix. Use the job counts directly rather than the inconsistent firm counts in the prose versus graphic. National high-tech companies, no sector or export restriction transferable to the trade calculation.
+
+## Scope checks and reuse
+
+- [OECD global value chain datasets](https://www.oecd.org/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services.html), 2026 edition. TiVA covers 50 industries through 2024, with 2023 and 2024 projections. Analytical AMNE uses 41 industries through 2023 with parent-control and host distinctions. A control classification cannot supply the income-share parameter in this study. [India publication landing page](https://www.oecd.org/en/publications/trade-in-value-added-country-notes_f5cbfae2-en/india_d9085309-en.html) is dated 19 November 2026. A landing-page refresh is not proof of unchanged numbers. No later matched table has been independently extracted. Check the February page date on refresh and preserve this version. RBI software and IT-enabled services survey Table 5 includes multiple delivery modes and fiscal years. It is not a TiVA subtable.
+- [OECD Terms, Data / Permitted Use](https://www.oecd.org/en/about/terms-conditions.html). Unless specific restrictions or third-party rights intervene, attributed data use, distribution and adaptation are permitted. Retain the OECD citation above including URLs and access date and pass this acknowledgement requirement to downstream sublicensees. The general written-content rule does not establish a blanket licence for each individual graphic. No graphs or source PDFs included.
+- [Israel Innovation Authority terms, copyright section](https://innovationisrael.org.il/termsofuse-2/). Authority reserves protected content rights and describes attributed fair use. No open licence inferred. Only four pairs of numerical facts are used for independent arithmetic. No underlying microdata, copied charts or report text. Seek permission for broader reuse. Dataset-specific third-party clearances have not been independently obtained.
+
+## Targeted search log
+
+Web searches, exact examples, all on 14 December 2026. This is a feasibility sample, not a systematic review.
+
+- site:oecd.org "India" "foreign value added" exports services exports TiVA imports 2022 profile business services
+- site:oecd.org/content/dam/oecd/en/publications/reports "Figure 3c" "Israel" "Computer and information" TiVA Israel exports foreign content
+- Same template with Costa Rica, Poland, Estonia, Romania, United Kingdom, Ireland and Philippines. Omitted comparator bars with unverified magnitudes. Added a paired professional sector to retain a Latin American comparator.
+- site:innovationisrael.org.il 2022 multinational R&D firms high tech exports foreign companies 2022 employees share foreign companies Israel
+- site:oecd.org 2026 TiVA foreign owned affiliate statistics analytical AMNE 2023 industries 2022 database ownership share foreign controlled subsidiaries
+- site:oecd.org OECD copyright terms data creative commons reuse numerical data OECD statistics data 2026
+- site:innovationisrael.org.il/en/ terms use copyrighted reproduction data license information restrictions
+
+No remote-document hashes. Local hashes protect extracts and computations only. The payroll analysis was added after the initial design, motivated by the ownership-data search. All data are cross-section aggregates; dates and universes prevent pooling.

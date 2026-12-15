@@ -1,0 +1,11 @@
+id,access_utc,reference_year,source_file,access_mode,locator,fields,local_input
+IND-N,2026-12-14,2024,d9085309-en.pdf,November PDF text,p2 Fig3c text and caption,D F,current.csv
+ISR-N,2026-12-14,2024,e4291e28-en.pdf,November PDF text,p2 Fig3c text and caption,D F,current.csv
+CRI-N,2026-12-14,2024,a52f5a90-en.pdf,November PDF text,p2 Fig3c text and caption,D F,current.csv
+IND,2026-12-14,2022,d9085309-en.pdf,February search index only,p2 Fig3c text and caption plus p5 Annex1,D F and national FVA,inputs.csv and margins.csv
+ISR,2026-12-14,2022,e4291e28-en.pdf,February search index only,p2 Fig3c text and caption plus p5 Annex1,D F and national FVA,inputs.csv and margins.csv
+CRI,2026-12-14,2022,a52f5a90-en.pdf,February search index only,p2 Fig3c text and caption plus p5 Annex1,D F and national FVA,inputs.csv and margins.csv
+IND-N,2026-12-14,2022 and 2024,d9085309-en.pdf,November PDF text,p4 Fig6 gross exports and p5 Annex1 own country,US share 2024 and national FVA,margins.csv
+ISR-N,2026-12-14,2022 and 2024,e4291e28-en.pdf,November PDF text,p4 Fig6 gross exports and p5 Annex1 own country,US share 2024 and national FVA,margins.csv
+CRI-N,2026-12-14,2022 and 2024,a52f5a90-en.pdf,November PDF text,p4 Fig6 gross exports and p5 Annex1 own country,US share 2024 and national FVA,margins.csv
+ISR-TAX,2026-12-14,2020,Report-High-Tech-contribution-to-state-revenues-1.pdf,report text and printed diagram values,pp28-30 diagrams 15-19,jobs wage income tax and annual totals,jobs.csv and salary_checks.csv

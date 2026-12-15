@@ -1,0 +1,87 @@
+"""Accounting examples, standard library. Run within this directory."""
+import csv
+import math
+from itertools import product
+from pathlib import Path
+
+import sys
+
+ROOT=Path(__file__).resolve().parent
+
+def read(name):
+    with (ROOT/name).open() as stream:
+        return list(csv.DictReader(stream))
+
+def estimate(D,F,u=0.,k=1.,p=.90,z=.05,e=1.5):
+    """D and F in percentage points of total exports. u displaces old foreign content."""
+    if min(D,F,k,z,e)<0 or not 0<p<=1 or not 0<=u<=1 or D<=0:
+        raise ValueError('check nonnegative inputs and unit interval')
+    X=D+F
+    g=F/X
+    if u*z>g or p<=g+z*(1-u):raise ValueError('infeasible cost or offset')
+    q=k*p**(-e)
+    after=q*(p*X-F-(1-u)*z*X)
+    old=q*(F-u*z*X)
+    ai=q*z*X
+    assert math.isclose(after+old+ai,p*q*X,rel_tol=0,abs_tol=1e-10)
+    break_k=D*k/after if k else D*p**e/(p*X-F-(1-u)*z*X)
+    break_u=(D/q-p*X+F+z*X)/(z*X) if q*z else None
+    return dict(quantity=q,domestic_after=after,foreign_legacy=old,
+                foreign_ai=ai,delta=after-D,break_k=break_k,break_u=break_u)
+
+def resident(D,F,u,k,b0,b1,r0,r1,r_ai):
+    # b0,b1 and r0,r1 apply to whole VA blocks. r_ai applies to new service.
+    if not all(0<=v<=1 for v in (b0,b1,r0,r1,r_ai)):
+        raise ValueError('invalid primary income share')
+    t=estimate(D,F,u,k)
+    before=(1-b0)*D+r0*F
+    home=(1-b1)*t['domestic_after']+r1*t['foreign_legacy']+r_ai*t['foreign_ai']
+    abroad=b1*t['domestic_after']+(1-r1)*t['foreign_legacy']+(1-r_ai)*t['foreign_ai']
+    assert math.isclose(home+abroad,(D+F)*.9*t['quantity'],abs_tol=1e-10,rel_tol=0)
+    return home-before
+
+def calc():
+    for item in read('inputs.csv'):
+        D,F=map(float,(item['D'],item['F']))
+        for k,u in product((1.,.8),(0.,1.)):
+            t=estimate(D,F,u,k)
+            corners=[estimate(D+i,F+j,u,k)['delta'] for i,j in product((-.05,.05),repeat=2)]
+            # With stable common b, no legacy claims and AI payment fraction r,
+            # resident change = (1-b) delta + r * foreign_ai.
+            yield dict(country=item['country'],sector=item['sector'],k=k,u=u,
+                       embedded_foreign_pct=100*F/(D+F),**t,min_delta=min(corners),
+                       max_delta=max(corners),break_r_if_b0=-t['delta']/t['foreign_ai'],
+                       break_r_if_b20=-.8*t['delta']/t['foreign_ai'])
+
+def payroll():
+    rows=read('jobs.csv')
+    n0,n1=[float(x['jobs_thousands']) for x in rows]
+    w0,w1=[float(x['monthly_nis']) for x in rows]
+    t0,t1=[float(x['monthly_tax_nis']) for x in rows]
+    n=n0+n1
+    tax=n0*t0+n1*t1
+    total=n0*w0+n1*w1
+    h=.1*n
+    for displaced in (0.,h*n1/n,h):
+        loss=((h-displaced)*w0+displaced*w1)/total
+        receipt_loss=((h-displaced)*t0+displaced*t1)/tax
+        yield dict(foreign_tax_share=n1*t1/tax,tax_loss_share=receipt_loss,
+                   net_pay_loss_share=(loss*total-receipt_loss*tax)/(total-tax),
+                   foreign_job_share=n1/n,foreign_wage_bill_share=n1*w1/total,
+                   jobs_lost_thousands=h,foreign_lost_thousands=displaced,
+                   wage_bill_loss_share=loss,residual_if_80pct_replaced=.2*loss)
+
+def output(name,rows,write):
+    from io import StringIO
+    out=StringIO()
+    rows=list(rows)
+    w=csv.DictWriter(out,fieldnames=rows[0],lineterminator=chr(10))
+    w.writeheader()
+    for r in rows:w.writerow({k:round(v,9) if type(v)==float else v for k,v in r.items()})
+    path=ROOT/name
+    if write:path.write_bytes(out.getvalue().encode())
+    assert path.read_bytes()==out.getvalue().encode()
+
+if __name__=='__main__':
+    output('scenario.csv',calc(),'--write' in sys.argv)
+    output('incidence.csv',payroll(),'--write' in sys.argv)

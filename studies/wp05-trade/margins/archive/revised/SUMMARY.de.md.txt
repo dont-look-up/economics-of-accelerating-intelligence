@@ -1,0 +1,36 @@
+# Wann bleibt nach dem Import einer KI-Dienstleistung mehr Wertschöpfung im Land?
+
+**WP05 · T2 · Forschungsentwurf vom 14. Dezember 2026**
+
+Entscheidend ist, welche bisherigen Vorleistungen ein neues KI-Angebot ersetzt. Kauft eine Firma die Leistung zusätzlich ein, können Umsatz und Absatz wachsen, obwohl die Wertschöpfung im Inland sinkt. Ersetzt sie ausländische Vorleistungen, kann das Ergebnis bei gleichem Umsatz positiv sein. Beides ergibt sich aus einer Modellrechnung. Die OECD-Daten messen keine KI-Nutzung.
+
+## Die vier Rechenbeispiele
+
+Der Preis fällt annahmegemäß um zehn Prozent. Bei einer Nachfrageelastizität von 1,5 steigt der Absatz um rund 17,1 Prozent und der Umsatz um 5,4 Prozent. Der neue ausländische Anteil kostet fünf Prozent des bisherigen Stückerlöses. Bei unveränderter sonstiger Nachfrage muss jeweils mehr als der angegebene Anteil davon an bisheriger ausländischer Wertschöpfung entfallen, damit die inländische Wertschöpfung zunimmt.
+
+|Land und Dienstleistung|Auslandsanteil an den Branchenexporten|Nötiger Ersatzanteil an der neuen Auslandsleistung|
+|---|---:|---:|
+|Indien, Computer und Information|6,03 %|25,26 %|
+|Israel, Computer und Information|8,30 %|31,89 %|
+|Israel, fachliche und wissenschaftliche Dienste|9,86 %|36,46 %|
+|Costa Rica, fachliche und wissenschaftliche Dienste|8,05 %|31,18 %|
+
+Für Indien entfallen 18,7 und 1,2 Punkte je 100 Einheiten **aller nationalen Bruttoexporte** auf inländische und ausländische Wertschöpfung dieser Branche. Erst die Division von 1,2 durch 19,9 ergibt ihren Auslandsanteil von 6,03 Prozent. Der Betrag einer entfallenen Rechnung ist noch kein Nachweis, wie viel ausländische Wertschöpfung tatsächlich entfällt.
+
+## Warum die Herkunft der Aufträge zählt
+
+Drei Prozent zusätzliche preisunabhängige Nachfrage reichen in allen vier Beispielen auch ohne Ersatz bisheriger Leistungen. Fallen durch einen weiteren Schock dagegen 20 Prozent der Aufträge in allen Absatzmärkten weg, reicht selbst der vollständige Ausgleich der neuen Auslandsleistung nicht.
+
+Beschränkt sich dieser Rückgang auf die USA, sind beide Vorzeichen möglich. Israels zwei betrachtete Branchen stellen zusammen 37,1 von 100 nationalen Exporteinheiten. Auf die USA entfallen insgesamt nur 23,3. Es wäre deshalb unmöglich, für beide Branchen zugleich sämtliche Aufträge dem US-Markt zuzuordnen. Bei vollständigem Ausgleich der neuen Auslandsleistung und einheitlicher Zusammensetzung je Branche liegt die gemeinsame Veränderung zwischen −3,016 und +1,442 Einheiten je 100 ursprünglichen Bruttoexporten. Darf der Auslandsanteil zusätzlich zwischen Absatzmärkten variieren, sinkt die Untergrenze auf −3,197.
+
+## Wer das Geld erhält
+
+Auch dann, wenn die Wertschöpfung im Inland steigt, können die dort Ansässigen Einnahmen verlieren, etwa wenn sie am verdrängten ausländischen Zulieferer beteiligt waren. Bei angenommenen Abflüssen von 20 Prozent der inländischen Einkommen müssten im indischen Beispiel ohne Ersatz alter Leistungen 20,21 Prozent der neuen Auslandsleistung zurückfließen. Schon die begrenzte Genauigkeit der gedruckten Zahlen lässt Schwellen von 19,62 bis 20,80 Prozent zu. Ob eine Gewinnmarge von 20 Prozent bei vollständigem inländischem Eigentum ausreicht, ist damit offen.
+
+Eine getrennte israelische Steuerstatistik von 2020 zeigt, dass als ausländisch klassifizierte Hightech-Unternehmen rund 27 Prozent der Stellen ausmachten. Auf deren Beschäftigte entfielen rechnerisch rund 38 Prozent der Einkommensteuer der betrachteten Gruppe. Diese Steuern erhält der Staat. Weder die Firmenkategorie noch die Steuerzahlung identifiziert die Eigentümer der KI-Anbieter. Die Statistik lässt sich nicht auf die OECD-Branchen übertragen. Eine widersprüchliche Einheit im Jahresdiagramm bleibt als offene Quellenfrage dokumentiert.
+
+## Was der Datenstand erlaubt
+
+Die OECD-Links lieferten am 14. Dezember Länderberichte vom November 2026 mit Schätzungen für 2024. Die Arbeit behandelt diese Angaben als vorläufig. Ein OECD-Hinweis auf Projektionen für 2023 und 2024 bezieht sich auf eine frühere Erweiterung anderer Tabellen. Ob die Novemberwerte genau diesen Projektionen entsprechen, ist nicht belegt.
+
+Die ursprünglichen Berichte vom Februar 2026 für das Bezugsjahr 2022 ließen sich nur in Suchauszügen nachweisen. Sie dienen ausschließlich der Gegenrechnung. Aus dem Unterschied beider Ausgaben lässt sich für die Branchen weder ein Zeittrend noch eine reine Datenrevision ableiten. Die Rechnungen sind intern geprüft. Eine unabhängige menschliche Prüfung der Quellen und Annahmen steht aus.

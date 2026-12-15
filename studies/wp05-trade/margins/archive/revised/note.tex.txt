@@ -1,0 +1,542 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={When does an imported AI service displace another import?},
+  pdfsubject={WP05 T2. Export value added, demand and resident receipts}}
+\paperhead{WP05 \enspace / \enspace T2}{Imported AI and the value retained at home}
+\newcommand{\smalltable}[1]{\par\smallskip\noindent{\sffamily\small\bfseries\color{ink}#1}\par\smallskip}
+\newcommand{\datafile}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\getval}[3]{\pgfplotstablegetelem{#1}{#2}\of{\roots}\edef#3{\pgfplotsretval}}
+\newcommand{\band}[5]{%
+  \getval{#1}{u_min}{\umin}\getval{#1}{u_max}{\umax}\getval{#1}{u_star}{\ustar}
+  \draw[draw=#3,line width=2.7pt,line cap=round] (100*\umin,#2) -- (100*\umax,#2);
+  \filldraw[draw=#3,fill=#4,line width=1.2pt] (100*\ustar,#2) circle (2.1pt);
+  \node[anchor=west,text=#3,font=\sffamily\footnotesize] at (100*\umax+.15,#2)
+    {\pgfmathparse{100*\ustar}\pgfmathprintnumber[fixed,precision=1,fixed zerofill]{\pgfmathresult}#5};
+}
+\begin{document}
+\opening{WP05 / WP04 \quad T2}{When does an imported AI service\\displace another import?}
+{What an exporter retains after a price cut}
+{Exploratory draft 0.2 \enspace / \enspace \draftdate}
+
+\noindent A firm pays a foreign AI supplier and cuts the price of its service. Orders rise.
+Will the export generate more value at home? One part of the answer is what
+the firm stops buying abroad. Two exporters with the same new bill and the same sales
+growth can end up on opposite sides of the break-even point.
+
+\statement{Conditional result T2-A}{Suppose the price falls by 10\%, volume rises by
+17.1\% and the new foreign input costs 5\% of initial unit revenue. In four selected service
+industries, the old foreign value added displaced must exceed 25.3--36.5\% of the new
+foreign charge to raise domestic value added. These are break-even conditions under
+assumed responses. None of the four observations measures AI adoption.}
+
+\smalltable{Figure 1 \quad How much of the new foreign charge must replace old foreign content?}
+\noindent\begin{tikzpicture}[x=.493cm,y=.94cm]
+\pgfplotstableread[col sep=comma]{thresholds.csv}\roots
+\foreach \x in {24,28,32,36,40,44}{
+  \draw[faint] (\x,-.05)--(\x,3.91);
+  \node[font=\sffamily\footnotesize,text=slate,anchor=north] at (\x,-.1){\x\%};
+}
+\foreach \y/\labeltext in {3.4/{India, computer},2.4/{Israel, computer},1.4/{Israel, professional},.4/{Costa Rica, professional}}{
+ \node[anchor=east,font=\sffamily\small,text=ink] at (23.75,\y){\labeltext};
+}
+\band{0}{3.58}{sea}{sea}{}
+\band{1}{2.58}{sea}{sea}{}
+\band{2}{1.58}{sea}{sea}{}
+\band{3}{.58}{sea}{sea}{}
+\band{4}{3.22}{slate}{white}{}
+\band{5}{2.22}{slate}{white}{}
+\band{6}{1.22}{slate}{white}{}
+\band{7}{.22}{slate}{white}{}
+\end{tikzpicture}
+\minor{\textcolor{sea}{\textbf{Filled dots}} use November 2026 OECD notes for 2024.
+\textbf{Open dots} use unarchived February 2026 search extracts for 2022, solely as a sensitivity.
+Lines show the effect of half a printed unit in each input. The paired dots change both
+year and edition. They do not measure a trend. Sources [1--3], equation~\eqref{eq:roots}.}
+
+\subsection*{Three decisions require three different observations}
+The trade account needs the foreign content removed from earlier contracts. A buyer
+shock requires orders by industry \emph{and} destination. A household claim needs the
+location of those receiving income from both new and displaced suppliers. We show
+how much is knowable before any of these links is observed.
+
+Even if old imports fully offset the new foreign input per unit, a 20\% loss of
+orders across all destinations overwhelms the saving in these scenarios. A loss confined to the United States has no such determinate
+effect. National trade margins admit both gains and losses.
+
+\minor{\statusline\quad See the original design and amendment log.}
+\newpage
+\section{What the four observations measure}
+\label{sec:data}
+For each national economy set baseline gross exports of \emph{all} goods and services to
+100. In a single exporting industry, $D$ and $F$ are the contributions of domestic and
+foreign value added to that total. The industry exports $X=D+F$. Its foreign intensity
+is $g=F/X$. OECD country notes [1--3] print the two contributions together on page~2
+beside Figure~3c. The accounting formulas correspond to the industry contributions
+in the OECD Trade in Value Added (TiVA) guide [4, \S\S5.3 and 5.10].
+
+\smalltable{Table 1 \quad Two note dates and two reference years}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Economy & Industry & $D$ & $F$ & $X$ & $100g$\\
+\midrule
+\multicolumn{6}{@{}l}{\sffamily\small\bfseries\color{sea}November 2026 \quad 2024 estimates, primary inputs}\\
+India & Computer and information &18.7&1.2&19.9&6.03\\
+Israel & Computer and information &21&1.9&22.9&8.30\\
+Israel & Professional and scientific &12.8&1.4&14.2&9.86\\
+Costa Rica & Professional and scientific &13.7&1.2&14.9&8.05\\
+\midrule
+\multicolumn{6}{@{}l}{\sffamily\small\bfseries\color{slate}February 2026 \quad 2022 indexed extracts, sensitivity only}\\
+India & Computer and information &16.6&1.5&18.1&8.29\\
+Israel & Computer and information &19.7&1.8&21.5&8.37\\
+Israel & Professional and scientific &11.6&1.4&13.0&10.77\\
+Costa Rica & Professional and scientific &11.8&1.2&13.0&9.23\\
+\bottomrule
+\end{tabular*}
+\minor{First three numeric columns are points per 100 national export units. The last column is
+a percentage of that industry's own gross exports. All calculations use the printed inputs.}
+
+\subsection{Why the version matters}
+The same OECD URLs now serve November notes. The older page text still appeared
+in search results on 14 December, but we could not recover the underlying February
+PDFs. Only the first panel can be checked against the PDFs retrieved that day.
+Both year and statistical edition changed. Section~\ref{sec:revision} shows a same-year
+check for a different, national measure.
+
+The latest country notes describe the 2026 TiVA edition. We treat 2024 as provisional.
+OECD describes projections for 2023--24 in the earlier ICIO extension used for several
+related products [5, Annex A]. That exercise and the core November release have
+different documented coverage. We cannot verify that these four values are the same
+projections. Figure~1 excludes uncertainty from projections and statistical revisions.
+
+\subsection{A narrow comparison}
+The sample was selected after reading the notes. It favors large service exporters whose
+values appear in the accompanying text. India and Israel share one industry and
+Israel and Costa Rica another. Their units refer to different national totals. For India
+the broader information and communication grouping contributes 20.6 domestic
+points in Figure~3b. Substituting it for 18.7 would mix classifications. Similarly, the
+domestic series in Annex Table~2 refers to \emph{foreign final demand}, a different measure.
+The analysis neither sums national units nor infers a country's share of global gains.
+
+\newpage
+\section{When export revenue rises but domestic value falls}
+Initially set output and unit price to one and scale all flows by $X$. Let the new relative
+price be $0<p\leq1$ and the quantity multiplier $q=kp^{-e}$, where $k\geq0$ shifts orders
+at a fixed price and $e\geq0$ is demand elasticity. The new service contains $z$ in foreign
+value added per unit of initial revenue. Each unit of that foreign charge retires $u$
+units of old foreign content. We study $0\leq u\leq1$ and $uz\leq g$. Replacement
+beyond the bill is excluded by design. An invoice with domestic content requires a
+separate decomposition before applying these definitions.
+
+With the old foreign technology otherwise fixed per unit, the accounting identity is
+\begin{equation}
+ D'=qX[p-g-z(1-u)],\qquad D'+\underbrace{q(F-uzX)}_{\text{old foreign}}
+       +\underbrace{qzX}_{\text{new foreign}}=pqX. \label{eq:closure}
+\end{equation}
+We require $p-g-z(1-u)>0$. Domestic factors must absorb a unit reduction of
+$1-p+z(1-u)$. Cost savings, lower wages or lower profits can carry that adjustment.
+The account imposes no adoption rule and assigns no causal role to any one channel.
+
+\begin{prop}[T2-B]
+For $qz>0$ the change $\Delta D=D'-D$ is positive exactly when $u>u^*$,
+equivalently $k>k^*$ at a fixed $u$, where
+\begin{equation}
+ u^*=1+\frac{1-p-(1-g)(1-1/q)}{z},\qquad
+ k^*=\frac{(1-g)p^e}{p-g-z(1-u)}. \label{eq:roots}
+\end{equation}
+\end{prop}
+\begin{proof}
+Subtract initial domestic content. This gives
+$\Delta D=(q-1)D-qX[1-p+z(1-u)]$.
+The derivative with respect to $u$ is $qzX$, and the derivative with respect to
+$k$ is $p^{-e}X[p-g-z(1-u)]$. Solving the two linear equations gives the roots.
+\end{proof}
+
+At fixed prices and demand the threshold depends only on foreign intensity, while
+export scale multiplies the level change. Its slope in $g$ is $(1-1/q)/z$. This is
+positive when volume grows, zero at unchanged volume and negative when it falls.
+With $q<1$ even $u=1$ cannot restore the initial domestic total. When $q=0$ or
+$z=0$ no substitution root exists. Negative roots can occur with strong autonomous
+demand. A root above $\min(1,g/z)$ is infeasible. We retain both cases in the files.
+
+\smalltable{Table 2 \quad Domestic change at the two substitution endpoints, 2024 inputs}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{$k=1$} & $k=0.80$\\
+\cmidrule(lr){2-5}\cmidrule(l){6-6}
+Cell&$\Delta D(0)$&$\Delta D(1)$&$100u^*$&$k^*(0)$&$\Delta D(1)$\\
+\midrule
+India, computer&$-0.294$&0.871&25.26&1.0160&$-3.043$\\
+Israel, computer&$-0.428$&0.913&31.89&1.0208&$-3.469$\\
+Israel, professional&$-0.303$&0.528&36.46&1.0243&$-2.137$\\
+Costa Rica, professional&$-0.272$&0.601&31.18&1.0203&$-2.260$\\
+\bottomrule
+\end{tabular*}
+\minor{Assumed $p=0.90$, $z=0.05$, $e=1.5$. Changes are per 100 initial national gross exports.
+All four cells permit both endpoints throughout the display ranges.}
+
+The display limits are exact for the assumed rectangle. At given $k,u$ the change is
+linear in $D,F$. The threshold is monotone in $g$, which increases with $F$ and falls
+with $D$. Thus the four corners suffice for both quantities. The older computer
+thresholds overlap under this test. The November computer intervals are disjoint.
+A precise ranking would still require information on estimation error.
+
+\newpage
+\section{Who placed the orders that disappeared?}
+At $k=1$ gross revenue rises 5.41\% as demand expands. An additional 3\% in orders
+at unchanged prices suffices for a domestic gain even at $u=0$ in every cell.
+With $k=0.8$ all four lose even at $u=1$. This larger shock combines a change in
+technology with a demand contraction. A manual exporter facing the same order
+multiplier would have earned $kD$. Relative to that exporter, the technology
+contrast is $D'-kD=k\,\Delta D|_{k=1}$, positive at full substitution.
+
+\subsection{Which buyers account for the service exports?}
+Now let \emph{only US orders} shrink by a fraction $\delta=0.20$ relative to demand after
+the price change. For industry $i$, let $a_i$ denote US sales in initial national
+export units and $h_i=a_i/X_i$. With the same unit technology and price response
+at every destination, the resulting $k_i=1-\delta h_i$. At $u=1$, the break-even
+US exposure is $h_i^*=(1-k_i^*(1))/\delta$. A larger share produces a loss.
+
+OECD Figure~6 [1--3] gives the US share $S$ of \emph{all} gross exports in units per 100.
+The feasible interval for a particular $a_i$ is
+$[\max(0,S+X_i-100),\min(S,X_i)]$. Allocate the remainder of US sales to other
+industries to attain either end. These bounds span the entire industry at the
+displayed inputs. They supply no sector-specific sign.
+
+\smalltable{Table 3 \quad A US-only shock under full replacement}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Cell& $S$ & $100h_i^*$ & $a_i^*$ & Feasible $\Delta D_i$ & Proportional\\
+\midrule
+India, computer&21.2&22.25&4.43&$[-3.043,\,0.871]$&$+0.041$\\
+Israel, computer&23.3&20.84&4.77&$[-3.469,\,0.913]$&$-0.108$\\
+Israel, professional&23.3&19.82&2.81&$[-2.137,\,0.528]$&$-0.093$\\
+Costa Rica, professional&35.9&21.00&3.13&$[-2.260,\,0.601]$&$-0.426$\\
+\bottomrule
+\end{tabular*}
+\minor{$a_i^*=h_i^* X_i$. The last column assumes $h_i=S/100$ within each industry. The data
+neither require that allocation nor establish the orders lost to AI.}
+
+\subsection{The same US exports cannot be assigned twice}
+For Israel the two industries jointly supply 37.1 units, exceeding the national US
+margin of 23.3. Assigning both sectors entirely to US buyers would give a combined
+loss of 5.607. Such a table cannot exist. Under uniform technology the largest
+joint loss puts 22.9 US units in computer services and the remaining 0.4 in
+professional services. The computer industry retains slightly more domestic value
+per dollar of orders, so lost orders there do more damage.
+
+\statement{Joint result T2-C}{The feasible Israeli change spans $[-3.016,+1.442]$ for the
+two selected industries together. If old foreign intensity varies across buyers, the
+lower bound falls to $-3.197$. Both ranges exclude the sum of the two worst cases.
+The proof in Section~\ref{sec:joint} uses only the observed margins and stated unit restrictions.}
+
+\newpage
+\section{Can owners offset the loss?}
+Let $b_0,b_1$ be nonresident claims on the full domestic value-added block before
+and after the change. Let $r_0,r_1$ be residents' claims on old foreign value added,
+and $r_A$ their receipts from the new foreign service per unit of its foreign content.
+All five shares lie in $[0,1]$. Assume full payout, no depreciation or taxes and a
+common numeraire. Then the change in resident receipts attributed to this chain is
+\begin{equation}
+ \Delta Y=(1-b_1)D'-(1-b_0)D+r_1q(F-uzX)-r_0F+r_AqzX .\label{eq:res}
+\end{equation}
+Assigning the complement of each share to nonresidents exhausts initial and later
+revenue. A new fee is deducted once. Only claims on the corresponding factor
+income may be added back. Cross-border ownership and supplier residence are
+separate facts. The expression does not measure aggregate national income growth.
+Other chains, balance-of-payments entries and repeated border crossings are absent.
+
+\subsection{A limit on returns from the supplier}
+For constant $b$ with $r_0=r_1=0$, equation~\eqref{eq:res} reduces to
+$\Delta Y=qzX[(1-b)(u-u^*)+r_A]$. With $b<1$, a unit of resident return per new
+foreign dollar has the same effect on the sign as $1/(1-b)$ units of replacement.
+If only equity pays residents, $r_A$ equals the supplier's distributable margin
+times the resident equity share, assuming the new service is wholly foreign.
+Even full ownership cannot deliver more than the margin.
+
+\smalltable{Table 4 \quad Minimum resident return as a percentage of the new foreign input}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Cell& Required & Display range & $\Delta Y$ at a 20\% return\\
+\midrule
+India, computer&20.21&19.62--20.80&$-0.0024$\\
+Israel, computer&25.51&24.64--26.42&$-0.0739$\\
+Israel, professional&29.16&28.34--29.99&$-0.0762$\\
+Costa Rica, professional&24.94&24.16--25.73&$-0.0431$\\
+\bottomrule
+\end{tabular*}
+\minor{T2-D. November inputs, $b=0.20$, $u=0$, $k=1$. A zero change requires $r_A=(1-b)u^*$.
+The last column is in national export units.}
+
+For India the 20\% cap appears insufficient at the printed values. Changing $D$ and
+$F$ independently within half a printed unit gives a change between $-0.0093$ and
+$+0.0044$. That sign is unresolved even before model uncertainty. With the larger
+all-buyer shock, even $u=r_A=1$ fails in all four cells at this $b$ and zero legacy claims.
+
+\subsection{Replacing a supplier can destroy residents' own income}
+At fixed shares, $\partial\Delta Y/\partial u=qzX(1-b_1-r_1)$. Hence substitution
+raises $D'$ but can reduce residents' receipts. To demonstrate the possibility, take
+$b_0=b_1=0.8$, $r_0=r_1=0.5$ and $r_A=0$ at unchanged autonomous demand.
+For the Indian inputs $\Delta Y$ moves from $+0.044$ at $u=0$ to $-0.306$ at $u=1$.
+The deliberately large claims test a logical implication. No ownership record in this
+study suggests that these are the actual shares.
+
+For independent intervals on $u$ and the five receipt shares, extrema in
+equation~\eqref{eq:res} occur at corners of the feasible box. Holding the other coordinates
+fixed leaves an affine function in each coordinate. Moving one variable at a time
+to an endpoint proves the claim. Joint ownership or financing restrictions can
+exclude those corners and require a smaller feasible set.
+
+\newpage
+\section{Payroll, public receipts and compensation}
+A 2020 administrative tabulation for Israeli high-tech \emph{companies} [6, pp.~28--30]
+illustrates a distinct aggregation problem. The classification includes domestic and
+export business. Acquired firms can remain classified as local if sufficiently
+independent [6, n.~26]. Neither employer type measures the identity of final
+beneficiaries. We cannot transfer these weights to either Israeli TiVA cell.
+
+\smalltable{Table 5 \quad A separate reconstruction for high-tech companies in 2020}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Employer&Jobs, 000& Monthly pay & Income tax & Implied annual tax & Reported\\
+\midrule
+Local &187&25,042&5,438&12.2029&12.2\\
+Foreign &68&33,885&9,072&7.4028&7.4\\
+\bottomrule
+\end{tabular*}
+\minor{Current NIS per job per month for pay and employee income tax. Annual tax in NIS
+billions. Diagrams 15--18 and adjoining text. Multiply thousands of jobs by monthly tax and
+12, then divide by one million. Annualization treats the printed job counts as monthly equivalents.}
+
+Foreign-class employers account for 26.67\% of these jobs. The corresponding
+reconstructed shares are 32.98\% of wages and 37.76\% of employees' income tax.
+These taxes accrue to government. They cannot be counted again as private receipts
+from a technology supplier. The reconstructed payroll amounts of 56.19 and 27.65
+billion also match Diagram~18 within its displayed precision. Section~\ref{sec:revision}
+records a further inconsistency and the sensitivity to interpreting its units.
+
+\subsection{Where a fixed employment loss falls}
+Now remove 25,500 jobs, one tenth of the displayed total. Assign each lost job its
+group's mean pay and income tax. Both groups can absorb all the losses. For any
+per-job amount $v_j$ and lost foreign-class jobs $t$ in thousands, the aggregate
+loss fraction is $[(25.5-t)v_L+t v_F]/(187v_L+68v_F)$. Its endpoints are sharp
+under these assumptions because it is linear on $[0,25.5]$.
+
+\smalltable{Table 6 \quad Percentage losses with the same total jobs removed}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Assignment& Gross pay & Income tax& Pay less income tax& After re-employment\\
+\midrule
+All local &9.14&8.49&9.34&1.83\\
+Proportional &10.00&10.00&10.00&2.00\\
+All foreign &12.37&14.16&11.82&2.47\\
+\bottomrule
+\end{tabular*}
+\minor{T2-E. Last column is the remaining \emph{gross pay} loss if other work recovers 80\% of lost wages
+without displacing others. Replacement tax liabilities are unknown. The third numeric column excludes
+other deductions and transfers. These are scenarios, independent of Tables~1--4.}
+
+If losses select particular workers within an employer group, the table ceases to bound
+their effects. With only nonnegative amounts and fixed totals, even a small mixed
+subset can carry almost none or almost all of both groups' pay. Jobs also cannot
+be mapped one for one to workers or households. Neither the 10\% headcount loss
+nor the assumed replacement rate is an observed consequence of AI.
+
+\newpage
+\section{Which evidence would change the conclusion?}
+\subsection{The strongest alternative is a new market}
+A cheaper foreign input can make entirely new services possible. Goldberg et al.\
+[7] link the introduction of new products by Indian firms to improved access to
+imported intermediates. Amiti and Konings [8] study input tariffs and productivity
+in Indonesian manufacturing. These are precedents for mechanisms missing from a
+fixed service bundle. Neither setting identifies the elasticity, displacement or
+ownership terms for a modern AI subscription. The WTO's scenario comparison
+[9, Figure~B.7] asks about economy-wide real GDP, including for importers of AI.
+The variable here is nominal value added retained in a selected export flow.
+
+The shocks were chosen to expose sign reversals. A 3\% autonomous sales increase
+already overturns the additive-cost loss under the imposed response. Alternatively, contracts between affiliates may follow a cost-plus
+formula [6, n.~27]. A decline in local costs can then cut reported export revenue
+without any matching change in services delivered. The volume response in
+equation~\eqref{eq:roots} would require separate evidence in that population.
+
+\subsection{A measurement sequence that can reject the model}
+\begin{enumerate}
+\item Before adoption record service quality, delivery time, existing foreign content,
+buyer destinations and common ownership. Trace the suppliers behind contracts.
+The cancellation of one foreign invoice can remove domestic content as well.
+\item Observe matched prices and completed quantities after adoption. With measured
+$q$, the calculation of $u^*$ requires no fitted elasticity. If both net foreign
+content and domestic receipts are observed, test the closure in
+equation~\eqref{eq:closure}. Large discrepancies can reveal missing inputs or a
+changed product mix. Estimate autonomous demand separately using comparable
+unaffected customers only if their demand trends support the comparison.
+\item Reconcile ownership, margins, retained profits and tax records before using
+equation~\eqref{eq:res}. OECD Analytical AMNE reports 41 industries through 2023 and
+classifies enterprises by control [10]. Assigning a foreign-controlled firm's entire
+value added to foreign investors would also assign them local payroll.
+\end{enumerate}
+Early adoption can follow anticipated orders. Buyer automation can jointly raise
+supplier adoption and lower demand. Conditioning on realized prices, volumes or
+retained buyers would select on part of those responses. The exercise offers no
+independent variation that resolves these problems. It studies a single transition,
+so it cannot establish how the speed of adoption affects adjustment.
+
+\subsection{When a positive aggregate is enough to compensate losses}
+Let $c_i$ be spending needed to maintain household $i$'s initial utility at new prices
+and $x_i$ its available cash. Unrestricted balanced transfers can restore every household
+to or above its benchmark if and only if $\sum_i(x_i-c_i)\geq0$. Sum the
+constraints for necessity. For sufficiency use positive surpluses to cover each deficit.
+If transfers are restricted to separate groups, each group must pass this test. Thus
+a surplus of two in one group cannot cover a deficit of one in another without a
+transfer channel. With complete household payout, fixed consumption prices, no other income
+changes and frictionless transfers, this test reduces to $\Delta Y\geq0$.
+
+\newpage
+\appendix
+\section{Joint bounds for a shock to one destination}
+\label{sec:joint}
+We prove T2-C for full substitution. Let $I$ be the selected industries of one country.
+Write $B_i=pX_i-F_i$, $B=\sum_iB_i$, $X_I=\sum_iX_i$, $Q=p^{-e}$ and
+$M=QB-\sum_i D_i$. The destination total $S$ is known. Feasibility requires
+\[
+0\leq a_i\leq X_i,\qquad
+ \max(0,S+X_I-100)\leq \sum_i a_i\leq S.
+\]
+All displayed cases satisfy $S+X_I\leq100$. The remaining sectors can supply all US
+orders. Thus the upper endpoint of the selected change is $M$.
+
+\subsection{Uniform input mix within an industry}
+If foreign content per export unit is independent of destination, the selected change
+is $M-\delta Q\sum_i (B_i/X_i)a_i$. Allocate the available US orders to the largest
+$B_i/X_i$ until that sector is full, then continue down the ranking. If a lower-rate
+sector has positive allocation while a higher-rate sector has unused capacity, a small
+transfer raises the objective being subtracted. This proves the minimum. Both
+endpoints can be attained. The remaining US orders fit in unselected industries.
+The feasible set is convex, so interpolation gives all values in between.
+
+For Israel $B_1=18.71$, $B_2=11.38$ and $M=1.44183$. The adverse allocation has
+$(a_1,a_2)=(22.9,0.4)$. Its lower endpoint is
+\[
+ M-0.20 Q\big[18.71+0.4(11.38/14.2)\big]=-3.01594 .
+\]
+At all 32 joint input corners, recomputing the allocation gives lower endpoints
+between $-3.0533$ and $-2.9771$. These are corner diagnostics for a nonlinear
+allocation, with no claim that they exhaust uncertainty.
+
+\subsection{Destination-specific foreign content}
+Allow the old foreign amount in US orders, $f_i$, to vary. Since each destination
+can retire $z$ per unit, $f_i\geq za_i$ and $F_i-f_i\geq z(X_i-a_i)$. Require positive
+post-change domestic value whenever sales are positive. Then the domestic
+contribution exposed to US orders satisfies
+\[
+ \sum_i(pa_i-f_i)\leq\min\{B,(p-z)S\}.
+\]
+For India and Costa Rica, all selected output can go to the United States. This
+attains $B$. For Israel choose $a_i=SB_i/B$ and $f_i=za_i$. Since
+$S<B/(p-z)$, the rest of each industry retains positive domestic content,
+$B_i-(p-z)a_i>0$. It also has enough old foreign content to retire $z$ per unit
+because $F_i\geq zX_i$. This construction attains $(p-z)S$. Thus for the displayed
+Israeli inputs the minimum becomes $M-0.20Q(0.85)(23.3)=-3.19735$.
+The proof concerns these cases. Other margins may require nonzero US exposure
+or admit only a limiting allocation.
+
+\newpage
+\section{What can be checked across releases?}
+\label{sec:revision}
+\subsection{Same-year evidence at the national level}
+The November notes retain 2022 \emph{national} foreign content in Annex Table~1.
+This permits a conditional same-year check against the indexed February figures.
+Denote the three displayed levels by $A,B,C$. The difference $C-A$ decomposes into
+$B-A$ across releases and $C-B$ across years within the newer release.
+
+\smalltable{Table 7 \quad National foreign value added embodied in gross exports, current USD million}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & February cache &\multicolumn{2}{c}{November notes} & Same 2022 & Within November\\
+\cmidrule(lr){3-4}
+Economy & 2022 ($A$) & 2022 ($B$) & 2024 ($C$) & $B-A$ & $C-B$ \\
+\midrule
+India&187,917.6&189,999.7&178,468.8&$+2,082.1$&$-11,530.9$\\
+Israel&28,551.9&28,420.2&24,117.6&$-131.7$&$-4,302.6$\\
+Costa Rica&5,631.1&5,627.5&6,168.9&$-3.6$&$+541.4$\\
+\bottomrule
+\end{tabular*}
+\minor{T2-F. OECD [1--3], page 5, Annex Table 1, own-country rows. The first and fourth numeric
+columns depend on unarchived excerpts. Neither the denominators nor the sector allocations in
+Table~1 can be recovered from these national amounts.}
+
+The same-year difference for India has the opposite sign from the within-release
+movement. This is a warning against attributing differences across note dates to firm
+behavior. We cannot identify same-year industry revisions, price or exchange-rate
+contributions, or AI procurement from these levels.
+
+\subsection{The payroll check has its own unit problem}
+Diagram~19 [6, p.~30] captions its series in billions of shekels but its 2020 labels
+are 12,197.3 and 7,428.5. Reading those numbers as \emph{millions} reconciles them
+with the adjacent annual billions after rounding. This interpretation is ours.
+The products in Table~5 still differ by $+5.572$ and $-25.748$ million. At the
+printed monthly taxes, the detailed labels imply 186.915 and 68.237 thousand jobs,
+within half a thousand of the diagram counts. This establishes compatibility with
+rounding, not the true unrounded headcounts. The number of firms differs between
+the text and Diagram~15. No firm count enters the calculations.
+
+\subsection{Mapping an exporter with no legacy imports}
+For a manual exporter with unit labor cost one and markup $m$, let automated cost
+be $c=\ell+w<1$ with domestic labor $\ell$ and foreign fee $w$. Put $D=X=1+m$,
+$F=0$, $p=c$, $z=w/X$ and $u=0$. Then $D'=q(\ell+mc)$. If nonresidents own
+fraction $\beta$ of \emph{profits}, set $b_0=\beta m/X$ and $b_1=\beta mc/(\ell+mc)$.
+With upstream resident equity $f$ and margin $s$, set $r_A=fs$. Equation~\eqref{eq:res}
+gives $q[\ell+(1-\beta)mc+fsw]-[1+(1-\beta)m]$. This recovers the series'
+synthetic T1 case and shows why a constant profit share need not imply constant
+claims on total domestic value added.
+
+\newpage
+\section{Sources, verification and scope}
+\small
+\record{[1--3]}{OECD (2026), \emph{Trade in Value Added} country notes for
+\href{https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/trade-in-value-added-country-notes_b71e7fb9/india_af59602f/d9085309-en.pdf}{India},
+\href{https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/trade-in-value-added-country-notes_b71e7fb9/israel_19b2d8e1/e4291e28-en.pdf}{Israel} and
+\href{https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/trade-in-value-added-country-notes_b71e7fb9/costa-rica_12bc4b43/a52f5a90-en.pdf}{Costa Rica}.
+November 2026 PDFs, pp.~1--2, 4--6. Read Figure~3c prose and caption, Figure~6 gross
+destinations and Annex Table~1. February 2026 records for pp.~1--2 and 5 were available
+only as search-index extracts at the same URLs. The links can change.}
+\record{[4]}{OECD (2025), \href{https://stats.oecd.org/wbos/fileview2.aspx?IDFile=2143f34e-6feb-41a9-abaf-cb52132608c4}{\emph{Guide to OECD Trade in Value Added (TiVA) Indicators}},
+September 2025 edition, pp.~20, 25 and 46. The relevant contributions are
+\datafile{EXGR_TDVAIND} and \datafile{EXGR_TFVAIND}. See also the
+\href{https://www.oecd.org/en/topics/sub-issues/trade-in-value-added.html}{current TiVA description}.}
+\record{[5]}{OECD (2026), \href{https://www.oecd.org/en/publications/trends-in-global-value-chains_8217c2ff-en/full-report/component-10.html}{\emph{Trends in Global Value Chains}, Annex A}.
+Projection method, products supported and preliminary status. Compare the
+\href{https://www.oecd.org/en/data/datasets/inter-country-input-output-tables.html}{regular and extended ICIO release notes}.}
+\record{[6]}{Israel Innovation Authority and Chief Economist Division (2024),
+\href{https://innovationisrael.org.il/en/wp-content/uploads/sites/3/2024/08/Report-High-Tech-contribution-to-state-revenues-1.pdf}{\emph{High-Tech Sector's Contribution to State Revenues from Individuals and Companies}}.
+Tabulations of Tax Authority data, pp.~28--30, Diagrams~15--19 and notes~26--27.}
+\record{[7]}{Goldberg, P.~K., A.~K. Khandelwal, N. Pavcnik and P. Topalova (2010),
+\href{https://doi.org/10.1162/qjec.2010.125.4.1727}{Imported Intermediate Inputs and Domestic Product Growth.
+Evidence from India.} \emph{Quarterly Journal of Economics} 125, 1727--1767. Publisher abstract.}
+\record{[8]}{Amiti, M. and J. Konings (2007),
+\href{https://doi.org/10.1257/aer.97.5.1611}{Trade Liberalization, Intermediate Inputs, and Productivity.
+Evidence from Indonesia.} \emph{American Economic Review} 97, 1611--1638.
+Author manuscript, abstract and introduction.}
+\record{[9]}{World Trade Organization (2025),
+\href{https://www.wto.org/english/res_e/booksp_e/wtr25_ch2_e.pdf}{\emph{World Trade Report 2025}},
+chapter B, PDF pp.~15--16, Figure~B.7 and accompanying text.}
+\record{[10]}{OECD (2026),
+\href{https://www.oecd.org/en/data/datasets/global-value-chain-data-across-trade-multinationals-and-services.html}{\emph{Global value chain data across trade, multinationals and services}},
+PYP ICIO and Analytical AMNE coverage. All web checks dated 14 December 2026.}
+
+\subsection*{Verification map}
+\record{T2-A and T2-B}{Figure 1 reads \datafile{thresholds.csv}. The national-exposure inputs are
+\datafile{current.csv} and \datafile{inputs.csv}. Recompute Table~2 from
+\datafile{current_scenarios.csv}. Earlier sensitivities remain in \datafile{scenario.csv}.}
+\record{T2-C and T2-D}{Use \datafile{margins.csv}, \datafile{sector_orders.csv} and
+\datafile{buyer_bounds.csv} for Table~3 and Appendix~A. Use \datafile{thresholds.csv} for Table~4.}
+\record{T2-E and T2-F}{Tables~5--6 use \datafile{jobs.csv}, \datafile{salary_checks.csv},
+\datafile{reconciliation.csv} and \datafile{incidence.csv}. Table~7 uses \datafile{margins.csv} and
+\datafile{vintages.csv}.}
+\record{Limits}{The calculations are deterministic. The display ranges vary each printed share by
+half the last shown unit, including $\pm0.5$ for Israel's 21. They omit sampling, projection,
+classification and model uncertainty. No probability distribution, external replication,
+human review or causal validation is claimed. See the accompanying design, amendment,
+source log and replication commands.}
+\end{document}

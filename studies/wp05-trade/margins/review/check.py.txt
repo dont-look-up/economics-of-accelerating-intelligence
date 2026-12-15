@@ -1,0 +1,117 @@
+"""Referee verification of F2 and T2. Do not import study code."""
+from decimal import Decimal as D, getcontext
+from itertools import product, permutations
+from pathlib import Path
+import csv
+getcontext().prec=40
+BASE=Path(__file__).resolve().parent.parent
+
+def read(path):
+    with (BASE/path).open() as fp:
+        return list(csv.DictReader(fp))
+
+def close(a,b):
+    if abs(D(a)-D(b))>D("0.000000000501"):
+        raise ValueError((a,b))
+
+def income():
+    wage=[D(v)/100 for v in (8,13,19,25,35)]
+    assignments=list(permutations(range(5)))
+    rows=read('research-income/synthetic_income.csv')
+    assert len(rows)==54
+    counter=ties=positive=negative=ambiguous=0
+    for r in rows:
+        m,e,l,b=[D(r[k]) for k in ('markup','elasticity','payout','budget')]
+        prices=m*D('.55')
+        scale=prices**(-e-b)
+        margin=prices-D('.55')
+        group=[D('.004')*(a+l*d) for a,d in zip([0,0,3,7,90],[0,5,15,30,50])]
+        cash0=D('.8')+D('.2')*sum(group)
+        cash1=D('.42')+margin*sum(group)
+        q=prices**(-e)
+        gni=D('.42')+margin*D('.8')
+        for field,v in [('real_gdp_pct',q*D('.87')),('nominal_gni_pct',q*gni/D('.96')),
+                        ('real_cash_pct',scale*cash1/cash0),('wage_real_pct',scale*D('.42')/D('.8'))]:
+            close(r[field],100*(v-1))
+        assert prices>=b*cash1
+        close((prices-b*cash1)-(D('.13')+(1-b)*cash1)-D('.2')*margin,
+              D('.40')*(1-l)*margin)
+        results=[]
+        for a in assignments+[None]:
+            port=[group[t] for t in a] if a else [sum(group)/5]*5
+            v0=[D('.8')*w+D('.2')*g for w,g in zip(wage,port)]
+            v1=[scale*(D('.42')*w+margin*g) for w,g in zip(wage,port)]
+            close(sum(v1),scale*cash1)
+            close(sum(v0),cash0)
+            ties+=v0.count(min(v0))>1
+            j=v0.index(min(v0))
+            results.append((100*(sorted(v1)[2]/sorted(v0)[2]-1),100*(min(v1)/min(v0)-1),
+                            100*(v1[j]/v0[j]-1),sum(y<x for x,y in zip(v0,v1))))
+        for field,values in zip(('median','bottom','initial_low','losses'),zip(*results)):
+            s=values[:-1]
+            for key,number in zip(('min','max','sorted','reverse','equal'),(min(s),max(s),s[0],s[-1],values[-1])):
+                close(r[field+'_'+key],number)
+        for k,side in [('low','min'),('high','max')]:
+            idx=assignments.index(tuple(int(i)-1 for i in r['witness_'+k]))
+            close(results[idx][0],r['median_'+side])
+        lo,hi=D(r['median_min']),D(r['median_max'])
+        positive+=lo>0
+        negative+=hi<0
+        ambiguous+=lo<=0<=hi
+        counter+=(D(r['real_gdp_pct'])>0 and hi<0)
+    print('F2: rows, ties for initial minimum, always +, always -, straddling, real GDP up with strictly negative maximum median',len(rows),ties,positive,negative,ambiguous,counter)
+    rates=[34,78,95]
+    vals=[D('81.5'),D('217.4'),D('2138.2')]
+    wc=[D('.5'),D('.4'),D('.1')]
+    totals=[w*v*f/100 for w,v,f in zip(wc,vals,rates)]
+    print('stock sums and portions',sum(totals),[float(v/sum(totals)) for v in totals])
+    print('aggregate HFCS excluded if each income bin has 10% exposed, pp:',sum(D(w)*max(0,D('10')-D(h))/100 for w,h in zip([20,20,20,20,10,10],['3','4.2','8','13.8','19.2','31.7'])))
+
+def trade():
+    old=[('IND','computer','16.6','1.5'),('ISR','computer','19.7','1.8'),('ISR','professional','11.6','1.4'),('CRI','professional','11.8','1.2')]
+    current=[('IND','computer','18.7','1.2'),('ISR','computer','21','1.9'),('ISR','professional','12.8','1.4'),('CRI','professional','13.7','1.2')]
+    records=read('research-trade/scenario.csv')
+    assert len(records)==16
+    p=D('.9')
+    z=D('.05')
+    for vintage,rows in [('2022',old),('2024',current)]:
+        for country,sector,h,j in rows:
+            d,f=D(h),D(j)
+            x=d+f
+            def change(d,f,u,k=1):
+                return (d-(1-p+z*(1-u))*(d+f))*k/p**D('1.5')-d
+            half=D('.5') if h=='21' else D('.05')
+            corners=[(d+i*half,f+j*D('.05')) for i,j in product((-1,1),repeat=2)]
+            assert all(y>z*(x+y) for x,y in corners)
+            threshold=lambda x,y:-change(x,y,0)/(change(x,y,1)-change(x,y,0))
+            limits=[threshold(*v) for v in corners]
+            print(vintage,country,sector,*(f'{v:.6f}' for v in (change(d,f,0),change(d,f,1),threshold(d,f),min(limits),max(limits))))
+            if vintage!='2022': continue
+            for u,k in product([0,1],[D('.8'),D(1)]):
+                r,=[r for r in records if r['country']==country and r['sector']==sector and D(r['u'])==u and D(r['k'])==k]
+                q=k/p**D('1.5')
+                delta=change(d,f,u,k)
+                du=change(d,f,1,k)-change(d,f,0,k)
+                lo=[change(a,b,u,k) for a,b in corners]
+                for col,v in [('quantity',q),('delta',delta),('domestic_after',d+delta),('foreign_legacy',q*f-u*du),
+                              ('foreign_ai',du),('embedded_foreign_pct',100*f/x),('break_u',u-delta/du),
+                              ('break_k',d*k/(delta+d)),('break_r_if_b0',-delta/du),
+                              ('break_r_if_b20',-D('.8')*delta/du),('min_delta',min(lo)),('max_delta',max(lo))]:
+                    close(r[col],v)
+    print('T2 all 16 trade rows verified')
+    l,h=D(187),D(68)
+    wages=l*25042+h*33885
+    tax=l*5438+h*9072
+    print('salary share, tax share, annual taxes, NIS bn',h*33885/wages,h*9072/tax,l*5438*12/10**6,h*9072*12/10**6)
+    for r in read('research-trade/incidence.csv'):
+        f=D(r['foreign_lost_thousands'])
+        local=(l+h)/10-f
+        lost=local*25042+f*33885
+        foregone=local*5438+f*9072
+        close(r['wage_bill_loss_share'],lost/wages)
+        close(r['tax_loss_share'],foregone/tax)
+        close(r['net_pay_loss_share'],(lost-foregone)/(wages-tax))
+        close(r['residual_if_80pct_replaced'],lost/(5*wages))
+if __name__=='__main__':
+    income()
+    trade()

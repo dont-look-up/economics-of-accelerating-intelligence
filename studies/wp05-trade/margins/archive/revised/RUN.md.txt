@@ -1,0 +1,12 @@
+# T2.1 local verification
+
+14 December 2026 UTC. Standard-library Python 3.14.1, pdfLaTeX from TeX Live 2022 and the shared v02 preamble. Analysis uses no randomness, fitted model, proprietary software, network connection or private inputs. The local working package has no separate source or protocol commit. Its checksums identify the exact local version. A later series integration commit must be recorded separately.
+
+Use the five commands in README.md, and repeat the first four after any regeneration. Eight derived CSV files, 13 tests and 691 Decimal checks passed locally. Two TeX passes produced ten pages including the figure and supplements. Local rendering checked all ten pages. No unresolved cross-references or overflow warnings in the accepted build. An initial layout check detected overfull paragraphs from indented full-width tables. Removing the indentation and shortening a caption resolved this without changing numerical content.
+
+Numerical analysis is deterministic. The earlier independent referee's legacy arithmetic and hashes were checked again. Source document hashes could not be obtained and must not be conflated with the local manifest. The common preamble and generated PDF are not included in the portable source checksums. Independent source recovery, remote deployment and post-publication checks are outside this verification.
+
+A fresh source-directory replay under build regenerated all eight CSV files and matched every source and output digest. A copy of the shared preamble was supplied locally. The two PDFs matched byte for byte. The elapsed times in that replay were 0.12 s for regeneration, 0.16 s for tests, 0.04 s for the Decimal audit and 2.22 s for the two-pass manuscript build. These timings describe one local execution.
+
+- Preamble SHA256 5ff499d2e227245a240f3bdf8cf625b71f6f8377a371f36d1ce57414e50350b3
+- Local PDF SHA256 9d01b1bb1e5be5924baa32cc283dd40b8536f550a6f2fc4f9d543305ec874e7a

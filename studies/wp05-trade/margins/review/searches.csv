@@ -1,0 +1,22 @@
+id,date_utc,literal_query,budget_tokens,results_with_URL
+ttq1,2026-12-15,site:data-explorer.oecd.org Trade in value added 2026 gross exports partner 2024 industry OECD EXGR India US J62_63,2900,10
+ttq2,2026-12-15,site:oecd.org 2026 TiVA Trade in Value Added Gross exports partner industry EXGR_MN EXGR India US 2024 computer information industry November 2026 latest ICIO revised nowcast 2024,2900,10
+ttq3,2026-12-15,site:oecd.org '2026 edition' 'TiVA' OECD Guide bilateral 2024 projected preliminary 2024 2026 ICIO 2026 note source industry 84 economies,2900,10
+ttq4,2026-12-15,site:oecd.org data SDMX Trade in Value added DSD_TIVA_MAINLV 2026 partner EXGR bilateral industry exports,2900,10
+ttq5,2026-12-15,site:oecd.org November 2026 Trade in Value Added India computer and information 18.7 1.2 2024 21.2 United States exports destination OECD 2026,2900,10
+ttq6,2026-12-15,site:oecd.org India Israel Costa Rica 2022 2025 TiVA country notes February 2026 16.6 1.5 19.7 11.8 Computer and information professional and scientific,2900,10
+ttq7,2026-12-15,"site:oecd.org ""February 2026"" ""India"" ""16.6%"" ""1.5%"" ""Computer and information"" ""2022"" TiVA",3100,1
+ttq8,2026-12-15,"site:oecd.org ""February 2026"" ""Israel"" ""19.7%"" ""1.8%"" ""11.6%"" ""Computer and information"" ""2022"" TiVA",3100,1
+ttq9,2026-12-15,"site:oecd.org ""February 2026"" ""Costa Rica"" ""11.8%"" ""1.2%"" ""Professional and scientific"" ""2022"" TiVA",3100,1
+ttq10,2026-12-15,"site:oecd.org ""February 2026"" TiVA ""IND"" ""187,917.6"" foreign value added gross exports Annex 1",3100,1
+ttq11,2026-12-15,"site:oecd.org ""February 2026"" TiVA ""ISR"" ""28,551.9"" foreign value added gross exports Annex 1",3100,1
+ttq12,2026-12-15,"site:oecd.org ""February 2026"" TiVA ""CRI"" ""5,631.1"" foreign value added gross exports Annex 1",3100,1
+ttq13,2026-12-15,site:sdmx.oecd.org DSD_TIVA_MAINLV or DSD_TIVA_EXGRVA 1.2 IND EXGR J62_63 USA 2024,3100,6
+ttq14,2026-12-15,"site:data-explorer.oecd.org ""2026"" ""India"" ""United States"" ""Computer"" ""EXGR"" J62_63 TiVA bilateral industry 2024",3100,0
+ttq15,2026-12-15,"site:oecd.org ""ICIO"" ""projection"" ""2024"" ""November 2026"" estimates ICIO global value chains TiVA core extended 83 countries",3100,3
+ttq16,2026-12-15,site:rbi.org.in survey computer software information services exports 2025-26 September 2026 mode 1 numbers UK destinations computer services India 2026,3100,10
+ttq17,2026-12-15,"site:academic.oup.com ""Imported Intermediate Inputs"" ""Domestic Product Growth"" Indian firms new products 2010",2200,10
+ttq18,2026-12-15,"site:oecd.org data terms attribution ""sublicensees"" data §3 OECD terms and conditions",2200,0
+ttq19,2026-12-15,"site:innovationisrael.org.il 2020 average high tech foreign tax payment salary 7,428.5 12,197.3 local companies 25,042 Diagram 19 high-tech revenues",2200,10
+ttq20,2026-12-15,"site:wto.org """" 2025 World Trade Report AI Section B figure B.7 AI importer AI exporter scenarios B7 real GDP",2200,10
+ttq21,2026-12-15,site:rbi.org.in 2026 Indian software services survey FAQs April March ITES related party bills counterparties invoices,2200,10

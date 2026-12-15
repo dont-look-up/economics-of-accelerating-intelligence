@@ -1,0 +1,7 @@
+purpose,status,URL
+metadata,no web access,https://sdmx.oecd.org/public/rest/dataflow/OECD.STI.PIE/DSD_TIVA_MAINLV@DF_MAINLV/1.2?references=all
+metadata,no web access,https://sdmx.oecd.org/public/rest/dataflow/OECD.STI.PIE/DSD_TIVA_MAINLV@DF_MAINLV/1.2
+metadata,no web access,https://sdmx.oecd.org/public/rest/datastructure/OECD.STI.PIE/DSD_TIVA_MAINLV/1.2
+exploratory keys,no web access,"https://sdmx.oecd.org/public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.2/IND.USA.J62_63.EXGR?startPeriod=2024&endPeriod=2024&format=csvfile"
+exploratory keys,no web access or DNS,"https://sdmx.oecd.org/public/rest/data/OECD.STI.PIE,DSD_TIVA_MAINLV@DF_MAINLV,1.2/EXGR.IND.J62_63.USA..A?startPeriod=2024&endPeriod=2024&format=csvfile"
+exploratory keys,no web access,https://data-explorer.oecd.org/vis?df%5Bag%5D=OECD.STI.PIE&df%5Bds%5D=dsDisseminateFinalDMZ&df%5Bid%5D=DSD_TIVA_MAINLV%40DF_MAINLV&df%5Bvs%5D=1.2&dq=EXGR.IND.J62_63.USA..A&pd=2024%2C2024

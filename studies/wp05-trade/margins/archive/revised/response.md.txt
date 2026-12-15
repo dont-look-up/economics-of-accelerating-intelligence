@@ -1,0 +1,22 @@
+# T2.1 · Internal review and response record
+
+14 December 2026. The earlier cross-study reviewer saw T2's inputs, code, design, manuscript and source ledger before independently checking its arithmetic. It also examined WP04 F2. This response covers T2 only. The reviewer and revision agent used overlapping source access and AI infrastructure. This is internal computational scrutiny. No external review, human validation or new administrative data.
+
+|Issue|Disposition|Evidence and remaining limitation|
+|---|---|---|
+|T2-1, mutable country-note URLs|Corrected|All three direct PDFs refer to November 2026 and 2024. Indexed February pages reproduce all four 2022 pairs. No February document was recovered. The original claim of archived PDFs is withdrawn. The 2022 grid is retained only for sensitivity.|
+|T2-1, projection lineage|Qualified after additional source checks|The projection warning is material. OECD Annex A explicitly covers an extension supporting PYP ICIO, AMNE and TiVA-MoS. The November core TiVA coverage differs. No precise transfer of projection status was verified. Treat the estimates as provisional.|
+|T2-1, attribution of differences|Partly resolved|Table 7 holds the year fixed for national amounts and the new release fixed for a time comparison. The old side is search-only. This cannot identify same-year revisions to any sector threshold.|
+|T2-1, uneven precision|Corrected|Israel's 21 is varied by 0.5. Other D and F entries vary by 0.05. The two older computer-sector threshold ranges overlap. The sign of the November Indian return-cap comparison straddles zero. These are display sensitivities.|
+|T2-2, root derivation and domain|Passed|The slope with respect to g changes sign at q=1. Exclude infeasible offsets and nonpositive domestic unit value. At zero demand or zero new charge the root is undefined. Negative or greater-than-one roots remain in the output.|
+|T2-2, foreign invoice versus value added|Corrected|Retirement refers to foreign content only. Partial domestic content, repeat crossings, value added in foreign final demand and aggregate national income are explicitly separated.|
+|T2-2, receipts and household access|Extended|Equation 3 closes receipts by residency. Section 4 shows why retiring claims on old suppliers can hurt residents. Section 6 distinguishes transferable gains from nontransferable surpluses. Appendix B maps profit shares into changing claims on total domestic content.|
+|T2-2, tax report and exchangeability|Extended|Table 5 reconstructs annual totals. Diagram 19's caption and scale conflict. Appendix B discloses the conditional reading, raw differences and implied headcounts. The company-count disagreement remains. Note 26 on control and note 27 on intragroup pricing preclude a direct mapping. The job-loss bounds require group-mean losses.|
+|Additional US-only shock|Checked internally|The joint bound prevents inconsistent simultaneous assignment of Israel's US sales. Decimal vertex enumeration reproduces the uniform bounds and feasible allocations witness the flexible case. The shock and common price response are synthetic.|
+|Rights, archival hashes and validation|Open|PDF bytes were unavailable for stable remote-document hashing. No paid, confidential or micro-level source is included. Current PDFs were read via their web text. Check licences, archive authorized versions and independently re-extract before a definitive release.|
+
+## Numerical record
+
+The earlier reviewer's Decimal check for the 16 February rows still passes after revision. Both the 16-row file and the original payroll file retain their original hashes. The revised 2024 equality roots match the earlier referee's reported 0.252603, 0.318877, 0.364552 and 0.311765 after rounding to six decimals. No original signed discrepancy in arithmetic was found.
+
+The revision agent was a Codex GPT-6 session. The earlier review report did not record a more specific reviewer build. The new second implementation uses the same transcriptions, scenario parameters and mathematical definitions. The joint US application is related to the series' destination-allocation work in T3. This application concerns two exporting sectors in one country and the possible variation of foreign content by buyer. It supplies neither an independent estimate of behavioral coefficients nor a second observation of Indian software income. Only cross-study discussion of the mechanism is appropriate.

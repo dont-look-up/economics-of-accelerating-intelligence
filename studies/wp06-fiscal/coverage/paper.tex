@@ -1,0 +1,246 @@
+\documentclass[11pt,a4paper]{article}
+\input{../../../publications/v02/preamble.tex}
+\hypersetup{pdftitle={Who can be paid after a job disappears?},pdfsubject={WP06 and WP08. Coverage, payment timing and fiscal limits}}
+\paperhead{WP06 / WP08}{Coverage, payment timing and fiscal limits}
+\captionsetup{hypcap=false}
+\begin{document}
+\opening{WP06 / WP08}{Who can be paid after a job disappears?}{Benefit counts, informal employment and the first month of support}{\draftdate}
+
+\noindent A ministry has one month to replace lost earnings. Can counts of benefits and formal jobs tell it how many newly displaced workers it could pay? Two calculations show which missing observations could reverse a decision.
+
+\statement{Main result}{If recipients and unemployed people are counted together, a group comprising one tenth of the unemployment stock must be at least 96\% uncovered in Southern Asia and 59\% in sub-Saharan Africa at the displayed ratios. Identical stocks can coexist with first-month receipt of zero or 100\%. In a separate budget exercise, one channel pays fewer people yet replaces more income.}
+
+\section{Which population enters each calculation?}
+
+\noindent The first ratio measures unemployment cash benefit recipients per hundred unemployed people, including those in long spells. The next two measure informal employment among employed people in the same year across publications. The first experiment allocates recipients within a stock. The second fixes the number of job losses and changes who loses a job. The populations are never joined.
+
+\begin{center}
+\captionof{table}{Two published margins and one check on revisions. All entries are percentages.}
+\small
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+& Benefit ratio & \multicolumn{2}{c}{Informal share, 2024}\\
+\cmidrule(l){3-4}
+ILO geography & 2023 [U] & 2025 brief [I] & 2026 report [V]\\
+\midrule
+Southern Asia&0.4&86.6&85.5\\
+Sub-Saharan Africa&4.1&86.3&88.6\\
+Latin America and the Caribbean&10.0&51.7&51.2\\
+Northern America&50.1&8.7&8.0\\
+Northern, Southern and Western Europe&70.3&8.6&3.7\\
+\midrule
+World, overlapping diagnostic&16.7&57.8&$57.79^{*}$\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\minor{$^{*}$Own calculation from five broad regions. The 2025 brief anchors this exercise. The 2026 report enters only the revision check. Sources appear on the final page.}
+
+\noindent The five broad subregions were selected to span different employment settings. Together they account for about 55.6\% of 2024 employment in the later tables. Their selection cannot support a world prediction. In particular, a regional estimate cannot describe an individual country's eligibility rules.
+
+Neither margin measures AI adoption or its effect on jobs. Disproportionate losses among formal workers could make formal insurance effective even where most jobs are informal. How much selection would that require?
+
+\minor{\statusline}
+
+\clearpage
+\section{How many people in a group must be missed?}
+
+\noindent Suppose a common unemployment stock has mass one. A target group occupies share $a>0$. Let $r$ denote the published ratio and $b$ the share of distinct people in this stock receiving a benefit on the same clock. Start with $b=r$. If $j$ is the mass both in the group and paid, the four cells are $j,a-j,b-j,1-a-b+j$. Their non-negativity gives
+\begin{equation}
+ \max(0,1-b/a)\ \leq\ M=1-j/a\ \leq\ \min(1,(1-b)/a).
+ \label{eq:stock}
+\end{equation}
+Every point in this interval fills the four cells. The bounds are therefore sharp given only those margins and divisible masses. Eligibility rules or known country totals for the group could narrow them. At least half must be missed exactly when $b\leq a/2$. If $a\leq b$, even perfect coverage of a small group is consistent with the data.
+
+\begin{center}
+\captionof{table}{Minimum missed share of the target group (\%). Each upper bound here is 100\%.}
+\small
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Aligned counts, $b=r$} & $b=.8r$ \\
+\cmidrule(lr){2-4}
+Group's share of the stock & 5\% & 10\% & 25\% & 10\%\\
+\midrule
+Southern Asia &92&96&98.4&96.8\\
+Sub-Saharan Africa &18&59&83.6&67.2\\
+Latin America and the Caribbean &0&0&60&20\\
+Northern America &0&0&0&0\\
+Northern, Southern and Western Europe &0&0&0&0\\
+World &0&0&33.2&0\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent At $a=.10$, allowing each displayed rate to vary by 0.05 percentage points lowers the first two guarantees to 95.5\% and 58.5\%. These are display limits. They exclude survey and modelling error. A zero lower bound here permits both complete coverage and complete exclusion.
+
+\subsection{Which count is wrong?}
+
+\noindent The last column puts exactly one fifth of the recorded numerator outside the unemployment stock and assumes every in-stock recipient was recorded. If \emph{up to} that much lies outside, $b\in[.8r,r]$ and the lower bound reverts to the aligned column. Incomplete reporting pushes the other way. Use the upper display limit for sub-Saharan Africa, $r=.0415$. If the true count is 20\% above the record, $b=1.2r$ and at least 50.2\% are missed. If the record captures 80\% of the truth, $b=r/.8$ and the guarantee falls to 48.125\%. The distinction decides whether the half-missed test passes. Neither correction is estimated.
+
+\subsection{Why a valid stock still fails the first-month test}
+
+\noindent Ten people enter unemployment every month. Each stays ten months and one in each cohort belongs to the target group. Pay everyone only in month one, or everyone only in month ten. In steady state both rules give 100 unemployed, ten recipients and one paid among ten target members. Both pay 120 distinct people per year. Yet first-month reach is 100\% or zero. Paying one person per cohort throughout the spell keeps the aggregate stock ratio while only one in ten is ever paid. Annual recipients divided by average stock can even exceed one. Such a ratio cannot enter equation~\eqref{eq:stock}.
+
+\clearpage
+\section{How selective would displacement have to be?}
+
+\noindent Start with a fresh unit mass of employed people, each classified by one principal job. Let $f$ be the formal share, one minus the informal share in Table~1. A hypothetical shock displaces a fraction $e\in\{.05,.10,.25\}$ within a month. The fraction $x$ of displaced workers from formal jobs may differ sharply from $f$. Conditional displacement probabilities satisfy
+\[
+ p_F=\frac{ex}{f},\qquad p_I=\frac{e(1-x)}{1-f},\qquad
+ fp_F+(1-f)p_I=e .
+\]
+For $0<f<1$, impose $1/K\leq R=p_F/p_I\leq K$, where $K=1,3,10$. With $T(R)=Rf/(1-f+Rf)$,
+\begin{equation}
+ \max\{0,(e+f-1)/e,T(1/K)\}\leq x\leq\min\{1,f/e,T(K)\}.
+ \label{eq:selection}
+\end{equation}
+The population terms enforce probabilities at most one. The other terms follow because $T$ increases in $R$. Substituting any feasible $x$ into the two probabilities constructs an allocation. Free selection drops both $T$ terms and permits zero risks. Both endpoints increase weakly with $f$, so the two extremes of its rounding interval suffice.
+
+\subsection{Measuring timely payment}
+
+\noindent Suppose a formal channel F can pay 80\% of formally displaced people on time and nobody else. A portable channel P can pay 50\% within \emph{each} status. These rates combine eligibility, application and processing. They are illustrative and require ways to verify losses, including outside payroll for P. Under full awards, reach is $.8x$ versus $.5$. F reaches more exactly when $x>5/8$. The risk ratio needed to attain a target $t$ is
+\begin{equation}
+ R(t)=\frac{t(1-f)}{(1-t)f}.
+ \label{eq:ratio}
+\end{equation}
+
+\begin{center}
+\captionof{table}{Formal reach (\%) and risk ratios for parity, using the 2025 brief and $e=.10$.}
+\small
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+&Free reach&$K=3$ reach&$R(5/8)$&$R(5/12)$\\
+\midrule
+Southern Asia&0--80&3.9--25.4&10.77&4.62\\
+Sub-Saharan Africa&0--80&4.0--25.8&10.50&4.50\\
+Latin America and the Caribbean&0--80&19.0--59.0&1.78&0.76\\
+Northern America&10.4--80&62.2--77.5&0.16&0.07\\
+Northern, Southern and Western Europe&11.2--80&62.4--77.6&0.16&0.07\\
+World&0--80&15.7--54.9&2.28&0.98\\
+\bottomrule
+\end{tabularx}
+\end{center}
+\minor{The last two columns concern headcount and mean relief, respectively. The latter uses the budget on page~\pageref{sec:fund}. A finite ratio alone does not imply feasibility.}
+
+\noindent Equality requires $et\leq f$, $e(1-t)\leq1-f$ and, if imposed, the risk restriction. For example, even arbitrary selection at $e=.25$ gives Southern Asian reach of at most $.8(.134/.25)=.4288$. At $e=.05$ the same formal pool could support $.8$. Under $K=10$ and $e=.10$, the first two places can pass the relief threshold while falling short of headcount parity in the original release.
+
+\clearpage
+\section{Would a different publication change the decision?}
+
+\noindent Hold the reference year, the shock and the delivery assumptions fixed. Replace the 2024 employment shares in the 2025 brief with the 2024 entries in the 2026 report. A near match in the world total conceals cases where even the direction of a comparison becomes sensitive to the source.
+
+\begin{center}
+\captionof{figure}{Who could receive a payment through the formal channel?}
+\input{figure.tex}
+\end{center}
+\minor{Upper line with hollow markers, 2025 brief [I]. Lower line with solid markers, 2026 report [V]. Each interval varies selection under the indicated shock and risk restriction. The dashed line is 50\% portable reach. Cases were chosen after calculation to reveal different constraints. Compare releases within rows. All endpoints are attainable at the displayed inputs. These are scenario ranges.}
+
+\subsection{Three ways a comparison can change}
+
+\record{The informal pool can be too small.}{In Northern, Southern and Western Europe the displayed informal share moves from 8.6\% to 3.7\%. With a 10\% shock, even losing every informal job would leave at least 63\% of the displaced from formal jobs in the second exercise. Minimum formal reach rises from 11.2\% to 50.4\%. At the upper display limit of 3.75\% informal employment, the minimum is exactly 50\%. Strict dominance is fragile.}
+
+\record{The risk restriction can bind.}{For Southern Asia at $e=.10$, headcount parity requires $R=10.77$ in the brief and $9.83$ in the later report. With $K=10$, parity moves from infeasible to feasible. The data give no reason to expect such a ratio.}
+
+\record{The formal pool can be too small.}{For sub-Saharan Africa at $e=.25$, even free selection caps reach at 43.84\% or 36.48\%. This conclusion survives both releases. For Latin America and the Caribbean at $K=3$ and $e=.10$, both releases instead allow either channel to reach more people.}
+
+\subsection{Checking the world denominator}
+
+\noindent The five non-overlapping broad regions in [V] sum to 3,562.4 million employed. Multiplying each total by its own displayed informal share gives 2,058.69 million in aggregate, or 57.789\%. Varying every printed total by 0.05 million and each rate by 0.05 percentage points gives 57.738--57.841\%. The earlier 57.8\% is consistent with that range. The selected subregions sum to 1,980.3 million employed. They overlap the broader totals and never enter this weighted average separately. No source here identifies the reason for a particular revision.
+
+\clearpage
+\section{Can paying fewer people replace more income?}\label{sec:fund}
+
+\noindent Give each displaced person a one-unit shortfall in the first month. A transferred unit costs $h_F=1.05$ through F and $h_P=1.20$ through P, including administration. With full awards, costs per displaced worker are $.84x$ and $.60$. The formal channel costs more for $x>5/7$. A smaller bill could simply mean that more households are left out.
+
+Now cap spending at $C=.40$ per displaced person. Pay every reachable person the same fraction of an award within each channel. With reach $q$ and price $h$ the mean payment is $y=\min(q,C/h)$, and each person reached gets $y/q$ when $q>0$. Mean remaining shortfalls obey
+\begin{align}
+ G_F&=1-\min(.8x,.40/1.05), \nonumber\\
+ G_P&=1-\min(.5,.40/1.20)=2/3 .
+ \label{eq:gap}
+\end{align}
+Since $.40/1.05>1/3$, the formal channel relieves more shortfall for $x>5/12$. In the open interval $(5/12,5/8)$ it simultaneously pays fewer people.
+
+\begin{center}
+\captionof{table}{One hundred initially employed, ten displaced. Equal risks and the 2025 Latin American and Caribbean composition give $x=.483$. The fiscal columns use units of first-month loss.}
+\small
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+Channel&Reach&Per recipient&Transfers&Processing&Levy\\
+\midrule
+Formal&38.64\%&.986&3.8095&.1905&4\\
+Portable&50.00\%&.667&3.3333&.6667&4\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent Fractional headcounts are expectations. The corresponding full awards cost .40572 and .60 per displaced worker. Under the cap, the smaller channel covers 38.095\% of total losses versus 33.333\% for P. More aid per recipient coexists with more people receiving nothing.
+
+\subsection{The counterpart to each payment}
+
+\noindent Assume a contemporaneous levy on unaffected rent recipients outside the cohort. Per initially employed person,
+\[
+ \underbrace{eC}_{\text{levy}}
+ = \underbrace{ey}_{\text{transfers}}
+ + \underbrace{e(h-1)y}_{\text{administration}}
+ + \underbrace{e(C-hy)}_{\text{refund}} .
+\]
+Full awards instead require $ehq$. If domestic taxable rents are $Z$ per initial worker, the gross rate is $eC/Z$. A base below $eC$ cannot finance the levy even at 100\%. Foreign ownership, avoidance or a delayed assessment can leave a first-month cash deficit even if annual receipts suffice. This exercise has no borrowing, reserve draw, endogenous tax base or response to benefits.
+
+\subsection{Three tests that undo the ranking}
+
+\noindent At equal prices a programme with fewer recipients cannot relieve strictly more loss under this rule. In Table~4, raising the cap to $.3864(1.20)=.46368$ ties mean payments. Above it P wins. Alternatively, allocate full units by lottery within the reachable group. Then only a share $y$ is paid, so recipients and aggregate relief move together. Risk aversion, targeting and harms to unpaid households would be needed to rank these choices on welfare.
+
+\clearpage
+\section{What administrative evidence can rule out}
+
+\noindent A payroll entry alone cannot establish a claim or its payment date. The following conditions are examples from government guidance. They illustrate distinct points of failure for an otherwise similar worker. They cannot be applied to a region's entire workforce.
+
+\record{South Africa [ZA].}{UIF guidance asks for contributions and work-seeker registration. An employer termination and a resignation recognized as constructive dismissal illustrate how the reason for exit matters.}
+\record{Brazil [BR].}{For an ordinary first claim after dismissal without just cause, the worker needs qualifying wages in at least 12 of the previous 18 months, unemployment at application and insufficient independent means, among other conditions. Repeat claims differ.}
+\record{Germany [DE].}{The normal rule is 12 insured months within 30 months. Voluntary insurance and exceptions for some short fixed-term employment complicate the link to payroll.}
+\record{India [IN].}{The 2026 extension announcement for Atal Beemit Vyakti Kalyan Yojana (ABVKY) specifies 12 months of immediately preceding insurable employment and at least 78 contribution days in one completed contribution period in the preceding year. Misconduct is among the exclusions. The announcement is used for the extension period only.}
+
+\begin{center}
+\captionof{table}{India, ABVKY. Exact nominal disbursements in the July 2026 release divided by its reported annual beneficiary counts.}
+\small
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Fiscal year & Stated count & Rupees disbursed & Rupees per count\\
+\midrule
+2023--24&688&10,187,728&14,808\\
+2024--25&1,978&27,208,672&13,756\\
+2025--26&1,406&15,220,915&10,826\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\noindent The first two counts match ESIC's \emph{admitted claims} [IN23, IN24]. A unique person or spell cannot be verified from the matching totals. One crore is ten million rupees. The precise 2023--24 total is 1.0187728 crore. The original annual report gives 1.02, while the next report gives 1.01 for the same prior year. The latter falls outside the interval consistent with rounding to the nearest hundredth. Truncation could explain this. The calculation retains the ministry figure. Duration, claimant mix and payment timing can all alter the quotient. No approval denominator, replacement rate or 30-day payment count is present.
+
+\subsection{A challenge to treating narrow insurance as ineffective}
+
+\noindent In Mauritius, Liepmann and Pignatti [MU] match administrative histories to the rotating Continuous Multi-Purpose Household Survey, 2012--18. Their comparison of displaced formal workers with a control group suggests substantial consumption losses as workers move to lower-paid informal jobs. The survey measures household expenditures. The design requires credible counterfactual trends and faces selection into linked data. A distinct regression kink design finds a small, temporary response to benefits in programme exit. This local inference requires smooth counterfactual outcomes. An additional analysis imputes informal employment near the kink.
+
+The authors find gains from more generous benefits under some preferences. The journal version [MJ] is the same research family. Even narrow formal insurance can matter. A new informal job can remove someone from unemployment while leaving a residual income loss. These mechanisms challenge both the unit-loss assumption and the stability of the measured denominator when policy changes.
+
+\clearpage
+\section{What would make the comparison actionable?}
+
+\noindent The unemployment indicator covers cash benefits from multiple types of programmes. Its 2023 regional estimates use modelled unemployed counts from November 2023 and country observations from different years [U, UA]. The 2023 figures may still reflect pandemic measures. In the annex, countries with any observation in 2009--23 cover 97\% of the sub-Saharan unemployed denominator and 99\% worldwide. These availability shares cannot certify distinct people, identical dates, an unchanged definition or a linked sample. A historical manual [H] gives end-period reporting for recurring payments as one convention.
+
+World legal coverage under contributory and tax-financed arrangements concerns 43.0\% and 5.2\% of the labour force [U]. Dividing actual receipt among unemployed people by either would mix populations. Broad social protection indicators also count other transfers or contributors. Household support can cushion a loss without appearing in a worker's unemployment benefit.
+
+\noindent SDG 8.3.1 metadata describe a practical focus on the main job and regional modelling with missing observations. Labour force surveys are the preferred source. A second job can cushion a first loss. The one-job experiment abstracts from this, from household pooling and from workers who anticipate a shock by changing status.
+
+\statement{Decisive measurement}{Recruit a probability sample before job losses, including workers outside payroll. Track exits, hours, earnings, new jobs and inactivity. Link applications, denials, deposit dates and household assistance with consent. Report 30-day receipt among \emph{all} separations and bound missing outcomes by treating them as all paid or all unpaid. Estimate each status group's loss risk from its original population.}
+
+\noindent Recording actual processing costs, tax collection dates and unmet consumption needs would test the funding and welfare assumptions. Identifying AI as the cause would also require counterfactual demand and adoption paths. Neither regional ratio can supply that evidence.
+
+\subsection*{Sources and replication}
+\small
+\record{U, UA}{ILO, \href{https://webapps.ilo.org/static/english/reports/flagship/world_social_protection_report_2024-26/Chapter\%2004.html}{\emph{World Social Protection Report 2024--26}, chapter 4}, legal coverage near Fig.~4.24 and \href{https://webapps.ilo.org/static/english/reports/flagship/world_social_protection_report_2024-26/chapter-04-image26.jpg}{Fig.~4.26}, p.~160, dark bars for 2023. \href{https://webapps.ilo.org/static/english/reports/flagship/world_social_protection_report_2024-26/Annex.html}{Annex 2}, Tables A2.7--8 and indicator definitions. \href{https://unstats.un.org/sdgs/metadata/files/Metadata-01-03-01a.pdf}{UN SDG 1.3.1 metadata}, 2025.}
+\record{H, I}{ILO, \href{https://www.ilo.org/media/111266/download\#page=36}{Social Security Inquiry manual}, 2005, p.~30, \S4.3.1. \href{https://www.ilo.org/sites/default/files/2025-07/09_WSSD_Research_brief_RGB_ENG_web.pdf\#page=3}{\emph{Accelerating the transition to formality for decent work and social justice}}, July 2025, Fig.~1 and p.~8. The cited access date does not identify the exact model vintage.}
+\record{V}{ILO, \href{https://www.ilo.org/sites/default/files/2026-01/9789220430569_WOW-Trends_2026.pdf\#page=45}{\emph{Employment and Social Trends 2026}}, Tables 2.1--2.5, pp.~27, 31, 35, 37--38, 42. November 2025 modelled estimates. \href{https://unstats.un.org/sdgs/metadata/files/Metadata-08-03-01.pdf}{UN SDG 8.3.1 metadata}, pp.~2, 4, on the main job and aggregation.}
+\record{ZA, BR, DE}{\href{https://www.gov.za/services/services-residents/world-work/uif/uif-unemployment-benefits}{South African Government, UIF}, opening guidance. \href{https://www.gov.br/pt-br/temas/perguntas-frequentes-seguro-desemprego}{Governo Federal, Seguro-Desemprego}, FAQ 1. \href{https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/arbeitslosengeld/finanzielle-hilfen/arbeitslosengeld-anspruch-hoehe-dauer}{Bundesagentur f\"ur Arbeit}, Anwartschaftszeit.}
+\record{IN, IN23, IN24}{\href{https://www.pib.gov.in/PressReleasePage.aspx?PRID=2289944}{India, Ministry of Labour and Employment}, 27 July 2026, ABVKY All India table. ESIC annual reports \href{https://sronagpur.esic.gov.in/attachments/publicationfile/025985edf835138430381af32626a122.pdf}{2023--24} and \href{https://www.jokahospital.esic.gov.in/attachments/publicationfile/Annual_Report_2024_2025_1768556111.pdf}{2024--25}, ABVKY claims.}
+\record{MU, MJ}{H.~Liepmann and C.~Pignatti, \href{https://webapps.ilo.org/static/english/intserv/working-papers/WP039/index.html}{\emph{Welfare Effects of Unemployment Benefits when Informality is High}}, ILO WP 39 (2021), \S\S4--7, Fig.~3. \href{https://doi.org/10.1016/j.jpubeco.2023.105032}{Journal of Public Economics} 229 (2024), 105032, abstract only.}
+\minor{Accessed 14 December 2026. See \texttt{sources.md} and \texttt{review.md} for restrictions and unresolved issues. Run \texttt{python3 -B independent.py}, \texttt{python3 -B calculate.py} and \texttt{python3 -B test\_model.py}.}
+\end{document}

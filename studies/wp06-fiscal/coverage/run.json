@@ -1,0 +1,55 @@
+{
+  "revision": "0.2",
+  "start_utc": "2026-12-14T23:07:35+00:00",
+  "status": "internal offline rerun",
+  "version_control": "No release or commit created in this editorial task. Parent integration must record its own revision.",
+  "python": "3.14.1",
+  "os": "Darwin arm64",
+  "seed": null,
+  "determinism": "No sampling or random branch. Rational arithmetic, final decimal formatting.",
+  "locks": {
+    "REVIEW.sha256": "f748587dc414785dab0349ba98f0980318e7c2ea98fd51433eea11f28b7e4fb8",
+    "BENCHMARK.sha256": "95b6376a62869bea979defb81ec139286cec7416385c4e8cadcec43e71ac8978",
+    "legacy-files.csv": "9431a2b34e8d92bdb28d0d6ee6659d56f5c4b76e6ee8972fdf9e53f359b49bb8"
+  },
+  "sha_scope": "SHA256SUMS binds this file, sources, benchmark files and all numerical outputs. The manuscript PDF is separately hashed in this record.",
+  "commands": [
+    {
+      "command": "python3 -B independent.py",
+      "elapsed_seconds": 0.5949,
+      "exit": 0,
+      "summary": "PASS independent reference"
+    },
+    {
+      "command": "python3 -B calculate.py --write",
+      "elapsed_seconds": 0.1471,
+      "exit": 0,
+      "summary": "PASS figure.tex review calculation"
+    },
+    {
+      "command": "python3 -B calculate.py",
+      "elapsed_seconds": 0.1375,
+      "exit": 0,
+      "summary": "PASS figure.tex review calculation"
+    },
+    {
+      "command": "python3 -B test_model.py",
+      "elapsed_seconds": 2.4576,
+      "exit": 0,
+      "summary": "OK"
+    }
+  ],
+  "max_child_rss_bytes_on_macos": 40304640,
+  "publication": {
+    "engine": "pdfTeX 3.141592653-2.6-1.40.24 (TeX Live 2022)",
+    "command": "pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode paper.tex",
+    "style": "../../../publications/v02/preamble.tex",
+    "style_sha256": "5ff499d2e227245a240f3bdf8cf625b71f6f8377a371f36d1ce57414e50350b3",
+    "pdf_sha256": "3549382e8f82d7e5ab081c0d44c5b3731c659557b5faaa3d3f41bb5e07a41201",
+    "checks": "Seven pages. Identical PDF bytes on passes 2 and 3. No final TeX warnings or box errors. All 16 external URL strings in the PDF agree with TeX. Raster proofs inspected via Ghostscript 9.55.0.",
+    "source_feasibility": "Build tested with both TeX sources at project depth three and a byte copy of the series preamble. No public repository check."
+  },
+  "tests": 14,
+  "residual_issues": "See review.md on stock alignment, units, access, conflicts, coverage, transport and funding. A failed ESIC rounding condition is intentionally preserved.",
+  "end_utc": "2026-12-14T23:07:38+00:00"
+}

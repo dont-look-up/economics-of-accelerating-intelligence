@@ -1,0 +1,141 @@
+query_id	date_utc	returned_budget	screened_references	query
+labor01	2026-12-15	2800	10	site:ec.europa.eu/eurostat labour market transitions employment unemployment population outside labour force quarter by quarter data table lfsi_long_q transitions quarterly 2026
+labor02	2026-12-15	2800	10	Eurostat labour transitions statistics tables data flow unemployment employment outside labour force sex quarterly dataset code lfsi quarterly country 2010 PDF
+labor03	2026-12-15	2800	10	site:db.nomics.world Eurostat labour market flows lfsi_long_q quarterly transition rates employment unemployment 2010 A ES
+labor04	2026-12-15	2800	10	site:ine.es flujos población activa ocupados parados inactivos trimestre 2026 tabla flujo procedencia trimestre anterior España
+labor05	2026-12-15	2800	7	site:ibge.gov.br matriz transição ocupado desocupado fora da força trimestre PNAD transição ocupação 2025 trimestre
+labor06	2026-12-15	2800	10	site:inegi.org.mx matriz transición población ocupada desocupada inactivos trimestre anterior México 2025 trimestre ENOE 3 estados
+labor07	2026-12-15	2800	10	site:ons.gov.uk labour force survey flows transitions unemployment inactivity table quarter 2026 inflows outflows x02 transition three states
+labor08	2026-12-15	2800	10	site:cso.ie labour force survey labour market transitions employment inactivity flows quarterly employment unemployment Ireland table 2025
+labor09	2026-12-15	2800	10	site:fred.stlouisfed.org Eurostat transitions quarterly labour market flows employment inactive transitions OECD UK transitions time series
+labor10	2026-12-15	2700	6	site:ine.es "Flujos" "Inactividad" EPA "Ocupación" "Paro" procedencia trimestre inactivos 2T 2025 tabla flujos personas
+labor11	2026-12-15	2700	6	site:ine.pt "transições" inatividade emprego desemprego entre trimestres fluxos matriz empregados 2025 trimestre 2024
+labor12	2026-12-15	2700	10	site:statbel.fgov.be flows unemployment inactivity employment Belgium transitions quarter remained quarter 2025 occupational status 2026
+labor13	2026-12-15	2700	10	site:cbs.nl unemployment transitions between employment and unemployment non labour force quarter flows Netherlands quarter charts moved employed 2025
+labor14	2026-12-15	2700	1	site:stat.fi "labour market flows" quarter unemployed inactivity transitions quarterly Finland previous quarter 2025
+labor15	2026-12-15	2700	10	site:stat.gov.pl "flows" inactivity "quarter" labour market Poland employment statuses transition quarterly 2024
+labor16	2026-12-15	2700	10	site:statbel.fgov.be "employed" "inactive" quarter socio-economic status 2025 flows transitions labour market Belgium quarter
+labor17	2026-12-15	2700	10	site:insee.fr "transitions" "emploi" "chômage" "inactivité" trimestre 2024 taux transitions au trimestre suivant
+labor18	2026-12-15	2700	10	site:ipea.gov.br transições entre ocupação desemprego e inatividade matriz trimestral 2024 taxa de transição PNAD ocupados desocupados fluxo trimestral
+labor19	2026-12-15	2700	9	site:banxico.org.mx "transición" estados del mercado laboral ocupados desocupados "inactivos" trimestre ENOE 2024 matrices
+labor20	2026-12-15	2700	10	site:ine.cl transiciones laboral matriz ocupados desocupados fuera mercado trimestre 2025 analisis flujos laborales
+labor21	2026-12-15	2700	10	site:dane.gov.co "matriz de transición" mercado laboral trimestre inactivos desocupados Colombia trimestre móvil
+labor22	2026-12-15	2700	10	site:stats.govt.nz quarterly labour market transitions table changes in labour market status unemployed not in labour force New Zealand 2025
+labor23	2026-12-15	2700	10	"matriz de transição" "inatividade" "desemprego" trimestre anterior Brasil PNAD contínua taxa ocupado desocupado inativo 2019 trimestre
+labor24	2026-12-15	2700	0	site:bcb.gov.br "transição" "desocupado" "fora da força" "trimestre" PNAD mercado de trabalho taxas trimestre Brasil probabilidades
+labor25	2026-12-15	2700	10	site:ipea.gov.br transição "desemprego" para "ocupação" matriz porcentagem trimestre seguinte inatividade PNAD probabilidade de transição trimestre 2025
+labor26	2026-12-15	2700	1	site:indec.gob.ar "transición" "ocupación" "inactividad" trimestre condición de actividad trimestre anterior desocupación matriz transición
+labor27	2026-12-15	2700	10	site:estadisticaciudad.gob.ar matriz de transición trimestre anterior desocupación ocupados inactivos movilidad ocupacional trimestre Buenos Aires
+labor28	2026-12-15	2700	3	site:banxico.org.mx "probabilidades de transición" "desocupada" "ocupada" "inactividad" trimestre siguiente ENOE México probabilidades tasas
+labor29	2026-12-15	2700	10	quarterly labour force survey gross flows employed unemployed economically inactive previous quarter "labour market" site:statssa.gov.za transitions South Africa QLFS quarter
+labor30	2026-12-15	2700	10	India PLFS flows statuses workers migration unemployment previous quarter transition matrix labour force activity previous quarter unemployment urban India official percentages
+labor31	2026-12-15	2700	2	site:ec.europa.eu/eurostat "labour market flows" "Q1 2022" unemployment 2022 out of the labour force remained percentages unemployment
+labor32	2026-12-15	2700	3	site:ec.europa.eu/eurostat "labour market flows" "Q2 2021" persons were unemployed in first quarter 2021 share 2021 labour force
+labor33	2026-12-15	2700	4	site:ec.europa.eu/eurostat "Labour market flows in Q1 2023" people out of the labour force employed 2023 EU article
+labor34	2026-12-15	2700	10	site:ec.europa.eu/eurostat EU reuse commercial Eurostat conditions reuse statistical data source citation European Commission 2026
+labor35	2026-12-15	2700	10	site:insee.fr diffusion utilisation données INSEE licence ouverte 2.0 statistiques réutilisation source
+labor36	2026-12-15	2700	10	site:insee.fr "transitions trimestrielles" "halo autour du chômage" chômage en 2023 2022 2021 2020 transitions sur le marché du travail
+labor37	2026-12-15	2300	10	site:ec.europa.eu/eurostat 2019 "labour market flows" table EU member states transitions unemployment employed inactive eurostat PDF quarter
+labor38	2026-12-15	2300	10	site:ec.europa.eu/eurostat labour market transitions 2018 quarterly unemployment "Portugal" "Spain" 2018 unemployed employment inactive table data pdf eurostat previous quarter
+labor39	2026-12-15	2300	10	site:ec.europa.eu/eurostat 2017 "Labour market flows" pdf 2017 table EU unemployment to employment in the EU 3rd quarter
+labor40	2026-12-15	2300	6	site:statssa.gov.za "labour market transitions" "transition rates" "unemployed" employed not economically active Q3 2025 Q4
+labor41	2026-12-15	2300	10	site:statssa.gov.za Labour market dynamics South Africa "labour market status" transition from quarter to quarter 2024 2025 not economically active transition matrix QLFS gains
+labor42	2026-12-15	2300	0	site:statssa.gov.za "Labour market transition probabilities" employed unemployed South Africa quarter status non economic activity transition tables
+labor43	2026-12-15	2300	8	site:statssa.gov.za "transition" "not economically active" Q1 into employment unemployed immediate previous quarter Q2 2025 South Africa employment flows dynamics
+labor44	2026-12-15	2300	10	site:statssa.gov.za copyright information statistics south africa reproduction figures source acknowledgment data
+labor45	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2021 "Q2 2021" unemployed out of labour force inactive found a job "second quarter of 2021" EU labour market flows
+labor46	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2021 "Q3 2021" unemployed out of labour force inactive found a job "third quarter of 2021" EU labour market flows
+labor47	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2021 "Q4 2021" unemployed out of labour force inactive found a job "fourth quarter of 2021" EU labour market flows
+labor48	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2022 "Q1 2022" unemployed out of labour force inactive found a job "first quarter of 2022" EU labour market flows
+labor49	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2022 "Q2 2022" unemployed out of labour force inactive found a job "second quarter of 2022" EU labour market flows
+labor50	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2022 "Q3 2022" unemployed out of labour force inactive found a job "third quarter of 2022" EU labour market flows
+labor51	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2022 "Q4 2022" unemployed out of labour force inactive found a job "fourth quarter of 2022" EU labour market flows
+labor52	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2023 "Q1 2023" unemployed out of labour force inactive found a job "first quarter of 2023" EU labour market flows
+labor53	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2023 "Q2 2023" unemployed out of labour force inactive found a job "second quarter of 2023" EU labour market flows
+labor54	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2023 "Q3 2023" unemployed out of labour force inactive found a job "third quarter of 2023" EU labour market flows
+labor55	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2023 "Q4 2023" unemployed out of labour force inactive found a job "fourth quarter of 2023" EU labour market flows
+labor56	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2024 "Q1 2024" unemployed out of labour force inactive found a job "first quarter of 2024" EU labour market flows
+labor57	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2024 "Q2 2024" unemployed out of labour force inactive found a job "second quarter of 2024" EU labour market flows
+labor58	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2024 "Q3 2024" unemployed out of labour force inactive found a job "third quarter of 2024" EU labour market flows
+labor59	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2024 "Q4 2024" unemployed out of labour force inactive found a job "fourth quarter of 2024" EU labour market flows
+labor60	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2025 "Q1 2025" unemployed out of labour force inactive found a job "first quarter of 2025" EU labour market flows
+labor61	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2025 "Q2 2025" unemployed out of labour force inactive found a job "second quarter of 2025" EU labour market flows
+labor62	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2025 "Q3 2025" unemployed out of labour force inactive found a job "third quarter of 2025" EU labour market flows
+labor63	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2025 "Q4 2025" unemployed out of labour force inactive found a job "fourth quarter of 2025" EU labour market flows
+labor64	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2026 "Q1 2026" unemployed out of labour force inactive found a job "first quarter of 2026" EU labour market flows
+labor65	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2026 "Q2 2026" unemployed out of labour force inactive found a job "second quarter of 2026" EU labour market flows
+labor66	2026-12-15	1850	10	site:ec.europa.eu/eurostat/web/products-eurostat-news 2026 "Q3 2026" unemployed out of labour force inactive found a job "third quarter of 2026" EU labour market flows
+labor67	2026-12-15	2450	10	site:estadisticaciudad.gob.ar uso libre reproducir cita fuente derechos datos redistribución DGEyC población Buenos Aires condiciones uso licencia reproducción
+labor68	2026-12-15	2450	10	site:estadisticaciudad.gob.ar Población de Buenos Aires 30 año 2021 distribución licencia reproducción fuente Diaz 2021 diciembre
+labor69	2026-12-15	2450	4	site:statssa.gov.za "Q3:2023" "Retention and transition rates" Q4 NEA report 2023 Labour Market Dynamics 2023
+labor70	2026-12-15	2450	4	site:statssa.gov.za "Q3:2020" "Retention and transition rates" Q4 NEA report 2020 Labour Market Dynamics 2020
+labor71	2026-12-15	2450	10	site:statssa.gov.za "Labour Market Dynamics" "2019" transition rates NEA 2019 and 2014 Q4
+labor72	2026-12-15	2450	10	site:statssa.gov.za 2025 Labour Market Dynamics South Africa Table 2.1 2025 2020 transition rates 2026
+labor73	2026-12-15	2450	8	site:statssa.gov.za "Unemployed" "Q3:2021" "Q4:2021" retention transition panel Labour Market Dynamics 2021 heading direction excludes Q4
+labor74	2026-12-15	2450	7	site:insee.fr "Transitions trimestrielles" "en 2022" "halo autour du chômage" 2023 transitions sur le marché emploi France chômage
+labor75	2026-12-15	2450	10	site:insee.fr "Transitions trimestrielles" "en 2021" halo autour chômage transitions sur le marché du travail 2022
+labor76	2026-12-15	2450	3	site:insee.fr "Transitions trimestrielles" "en 2023" "halo autour du chômage" trimestre 2024 chômage transitions sur le marché
+labor77	2026-12-15	2450	10	site:insee.fr "Transitions trimestrielles" "en 2020" halo autour du chômage transitions sur le marché du travail inactivité 2021
+labor78	2026-12-15	2450	10	site:insee.fr emploi chômage halo 2025 définitions disponibilité recherche 2025 sous emploi heures transitions 2025 insee
+labor79	2026-12-15	2450	10	site:ec.europa.eu/eurostat LFS underemployment part time worked hours 2026 quarterly labour market slack underemployed hours 2026 Q3
+labor80	2026-12-15	2450	10	site:ec.europa.eu/eurostat labour market transitions metadata methodology longitudinal flow statistics age groups weighting seasonal adjustment Germany EULFS 2021
+labor81	2026-12-15	2450	10	site:ec.europa.eu/eurostat methodological note employment unemployment labor market flows three possible transitions correction re-weighting definitions 15-74 cover country 2026
+labor82	2026-12-15	2450	10	site:ec.europa.eu/eurostat labour market flow statistics Europe EU 2020 Q4 2021 Q1 unemployment transition no comparison 2021 methodology
+labor83	2026-12-15	2200	6	site:statssa.gov.za Report-02-11-022024 "Quarterly transition rates between different labour market states" "Q4 2024" unemployed discouraged Table A1
+labor84	2026-12-15	2200	6	site:statssa.gov.za Report-02-11-022023 "Quarterly transition rates between different labour market states" 2023 Q4 discouraged Labour Market Dynamics
+labor85	2026-12-15	2200	6	site:statssa.gov.za Report-02-11-022022 "Quarterly transition rates between different labour market states" 2022 Q4 unemployed
+labor86	2026-12-15	2200	6	site:statssa.gov.za Report-02-11-022021 "Quarterly transition rates between different labour market states" Table A1 2021 South Africa
+labor87	2026-12-15	2200	6	site:statssa.gov.za Report-02-11-022020 "Quarterly transition rates between different labour market states" 2020 Q4 matrix
+labor88	2026-12-15	2200	6	site:statssa.gov.za Report-02-11-022018 "Quarterly transition rates between different labour market states" "Q4 2018" NEA
+labor89	2026-12-15	2200	6	site:statssa.gov.za "Quarterly transition rates" 2015 Q4 discouraged "Other NEA" 2015 2014 Table A1
+labor90	2026-12-15	2200	7	site:statssa.gov.za "quarterly transition rates between" 2013 2012 discouraged South Africa quarter 2008 2009 2010 2011 Table A1
+labor91	2026-12-15	3000	3	site:insee.fr/fr/statistiques/ "Transitions trimestrielles" "en 2023" "halo" emploi chômage transitions 2024
+labor92	2026-12-15	3000	10	site:insee.fr/fr/statistiques/ "Transitions trimestrielles" "en 2021" emploi inactivité rénovation
+labor93	2026-12-15	3000	10	site:statssa.gov.za "Q4 2015" "Q1 2016" matched panel transition weights labour South Africa break
+labor94	2026-12-15	3000	6	site:statssa.gov.za "Table A.1" "Q4 2013" labour market dynamics report 2013 t status
+labor95	2026-12-15	3000	6	site:statssa.gov.za "Q4 2012" labour market dynamics table transitions 2008 "Table A.1" 2012
+labor96	2026-12-15	3000	10	site:estadisticaciudad.gob.ar "Población de Buenos Aires" n°30 2021 "reproducción" revista 2021 Diaz 2021 COVID
+labor97	2026-12-15	3000	10	site:statssa.gov.za Quarterly Labour Force Survey "Q4: 2024" "time-related underemployment" working hours less than 35 hours
+labor98	2026-12-15	2800	10	site:statssa.gov.za "Labour market dynamics" "2025" 2026 02-11-02 2025 report release
+labor99	2026-12-15	2800	4	site:statssa.gov.za "matched" "QLFS" panel data 2015 sample "2016" transition probabilities
+labor100	2026-12-15	2800	5	site:statssa.gov.za "discouraged work-seeker" "long-term unemployment" QLFS official definitions 2024 working-age
+labor101	2026-12-15	2800	10	site:statssa.gov.za QLFS sample telephone 2020 2021 2022 transition "rotation" changes mode labour force
+labor102	2026-12-15	2800	10	site:insee.fr "Transitions sur le marché du travail" 2021 indisponibles 2022 refonte
+labor103	2026-12-15	2800	10	site:insee.fr enquête Emploi 2025 Mayotte champ France 2025 "2025" logement ordinaire
+labor104	2026-12-15	2800	10	site:insee.fr 2025 "halo" "sous-emploi" durée heures "2025" 2026 emploi
+labor105	2026-12-15	2800	10	site:ec.europa.eu/eurostat "hours" 2020 "worked" fall absences decline EU Q2 2020 2025 revisions
+labor106	2026-12-15	2800	10	temporal aggregation bias monthly unemployment rates job finding Shimer Elsby Hobijn Sahin quarterly flows nonparticipation
+labor107	2026-12-15	2800	10	unemployment flows time aggregation endpoint quarterly monthly jobs labour transitions EUN correction N state multidimensional quarterly labour Pissarides UK Gomes
+labor108	2026-12-15	2800	10	quarterly labour force transition flows Shimer time aggregation cross country 3 states Markov matrix roots measurement discrete interval
+labor109	2026-12-15	2800	10	labor participation nonparticipation heterogeneity history dependent initial employment probability Hornstein Kudlyak Jones Riddell marginally attached
+labor110	2026-12-15	2800	10	South Africa unemployment flows transition dynamics panel labour market duration discouraged South Africa quarterly QLFS authors transitions
+labor111	2026-12-15	2800	10	EU quarterly flows unemployment to employment duration dependence labour flows Eurostat inactivity Markov aggregation recent studies
+labor112	2026-12-15	2800	10	job displacement mass layoffs timing local congestion duration unemployment displacement rapid technology labour markets closure timing crowding out
+labor113	2026-12-15	2800	10	interval sampling Markov transition partial identification unemployment time aggregation bounds no observation job spells labor real data
+labor114	2026-12-15	2400	10	site:statssa.gov.za QLFS Q2 Q3 Q4 2022 CATI face to face interviews sample rotation group 2022 panel design
+labor115	2026-12-15	2400	5	site:statssa.gov.za P02114thQuarter2024 "Discouraged work-seeker" "Long-term" 12 months 15 working age
+labor116	2026-12-15	2400	3	site:statssa.gov.za "Labour market dynamics in South Africa, 2024" "matched" panel consecutive transitions
+labor117	2026-12-15	2400	10	site:statssa.gov.za QLFS matched panel "Q1: 2016" "2015" database change no transition data available
+labor118	2026-12-15	2400	10	site:statssa.gov.za quarterly "February" "working-age" "Q4: 2024" 35 hours underemployed 4.6
+labor119	2026-12-15	2400	0	site:frbsf.org "Labor Force Histories" "nonparticipation" Kudlyak marginal attachment
+labor120	2026-12-15	2400	10	South Africa duration discouraged labour market transitions unemployment 2019 QLFS "discouraged" actual labour discouraged worker transitions nonparticipants author recent paper
+labor121	2026-12-15	2400	10	"Worker flows in Germany" "Inspecting the time aggregation bias" author
+labor122	2026-12-15	2400	10	"labor force" "Kudlyak" nonparticipation history 2019 Kudlyak Lange past employment job finding heterogeneity Jones Riddell","
+labor123	2026-12-15	2400	10	site:frbsf.org Kudlyak "nonparticipants" history employment transitions heterogeneity non-participation
+labor124	2026-12-15	2400	10	site:ftp.iza.org South Africa quarterly unemployment non-participation labour market transitions South Africa panel QLFS duration unemployment discouraged employment transition rates
+labor125	2026-12-15	2400	10	South Africa quarterly flows labour market panel QLFS "transitions" unemployed "discouraged" panel microdata working paper labour 2018
+labor126	2026-12-15	2400	0	site:inequalitylab.worldbank.org South Africa labour market flows panel QLFS unemployment dynamics matched unemployment transitions nonparticipation
+labor127	2026-12-15	2400	10	"marginal" "1999" Jones Riddell measurement unemployment nonemployment attachment job search classification
+labor128	2026-12-15	2400	10	site:statssa.gov.za "Discouraged work-seeker is" 2023 2024 definitions official survey QLFS
+labor129	2026-12-15	2400	10	site:insee.fr "Enquête Emploi" "2021" "rénovée" changement 2021 questionnaire transition 2021
+labor130	2026-12-15	2400	10	site:bls.gov "labor force status flows" gross flows linked sample CPS adjusted employment 16 out of labor force
+labor131	2026-12-15	2400	10	site:ec.europa.eu/eurostat employed actual hours worked usual hours reduced work less than usual reasons temporary partial 2025
+labor132	2026-12-15	2400	10	site:statssa.gov.za "quarterly labour force survey" "published" "first quarter" 2015 "2016" rotation none change survey 2015Q4 2016Q1
+labor133	2026-12-15	2000	6	site:statssa.gov.za "2012" "Q1: 2010" "t+1 status" "2012" Labour market dynamics in south africa 2012 2013 panel 2009 employed
+labor134	2026-12-15	2000	0	site:statssa.gov.za "Q4: 2009" "Q1: 2010" "panel" 2011 2012 transition rates South Africa labor
+labor135	2026-12-15	2000	10	site:statssa.gov.za "Labour Market Dynamics" 2012 Annexure transition tables Q3 to Q4 labour market status full statistics SA 2012 tables
+labor136	2026-12-15	2000	8	site:statssa.gov.za "Labour market dynamics in South Africa" 2011 "transition rates" 2010 2009 Q3 Q4 panel annexure
+labor137	2026-12-15	2000	10	site:ec.europa.eu/eurostat "Actual hours" "2020" 12% corrigendum main job 2020 decrease 2020 2019 EU LFS
+labor138	2026-12-15	2000	7	site:estadisticaciudad.gob.ar "Medición del impacto" "José Luis Díaz" encuesta trimestre poblacion 2021 30 edad años ETOI
+labor139	2026-12-15	2000	4	site:statssa.gov.za "Table 2.1b" 2021 labour dynamics 2021 unemployed "8,7" NEA Q3
+labor140	2026-12-15	2000	10	site:statssa.gov.za Labour market dynamics 2015 2016 panel 2016Q1 Q1 2016 unavailable link Q4 2015 master sample

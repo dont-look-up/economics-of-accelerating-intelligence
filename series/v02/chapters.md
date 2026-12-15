@@ -16,6 +16,12 @@ Measurement audit. 141 matched economies. Status as of 2026-12-15 · internal re
 
 [Design](../../studies/wp01-measurement/global/design.md) · [Review](../../studies/wp01-measurement/global/review/response.md) · [Evidence](../../studies/wp01-measurement/global/records.md) · [LaTeX](../../studies/wp01-measurement/global/paper.tex) · [PDF](../../studies/wp01-measurement/global/paper.pdf) · [Deutsch](../../studies/wp01-measurement/global/DE.md) · [Frozen record f66096af3](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/f66096af3ec0519fe8e09acb2c017ecddad360a9/studies/wp01-measurement/global)
 
+### WP01-B · Do business plans predict jobs?
+
+Repeated business surveys and forecast evaluation. Five economies, with industry tests in Canada. Status as of 2026-12-15 · internal research draft.
+
+[Design](../../studies/wp01-measurement/business/design.md) · [Review](../../studies/wp01-measurement/business/response.md) · [Evidence](../../studies/wp01-measurement/business/claims.tsv) · [LaTeX](../../studies/wp01-measurement/business/paper.tex) · [PDF](../../studies/wp01-measurement/business/paper.pdf) · [Deutsch](../../studies/wp01-measurement/business/DE.md) · [Frozen record 8609eca9c](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/8609eca9c7baf8b7d65f310f8346a3f67100a7f7/studies/wp01-measurement/business)
+
 ### WP01-X · Does exposure rank actual use?
 
 Rank comparison. 107 national labels. Status as of 2026-12-15 · internal research draft.
@@ -114,6 +120,12 @@ Corporate account reconciliation. ASML, ZEISS and TSMC, 2023–25. Status as of 
 
 [Design](../../studies/wp05-trade/supply/design.md) · [Review](../../studies/wp05-trade/supply/response.md) · [Evidence](../../studies/wp05-trade/supply/claims.csv) · [LaTeX](../../studies/wp05-trade/supply/paper.tex) · [PDF](../../studies/wp05-trade/supply/paper.pdf) · [Deutsch](../../studies/wp05-trade/supply/summary_de.md) · [Frozen record 483f6e6e8](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/483f6e6e8c79a2b5cb8320457b69407b1e4aa7dd/studies/wp05-trade/supply)
 
+### WP05-I · Who works on the cheaper order?
+
+Input-output accounting and conditional substitution. US electronics investment, 2019 and 2022 production networks. Status as of 2026-12-15 · internal research draft.
+
+[Design](../../studies/wp05-trade/input-output/design.md) · [Review](../../studies/wp05-trade/input-output/response.md) · [Evidence](../../studies/wp05-trade/input-output/claims.csv) · [LaTeX](../../studies/wp05-trade/input-output/paper.tex) · [PDF](../../studies/wp05-trade/input-output/paper.pdf) · [Deutsch](../../studies/wp05-trade/input-output/summary_de.md) · [Frozen record 3c9bb720c](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/3c9bb720cb5a5a2da4205629da303f06487eca44/studies/wp05-trade/input-output)
+
 ## WP06 · Fiscal capacity and financial stability
 
 ### WP06-C · Who can be paid after a separation?
@@ -127,6 +139,12 @@ Coverage and timing analysis. Social protection coverage and India. Status as of
 Accounting model and source reconciliation. Fiscal scenarios and published debt plans. Status as of 2026-12-15 · internal research draft.
 
 [Design](../../studies/wp06-fiscal/balances/design.md) · [Review](../../studies/wp06-fiscal/balances/review_response.md) · [Evidence](../../studies/wp06-fiscal/balances/claims.csv) · [LaTeX](../../studies/wp06-fiscal/balances/paper.tex) · [PDF](../../studies/wp06-fiscal/balances/paper.pdf) · [Deutsch](../../studies/wp06-fiscal/balances/summary_de.md) · [Frozen record fb062312c](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/fb062312c6531dfe0bf3805efa8c513fefb70da7/studies/wp06-fiscal/balances)
+
+### WP06-B · When do mortgages transmit a wage shock?
+
+Mortgage, bank and treasury accounting with stress tests. US loan evidence, supervisory exercises and two-issuer examples. Status as of 2026-12-15 · internal research draft.
+
+[Design](../../studies/wp06-fiscal/banks/model-design.md) · [Review](../../studies/wp06-fiscal/banks/response.md) · [Evidence](../../studies/wp06-fiscal/banks/claims.tsv) · [LaTeX](../../studies/wp06-fiscal/banks/paper.tex) · [PDF](../../studies/wp06-fiscal/banks/paper.pdf) · [Deutsch](../../studies/wp06-fiscal/banks/DE.md) · [Frozen record 32c132011](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/32c132011c6ae098ecf4011dd070e29ccfa868ef/studies/wp06-fiscal/banks)
 
 ## WP07 · Innovation and physical constraints
 

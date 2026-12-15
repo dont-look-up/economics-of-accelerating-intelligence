@@ -36,6 +36,35 @@
       "external_human_review": false
     },
     {
+      "id": "WP01-B",
+      "folder": "studies/wp01-measurement/business",
+      "question": "Do business plans predict jobs?",
+      "scope": "Five economies, with industry tests in Canada",
+      "finding": "Sector plans help predict later AI use in Canada. A simple common trend does better in 2026. Plans fail to improve on earlier conditions for forecasting vacancies.",
+      "method": "Repeated business surveys and forecast evaluation",
+      "related": [
+        "WP01-G",
+        "WP02-P"
+      ],
+      "evidence": "claims.tsv",
+      "review": "response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "8609eca9c7baf8b7d65f310f8346a3f67100a7f7",
+      "design_sha256": "f0e546d1bc7f2d66e8232dc8e1b3c4c47996addc2b2243cf198989554c6f35db",
+      "pdf_sha256": "7b57659af0c0e2af9db001ac600c92ff6a1b075b1029ab82922706e235779ad9",
+      "replay": "python3 -B series/v02/run.py WP01-B",
+      "code_dependencies": [
+        "publications/v02/preamble.tex",
+        "studies/wp01-measurement/global/data/frame.csv"
+      ],
+      "external_human_review": false
+    },
+    {
       "id": "WP01-X",
       "folder": "studies/wp01-measurement/exposure",
       "question": "Does exposure rank actual use?",
@@ -448,6 +477,34 @@
       "external_human_review": false
     },
     {
+      "id": "WP05-I",
+      "folder": "studies/wp05-trade/input-output",
+      "question": "Who works on the cheaper order?",
+      "scope": "US electronics investment, 2019 and 2022 production networks",
+      "finding": "A producer can require less work while domestic suppliers gain. Across 68 measured economies the sign depends on demand, sourcing and what happens to the saving.",
+      "method": "Input-output accounting and conditional substitution",
+      "related": [
+        "WP05-T5",
+        "WP05-T2"
+      ],
+      "evidence": "claims.csv",
+      "review": "response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "summary_de.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "3c9bb720cb5a5a2da4205629da303f06487eca44",
+      "design_sha256": "37509366a523876cb2b0a4afb40d3ecee0a4af9815524e93e4121445e65a91cd",
+      "pdf_sha256": "8937a75e154ecfbf4d410897c3a563435d08babde4c21da2b1196c9a7a31c667",
+      "replay": "python3 -B series/v02/run.py WP05-I",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
       "id": "WP06-C",
       "folder": "studies/wp06-fiscal/coverage",
       "question": "Who can be paid after a separation?",
@@ -496,6 +553,34 @@
       "design_sha256": "8b7ed00c8a3beb3e72e647b4eaedd7226325ee15daac201f135e9a068bb9284e",
       "pdf_sha256": "e599f736f9fb54455033785a7c406efa733774da9cacf27db803b8454f6c14d3",
       "replay": "python3 -B series/v02/run.py WP06-F",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP06-B",
+      "folder": "studies/wp06-fiscal/banks",
+      "question": "When do mortgages transmit a wage shock?",
+      "scope": "US loan evidence, supervisory exercises and two-issuer examples",
+      "finding": "In a fragile example a compressed transition reduces workers’ spending more. A fixed coupon reverses that ranking despite higher principal losses. Actual financial responses remain uncertain.",
+      "method": "Mortgage, bank and treasury accounting with stress tests",
+      "related": [
+        "WP06-F",
+        "WP06-C"
+      ],
+      "evidence": "claims.tsv",
+      "review": "response.md",
+      "design": "model-design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "32c132011c6ae098ecf4011dd070e29ccfa868ef",
+      "design_sha256": "0f9783b5f7608ac5253f8fdb74b752ad4e33db9b83bc6af98ce9cc4f8d8c9197",
+      "pdf_sha256": "efad3a9005bb3965e138be8adce38552c6194be467f56fc75327a0e7aa11a6d1",
+      "replay": "python3 -B series/v02/run.py WP06-B",
       "code_dependencies": [
         "publications/v02/preamble.tex"
       ],

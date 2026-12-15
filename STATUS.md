@@ -4,12 +4,12 @@ Read the [chapter register](series/v02/chapters.md) for each manuscript, design,
 
 | Question | Supported result or check | Important unresolved requirement |
 |---|---|---|
-| Measurement | Country grouping, imputation, pairwise discordance, rework checks, randomized developer time and forecast rule, robot contrasts | No linked country panel of quality-equivalent autonomous hours, paid time and output |
+| Measurement | Country grouping, imputation, pairwise discordance, rework checks, randomized developer time and forecast rule, robot contrasts and business forecast errors | No linked country panel of quality-equivalent autonomous hours, paid time and output |
 | Entry | Posting correction before launch, conservative delay bounds, start-share sensitivity | No linked first-job transition for applicants and nonapplicants in the six markets |
 | Speed | Analytical timing baselines, repeated implementation of the stopping benchmark, retrospective holdout, 251 historical windows, quarterly bridges, history and missing-data certificates | The aggregate first-order entry restriction fails on displacement surveys. Individual hazards, total displacement and feedback to vacancies require separate evidence. |
 | Distribution | Constructive household incidence, attainable bounds and sensitivity to joint ownership | True joint wage, asset, consumption and tax responses are unknown |
-| International transmission | National value-added and export margins, supplier equity and payment reconciliation, destination and transfer-channel bounds | Contracts, ultimate ownership and bilateral industry production links remain incomplete |
-| Finance | Recipient timing, gross borrowing, repayment and repricing separated | No estimated country banking or monetary response function |
+| International transmission | Two vintages of international production accounts, national value-added and export margins, supplier equity and payment reconciliation, destination and transfer-channel bounds | Unmeasured employment and unobserved uses of cost savings can change the sign. Ultimate ownership remains incomplete |
+| Finance | Recipient timing, gross borrowing, repayment and repricing separated, mortgage histories and stress exercises compared | No estimated country banking or monetary response function |
 | Innovation | Benchmark reimplementation, physical consistency checks, dynamic thresholds | No identified global feedback elasticity or human control guarantee |
 | Institutions | Fiscal timing, settlement disruptions, care allocation, response selection and psychosocial experiments | Feasibility under one stated budget cannot determine a universally preferred intervention |
 | History | Equipment growth in 100 common intervals, source and employment checks, shared endpoints, service allocation | No direct joint passage through the primary band. Stocks do not identify utilization or worker displacement. |

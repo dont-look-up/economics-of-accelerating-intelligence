@@ -22,6 +22,8 @@ STEPS = {
     'WP01-G': ['-m unittest -v','review/dual/independent.py','review/dual/compare.py',
                'review/dual/witnesses.py','review/reconcile.py','@review/hidden check.py',
                '@employment -m unittest -v','@employment #','@review/hidden #'],
+    'WP01-B': ['verify.py --frame ../global/data/frame.csv'],
+    'WP05-I': ['verify.py'],
     'WP01-S': ['replicate.py --audit','review/verify.py --without-source'],
     'WP03-C': ['replay.py'],
     'WP05-T5': ['verify.py'],

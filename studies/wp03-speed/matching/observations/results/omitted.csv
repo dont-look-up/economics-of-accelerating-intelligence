@@ -1,0 +1,17 @@
+input,date,predictor_date,reason
+main,2025-10,2025-09,transition
+main,2025-11,2025-10,transition+denominator
+main,2025-12,2025-11,denominator
+origin,2025-10,2025-09,transition
+origin,2025-11,2025-10,transition
+lag2,2001-01,2000-11,indicator
+lag2,2025-10,2025-08,transition
+lag2,2025-11,2025-09,transition
+lag2,2025-12,2025-10,denominator
+lag2,2026-01,2025-11,denominator
+hires,2025-10,2025-09,transition
+hires,2025-11,2025-10,transition+denominator
+hires,2025-12,2025-11,denominator
+conditional,2025-10,2025-09,transition
+conditional,2025-11,2025-10,transition+denominator
+conditional,2025-12,2025-11,denominator

@@ -1,0 +1,8 @@
+sample,dates,observed_hires,denominators_differ,min_diff,max_diff,hires_gt_open,UE_gt_hires,UE_eq_hires,two_inflows_gt_hires,min_h_minus_v,max_h_minus_v
+full,308,307,305,-45,84,168,1,0,300,-5773,3527
+train,84,84,84,5,77,84,0,0,84,69,1889
+crisis,144,144,144,-20,84,81,0,0,143,-1826,1636
+pandemic,24,24,24,-16,21,3,1,0,23,-4589,3527
+recent,45,45,43,-3,72,0,0,0,40,-5773,-1561
+restart,11,10,10,-45,76,0,0,0,10,-2341,-1203
+ex2020_21,284,283,281,-45,84,165,0,0,277,-5773,1889

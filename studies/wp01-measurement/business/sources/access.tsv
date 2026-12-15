@@ -1,0 +1,303 @@
+id	origin	url	lookup	token_budget	indexed_lines	status	use	reference
+BC1	B002.1	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100601	open	4500	47	retrieved	context only	
+BC6	B002.6	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	open	7200	292	retrieved	context only	
+BC7	B002.7	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm	open	7200	130	retrieved	used or cross-checked	A3
+BN1	B004.1	https://www.stats.gov.cn/sj/zxfbhjd/202606/t20260604_1963887.html	人工智能	4000	3	retrieved	used or cross-checked	C2
+BP1	B001.4	https://www.gsm.pku.edu.cn/thought_leadership/info/1007/3686.htm	open	5000	0	failed	no usable page	
+BP2	B001.6	https://www.gsm.pku.edu.cn/info/1022/31807.htm	open	4500	0	failed	no usable page	
+BR09a	B023.1	https://cetic.br/pt/tics/pesquisa/2025/empresas/H9A/expandido/	open	12000	25	retrieved	used or cross-checked	B1
+BR1	B005.1	https://cetic.br/pt/noticia/uso-de-inteligencia-artificial-por-empresas-brasileiras-avanca-e-atinge-17-aponta-pesquisa-do-cetic-br/	open	3800	62	retrieved	used or cross-checked	B1
+BR10	B023.2	https://cetic.br/en/tics/pesquisa/2025/empresas/H10/expandido/	open	12000	25	retrieved	used or cross-checked	B1
+BR1024	B023.7	https://www.cetic.br/pt/tics/pesquisa/2024/empresas/H10/expandido/	open	12000	25	retrieved	used or cross-checked	B1
+BRA21	direct	https://cetic.br/pt/tics/pesquisa/2021/empresas/A1A/expandido/	open	7500	0	failed	no usable page	B1
+BRA21a	direct	https://www.cetic.br/en/tics/pesquisa/2021/empresas/A1A/expandido/	open	2800	25	retrieved	used or cross-checked	B1
+BRA23	direct	https://cetic.br/pt/tics/pesquisa/2023/empresas/A1A/expandido/	open	7500	25	retrieved	used or cross-checked	B1
+BRA24	direct	https://cetic.br/pt/tics/pesquisa/2024/empresas/A1A/expandido/	open	7500	25	retrieved	used or cross-checked	B1
+BRA25	direct	https://cetic.br/pt/tics/pesquisa/2025/empresas/A1A/expandido/	open	7500	0	failed	no usable page	B1
+BRA25a	direct	https://www.cetic.br/pt/tics/pesquisa/2025/empresas/A1A/expandido/	open	2800	25	retrieved	used or cross-checked	B1
+BRF24	direct	https://cetic.br/pt/tics/pesquisa/2024/empresas/F1A/expandido/	open	7500	25	retrieved	used or cross-checked	B1
+BRF25	direct	https://cetic.br/pt/tics/pesquisa/2025/empresas/F1A/expandido/	open	7500	0	failed	no usable page	B1
+BRF25a	direct	https://cetic.br/en/tics/pesquisa/2025/empresas/F1A/expandido/	open	2800	25	retrieved	used or cross-checked	B1
+BRFGV	B043.6	https://portalibre.fgv.br/system/files?file=divulgacao%2Freleases%2F2026-12%2FSondagem+Econ%C3%B4mica+da+Am%C3%A9rica+Latina_2026T3+-+PORT.pdf	emprego | trabalho | redução | empresas	8200	191	retrieved	used or cross-checked	B1
+BRH10y21	direct	https://cetic.br/pt/tics/pesquisa/2021/empresas/H10/expandido/	open	7500	25	retrieved	used or cross-checked	B1
+BRH10y23	direct	https://cetic.br/pt/tics/pesquisa/2023/empresas/H10/expandido/	open	7500	25	retrieved	used or cross-checked	B1
+BRH10y24	direct	https://cetic.br/pt/tics/pesquisa/2024/empresas/H10/expandido/	open	4200	25	retrieved	used or cross-checked	B1
+BRH10y25	direct	https://cetic.br/pt/tics/pesquisa/2025/empresas/H10/expandido/	open	7500	25	retrieved	used or cross-checked	B1
+BRH9ay21	direct	https://cetic.br/pt/tics/pesquisa/2021/empresas/H9A/expandido/	open	7500	23	retrieved	used or cross-checked	B1
+BRH9ay23	direct	https://cetic.br/pt/tics/pesquisa/2023/empresas/H9A/expandido/	open	7500	23	retrieved	used or cross-checked	B1
+BRH9ay24	direct	https://cetic.br/pt/tics/pesquisa/2024/empresas/H9A/expandido/	open	7500	23	retrieved	used or cross-checked	B1
+BRH9b124	direct	https://cetic.br/pt/tics/pesquisa/2024/empresas/B1/expandido/	open	6800	23	retrieved	used or cross-checked	B1
+BRH9b125	direct	https://cetic.br/pt/tics/pesquisa/2025/empresas/B1/expandido/	open	6800	25	retrieved	used or cross-checked	B1
+BRH9cat	B081.3	https://cetic.br/pt/pesquisa/empresas/indicadores/	open	6500	40	retrieved	used or cross-checked	B1
+BRH9cat24	B081.3	https://cetic.br/pt/tics/pesquisa/2024/empresas/	click BRH9cat id 4	3200	40	retrieved	used or cross-checked	B1
+BRH9coll	B081.3	https://cetic.br/media/microdados/1083/tic_empresas_2025_relatorio_coleta_de_dados_v1.0.pdf	click BRH9zip id 32	13700	277	retrieved	used or cross-checked	B8
+BRH9coll24	B081.3	https://cetic.br/media/microdados/873/tic_empresas_2024_relatorio_coleta_de_dados_v1.0.pdf	click BRH9zip24 id 32	15000	305	retrieved	used or cross-checked	B6
+BRH9entry	B081.3	https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/	click BRH9cat id 61	3200	42	retrieved	used or cross-checked	B1
+BRH9err25	direct	https://cetic.br/media/microdados/1084/tic_empresas_2025_relatorio_metodologico_v1.0.pdf	Erros amostrais | confiança | variância	4300	295	retrieved	used or cross-checked	B7
+BRH9f8	direct	https://cetic.br/media/microdados/1040/tic_empresas_2025_questionario_v1.0.pdf	F8) | ONDAS | ONDA 2	9300	312	retrieved	used or cross-checked	B1
+BRH9me25	direct	https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/margem/	open	6800	0	failed	no usable page	B1
+BRH9meth	B081.3	https://cetic.br/media/microdados/1084/tic_empresas_2025_relatorio_metodologico_v1.0.pdf	click BRH9zip id 36	13700	309	retrieved	used or cross-checked	B7
+BRH9meth24	B081.3	https://cetic.br/media/microdados/874/tic_empresas_2024_relatorio_metodologico_v1.0.pdf	click BRH9zip24 id 36	15000	310	retrieved	used or cross-checked	B5
+BRH9mods	direct	https://cetic.br/media/microdados/1040/tic_empresas_2025_questionario_v1.0.pdf	Módulo H | B1) | Módulo F	12800	289	retrieved	used or cross-checked	B1
+BRH9results	B081.3	https://cetic.br/media/microdados/1039/tic_empresas_2025_tabelas_xlsx_v1.0.zip	click BRH9zip id 39	13700	0	failed	no usable page	B1
+BRH9y21	direct	https://cetic.br/pt/tics/pesquisa/2021/empresas/H9/expandido/	open	7500	25	retrieved	used or cross-checked	B1
+BRH9y23	direct	https://cetic.br/pt/tics/pesquisa/2023/empresas/H9/expandido/	open	7500	25	retrieved	used or cross-checked	B1
+BRH9y24	direct	https://cetic.br/pt/tics/pesquisa/2024/empresas/H9/expandido/	open	7500	25	retrieved	used or cross-checked	B1
+BRH9y25	direct	https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/expandido/	open	7500	25	retrieved	used or cross-checked	B1
+BRH9zip	B081.3	https://cetic.br/pt/arquivos/pesquisa/2025/empresas/	click BRH9cat id 1	3200	100	retrieved	used or cross-checked	B9
+BRH9zip24	B081.3	https://cetic.br/pt/arquivos/pesquisa/2024/empresas/	click BRH9cat24 id 1	7000	100	retrieved	used or cross-checked	B1
+BRf	B023.3	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	emprego | Inteligência Artificial | 17	15000	340	retrieved	used or cross-checked	B1
+BRj	B043.1	https://economia.uol.com.br/colunas/aline-sordili/2026/12/02/ia-reduz-espaco-para-juniores-e-aumenta-demanda-por-seniores.ghtm	open	7200	68	retrieved	context only	
+BRmetf	B026.2	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	open	9500	330	retrieved	used or cross-checked	B1
+BRmeth	B026.1	https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf	open	9500	333	retrieved	used or cross-checked	B2
+BRmicro	B026.4	https://www.cetic.br/pt/pesquisa/empresas/microdados/	open	9500	99	retrieved	used or cross-checked	B3
+BRq24	B034.1	https://cetic.br/media/microdados/872/tic_empresas_2024_questionario_v1.0.pdf	H9) | F8) | F8) ### | P03	11500	218	retrieved	used or cross-checked	B1
+BRq25	direct	https://cetic.br/media/microdados/1040/tic_empresas_2025_questionario_v1.0.pdf	P03 | F8 | H9	12500	290	retrieved	used or cross-checked	B1
+BU1	B003.4	https://cdn.www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html	employment | total number of employees | changes	7400	119	retrieved	context only	
+CA24	B006.1	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024008-eng.htm	open	15000	132	retrieved	used or cross-checked	A1
+CA25	direct	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025008-eng.htm	open	15000	157	retrieved	used or cross-checked	A2
+CAL	B008.6	https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm	open	15000	89	retrieved	used or cross-checked	A13
+CALh	B008.6	https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm	line 20	3800	94	retrieved	used or cross-checked	A13
+CAch26	B033.2	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116801	open	5200	48	retrieved	context only	
+CAp24	B006.8	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024013-eng.htm	open	15000	155	retrieved	used or cross-checked	A4
+CAp25	B006.7	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-eng.htm	open	15000	160	retrieved	used or cross-checked	A5
+CAp25h	B006.7	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-eng.htm	line 20	3400	161	retrieved	used or cross-checked	A5
+CAp26	B007.1	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.htm	open	15000	147	retrieved	used or cross-checked	A6
+CApF	direct	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310120901	open	3600	50	retrieved	used or cross-checked	A18
+CNp1	B022.1	https://www.gsm.pku.edu.cn/info/1022/31807.htm	open	13000	0	failed	no usable page	
+CNp2	B022.2	https://www.gsm.pku.edu.cn/thought_leadership/info/1007/3686.htm	open	13500	0	failed	no usable page	
+CNp3	B022.3	https://www.gsm.pku.edu.cn/thought_leadership/info/9044/3687.htm	open	12500	0	failed	no usable page	
+CNp4	B022.4	https://www.gsm.pku.edu.cn/info/1740/31806.htm	open	11500	0	failed	no usable page	
+UKh	B044.3	https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026	line 64	4400	129	retrieved	used or cross-checked	G2
+US0	B029.2	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf	Table 6 | Employment-weighted | employment change	15000	244	retrieved	used or cross-checked	U1
+US06	B029.2	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf	line 1105	5800	131	retrieved	used or cross-checked	U1
+US06h	B029.2	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf	line 15	3800	283	retrieved	used or cross-checked	U1
+US1	B029.2	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf	weighting | response rate | last six months	13000	322	retrieved	used or cross-checked	U1
+US12	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 1980	10500	165	retrieved	used or cross-checked	U2
+US12b	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 1907	13800	197	retrieved	used or cross-checked	U2
+US9	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 1555	13000	245	retrieved	used or cross-checked	U2
+US9a	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 1355	12500	116	retrieved	used or cross-checked	U2
+USQ	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	table | headcount | employment decrease	22000	163	retrieved	used or cross-checked	U2
+USa	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 1181	13000	119	retrieved	used or cross-checked	U2
+USb	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 802	13000	171	retrieved	used or cross-checked	U2
+USc	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 950	13000	226	retrieved	used or cross-checked	U2
+USd	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 1501	13000	117	retrieved	used or cross-checked	U2
+USf	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 743	9800	140	retrieved	used or cross-checked	U2
+USfull	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	open	50000	106	retrieved	used or cross-checked	U2
+USg	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 2578	11500	352	retrieved	used or cross-checked	U2
+USindex	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 2814	9800	284	retrieved	used or cross-checked	U2
+USm	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 137	12500	132	retrieved	used or cross-checked	U2
+USp	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	response rate | weighting | standard errors	13500	276	retrieved	used or cross-checked	U2
+USprev	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	Table 8: | Table 12 | employment-weighted results | Employment Decreased | employment change	14500	125	retrieved	used or cross-checked	U2
+USt	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	Question 21 | Question 19 | last six months | AI-using firms	14000	270	retrieved	used or cross-checked	U2
+USz	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 319	11500	227	retrieved	used or cross-checked	U2
+Wread	B046.2	https://reproducibility.worldbank.org/catalog/712/download/2161/README.pdf	click wrep 4	8200	0	failed	no usable page	
+boc1	B037.1	https://www.bankofcanada.ca/2026/06/staff-analytical-paper-2026-22/	open	11500	122	retrieved	context only	
+boc2	B037.3	https://www.bankofcanada.ca/2026/08/sparks-at-bank-article-2026-20/	open	11000	156	retrieved	context only	
+bocF	B057.3	https://www.bankofcanada.ca/wp-content/uploads/2026/05/sap2026-22.pdf	impact on employment | three years | size | weighted	12600	247	retrieved	used or cross-checked	A15
+br0	B049.1	https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/generative-ai-and-the-sme-workforce_83bafdfb/2d08b99d-en.pdf	size | workforce | representative | countries	11300	130	retrieved	used or cross-checked	G1
+brd	B053.4	https://cetic.br/media/microdados/1040/tic_empresas_2025_questionario_v1.0.pdf	open	8400	184	retrieved	used or cross-checked	B1
+brd2	B053.2	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	10 | amostra | atividades	7000	389	retrieved	used or cross-checked	B1
+bri	B052.2	https://educa.ibge.gov.br/criancas/voce-sabia/23116-inteligencia-artificial.html	open	6400	0	failed	no usable page	
+bri2	B052.1	https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/4f2d03df99c5640c1dd621bdb34b50f5.pdf	41,9 | ocupadas | artificial	6600	318	retrieved	used or cross-checked	B4
+brterms	B053.1	https://cetic.br/media/pdf/analises/20260908180916_pt_br_apresentacao-principais-resultados-privacidade-protecao-dados-pessoais-2025.pdf	Creative Commons | atribuição | licença	7500	0	limited	no usable page	
+caapi	B011.5	https://www.statcan.gc.ca/en/developers/wds/user-guide	getFullTableDownloadCSV | getCubeMetadata | getDataFromCubePidCoordAndLatestNPeriods	7500	92	retrieved	context only	
+cafull	B010.7	https://www.itl-inc.ca/en/research/canada-ai-adoption	open	8000	136	retrieved	used or cross-checked	A8
+calpeak	B040.1	https://www150.statcan.gc.ca/n1/pub/71-222-x/71-222-x2026001-eng.htm	open	9000	155	retrieved	used or cross-checked	A12
+caopen	B012.3	https://open.canada.ca/data/en/dataset/951c6608-8b23-4e02-a76a-89cd6e099357	open	6200	0	failed	no usable page	
+capq24	B013.3	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V18	artificial intelligence | total employment	7500	114	retrieved	used or cross-checked	A7
+capq25	B012.5	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V22	artificial intelligence | total employment	7500	160	retrieved	used or cross-checked	A7
+capq26	direct	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V26	intelligence | total employment	8800	193	retrieved	used or cross-checked	A7
+caq24	B012.7	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V17	artificial intelligence | total employment	7500	102	retrieved	used or cross-checked	A7
+caq25	B012.1	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V21	artificial intelligence | total employment	7500	100	retrieved	used or cross-checked	A7
+caq26	B017.3	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V25	artificial intelligence | total employment	12500	165	retrieved	used or cross-checked	A7
+casmeta	direct	https://www150.statcan.gc.ca/t1/wds/rest/getCubeMetadata/33101006	open	5100	0	failed	no usable page	
+casmt	direct	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701	open	8700	48	retrieved	context only	
+casraw	direct	https://www150.statcan.gc.ca/n1/tbl/csv/33101167-eng.zip	open	5700	0	failed	no usable page	
+ccFig18Data	direct	https://datawrapper.dwcdn.net/Mzfme/1/dataset.csv	open	4700	0	failed	no usable page	
+ccFig4Data	direct	https://datawrapper.dwcdn.net/lXuLa/1/dataset.csv	open	7000	0	failed	no usable page	
+ccf18	B060.6	https://datawrapper.dwcdn.net/Mzfme/1/	click cl291 79	6500	7	retrieved	context only	
+ccf3	B060.6	https://datawrapper.dwcdn.net/a6yCX/1/	click cl423 111	5500	7	retrieved	context only	
+cctab	B060.6	https://datawrapper.dwcdn.net/3m5Gf/1/	click cl423 105	6500	6	retrieved	context only	
+cctabData	direct	https://datawrapper.dwcdn.net/3m5Gf/1/dataset.csv	open	7000	0	failed	no usable page	
+cj231	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/230928/t001a-eng.htm	open	8400	67	retrieved	context only	
+cj232	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/230928/t002a-eng.htm	open	8400	65	retrieved	used or cross-checked	A16
+cj233	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/230928/t003a-eng.htm	open	8400	73	retrieved	used or cross-checked	A16
+cj241	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240926/t001a-eng.htm	open	8400	67	retrieved	context only	
+cj242	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240926/t002a-eng.htm	open	8400	65	retrieved	used or cross-checked	A16
+cj243	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240926/t003a-eng.htm	open	8400	73	retrieved	used or cross-checked	A16
+cj251	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250925/t001a-eng.htm	open	8400	67	retrieved	context only	
+cj252	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250925/t002a-eng.htm	open	8400	65	retrieved	used or cross-checked	A16
+cj253	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250925/t003a-eng.htm	open	8400	73	retrieved	used or cross-checked	A16
+cj261	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/t001b-eng.htm	open	8400	67	retrieved	context only	
+cj262	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/t002b-eng.htm	open	8400	65	retrieved	used or cross-checked	A16
+cj263	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/t003b-eng.htm	open	8400	73	retrieved	used or cross-checked	A16
+cl0	B060.6	https://csls.ca/research/tracking-ai-diffusion-in-canada/	line 17	9200	110	retrieved	used or cross-checked	A9
+cl1	B060.6	https://csls.ca/research/tracking-ai-diffusion-in-canada/	line 195	9600	88	retrieved	used or cross-checked	A9
+cl2	B060.6	https://csls.ca/research/tracking-ai-diffusion-in-canada/	rank correlation | 2025 Q3 | employment shares | interaction	8700	68	retrieved	used or cross-checked	A9
+cl291	B060.6	https://csls.ca/research/tracking-ai-diffusion-in-canada/	line 294	8200	64	retrieved	used or cross-checked	A9
+cl423	B060.6	https://csls.ca/research/tracking-ai-diffusion-in-canada/	line 419	7500	78	retrieved	used or cross-checked	A9
+clappend	B060.6	https://csls.ca/wp-content/uploads/2026/12/CSLS-Research-Report-2026-04-Appendix.pdf	click cl0 11	9200	237	retrieved	used or cross-checked	A9
+cldata	B060.6	https://csls.ca/wp-content/uploads/2026/12/CSLS-Research-Report-2026-04-Data.xlsx	click cl0 12	9100	0	failed	no usable page	
+clgraph	B060.6	https://datawrapper.dwcdn.net/lXuLa/1/	click cl1 56	9100	7	retrieved	context only	
+clpdf	B060.6	https://csls.ca/pdf/CSLS-Research-Report-2026-04-Published.pdf	click cl0 10	9100	1	limited	no usable page	
+cltable	B060.6	https://datawrapper.dwcdn.net/a2TwL/1/	click csl 106	7800	6	retrieved	context only	
+cm23082	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/231026/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm23083	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/231026/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm23092	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/231130/t002c-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm23093	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/231130/t003c-eng.htm	open	7000	71	retrieved	used or cross-checked	A16
+cm23102	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/231221/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm23103	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/231221/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm23112	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240125/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm23113	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240125/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm23122	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240228/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm23123	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240228/t003a-eng.htm	open	7000	71	retrieved	used or cross-checked	A16
+cm24012	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240328/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24013	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240328/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm24022	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240425/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24023	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240425/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm24032	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240530/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24033	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240530/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm24042	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240627/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24043	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240627/t003a-eng.htm	open	7000	71	retrieved	used or cross-checked	A16
+cm24052	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240725/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24053	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240725/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm24062	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240829/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24063	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/240829/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm24082	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/241031/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24083	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/241031/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm24092	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24093	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/t003b-eng.htm	open	7000	71	retrieved	used or cross-checked	A16
+cm24102	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24103	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm24112	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250130/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24113	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250130/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm24122	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm24123	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/t003b-eng.htm	open	7000	71	retrieved	used or cross-checked	A16
+cm25012	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25013	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm25022	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250424/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25023	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250424/t003a-eng.htm	open	7000	71	retrieved	used or cross-checked	A16
+cm25032	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250529/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25033	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250529/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm25042	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25043	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm25052	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250731/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25053	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250731/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm25062	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25063	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm25082	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/251030/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25083	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/251030/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm25092	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/251127/t002c-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25093	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/251127/t003c-eng.htm	open	7000	71	retrieved	used or cross-checked	A16
+cm25102	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25103	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm25112	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/t002c-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25113	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/t003c-eng.htm	open	7000	71	retrieved	used or cross-checked	A16
+cm25122	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm25123	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm26012	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260326/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm26013	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260326/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm26022	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm26023	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm26032	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm26033	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/t003b-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm26052	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm26053	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/t003a-eng.htm	open	7000	71	retrieved	used or cross-checked	A16
+cm26062	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/t002b-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm26063	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/t003b-eng.htm	open	7000	71	retrieved	used or cross-checked	A16
+cm26082	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm26083	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cm26092	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/t002a-eng.htm	open	7000	65	retrieved	used or cross-checked	A16
+cm26093	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/t003a-eng.htm	open	7000	73	retrieved	used or cross-checked	A16
+cnp5	B061.1	https://www.gsm.pku.edu.cn/alumni/info/1172/10020.htm	open	6200	0	failed	no usable page	
+cns	B061.2	https://www.sohu.com/a/1076936330_99982005	open	7300	64	retrieved	used or cross-checked	C1
+cprod	B037.4	https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026004/article/00002-eng.htm	open	12200	110	retrieved	used or cross-checked	A14
+csbcmet0	B017.1	https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=5318	open	16500	74	retrieved	used or cross-checked	A7
+csbcmet1	B017.2	https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1541992	open	16500	88	retrieved	used or cross-checked	A7
+csbcmet2	B017.6	https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1566926	open	16500	88	retrieved	used or cross-checked	A7
+csl	B060.6	https://csls.ca/research/tracking-ai-diffusion-in-canada/	CSBC | employment | use by sector	9400	83	retrieved	used or cross-checked	A9
+djan26	B035.5	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-eng.pdf	North American | vacancy | revisions	8500	179	retrieved	context only	
+djul26	B035.3	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.pdf	Note to readers | vacancies by sector | revisions	12200	196	retrieved	used or cross-checked	A16
+fr25	B058.1	https://www150.statcan.gc.ca/n1/fr/pub/11-621-m/11-621-m2025008-fra.pdf	total | ne sait pas | échantillon	7500	148	retrieved	context only	
+frcube	B058.4	https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3310100601	open	5300	47	retrieved	context only	
+he	B048.3	https://www.wang-he.com/research	Now Hiring	6200	135	retrieved	used or cross-checked	C5
+idict	B062.8	https://microdata.worldbank.org/catalog/8552/data-dictionary/F1	open	17000	288	retrieved	used or cross-checked	I2
+iloCN	B041.2	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf	员工人数 | 企业调查 | 就业影响 | 样本	13500	15	retrieved	used or cross-checked	C3
+iloEN	B042.5	https://www.ilo.org/publications/artificial-intelligence-adoption-chinese-enterprises-productivity-effects	open	6600	37	retrieved	used or cross-checked	C4
+impdf	B062.4	https://microdata.worldbank.org//catalog/8552/download/359726	click iref 7	9200	0	failed	no usable page	
+ind1	B062.2	https://microdata.worldbank.org/catalog/8552/study-description	open	9500	94	retrieved	used or cross-checked	I1
+ind2	B062.3	https://microdata.worldbank.org/catalog/8552/variable/F1/V79?name=ai_c1c	open	9400	38	retrieved	used or cross-checked	I2
+indA	B062.5	https://microdata.worldbank.org/catalog/8552/variable/F1/V77?name=ai_c1a3	open	3700	37	retrieved	used or cross-checked	I2
+indB	B062.6	https://microdata.worldbank.org/catalog/8552/variable/V80	open	3700	38	retrieved	used or cross-checked	I2
+indC	B062.7	https://microdata.worldbank.org//catalog/8552/variable/V69	open	3700	49	retrieved	used or cross-checked	I2
+indM	direct	https://microdata.worldbank.org//catalog/8552/download/359726	open	12500	0	failed	no usable page	
+indM2	direct	https://microdata.worldbank.org/catalog/8552/download/359726	open	12000	0	failed	no usable page	
+indQ	direct	https://microdata.worldbank.org//catalog/8552/download/359725	c1a | layoff | slowed | adopt | laid off	14500	0	failed	no usable page	
+indQ2	direct	https://microdata.worldbank.org/catalog/8552/download/359725	c1a | layoff | slowed | adopt | laid off	10500	0	failed	no usable page	
+iqpdf	B062.4	https://microdata.worldbank.org//catalog/8552/download/359725	click iref 6	11000	0	failed	no usable page	
+iref	B062.4	https://microdata.worldbank.org/catalog/8552/related-materials	open	7750	33	retrieved	used or cross-checked	I3
+iv11	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V11?name=ai_b2a1	open	3500	35	retrieved	used or cross-checked	I2
+iv12	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V12?name=ai_b2a2	open	3500	35	retrieved	used or cross-checked	I2
+iv13	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V13?name=ai_b2a3	open	3500	35	retrieved	used or cross-checked	I2
+iv14	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V14?name=ai_b2a4	open	3500	35	retrieved	used or cross-checked	I2
+iv15	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V15?name=ai_b2a5	open	3500	35	retrieved	used or cross-checked	I2
+iv16	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V16?name=ai_b2a6	open	3500	35	retrieved	used or cross-checked	I2
+iv17	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V17?name=ai_adopt1	open	3500	28	retrieved	used or cross-checked	I2
+iv18	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V18?name=ai_adopt_no	open	3500	28	retrieved	used or cross-checked	I2
+iv19	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V19?name=ai_b2b1	open	3500	36	retrieved	used or cross-checked	I2
+iv20	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V20?name=ai_b2b2	open	3500	36	retrieved	used or cross-checked	I2
+iv21	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V21?name=ai_b2b3	open	3500	36	retrieved	used or cross-checked	I2
+iv23	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V23?name=ai_b3a1	open	3500	37	retrieved	used or cross-checked	I2
+iv29	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V29?name=ai_b3a7	open	3500	37	retrieved	used or cross-checked	I2
+iv31	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V31?name=ai_b4a1	open	3500	37	retrieved	used or cross-checked	I2
+iv34	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V34?name=ai_b4a4	open	3500	37	retrieved	used or cross-checked	I2
+iv75	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V75?name=ai_c1a1	open	3500	37	retrieved	used or cross-checked	I2
+iv76	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V76?name=ai_c1a2	open	3500	37	retrieved	used or cross-checked	I2
+iv77	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V77?name=ai_c1a3	open	3500	37	retrieved	used or cross-checked	I2
+iv78	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V78?name=ai_c1a4	open	3500	37	retrieved	used or cross-checked	I2
+iv79	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V79?name=ai_c1c	open	3500	38	retrieved	used or cross-checked	I2
+iv80	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V80?name=ai_c1d	open	3500	38	retrieved	used or cross-checked	I2
+iv82	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V82?name=ai_c1f	open	3500	35	retrieved	used or cross-checked	I2
+iv84	direct	https://microdata.worldbank.org/catalog/8552/variable/F1/V84?name=ai_c1h	open	3500	36	retrieved	used or cross-checked	I2
+jguide	B039.3	https://www150.statcan.gc.ca/n1/en/pub/75-514-g/75-514-g2024001-eng.pdf	reference date | first day | monthly | seasonal adjustment	14000	151	retrieved	used or cross-checked	A11
+jmethod	B035.1	https://www23.statcan.gc.ca/imdb-bmdi/pub/5217-eng.htm	open	12000	0	limited	no usable page	
+jold	B038.1	https://www150.statcan.gc.ca/n1/daily-quotidien/210928/dq210928a-eng.pdf	Seasonally adjusted | vacancy rate	11000	148	retrieved	context only	
+jold2	B038.4	https://www150.statcan.gc.ca/n1/daily-quotidien/220929/dq220929b-cansim-eng.htm	Seasonally adjusted | vacancy rate	9500	78	retrieved	context only	
+jv26	B015.1	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410040001	open	15500	58	retrieved	context only	
+jv26a	B015.2	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?geocode=A000011124&pid=1410040001	open	15500	58	retrieved	context only	
+jv26b	B015.7	https://www150.statcan.gc.ca/n1/daily-quotidien/260915/dq260915a-eng.pdf	open	13000	184	retrieved	context only	
+lfs26	B016.1	https://www150.statcan.gc.ca/n1/daily-quotidien/260605/t002a-eng.htm	open	10000	53	retrieved	context only	
+lic	B054.1	https://www.statcan.gc.ca/en/terms-conditions/open-licence	open	7400	38	retrieved	used or cross-checked	A17
+newhire	B003.3	https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-27.html	open	6500	0	failed	no usable page	
+nq	direct	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-27.pdf	line 55	9300	244	retrieved	used or cross-checked	U3
+onsemp	B044.3	https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026	employment | headcount | roles	11500	151	retrieved	used or cross-checked	G2
+onst	B044.3	https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026	sample | survey | 10 employees | data collection	10400	156	retrieved	used or cross-checked	G2
+osme	B049.4	https://www.oecd.org/en/publications/generative-ai-and-the-sme-workforce_2d08b99d-en/full-report/component-5.html	staff | employees | reduced | size	12500	109	retrieved	used or cross-checked	G1
+pay2604	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/t002a-eng.htm	open	8500	65	retrieved	used or cross-checked	A16
+ramp	B055.2	https://ramp.com/data/ai-jobs-impact/paper	firm-level | workers | sample | net employment	13500	138	retrieved	used or cross-checked	U4
+ramp2	B055.3	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7024799	open	5200	0	failed	no usable page	
+rf	B055.2	https://ramp.com/data/ai-jobs-impact/paper	line 10	10500	182	retrieved	used or cross-checked	U4
+rr	B055.2	https://ramp.com/data/ai-jobs-impact/paper	line 499	9900	146	retrieved	used or cross-checked	U4
+sab	B047.2	https://digitaleconomy.stanford.edu/publication/how-does-ai-change-labor-demand/	open	9200	24	retrieved	used or cross-checked	U5
+scab	B047.1	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf	line 75	12700	165	retrieved	used or cross-checked	U5
+scrit	B047.1	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf	Brazil | junior | adoption | data sources	16000	192	retrieved	used or cross-checked	U5
+seph26	B014.1	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.htm	open	15500	187	retrieved	context only	
+smethod	B036.1	https://www150.statcan.gc.ca/n1/pub/72-203-g/72-203-g2024001-eng.htm	revisions | pay period | North American	13500	116	retrieved	used or cross-checked	A10
+smodel	B047.1	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf	line 32	6200	128	retrieved	used or cross-checked	U5
+smodel2	B047.1	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf	instrument for | predicted AI | variation | adoption shock	9700	137	retrieved	used or cross-checked	U5
+sres	B047.1	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf	1.9 percentage points | 6.7% | instrument for | Brazil	13000	195	retrieved	used or cross-checked	U5
+ukbics	B044.2	https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/2april2026	AI | artificial intelligence	11500	134	retrieved	context only	
+us14	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 1450	15500	116	retrieved	used or cross-checked	U2
+us26	B009.2	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	line 2622	15500	351	retrieved	used or cross-checked	U2
+vac2604	direct	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/t003a-eng.htm	open	8500	73	retrieved	used or cross-checked	A16
+wch	B041.3	https://thedocs.worldbank.org/en/doc/cbdef4ef57efdbb3c29aa4c07edf860b-0050062026/	open	14200	21	retrieved	used or cross-checked	C5
+wfront	B045.3	https://thedocs.worldbank.org/en/doc/eb0c4ff411fe0b8cca09c4587ba27eb7-0050062026/ai-adoption-among-frontier-firms-in-emerging-markets	open	9600	18	retrieved	context only	
+wrep	B046.2	https://reproducibility.worldbank.org/catalog/712	open	13000	152	retrieved	used or cross-checked	G4
+wrepro	B045.5	https://reproducibility.worldbank.org/catalog/714	open	8500	186	retrieved	context only	
+wslow	B045.1	https://thedocs.worldbank.org/en/doc/ec0b4de6941eb645d2ef5d99a6e43799-0050062026/	open	9900	16	retrieved	used or cross-checked	G3
+yh	direct	https://www.nber.org/papers/w34836	open	6700	0	failed	no usable page	
+yot	B055.4	https://www.nber.org/papers/w34836	open	5800	0	failed	no usable page	
+screenUS0637	B029.2	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf	Table 6 page check attempt index 37		0	limited	no rendered pixels	
+screenclappend16	B060.6	https://csls.ca/wp-content/uploads/2026/12/CSLS-Research-Report-2026-04-Appendix.pdf	appendix C1 page attempt index 16		0	limited	no rendered pixels	
+screenclappend17	B060.6	https://csls.ca/wp-content/uploads/2026/12/CSLS-Research-Report-2026-04-Appendix.pdf	appendix C1 page continuation index 17		0	limited	no rendered pixels	

@@ -1,0 +1,9 @@
+contrast,assumption,weight_ratio,lower_event,upper_event,overlap
+slow_over_layoff,none,2.0833333333,12,25,0
+hire_over_union,none,1.7027027027,37,63,0
+slow_over_layoff,0,3.1666666667,12,25,6
+hire_over_union,0,2.0322580645,31,63,0
+slow_over_layoff,1,2.8571428571,12,25,5
+hire_over_union,1,1.96875,32,63,0
+slow_over_layoff,2,2.625,12,25,4
+hire_over_union,2,1.9090909091,33,63,0

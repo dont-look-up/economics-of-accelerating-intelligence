@@ -1,0 +1,11 @@
+size,item,use_pct,conditional_pct,equivalent_pct
+1-4,employee_training,19.9,24,4.776
+1-4,executive_training,19.9,15.6,3.1044
+1-4,hire_skilled,19.9,8.2,1.6318
+1-4,consultant,19.9,10.7,2.1293
+100+,employee_training,27.8,68.1,18.9318
+100+,executive_training,27.8,51.7,14.3726
+100+,hire_skilled,27.8,32.8,9.1184
+100+,consultant,27.8,30.2,8.3956
+all,employee_training,19.2,32,6.144
+all,executive_training,19.2,21.6,4.1472

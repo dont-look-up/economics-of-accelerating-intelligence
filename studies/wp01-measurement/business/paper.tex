@@ -1,0 +1,2033 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={AI use and staffing decisions},
+pdfsubject={Business surveys, payroll growth and vacancies in five economies}}
+\captionsetup{hypcap=false}
+\paperhead{WP01-B \enspace / \enspace Business evidence}{AI use and staffing decisions}
+\input{tables/drawing.tex}
+\input{tables/links.tex}
+\newcommand{\ev}[1]{{\sffamily\color{sea}\small[#1]}}
+\newcommand{\hint}[1]{\par\smallskip\noindent{\sffamily\small\color{slate}#1}\par}
+\newcommand{\curve}[2]{\edef\toadd{\noexpand\addplot[#1] coordinates {#2};}\toadd}
+\newcommand{\source}[2]{\par\noindent\hangindent=2.65em\hangafter=1\makebox[2.65em][l]{\textbf{\color{sea}#1}}\csname source#1\endcsname{#2}\par}
+\newcommand{\codefile}[1]{{\small\texttt{\detokenize{#1}}}}
+\newcommand{\pp}{\text{ pp}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\yes}{\text{yes}}
+\newcommand{\newsection}[1]{\clearpage\section{#1}}
+\newcommand{\nextpage}[1]{\clearpage\subsection{#1}}
+\pdfcompresslevel=9
+\linespread{1.157}
+\renewcommand{\arraystretch}{1.205}
+\begin{document}
+\opening{WP01-B \enspace / \enspace Measurement}
+{AI use and staffing decisions}
+{Do business plans predict payroll growth and vacancies?}
+{Research draft 0.2 \enspace / \enspace 15 December 2026}
+
+\noindent Canadian businesses reported using AI in production at more than
+three times the 2024 rate by spring 2026. Industries with more plans for
+AI use subsequently had slower payroll growth in two July comparisons.
+In each year, excluding one industry can reverse the sign. The link
+with job vacancies is stronger, yet it reverses from one year to the next.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.95\linewidth,height=6.6cm,xmin=-.25,xmax=26.25,
+  ymin=-.46,ymax=.52,xtick={0,6,12,18,24},
+  xticklabels={Jul 2024,Jan 2025,Jul 2025,Jan 2026,Jul 2026},
+  ytick={-.4,-.2,0,.2,.4},ylabel={Vacancy gradient (points)},
+  legend style={at={(.985,.985)},anchor=north east,draw=none,fill=white,font=\small\sffamily},
+  legend cell align=left]
+\draw[slate,thin] (axis cs:-.25,0)--(axis cs:26.25,0);
+\curve{sea,thick,mark=*,mark size=1.2pt}{\vacancyEqual}
+\addlegendentry{Equal industries}
+\curve{coral,dashed,thick,mark=triangle*,mark size=1.5pt}{\vacancyJobs}
+\addlegendentry{Payroll weights}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Canada. Difference in the annual change in the vacancy rate
+per ten points more planned AI use. Each month holds the \emph{same} 2025 plan
+profile fixed for eleven industries with a full history. End months run through September 2026.
+Earlier points precede the plan. First releases, overlapping windows \ev{A5, A16}.}
+\end{center}
+
+A model using only inputs public by 27 November 2025 illustrates the cost
+of extrapolation. Adding AI plans to two prior vacancy rates raises the mean
+absolute error for the 2026 third-quarter change from 0.420 to 0.613 percentage
+points across twelve industries. Even an optimally chosen fraction of the
+new forecast fails to help. This retrospective test has one evaluation year.
+
+Evidence from the United States, China, Brazil and India helps interpret
+what the forecast misses. Use can spread while an application reaches
+few firms, firms can stop using AI, and a business can slow recruitment
+without laying anyone off. We distinguish each of these observations
+from an effect on paid hours.
+\minor{\statusline}
+
+\newsection{What an affirmative answer measures}
+
+\noindent Consider a firm with 100 employees that introduces a tool,
+trains staff and needs fewer hours per order. Demand expands enough
+to keep headcount constant. A second firm reports the same events
+and the same headcount, but stops filling new roles it would have
+created. A third saves no net time once review is included. It may
+give the same answers. Counting AI users and comparing current headcounts
+cannot distinguish these paths.
+
+\subsection{Three links that require different observations}
+
+Write $U_i$ for an establishment reporting use, $C_i$ for use in a given
+function and $D_i\in\{-1,0,1\}$ for its attribution of a change in total
+employment to AI. Let $w_i$ be the survey weight, $n_i$ baseline
+employment and $E_w$ a normalized weighted mean. On a common base, for
+$C_i\leq U_i$,
+\[
+ u=E_w U,\qquad c=E_w[C\mid U=1],\qquad E_w C=u c .
+\]
+A conditional share can decline while its reach grows. Weighting $D$
+by $w$ asks about the balance of businesses. Weighting by $wn$ asks
+about people employed in businesses reporting an increase or a decrease.
+Neither gives the signed number of workers involved. If $p_+$ and $p_-$
+are the two firm shares, net employment attributed to AI would require
+the mean counts added and removed, $m_+,m_-$. Its sign in that accounting
+would be the sign of $p_+m_+-p_-m_-$. Causal interpretation would
+additionally require a credible path without AI.
+
+\subsection{Why adoption speed cannot fill the gap}
+
+The series measures automation against a \emph{fixed} initial task mix.
+For normalized initial labour weights $w_{j0}$ and an automation
+fraction $a_{jt}$ for task $j$, the index $A_t=\sum_j w_{j0}a_{jt}$
+moves by $100(A_{t+h}-A_t)/h$ points per year. A respondent can answer
+yes after one assisted draft, while review, liability or integration
+keeps the corresponding autonomous fraction at zero. At unchanged
+$u$, an incumbent can extend deployment across tasks. We lack task
+weights, quality at the required reliability, review time and
+end-to-end cost. The business series therefore supplies neither term
+in that speed calculation directly.
+
+\statement{Observable test}{Do sectors with many plans for AI use grow
+more slowly on payrolls and show a larger slowdown than in their own
+past? If a similar association appears in vacancies, does it predict
+the next period beyond the sector's earlier vacancy history?}
+
+\newsection{Five economies, different parts of the chain}
+
+\noindent The countries are chosen for their measurements. Canada links
+repeated official survey margins to separate industry outcomes. US
+tabulations allow two weights and a precision test. A Chinese study
+supplies repeated HR responses. A Brazilian survey separates applications
+and changes who is asked. Indian metadata distinguish several hiring
+decisions in the same public file. Each supplies information that would
+be lost in a harmonized ranking of headline use rates.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}L{20mm}rrrY@{}}
+\toprule
+Economy & People & Employed & GDP & Closest observation used here\\
+\midrule
+Canada &0.51&0.57&2.03&Attributed changes and industry timing\\
+USA &4.18&4.76&26.24&Two employment weights among users\\
+China &17.31&20.68&16.77&HR adoption, recurring firms and reversals\\
+Brazil &2.60&2.82&1.96&HR, workflow and machine applications\\
+India &17.82&16.29&3.37&Hiring, layoffs, freezes and reassignment\\
+\midrule
+Five &42.42&45.11&50.37&Country scale only\\
+US and CA &4.68&5.33&28.27&Total employment directions in the survey\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{National shares of world totals in 2024, percent.
+World Bank population and current US dollar GDP, ILO modelled employment.
+Recomputed from the WP01-G data frame. These figures do not measure survey coverage.}
+\end{center}
+
+Dropping China leaves 24.44\% of world employment in these countries.
+Dropping India leaves 28.82\%. Excluding the United States leaves
+24.13\% of world nominal GDP. Even with all five included, the one
+country where we run the industry test accounts for 0.57\% of global
+employment. The survey frames cover less. Informal work, self-employment,
+small operations and nonrespondents enter differently or fall outside
+them. Weighting national results by global employment would assign a
+shared meaning to outcomes as different as an interview tool and a
+vacant position.
+
+\subsection{Where the evidence travels}
+
+A change in who is asked, a switch between enterprise and employment
+weights, or a restriction to layoffs can change an interpretation in
+any survey. Their numerical effects here depend on local institutions,
+applications and reporting. We use studies of other countries to
+contest interpretations, including the possibility of hiring restraint
+amid stable staffing. We do not impose common effects, technology access,
+labour costs or adjustment rules across countries.
+
+\newsection{A test with several ways to fail}
+
+\noindent The selection record preceded the new searches. The main
+design followed inspection of published comparisons, including their
+signs. It preceded extraction of the main July labour tables and
+calculation of the contrasts. We judge predictive value against an
+explicit alternative. A rising national series alone would make a
+positive forecast look useful against persistence.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}L{29mm}YY@{}}
+\toprule
+Question & Comparison & What weakens the claim\\
+\midrule
+Do plans inform use? & Next reported use against plans, prior use and
+simple trend rules & A common gain does better, or after removing bias
+plans miss more industry variation.\\[2pt]
+Do plans precede weaker payrolls? & Industry plans against forward growth
+and growth less the preceding year & The direction depends on a single
+industry, baseline weights or which year is examined.\\[2pt]
+Are vacancies an early sign? & Additional months at fixed plans, then
+earlier vacancy conditions & The relationship predates the plan or the
+same predictors give the opposite sign later.\\[2pt]
+Does it transfer? & Models estimated before scoring the next period
+against two lagged outcomes & The augmented forecast increases loss,
+even allowing less weight on the fitted model.\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{The use and payroll comparisons are primary. The
+monthly, cycle and transfer questions followed a reversal in the initial
+July vacancy results. Each follow-up has a separate dated design.}
+\end{center}
+
+\subsection{Where uncertainty enters}
+
+The unit of the timing test is an industry. Administrative employment
+counts reduce one source of sampling variation. They still face
+revisions, reclassification and population mismatch. Survey exposures
+can be noisy. Shared shocks, related supply chains and overlapping months
+preclude reading the number of specifications as independent trials.
+We use deletion checks, alternative weights, alternative timing and
+explicit perturbations. These answer stability questions. They have no
+nominal confidence level.
+
+Elsewhere we keep four uncertainties separate. Display rounding
+restricts admissible inputs. Unknown answers alter denominators.
+A paired reference distribution assumes how directions of switching
+arise. Reported standard errors can support a conditional covariance
+calculation. None of these procedures eliminates nonresponse,
+common method bias or the selection of firms into adoption. All
+empirical tests are retrospective. The later release dates restrict
+model inputs, never the researcher's knowledge of the outcomes.
+
+\newsection{Canada's two reports of staffing change}
+
+\noindent The Canadian Survey on Business Conditions (CSBC) asks
+establishments with employees whether they used AI in producing goods
+or delivering services in the previous twelve months. Among users the
+share saying total employment fell because of AI stayed at 6.3\%.
+Across the survey frame, the implied incidence doubled. Reporting an
+increase became rarer among users, yet the frame equivalent barely
+moved. Both comparisons follow from the same responses \ev{A1--A2}.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Per 100 users}&\multicolumn{2}{c}{Per 100 in frame}&Change\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Reported outcome & 2024 & 2025 & 2024 & 2025 & points\\
+\midrule
+Higher employment &8.8&4.3&0.537&0.525&$-0.012$\\
+Lower employment &6.3&6.3&0.384&0.769&$+0.384$\\
+Same employment &84.9&89.4&5.179&10.907&$+5.728$\\
+Either direction &15.1&10.6&0.921&1.293&$+0.372$\\
+Higher less lower &2.5&$-2.0$&0.153&$-0.244$&$-0.397$\\
+\midrule
+Moderate or large task reduction &39.2&37.7&2.391&4.599&$+2.208$\\
+Hired AI-skilled staff &8.2&4.9&0.500&0.598&$+0.098$\\
+Trained current staff &38.5&38.9&2.349&4.746&$+2.397$\\
+Developed workflows &35.2&40.1&2.147&4.892&$+2.745$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Second-quarter surveys. Frame equivalents multiply
+6.1\% or 12.2\% use by conditional percentages. They require a common
+base and the allocation implicit in the published results. Changes use
+unrounded products. Operational responses may overlap.}
+\end{center}
+
+For two rates in percent the exact change in the product divided by
+100 is $(\bar c\,\Delta u+\bar u\,\Delta c)/100$, with bars denoting
+two-date averages. For higher employment the spread of use contributes
+$+0.400$ point and the falling conditional rate $-0.412$. For hiring
+AI-skilled staff the terms are $+0.400$ and $-0.302$. Hiring someone
+with a particular skill can replace a departing worker.
+
+On an identical user base, at least $37.7+89.4-100=27.1$ in every
+100 in 2025 must report both a moderate or large task reduction and
+unchanged total employment. In 2024 the minimum was 24.1. Allowing
+increases as well gives 31.4 and 32.9 respectively. The statement
+concerns overlap among establishments. We cannot assign the tasks
+to any worker or measure the hours involved.
+
+\nextpage{Which responses entered the published rates?}
+
+The CSBC draws a stratified random sample by geography, industry, size
+and metropolitan area. The 2025 methods describe inverse probability
+weights, nonresponse adjustment, editing and donor imputation
+\ev{A7}. The questionnaire offers an unknown response to the staffing
+item. The three published retrospective categories sum to 100 in each
+year. We could not verify the treatment of that option for this item.
+A general imputation rule does not resolve it.
+
+Suppose a fraction $q$ of the intended base were missing, with all
+missing cases opposed to a published signed balance $b$ in proportion
+units. Its original direction could be erased at
+$q=|b|/(1+|b|)$. For 2024 the threshold is 2.44\% and for 2025 it is
+1.96\%. Neither is a measured nonresponse rate. Different denominators
+could also invalidate the overlap calculation.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}L{16mm}L{30mm}rrY@{}}
+\toprule
+Survey & Field dates & Drawn & Replies & Instrument sequence\\
+\midrule
+2024 Q2 & 2 Apr--6 May &20,996&10,173&22 use, tasks, total, practices\\
+2024 Q3 & 2 Jul--6 Aug &21,049&9,031&27 plans, total, practices\\
+2025 Q2 & 1 Apr--5 May &21,357&9,103&28 use, practices, tasks, total\\
+2025 Q3 & 2 Jul--6 Aug &21,406&9,494&32 plans, total, practices\\
+2026 Q2 & 1 Apr--6 May &21,105&9,251&33 use, training module\\
+2026 Q3 & 2 Jul--6 Aug &21,161&9,601&34 plans, total, practices\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Counts cover the entire survey. Numbers in the
+last column are starting questions in instruments 5318, versions 17,
+18, 21, 22, 25 and 26. Articles \ev{A1--A6} and instrument links in
+the source key.}
+\end{center}
+
+Asking about practices earlier could change what a respondent recalls
+when reporting staffing. We cannot quantify that effect. The 2026 Q2
+survey shows 19.2\% use but supplies no comparable total-employment
+follow-up. Among users with 100 or more employees, 32.8\% hired staff
+with AI-related skills, compared with 8.2\% for those with one to four
+employees. At use rates of 27.8\% and 19.9\% these imply 9.12 and
+1.63 per 100 in each frame. Consulting or vendor use gives 8.40 and
+2.13. These size contrasts could reflect specialization and the higher
+chance of at least one hire in a larger establishment \ev{A3}.
+
+\nextpage{Plans for use and plans for headcount}
+
+Each Q3 wave asks about the coming year. The next Q2 wave looks back
+a year. Statistics Canada reports subsequent use exceeding plans
+\ev{A6}. The national differences reproduce exactly. The first
+comparison is between 10.6\% and 12.2\%, the second between 14.5\%
+and 19.2\%. Of those surveyed, 17.6\% and 18.9\% were undecided.
+Holding every stated yes and no fixed, converting 9.09\% and 24.87\%
+of that group would close the respective gaps.
+
+This calculation needs no firms changing from no to yes. It also
+cannot establish that any such movement occurred. Respondents can
+differ, and matching any field dates yields just 238--307 days of
+overlap in the first comparison and 238--308 in the second. A user
+that stopped before the intended period began may still count in
+the subsequent retrospective measure.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}
+\toprule
+Q3 & Plan use & Higher & Lower & Same & Unsure & Balance\\
+\midrule
+2024 &10.6&11.1&9.4&69.2&10.3&$+1.7$\\
+2025 &14.5&7.3&12.2&69.9&10.6&$-4.9$\\
+2026 &25.2&9.8&10.8&68.1&11.3&$-1.0$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Plan use is per 100 establishments. Other columns
+concern expected total employment among planners, per 100 planners.
+Balance is higher less lower. 2024--25 from \ev{A4--A5}. 2026 employment
+from \ev{A9}, secondary, official table identity \ev{A18}.}
+\end{center}
+
+One comparable staffing follow-up is available. In Q3 2024, 9.4\%
+of planners anticipated a decrease. In Q2 2025, 6.3\% of users
+reported one, exactly the previous Q2 value. Restricting plans to
+known replies increases the prediction to 10.48\%. For any change,
+20.5\% expected contrasts with 10.6\% reported and 15.1\% previously
+reported. Neither planner percentage is a good individual transition
+estimate. Even the direction of the benchmark comparison can depend
+on the denominator. For declines on the frame scale the plan implies
+0.996 per 100 against a subsequent 0.769, closer than the earlier
+0.384.
+
+Separately, 43.7\% of planners reported intended workflow changes
+in the first comparison. The realized figure of 40.1\% was closer
+to that plan than to the prior 35.2\%. No subsequent survey in this
+study tests 2026 plans.
+
+\newsection{Do plans help predict reported use?}
+
+\noindent Let $U_{st}$ be Q2 use in sector $s$ and $P_{st}$ the Q3 plan.
+We score forecasts $f$ against $U_{s,t+1}$ with residual
+$e_s=U_{s,t+1}-f_s$. Equal-industry mean absolute error (MAE) is the
+primary criterion. Root mean squared error (RMSE) puts more weight on
+large misses. Subtracting the realized mean error leaves the
+cross-industry part of RMSE. This last comparison grants every model
+a perfect shift in its mean after seeing the answers.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1cm},
+  journal,width=.49\linewidth,height=6.45cm,xmin=0,xmax=46,ymin=0,ymax=46,
+  xtick={0,10,20,30,40},ytick={0,10,20,30,40},xlabel={Planned use (\%)}]
+\nextgroupplot[title={2024 plan and 2025 use},ylabel={Reported use (\%)}]
+\draw[slate,dashed] (axis cs:0,0)--(axis cs:46,46);
+\curve{sea,only marks,mark=*,mark size=1.8pt}{\forecastEarly}
+\node[anchor=west,font=\sffamily\footnotesize,color=sea] at (axis cs:18.7,28.5){Finance};
+\nextgroupplot[title={2025 plan and 2026 use}]
+\draw[slate,dashed] (axis cs:0,0)--(axis cs:46,46);
+\curve{coral,only marks,mark=square*,mark size=1.6pt}{\forecastLate}
+\node[anchor=west,font=\sffamily\footnotesize,color=coral] at (axis cs:6.8,19.2){Retail};
+\end{groupplot}
+\end{tikzpicture}
+\captionof{figure}{Sixteen industries. Dashed lines show equality.
+Use exceeds plans for eight industries in the first pair and twelve
+in the second. One industry ties each year \ev{A1--A3, A5--A6, A8}.}
+\end{center}
+
+The industry grid comes from ITL's transcription of Statistics Canada
+tables 33-10-0825-01, 33-10-1004-01 and 33-10-1167-01. We verified 23
+of 63 use cells directly, including all national values, 18 industry
+cells and two size cells. Full official cubes could not be checked.
+All 32 industry plan cells at the two origins agree between the 2025
+and 2026 official articles.
+
+An industry point can be imprecise. The use quality grades A, B and C
+span standard errors from zero to under 2.5, 2.5 to under 5 and 5 to
+under 7.5 percentage points, respectively \ev{A7--A8}. Both the
+35.6\% information estimate for 2025 and the 40.4\% finance estimate
+for 2026 carry C. We do not assign these grades to plans.
+
+\nextpage{The value of a simple common increase}
+
+At the second origin a forecaster can carry forward the previous
+national gain of 6.1 points, continue each industry's own change, or
+add the previous national plan miss of 1.6 points to the new plan.
+We retain all three comparisons and restrict predictions to the range
+0--100. No coefficient is estimated from the later outcomes.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Forecast & MAE & Bias & RMSE & Centred RMSE\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{For Q2 2025}}\\
+Q2 2024 use &6.263&6.113&8.828&6.370\\
+Q3 2024 plan &3.469&0.956&4.705&4.607\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{For Q2 2026}}\\
+Q2 2025 use &6.931&6.594&8.040&4.600\\
+Q3 2025 plan &5.350&4.325&6.686&5.099\\
+\rowcolor{fog}
+Use plus national gain &3.981&0.494&4.627&4.600\\
+Own linear continuation &6.706&0.481&7.850&7.835\\
+Plan plus earlier miss &4.863&2.725&5.782&5.099\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Percentage points. Bias is observed less forecast.
+All sixteen industries get equal weights. A zero mean miss would not
+guarantee small errors. For instance, own linear continuation nearly
+matches the mean in 2026 and misses badly across industries.}
+\end{center}
+
+Plans improve on persistence in both years. Dropping any single
+industry leaves the first improvement between 2.25 and 3.24 points,
+the second between 1.08 and 2.08. Yet in the later year adding 6.1
+points to each prior use rate beats plans by 0.91--2.04 points under
+the same omissions. Retail alone misses its plan by 13.5 points,
+mining by 10.0 and arts and recreation by 10.1. After removing mean
+error the plan beats persistence in 2025 and loses in 2026.
+
+The result survives a change in scale. In the twelve industries used
+for the main labour comparisons, payroll-weighted MAE in the second
+year is 5.311 for plans against 4.636 for the common gain.
+Across four employment-size groups, all exceed their second plans.
+The gaps are 5.7, 0.5, 10.8 and 7.3 points in ascending size order.
+Here the own linear rule wins with 1.550 against 2.425 for the
+national gain and 6.075 for plans. Size and industry capture different
+heterogeneity. The previous industry trend is a particularly poor
+guide to the next industry change.
+
+\nextpage{An independent calculation of published diffusion statistics}
+
+Shariati's Canadian study \ev{A9, \S4B} compares industry ranks and
+the correlation of initial use with subsequent increases. A high
+rank correlation can coexist with weak information on growth. We
+recalculate both quantities from the sixteen-industry transcription,
+using midranks for ties. These are checks on the handling of the
+same CSBC estimates. Agreement provides no new survey observations.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+Statistic across industries & 2024 to 2025 & 2025 to 2026\\
+\midrule
+Spearman rank correlation of use &0.8586&0.7873\\
+Published value &0.86&0.79\\
+Pearson correlation, initial use with gain &0.6554&$-0.0864$\\
+Published value &0.66&$-0.09$\\
+Range of subsequent use, points &34.1&37.8\\
+\midrule
+Midpoint use with gain &0.8571&0.1295\\
+Q3 plan with gain &0.7696&0.1529\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{The four correlations agree within 0.005, the
+prespecified tolerance after reading the reported values. The two
+ranges match. The last two rows are additional diagnostics.}
+\end{center}
+
+Suppose the observed initial level is $X_0=x_0+\eta_0$ and the later
+one $X_1=x_1+\eta_1$, with mean-zero errors independent of the true
+levels. The error contribution to the covariance of $X_0$ with
+$X_1-X_0$ is $\Cov(\eta_0,\eta_1)-\Var(\eta_0)$. With independent
+errors it is negative. Using $(X_0+X_1)/2$ instead makes the
+contribution $(\Var(\eta_1)-\Var(\eta_0))/2$. This diagnostic
+replaces one statistical coupling with another. The later correlation
+changes sign and stays close to zero. Neither result establishes
+systematic catch-up or divergence.
+
+\subsection{A source discrepancy with a testable consequence}
+
+The direct 2025 article gives finance 30.6\% and professional services
+31.7\% \ev{A2}. A retrospective parenthesis in the 2026 article
+places them in the reverse order \ev{A3}. Substituting the latter
+assignment gives initial-level correlations 0.6467 and $-0.0771$,
+outside both tolerances. Rank correlations still round to the same
+values. The national-gain MAE becomes 3.844 and the plan MAE is
+unchanged. The choice matters for reproducing an intermediate
+statistic and leaves the main benchmark result intact.
+
+\newsection{Relating plans to payroll growth}
+
+\noindent The Survey of Employment, Payrolls and Hours (SEPH) measures
+paid employee positions using administrative records and other inputs.
+Self-employment and agricultural employees are excluded. We take
+seasonally adjusted payroll counts $N$ from the first release covering
+July of each year. For sector $s$ and base year $t$, the forward outcome
+in log points is
+\[
+ g_{st}=100\log\frac{N^{[t+1]}_{s,\mathrm{Jul}\ t+1}}
+                         {N^{[t+1]}_{s,\mathrm{Jul}\ t}} .
+\]
+Brackets identify the end-year release. Both counts come from its
+table, so the earlier observation includes revisions. A second version
+uses each endpoint's own first release. A check of arithmetic growth
+against every published rate allows for rounding of both counts
+\ev{A10, A16}. Intentions are collected in July and early August,
+partly overlapping the base month.
+
+\subsection{Which industries can be matched?}
+
+We match North American Industry Classification System (NAICS) codes.
+Among the sixteen CSBC sectors, code 11 includes agriculture,
+while SEPH reports a narrower forestry-related row. We exclude that
+code throughout. The broader comparison then has fifteen sectors.
+The main comparison also excludes finance (52), health and social
+assistance (62) and other services (81) because the business survey
+omits particular activities, including some investment activities,
+hospitals and private households \ev{A7}.
+
+The twelve retained codes are 21, 23, 31--33, 41, 44--45, 48--49, 51,
+53, 54, 56, 71 and 72. We compare the typical industry with a
+comparison weighted by July 2024 payrolls as printed in the July
+2025 release. The weights remain fixed for both origins. They alter
+the influence of a sector, without turning its business-use
+percentage into an employee-use percentage.
+
+\subsection{The coefficient and the substantive claim}
+
+For any outcome $y$ define the slope with intercept as
+\[
+ B_w(P,y)=10\,\frac{\sum_s w_s(P_s-\bar P_w)(y_s-\bar y_w)}
+                         {\sum_s w_s(P_s-\bar P_w)^2}.
+\]
+A negative value means ten percentage points more intended use is
+associated with slower growth. A strong substitution account in which
+this force dominates sector differences predicts a negative slope
+also for $g_{st}-g_{s,t-1}$, surviving weights, years and single
+omissions. A weaker substitution effect can exist without satisfying
+that demanding criterion.
+
+\nextpage{One industry can reverse the payroll comparison}
+
+The equal-industry slope is $-0.532$ in 2024--25 and $-0.178$ in
+2025--26. In the first year information and cultural industries
+had 29.7\% plans and payroll growth of $-2.86$ log points. Excluding
+that sector changes the estimate to $+0.250$. In the second year
+mining, quarrying and oil and gas extraction had just 3.4\% plans
+and growth of $+5.33$. Excluding that sector gives $+0.276$.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.88\linewidth,height=7.5cm,
+  xmin=-1.08,xmax=.83,ymin=.55,ymax=4.52,ytick={1,2,3,4},
+  yticklabels={Change 2025,Change 2024,Growth 2025,Growth 2024},
+  xtick={-1,-.75,-.5,-.25,0,.25,.5,.75},
+  xlabel={Log points per ten plan points},
+  legend columns=2,
+  legend style={at={(.5,1.01)},anchor=south,draw=none,font=\small\sffamily}]
+\draw[slate,dashed] (axis cs:0,.55)--(axis cs:0,4.52);
+\curve{sea,only marks,mark=*,mark size=2.25pt}{\pointEqual}
+\addlegendentry{Equal industries}
+\curve{coral,only marks,mark=square*,mark size=1.9pt}{\pointJobs}
+\addlegendentry{Payroll weights}
+\curve{a}{\rangeEqualA}\curve{a}{\rangeEqualB}
+\curve{a}{\rangeEqualC}\curve{a}{\rangeEqualD}
+\curve{coral,thick,no marks}{\rangeJobsA}\curve{coral,thick,no marks}{\rangeJobsB}
+\curve{coral,thick,no marks}{\rangeJobsC}\curve{coral,thick,no marks}{\rangeJobsD}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Points use all twelve industries. Lines span single
+omissions. Year denotes the Q3 plan. The lower pairs use growth less
+prior growth. Negative means a relative slowdown. These ranges have
+no confidence level.}
+\end{center}
+
+Growth less prior growth gives $-0.642$ then $+0.387$ at equal weights
+and $-0.416$ then $-0.038$ at payroll weights. Both first-year
+coefficients stay negative under every omission. The second-year
+comparison with prior growth matters because the same 2025 plans
+give a slope of $-0.564$ for \emph{earlier} growth, more negative
+than the forward slope.
+
+Weighting the twelve sectors by payroll gives small forward slopes,
+$-0.062$ and $-0.044$. Returning all three partially covered sectors
+changes these to $+0.099$ and $+0.298$. The corresponding broader
+slowdown slopes remain negative in both years. The strong
+substitution criterion fails without establishing zero displacement.
+
+\nextpage{Timing, vintages and the cost of a small exposure error}
+
+Switching both payroll endpoints to initial releases makes the
+equal-industry coefficients more negative. One omission can still
+turn each positive. Using the earlier retrospective AI rate in place
+of plans also gives two negative slopes. When the later use rate
+overlaps the payroll outcome, the second sign changes. The 2026 plan
+correlates negatively with the growth just ending. We cannot resolve
+direction of causation with a plan timestamp.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+Forward payroll association & 2024--25 & 2025--26\\
+\midrule
+Q3 plan, same-release payrolls & $-0.532$&$-0.178$\\
+Q3 plan, two initial payrolls & $-0.617$&$-0.353$\\
+Prior Q2 use, same release & $-1.000$&$-0.118$\\
+Following Q2 use, same release & $-0.527$&$+0.153$\\
+Q3 plan in the end year & $-0.564$&$-0.110$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Slopes in log points per ten points of each
+predictor, twelve industries, equal weights. The last two rows are
+overlap and timing checks.}
+\end{center}
+
+A further comparison relates the change in forward growth across
+years to the change in plans. It removes any fixed sector growth
+difference. Its slope is $+0.772$, ranging from $-0.047$ to $+1.535$
+under single deletions. With changes in prior use we obtain $+0.703$.
+The corresponding comparison using later use is $+0.622$. Changing
+a predictor also changes its variance, so magnitude comparisons
+across these regressions require caution.
+
+\subsection{How far are the printed predictors from a zero slope?}
+
+For fixed outcomes let $d_s=w_s(y_s-\bar y_w)$ and $C=\sum_s d_sP_s$.
+A perturbation bounded by $h$ minimizes signed covariance by moving
+each $P_s$ towards zero when $Cd_s>0$ and towards 100 otherwise.
+Write $b_s$ for the distance to that endpoint. The first radius
+permitting zero solves
+\[
+ \sum_s |d_s|\min(h,b_s)=|C|.
+\]
+This follows from linearity and $\sum_s d_s=0$. The equal-weight
+radii for plans are 3.145 and 1.626 points. The payroll-weighted
+radii are only 0.411 and 0.430. These are coordinated worst-case
+errors chosen with the outcome visible. Actual errors need not line
+up that way. A common additive error leaves the slope unchanged.
+
+\newsection{Open positions tell a different story}
+
+\noindent A position in the Job Vacancy and Wage Survey (JVWS) must
+be open at the start of the month or become open during it, involve
+work that month and attract active recruitment outside the organization.
+Let $V$ denote vacancies and $E$ the JVWS count of filled positions.
+The rate $R=100 V/(E+V)$ falls if jobs are withdrawn, filled more
+quickly or diluted by growth in filled positions. It can rise if
+complementary workers are scarce. A vacancy is a stock. A hire
+is an event \ev{A11, A16}.
+
+\subsection{A reversal under every single July omission}
+
+Using each July's first published rate and the plan in the starting
+year, the twelve-industry slope goes from $+0.265$ to $-0.228$ points
+per ten plan points. Single-deletion ranges are $[+0.177,+0.332]$
+and $[-0.277,-0.173]$. Payroll weights give $+0.250$ and $-0.152$,
+again with both signs stable. Across fifteen sectors we obtain $+0.230$
+and $-0.211$ at equal weights. The corresponding twelve-industry
+slopes on \emph{changes in the annual change} are negative in both
+years at equal weights, $-0.113$ and $-0.391$. The early comparison
+started from an even stronger positive association.
+
+After seeing the reversal we specified a follow-up using all 39
+monthly first releases from July 2023 through September 2026. Could
+the contrast be peculiar to July? We excluded it from a comparison
+of August and September, holding first the 2024 and then the 2025
+plan profile fixed across both years.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yr r r r@{}}
+\toprule
+& \multicolumn{2}{c}{Equal industries} & \multicolumn{2}{c}{Payroll weights}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Plan used both times & 2025 & 2026 & 2025 & 2026\\
+\midrule
+Q3 2024 & $+0.066$&$-0.214$&$+0.017$&$-0.129$\\
+Q3 2025 & $+0.105$&$-0.199$&$+0.043$&$-0.123$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Mean slope over the August and September year-on-year
+changes. Column labels give end years. The same twelve sectors appear in
+each cell. The two additional months were sought after the July finding.}
+\end{center}
+
+The specified mean reversal appears under all four comparisons.
+Individual months differ. In September 2025 the 2024 plan slope is
+already slightly negative, $-0.020$ at equal weights. The earlier
+mean is sensitive to display rounding.
+
+\nextpage{Holding the planning mix fixed}
+
+Let $B_{pt}$ be the slope for plan vintage $p$ and the change
+in mean Q3 vacancy rates ending in $t$. Comparing 2024 and 2025
+plans respectively gives $+0.1323$ and $+0.1246$ for 2025,
+then $-0.2120$ and $-0.2086$ for 2026. The matched change
+$B_{25,26}-B_{24,25}$ is $-0.3408$. The average change over time at
+fixed plans is
+\[
+ \tfrac12\big[(B_{24,26}-B_{24,25})+(B_{25,26}-B_{25,25})\big]
+   =-0.3387 .
+\]
+The remaining $-0.0021$ is the average effect of changing the
+planning profile at a fixed outcome date. This is an exact two-order
+allocation of a difference in slopes. It gives neither component
+a causal interpretation.
+
+\subsection{Changes in vacancies or in the denominator?}
+
+For each sector and month, evaluate $R(V,E)$ at all four pairings
+of the initial and final counts. Average the change from moving $V$
+first and the change from moving it last. Give $E$ the complementary
+term. Add the difference between printed and reconstructed rate
+changes. Linearity in the outcome lets us carry these components
+into the slopes while keeping plans fixed.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Q3 to Q3 & Vacancies & Filled jobs & Rounding gap & Total\\
+\midrule
+2024--25 & $+0.1254$&$+0.0060$&$+0.0008$&$+0.1323$\\
+2025--26 & $-0.2142$&$+0.0104$&$-0.0047$&$-0.2086$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Matched plans, twelve industries, equal weights.
+Both counts come from JVWS. The gap is the residual between published
+rates and ratios computed from displayed counts. Terms rounded independently.}
+\end{center}
+
+The change comes largely from open positions. In adjacent
+year-on-year windows the observations share months and shocks.
+The opening figure retains the eleven industries with a complete
+history. Five suppressed sector-months across the broader fifteen
+involve information and finance. At equal weights on the eleven,
+the first fifteen slopes through September 2025 are positive and
+all nine in 2026 are negative. Restoring sectors where reported
+makes January 2026 positive. Neither choice establishes a precise
+turning date.
+
+\nextpage{Display precision and earlier vacancy conditions}
+
+Varying each printed rate by half its final decimal point allows
+three of the four positive August--September means to reach zero.
+The independent internal review adds a stronger restriction. Suppose
+the underlying rate is exactly the ratio using the underlying JVWS
+counts from that release. With displayed counts $v,e$ in thousands
+and rate $r$, the admissible interval becomes
+\[
+ [r-0.05,r+0.05]\ \cap\
+ \left[100\frac{v-0.05}{v+e},\ 100\frac{v+0.05}{v+e}\right].
+\]
+The fraction increases in vacancies and decreases in filled jobs.
+Opposite count errors attain its extremes. All observed cells admit
+the intersection. The slope is a linear combination of rates,
+so each coefficient's sign determines the worst endpoint.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Ycrr@{}}
+\toprule
+Weight & Plan & End 2025 & End 2026\\
+\midrule
+Equal & 2024 & $[+0.052,+0.084]$ & $[-0.232,-0.203]$\\
+Equal & 2025 & $[+0.085,+0.113]$ & $[-0.207,-0.180]$\\
+Payroll & 2024 & $[+0.022,+0.046]$ & $[-0.148,-0.126]$\\
+Payroll & 2025 & $[+0.043,+0.065]$ & $[-0.134,-0.113]$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{August--September mean slopes under simultaneous
+rounding of the three published fields. Plans and weights fixed.
+A central estimate from the printed rates can fall outside these
+limits because the printed centres need not obey the exact identity.}
+\end{center}
+
+\subsection{A competing account that predates the plans}
+
+Canadian vacancies fell 47.1\% from Q2 2022 to Q2 2025. Positions
+requiring at most high school fell 54.7\% \ev{A12}. A sector's
+earlier hiring cycle could predict both its plans to reorganize and
+the size of a later rebound. Low-plan sectors might recover after
+unusually large contractions. That would generate a negative slope
+without requiring employment cuts in high-plan sectors.
+
+To challenge the interpretation, we specified a comparison after
+seeing the calendar pattern. We use two predictors entirely outside
+the later change, the Q3 2024 rate and its change since Q3 2023.
+These span the same space as the two levels with an intercept.
+They avoid subtracting the same measurement on both sides of
+the regression. Their economic relevance is a hypothesis.
+
+\nextpage{What remains after removing the earlier cycle?}
+
+For the change from Q3 2025 to Q3 2026, remove the two earlier
+predictors and an intercept from both the 2025 plan and the later
+change. A regression on the residuals gives the plan coefficient
+in the joint model. The equal-weight coefficient falls from
+$-0.20855$ to $-0.00770$. The payroll-weighted coefficient moves
+from $-0.13263$ to $+0.06104$.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1cm},
+  journal,width=.49\linewidth,height=6.5cm,ymin=-.62,ymax=.98,
+  ytick={-.5,0,.5}]
+\nextgroupplot[title={As reported},ylabel={Rate change (points)},
+  xlabel={Q3 2025 plan (\%)},xmin=0,xmax=43,xtick={0,10,20,30,40}]
+\draw[slate,dotted] (axis cs:0,0)--(axis cs:43,0);
+\curve{a}{\lineUnadjusted}
+\curve{sea,only marks,mark=*,mark size=1.9pt}{\cycleUnadjusted}
+\nextgroupplot[title={After earlier conditions},
+  xlabel={Residual plan (points)},xmin=-10,xmax=14,xtick={-8,-4,0,4,8,12}]
+\draw[slate,dotted] (axis cs:0,-.62)--(axis cs:0,.98);
+\curve{coral,thick,no marks}{\lineAdjusted}
+\curve{coral,only marks,mark=square*,mark size=1.7pt}{\cycleAdjusted}
+\end{groupplot}
+\end{tikzpicture}
+\captionof{figure}{Twelve Canadian industries, equal weights.
+The right-hand panel removes fitted Q3 2023 and 2024 vacancy levels
+from each axis. The horizontal scales differ.}
+\end{center}
+
+The earlier variables account for 69.0\% of cross-industry plan
+variance, 70.9\% with payroll weights. To see the consequence, let
+$\hat y$ denote the outcome projected on those variables and
+$R_P^2$ the fit for plans. Orthogonality of residuals gives
+\[
+ B(P,y)=B(P,\hat y)+(1-R_P^2)B(P-\hat P,y-\hat y).
+\]
+At equal weights the two terms are $-0.20617$ and $-0.00239$. The
+small remainder could reflect a weak signal or little variation
+independent of prior conditions. The partial slope ranges from
+$-0.115$ to $+0.064$ on deletion. A coordinated shift of at most
+0.126 point per plan can erase it, since the same covariance
+calculation applies to the residualized outcome. Earlier automation
+could itself have influenced earlier vacancies. Conditioning on their
+history could discard some of the mechanism of interest.
+
+\nextpage{Can the remaining industries predict the one left out?}
+
+For each industry in turn we fit a model on the others and predict
+the change in its vacancy rate. Every coefficient is re-estimated
+using only the remaining industries. These are forecasts across
+industries conditional on the same period's outcomes elsewhere. They
+avoid scoring an observation on the coefficients that it helped fit.
+They could not have been issued at the beginning of the period.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Equal industries}&\multicolumn{2}{c}{Payroll weights}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Model & MAE & RMSE & MAE & RMSE\\
+\midrule
+Constant &0.321&0.382&0.245&0.303\\
+2025 plan &0.290&0.334&0.229&0.291\\
+Earlier cycle &0.268&0.334&0.287&0.360\\
+Cycle and 2025 plan &0.310&0.374&0.327&0.411\\
+\midrule
+Cycle and 2024 plan &0.286&0.339&0.304&0.341\\
+Cycle and 2025 use &0.275&0.315&0.276&0.328\\
+Cycle and 2026 plan &0.255&0.318&0.264&0.339\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Q3 2025 to Q3 2026 vacancy change. Leave-one-industry-out
+errors, twelve industries. Every model includes an intercept.
+The 2026 plan is collected during the end quarter.}
+\end{center}
+
+The plan alone improves both losses against an intercept. With
+payroll weights it also beats the earlier cycle. The 2025 plan
+nevertheless increases both losses when added to earlier conditions.
+There is little independent variation and keeping four coefficients
+with eleven training cases raises prediction variance. One industry has
+leverage 0.740 in the equal-weight joint fit. The exercise cannot
+separate an unhelpful variable from a useful variable estimated too
+imprecisely.
+
+There is evidence against a blanket dismissal of use data. Replacing
+the plan with measured 2025 use produces a \emph{positive} partial
+coefficient of $+0.227$, spanning $+0.113$ to $+0.308$ on deletion.
+It lowers both payroll-weighted losses against the earlier cycle and
+the equal-weight RMSE. Yet the plan collected in the end quarter
+also performs well, with a positive partial coefficient. The exact
+timing and substitution interpretation remain doubtful.
+
+\newsection{Transferring a forecast across years}
+
+\noindent We now impose a historical information cutoff of 27 November
+2025. The September labour release appeared that day. The two relevant
+Q3 plan profiles were already in the September 2025 CSBC article
+\ev{A5, Table 2}. Target data come only from releases of 24 September,
+29 October and 26 November 2026 \ev{A16}. The specification was chosen
+after seeing the earlier diagnostics, including outcomes and the sign
+reversal. The model has a strict time split. The analysis remains
+retrospective.
+
+\subsection{Definition of the exercise}
+
+Let $R_{st}$ be the average of the three printed Q3 vacancy rates.
+Let $G_{st}$ be the average of the three monthly year-on-year log
+payroll changes ending that quarter, each from its own release.
+For each outcome fit the following model across industries with
+$t=2024$. Apply the same coefficients with $t=2025$.
+\[
+ Y_{s,t+1}=\alpha+\gamma_1 L_{st}+\gamma_2 L_{s,t-1}
+            +\beta P_{st}/10+\varepsilon_{s,t+1}.
+\]
+For vacancies, $Y_{s,t+1}=R_{s,t+1}-R_{st}$ and $L=R$.
+For payrolls, $Y_{s,t+1}=G_{s,t+1}$ and $L=G$. The forecast
+origin is after the base quarter, about ten months before the target
+quarter ends. The vacancy predictor $R_{st}$ also enters the change
+with a minus sign. This is legitimate for prediction and useful for
+measuring reversion. Its coefficient has a mechanical component.
+
+The benchmark omits $P$. We also forecast zero, repeat each sector's
+latest outcome, carry over the training mean, and add plans to a
+constant alone. Coefficients are unrestricted and predictions are
+not clipped. The implied vacancy levels stay within zero and 100.
+No 2026 plan, use measure or revised future comparator enters
+estimation. The payroll weights are known by the cutoff. There is
+one transition for training and one for scoring.
+
+\subsection{What this changes relative to the previous comparison}
+
+The earlier cycle test used 2023 and 2024 levels to explain the
+2025--26 change in the same cross-section, avoiding shared endpoints.
+The temporal test trains on the 2024--25 change with the same two
+levels. It then moves the predictors forward one year. The design
+tests whether the earlier fitted relationship travels. It makes no
+claim that firms or workers are followed through time.
+
+\nextpage{Plans make a difficult forecast worse}
+
+Vacancies recover more than the earlier history suggests. In mining,
+the history forecast is $-0.144$ point. With plans it is $-0.314$.
+The measured change is $+0.833$. In information and cultural
+industries, a history forecast of $-0.016$ becomes $+0.194$ against
+$-0.067$ observed. Plans help in real estate and professional
+services at equal weights. They hurt in the other ten industries.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Vacancy change}&\multicolumn{2}{c}{Payroll growth}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Forecast & MAE & RMSE & MAE & RMSE\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Equal industries}}\\
+Zero &0.361&0.450&0.955&1.503\\
+Repeat own outcome &0.575&0.667&1.476&1.928\\
+Training mean &0.510&0.590&1.015&1.565\\
+Plan and constant &0.547&0.630&1.153&1.595\\
+\rowcolor{fog}Two lags &0.420&0.504&1.517&2.039\\
+Two lags and plan &0.613&0.698&1.529&2.103\\
+\midrule
+\multicolumn{5}{@{}l}{\textit{Fixed payroll weights}}\\
+Zero &0.372&0.444&0.698&0.984\\
+Repeat own outcome &0.543&0.590&1.318&1.636\\
+Training mean &0.521&0.579&1.067&1.302\\
+Plan and constant &0.526&0.588&1.096&1.309\\
+\rowcolor{fog}Two lags &0.485&0.551&1.798&2.054\\
+Two lags and plan &0.752&0.828&1.827&2.111\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Twelve sectors. Application to Q3 2026 at the
+historical cutoff. Vacancy errors are percentage points and payroll
+errors are log points. Shading identifies the comparison for adding
+plans to the history, regardless of which forecast wins.}
+\end{center}
+
+A zero forecast has the smallest MAE in each column pair. Adding plans
+to history increases vacancy MAE by 0.192 point at equal weights
+and 0.267 at payroll weights. Omitting each industry from both training
+and scoring, and refitting, gives increases of 0.097--0.348 and
+0.146--0.419 respectively. Payroll MAE increases by just 0.012 and
+0.029. One equal-weight omission gives a small improvement.
+Payroll inference is much weaker.
+
+\nextpage{Would partial reliance on the forecast help?}
+
+A manager might reasonably distrust a full coefficient fitted on
+twelve sectors. Let $b$ be the historical forecast with two lags,
+$a$ the one with plans added and $d=a-b$. Evaluate every mixture
+$b+c d$ for $0\leq c\leq1$ using the later outcomes. Even this
+choice after the fact cannot lower either loss for vacancy changes
+in the main sample.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.97\linewidth,height=7cm,xmin=0,xmax=100,ymin=.37,ymax=.81,
+  xtick={0,25,50,75,100},ytick={.4,.5,.6,.7,.8},
+  xlabel={Weight on the forecast with plans (\%)},
+  ylabel={Vacancy MAE (points)},
+  legend style={at={(.025,.975)},anchor=north west,draw=none,fill=white,
+  font=\sffamily\footnotesize},legend cell align=left]
+\curve{sea,thick,no marks}{\mixtureCoreEqual}
+\addlegendentry{Twelve sectors, equal}
+\curve{coral,thick,no marks}{\mixtureCoreJobs}
+\addlegendentry{Twelve sectors, payroll}
+\curve{sea,densely dashed,thick,no marks}{\mixtureFullEqual}
+\addlegendentry{Fifteen sectors, equal}
+\curve{coral,densely dashed,thick,no marks}{\mixtureFullJobs}
+\addlegendentry{Fifteen sectors, payroll}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Forecast mixtures in the historical transfer.
+The curves use 51 equally spaced weights. The optimality calculation
+is continuous and uses each sector's forecast error.}
+\end{center}
+
+Let $e=y-b$ and use normalized weights. The change in mean squared
+error equals $c^2 E_w[d^2]-2cE_w[e d]$. At equal weights $E_w[e d]$
+is $-0.0910$, so every positive $c$ worsens the result. For absolute
+loss the right derivative at zero is
+\[
+ D_+=E_w[-d\,\sgn(e)\,\mathbf 1\{e\ne0\}+|d|\,\mathbf 1\{e=0\}].
+\]
+It is $+0.1923$. Convexity rules out an improvement anywhere to the
+right. The same calculation under payroll weights gives $-0.1458$
+and $+0.2504$ respectively. This tests a change in the entire fitted
+forecast, including its intercept and both other coefficients. It
+does not rule out a better model learned from more years.
+
+\nextpage{The strongest exceptions to the transfer result}
+
+The two history forecasts for vacancies yield no improved mixture
+in 110 related comparisons. They combine two weights, twelve or
+fifteen sectors, and a screen excluding industries with any caution
+flag in training. The screen removes information (51) and, in the
+broader sample, finance (52). Each sample includes a full fit plus
+every single omission, hence $2(13+16+12+14)=110$. All evaluate
+the same historical year. Three qualifications matter.
+
+\subsection{Allowing the national surprise to be corrected}
+
+The fitted mean miss at equal weights is $+0.350$ point for history
+and $+0.514$ with plans added. Give each mix the best common intercept
+after seeing outcomes. The squared-error criterion then depends on
+$\Cov_w(e,d)$, which is negative in every comparison. For absolute
+loss the optimal shift is a weighted median of $e-cd$. As $c$ varies,
+the order changes only when two residuals cross. Between crossings
+the loss is linear. Checking the endpoints and all crossings finds
+one improvement, 0.00334 point, with payroll weights after the
+caution screen and omission of professional services (54) from the
+strict sample. That is an exception even though both published
+central comparisons survive.
+
+\subsection{Allowing the target rates to be rounded}
+
+With the fitted intercepts restored, give each 2026 monthly rate
+independent latitude of 0.05 point. Its Q3 mean has the same latitude.
+The largest possible $E_w[e d]$ becomes $E_w[e d]+0.05 E_w|d|$.
+For the absolute-loss derivative, choose the least favourable sign
+available in each residual interval. Across the 110 checks the maximum
+first expression is $-0.0323$ and the minimum derivative $+0.0383$.
+Joint rounding of the counts tightens those restrictions. Training
+error, survey sampling and later revisions remain outside the test.
+
+\subsection{Changing the comparator or the outcome}
+
+With just a constant as baseline, a 36.5\% mixture with the plan
+forecast lowers payroll-weighted vacancy MAE by 0.00231. For payroll
+growth, an equal-weight mixture with the plan forecast against the
+constant lowers RMSE by 0.00981. With two lags and the caution
+screen, the full plan addition improves equal-weight payroll RMSE by
+0.00302 while increasing MAE. The adverse result concerns a specific
+forecast of vacancy changes across one reversal. An inference of no
+incremental information about hiring would go well beyond it.
+
+\newsection{US firms, workers and the direction of change}
+
+\noindent What if the same business answers both a use question and
+an employment question? Two Business Trends and Outlook Survey
+(BTOS) supplements ask about the direction of AI-related changes
+over six months. Bonney and co-authors report these results with
+firm and employment weights \ev{U1, Table 6 and U2, Table 4}.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+Base and period & Higher & Lower & Same & Any & Balance\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Firms reporting use}}\\
+2023--24, past &2.8&2.6&94.6&5.4&$+0.2$\\
+2023--24, anticipated &6.5&6.1&87.4&12.6&$+0.4$\\
+2025--26, past &2.3&2.0&95.7&4.3&$+0.3$\\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Employment in relevant firms}}\\
+2023--24, past &1.6&1.2&97.2&2.8&$+0.4$\\
+2023--24, anticipated &4.4&3.3&92.3&7.7&$+1.1$\\
+2025--26, past &3.7&2.4&93.9&6.1&$+1.3$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Percent on the corresponding reported or intended
+use base. Anticipated changes refer to the following six months.
+They cannot be scored against the later supplement almost two years away.}
+\end{center}
+
+In the earlier supplement, employment weighting cuts reported change
+from 5.4\% to 2.8\%. In the later one it raises the figure from 4.3\%
+to 6.1\%. That reversal could reflect a changing size mix, the wider
+definition of use or statistical noise. The first study reports about
+164,500 businesses in its main sample and a roughly 16\% biweekly
+response rate. The second pools more than 117,000 distinct firms,
+collected 17 November 2025 to 8 February 2026. The core wording
+broadened from production to any business function. The later
+six-month module covers fifteen functions. The two user populations
+need not be comparable.
+
+At the later firm-weighted rates, an average loss exceeding the
+average gain by more than 15\% suffices for net losses despite more firms
+reporting increases. At employment weights the corresponding ratio
+is $3.7/2.4=1.542$ for staffing changes relative to the employment
+used to weight each firm. The necessary magnitudes were not measured.
+Reassignment and avoided hires may leave the three-way answer
+unchanged.
+
+\nextpage{Can one recover the precision of a difference?}
+
+The later study reports standard errors for each category separately.
+The firm-weighted errors for higher, lower and same are 0.08, 0.09
+and 0.14 point. For employment weights they are 1.51, 0.52 and
+1.35 points. The estimates have a shared denominator. Assuming
+independent errors for the first two proportions would be difficult
+to defend.
+
+Let the category estimates be $U,D,S$ in percentage points. If
+$U+D+S=100$ in every realization and the variance calculation
+respects the same adding-up restriction, the covariance is identified.
+With standard errors $s_U,s_D,s_S$,
+\[
+ \Cov(U,D)=\frac{s_S^2-s_U^2-s_D^2}{2},\qquad
+ s^2_{U-D}=2s_U^2+2s_D^2-s_S^2.
+\]
+This implication requires a common design calculation. Separately
+adjusted or rounded variances can break the identity. In particular,
+the covariance need not follow the sign it would have under simple
+multinomial sampling.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+Conditional diagnostic & Firm weights & Employment weights\\
+\midrule
+Implied correlation & $+0.354$ & $-0.464$\\
+SE of balance &0.097&1.811\\
+SE under independence &0.120&1.597\\
+Upper bound from two errors alone &0.170&2.030\\
+Balance $\pm 1.96$ SE & $[0.110,0.490]$ & $[-2.249,4.849]$\\
+Envelope allowing rounding & $[-0.034,0.634]$ & $[-2.378,4.978]$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Normal-reference arithmetic using published
+errors \ev{U2}. Units are points except for correlation. These are
+conditional reconstructions, with no access to replicate weights.}
+\end{center}
+
+Allow the printed means to vary by 0.05 point with their sum fixed
+and the errors by 0.005. At each corner
+$|s_U-s_D|\leq s_S\leq s_U+s_D$, hence throughout the box by
+convexity. The largest feasible firm balance SE is 0.11948 and the
+smallest balance is 0.2. Their combination crosses zero. The envelope
+allows the two extremes to coincide. A specific estimator could
+restrict that combination. The displayed point estimate is positive.
+Precision sufficient to exclude zero is conditional on details the
+table cannot establish.
+
+\nextpage{Why recent changes and attributed changes disagree}
+
+The same Census paper reports overall business conditions in Table 8.
+The grouping here uses AI status over the previous two weeks.
+The outcomes concern all causes. The share reporting fewer employees
+is 9.8\% for users, 9.9\% for nonusers and 10.0\% for those unsure.
+Contrasting 9.8\% with a 2.0\% six-month AI attribution would mix
+durations, screens and causes. It would not yield a fraction of
+declines explained by AI.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Outcome & Overall & Mixture & Raw gap & Index gap\\
+\midrule
+Strong performance &32.2&32.261&$+8.3$&$+3.21$\\
+Expected strong performance &30.6&30.648&$+13.3$&$+8.31$\\
+Sales increase &12.8&12.804&$+7.3$&$+6.38$\\
+Employment decline &9.9&9.893&$-0.1$&$+1.79$\\
+Expected employment decline &8.7&8.736&$+0.3$&$+1.68$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Firm percentages and percentage-point differences
+\ev{U2, Tables 8, 9 and 12}. Mixture normalizes the printed recent-status
+weights. Raw gaps subtract nonusers from users. Index gaps are published
+firm-weighted coefficients on positive measured use, with controls.
+Expectations concern the following six months.}
+\end{center}
+
+The three status shares of 17.8, 71.4 and 10.7 sum to 99.9.
+Adding $1/30$ point to each allows a common feasible vector. Each
+reported overall mean can then be reconciled within rounding of
+both its own value and the subgroup rates. The 32.261 reconstruction
+need not signal a substantive error.
+
+The controlled specification includes firm size, three-digit industry,
+state and survey period effects. It uses a positive index of use
+covering functions, worker tasks and implementation investment,
+with nonaffirmative answers set to zero. Its employment-decline
+coefficient is $+1.79$ points (reported robust SE about 0.2).
+Table 12 supports Table 9's labels despite their reversal in the
+adjacent narrative. Moving from $-0.1$ to $+1.79$ also changes the
+definition and potentially the estimation base. Calling the whole
+difference an effect of controls would require an unreported fit.
+Higher sales and fewer staff at some businesses can coexist. These
+marginal comparisons do not show which firms experienced both.
+
+\newsection{China and the role of repeat respondents}
+
+\noindent The Guanghua School of Management at Peking University
+studied AI deployment in human resource management. The Chinese
+announcement reports rates of 37.3\%, 40.5\% and 47.9\% in three
+waves. Among 288 firms observed at both ends, the rise from 38.5\%
+to 51.0\% is larger. The authors take this as support for real
+transitions within firms as the main source of the overall rise
+\ev{C1, \S I}. Does the observed matched group itself account for
+more than half? This is a precise, relatively demanding reading.
+
+The detailed dates are October--December 2024, June 2025 and May
+2026, with 1,022, 693 and 526 observations. We have a detailed public
+summary and indexed university text. Weighting, item response and
+the selection of the matched group could not be independently
+verified from the underlying report or records.
+
+\subsection{Reconstruction conditional on equal weights}
+
+Assume a single binary classification per firm, one observation per
+wave, full item response and nested matches. For each percentage
+$p$ reported to one decimal, enumerate the integers $k$ satisfying
+$|100 k/n-p|\leq0.05$. Each margin has a unique solution. The implied
+counts of active users are 381, 281 and 252 across the three samples,
+and 111 then 147 in the matched group. The declining full counts
+reflect smaller samples. Counts outside the published balanced
+cohort are reconstructions.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+Group & Initial $n$ & Final $n$ & Initial \% & Final \% & Gain\\
+\midrule
+All respondents &1,022&526&37.28&47.91&10.63\\
+Both endpoints &288&288&38.54&51.04&12.50\\
+\quad All three waves &154&154&37.01&45.45&8.44\\
+\quad Endpoints only &134&134&40.30&57.46&17.16\\
+Other respondents &734&238&36.78&44.12&7.33\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{HR deployment in China, reconstructed under the
+stated assumptions. The final row compares different respondents.
+Gains in points. All-three-wave active counts of 57 and 70 are reported.}
+\end{center}
+
+The group observed at both endpoints comprises 28.18\% of the
+first wave and 54.75\% of the last. The firms present at every
+interview have a smaller rise than the changing full sample.
+The 134 other matches drive most of the larger matched increase.
+
+\nextpage{What can be attributed to observed switches?}
+
+Write the full rate as $p=ma+(1-m)b$, with $m$ the share observed
+at both ends, $a$ their deployment rate and $b$ the complement's
+rate. The exact midpoint identity is
+\[
+ \Delta p=\bar m\,\Delta a+(1-\bar m)\,\Delta b
+              +\Delta m\,(\bar a-\bar b).
+\]
+The first term reflects a net change in status among the same
+firms, conditional on stable measurement. Splitting that term gives
+1.872 points from those observed three times and 3.312 from the
+remaining matches. The second term compares two different groups.
+The third captures their changing relative weight. Only the first
+directly records matching across endpoints.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+Weight & Matched \% & Within & Others & Mix & Within share\\
+\midrule
+Initial &28.18&3.523&5.266&1.840&33.14\%\\
+\rowcolor{fog}Midpoint &41.47&5.183&4.292&1.153&48.77\%\\
+Final &54.75&6.844&3.318&0.467&64.39\%\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Allocation of a 10.629-point full change. For
+initial weights the mix uses final rates, for final weights it
+uses initial rates. Rounding can affect the last digit.}
+\end{center}
+
+The matched group reaches half of the measured rise at a weight
+of $0.5\Delta p/\Delta a=42.52\%$, just above the midpoint.
+Substituting the printed rates directly gives a midpoint share
+of 48.90\%. Moving each of four inferred active counts independently
+by at most one case gives a range of 44.84--52.91\%. This relaxes
+the printed percentages beyond pure rounding as a check on the
+count assumptions.
+
+\subsection{What the majority test can and cannot reject}
+
+The matched group supplies clear evidence that adoption rose within
+the responding cohort. A majority attribution to those observed
+switches depends on how the changing mix is charged. Some unpaired
+firms could also have switched. A different hypothesis that the
+matched firms reveal how all others would have changed requires
+transport from a selected group. With that assumption, a 12.5-point
+within-firm rise could explain the entire observed increase. We
+lack a validation of that transport. Neither extreme is identified
+by the paired rate alone.
+
+\nextpage{Net entry conceals repeated changes of status}
+
+The announcement reports 48 entries and 35 exits over two intervals
+for the 154 firms observed three times \ev{C1, \S VII}. Their
+difference agrees with the net gain of 13. Let $t$ count temporary
+users with path 010 and $r$ returning users with path 101. Both
+paths consume one entry and one exit. For $k=t+r$ the endpoint
+entries and exits are $48-k$ and $35-k$, with $0\leq k\leq35$.
+Always active firms number $22+t$ and never active firms $49+r$.
+A firm changing once may do so in either interval. All allocations
+are feasible within these limits.
+
+Thus 48--83 distinct firms ever switch, 13--83 differ between
+endpoints and 22--57 are active throughout. Middle-wave deployment
+can be 22--105. Of 487 firms seen at least twice, 199 appear in
+adjacent waves alone. This leaves 340 middle-only observations,
+enough to absorb the remaining 176--259 active cases. The aggregate
+middle count cannot tighten the range.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.96\linewidth,height=5.7cm,xmin=0,xmax=220,
+ ymin=-.006,ymax=.208,xtick={0,40,80,120,160,200},
+ ytick={0,.05,.10,.15,.20},yticklabels={0,0.05,0.10,0.15,0.20},xlabel={Firms with different endpoint status},
+ ylabel={Two-sided probability},
+ legend style={at={(.975,.965)},anchor=north east,draw=none,font=\sffamily\small}]
+\draw[slate,dashed] (axis cs:0,.05)--(axis cs:220,.05);
+\curve{sea,thick,mark=*,mark size=1.15pt}{\probPanel}
+\addlegendentry{All three waves}
+\curve{coral,thick,mark=square*,mark size=.85pt}{\probPaired}
+\addlegendentry{Both endpoints}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Conditional reference probabilities from symmetric,
+independent switching directions. Dashed line at 0.05 for scale.
+The possible pairs give no distribution over the horizontal axis.}
+\end{center}
+
+Of the remaining 134 matches, 54 then 77 are active. Their overlap
+can range from 0 to 54. Combining both groups gives 36--214
+discordant firms. Conditional on their number $d$, double the
+smaller tail of $\mathrm{Binomial}(d,1/2)$ at the observed directions.
+The reference probability spans 0.00024--0.18746 for the balanced
+group and $2.91\times10^{-11}$--0.01653 for the larger match.
+Neither exercise resolves selection or dependence across firms.
+
+\nextpage{From HR applications to staffing allocations}
+
+The same release reports that 23.2\% of respondents use AI in
+interviewing. Systems that independently coordinate the recruitment
+process or organize workflows are each near 8\%. A separate
+self-assessment puts 50.4\% at exploration and evaluation and 35.7\%
+at small pilots \ev{C1}. These responses describe different dimensions
+of deployment. A firm may report an application while rating its
+own maturity low. A pilot, a decision aid and an autonomous hiring
+process can imply very different amounts of review and employee time.
+
+The study also reports contraction in HR team staffing allocations
+over twelve months for 30.2\%, growth for 6.8\% and reorganization
+at unchanged size for 25.1\%. These are HR positions. We do not see
+a cross-tabulation with entry, the size of a change, a stable
+exposure history or a comparable attribution for the entire firm.
+An appointment transferred to an operating unit can reduce
+departmental staffing without any employee leaving. The study's
+reported associations with turnover and performance admit
+restructuring preceding adoption.
+
+\subsection{Three external checks on interpretation}
+
+\record{National coverage.}{China's National Bureau of Statistics
+reports AI use by 20.2\% of tertiary enterprises above the relevant
+size thresholds in 2024 \ev{C2}. The difference from 37.3\% for HR
+alone in the first study looks paradoxical only under a shared
+population. It warns against using a specialist panel to calibrate
+a national employment model.}
+
+\record{Time per recruitment cycle.}{The ILO combines interviews
+in 21 firms with 1,591 professional respondents in a wider survey
+\ev{C3--C4}. A reported example cuts recruitment cycle time by 57\%.
+Elapsed calendar time can fall because a bottleneck disappears.
+It cannot be translated one for one into fewer paid recruiter hours
+or lower demand for recruiters. More positions might be processed.}
+
+\record{Recruitment for a technology.}{A World Bank research abstract
+describes 72 million online job advertisements and a large difference
+between listed and unlisted employers, 21\% against 0.2\% recruiting
+for generative AI roles by the end of 2025 \ev{C5}. Recruiting a
+specialist, using AI to recruit and adopting a packaged service are
+different events. A skill advertisement misses externally supplied
+technology and need not result in a hire. These figures are context
+from the abstract. We did not reconstruct the advertisement data.}
+
+\newsection{Brazil and the reach of particular applications}
+
+\noindent Brazil's TIC Empresas survey measures AI technology use (H9),
+types among users (published H9A) and applications among users (H10).
+We retain the Portuguese tables' actual size classes, starting at ten
+persons engaged, consistent with the design and launch presentation
+\ev{B1, B5, B7}. The executive summary describes the threshold as
+more than ten \ev{B2}. The tabulation includes a class beginning at
+ten. Coverage includes selected manufacturing, trade, construction
+and service activities. The 2025 fieldwork ran from February 2025
+to January 2026.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+Survey & AI & HR among users & HR reach & Workflow & Movement\\
+\midrule
+2021 &13&32&4.16&9.49&1.30\\
+2023 &13&34&4.42&8.58&0.78\\
+2024 &13&28&3.64&8.19&1.17\\
+2025 &17&24&4.08&11.56&1.19\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{All figures are percent. The last three columns
+multiply H9 by the corresponding conditional rate and divide by 100.
+HR includes recruitment. Workflow refers to automating processes.
+Movement refers to physical machines operating through autonomous
+decisions. Separate items can overlap.}
+\end{center}
+
+Wider measured use raises HR reach between 2024 and 2025 by 1.04
+points at the average conditional rate. The decline in its conditional
+rate subtracts 0.60. At the centres of the displayed values, 0.44
+point remains. The implied 2025 HR reach is still slightly below
+its 2021 level. A direct trend across all four observations would
+overlook a change in eligibility after 2023.
+
+Workflow automation rises from 63\% to 68\% of users. Its frame
+increase of 3.37 points splits into 2.62 from greater measured use
+and 0.75 from a higher conditional share. For physical movement,
+a decline from 9\% to 7\% among users offsets nearly the entire
+spread of AI. The two contributions are $+0.32$ and $-0.30$.
+A physical movement item is closer to a specific autonomous function
+than a general AI question. It still does not identify the affected
+share of production, the need for supervision or paid hours.
+
+\nextpage{Who was asked about AI?}
+
+The earlier forms route the H9 question through an IT area or
+department. The two later forms additionally admit firms with an IT
+specialist. Published H9 uses all enterprises as its denominator.
+The gate can therefore change the numerator even if the same
+fraction of newly eligible firms had long used the technology.
+The technology types published under H9A appear as items of H9 in
+the questionnaire. The instrument's own H9A concerns how software
+was obtained.
+
+Let $A$ and $B$ be the percentages with and explicitly without an IT
+department (A1A), and $f$ the specialist fraction in the latter
+group (F1A). The estimated eligible percentage $q=A+B f$ is
+$34+66(0.11)=41.26$ in 2024 and $36+64(0.11)=43.04$ in 2025.
+The earlier department-only rates are 44 and 43. F8 in the instrument
+also includes uncertain or missing department answers. Replacing
+$B$ by $100-A$ leaves the two overall calculations unchanged.
+For 50--249 in 2025 it gives 67.07\% instead of 66.96\%.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Size & $q_{24}$ & $q_{25}$ & Inside 2024 & Inside 2025\\
+\midrule
+10--49 &36.10&38.80&27.70&38.66\\
+50--249 &73.75&66.96&39.32&47.79\\
+250 or more &86.86&89.92&43.75&55.60\\
+\midrule
+All &41.26&43.04&31.51&39.50\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Eligibility proxies and corresponding rates per
+100 estimated eligible enterprises, $100\,\mathrm{H9}/q$. These
+are conditional reconstructions. The wave structure below matters.}
+\end{center}
+
+The four-point increase in published use splits into 0.632 point from
+the estimated gate and 3.368 from rates inside it. If unobserved use
+outside the gate were zero in 2025, a rate of $4/58.74=6.81\%$
+outside it in 2024 would erase the overall rise. At favourable
+display limits the threshold falls to 5.03\%, or 5.04\% with all
+nonaffirmative answers in the specialist base. This is a sensitivity,
+with no evidence that such a differential occurred. Treating skipped
+firms as known nonusers would assume away the issue.
+
+The internal review also holds the fraction using each application
+outside the gate constant across years at an unknown $x$ between
+zero and one. The full change in points then equals the measured
+change less $1.78x$, because the excluded share shrinks by 1.78
+points. At displayed centres this leaves at least 2.22 points for
+AI overall and 1.59 for workflow. HR ranges from $-1.34$ to $+0.44$.
+Even stable use among excluded firms can matter for a small increase.
+
+\nextpage{Survey waves, size weights and sampling precision}
+
+The methods list module F for collection waves one and three and
+module H for all three \ev{B5--B8}. We could not establish whether
+the F8 screen was also asked separately in wave two. The technical
+reports describe separate calibrated weights. If specialists open
+eligibility for only two thirds of either year's weight, with
+otherwise stable rates, substitute $2Bf/3$ for $Bf$ that year.
+Allow also for an additional Internet screen, with B1 printed at
+99\% and 100\%. At displayed centres the smallest inside-rate gain
+across the four combinations is 5.14 points. Even allowing the
+specialist channel to vanish entirely in 2024 leaves 0.10 point in
+the most adverse combination. The latter margin cannot support a
+robust sign claim once rounding or sampling enters.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Measure & Published mix & Rounding range & Equal sizes & Scale check\\
+\midrule
+Any measured AI &4.00&3.00 to 5.00&6.67&1.51\\
+HR or recruitment &0.44&0.03 to 0.85&2.70&0.81\\
+Workflow &3.37&2.57 to 4.18&6.88&1.26\\
+Physical movement &0.02&$-0.21$ to 0.25&0.53&0.46\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{2024--25 changes in points. Integer percentages vary
+by half a point in the rounding exercise. Equal sizes average the
+three group-specific rates. The last column is an illustrative
+half-width under independent simple random sampling.}
+\end{center}
+
+The largest firms' HR reach rises by 7.24 points against just
+0.55 and 0.32 for the other groups. Giving the largest firms one
+third of the weight changes the interpretation. The separate IBGE
+industrial survey reports 16.9\% AI in 2022 and 41.9\% in 2024
+for industrial enterprises with at least 100 persons engaged \ev{B4}.
+Those results have a different frame and instrument.
+
+For scale, at two direct binary rates $p_t$ in percent we calculate
+$1.96\sqrt{\sum_t p_t(100-p_t)/n_t}$ with 4,453 and 4,174 interviews.
+The HR difference would need 3.42 times these sample sizes for its
+magnitude to equal that half-width. Actual response was 9\% and 8\%.
+Clustering, stratification, weighting, common observations and module
+eligibility can change precision. We could not inspect the official
+error archive \ev{B9}. These scale checks give no survey confidence
+interval or lower bound on uncertainty.
+
+\newsection{India and adjustments missed by a layoffs question}
+
+\noindent The World Bank's Indian enterprise follow-up asks about
+hiring, layoffs, slower or frozen hiring, and reassignment due to AI
+adoption. Its public metadata offer a rare view of these different
+actions \ev{I1--I3}. The March--April 2026 telephone follow-up has
+1,355 cases. Its frame draws on a baseline with 10,479 interviews.
+The survey universe includes registered establishments with five
+or more employees in selected manufacturing, construction, trade,
+transport and service activities.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}
+\toprule
+Item & Yes & No & Unsure & Inapplicable & Missing\\
+\midrule
+Hired (V75) &63&454&0&3&835\\
+Laid off (V76) &12&503&1&4&835\\
+Slowed or froze hiring (V77) &25&491&1&3&835\\
+Reassigned (V78) &59&459&2&0&835\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Unweighted case counts from catalog 8552.
+Missing denotes system missing. Each item has 520 coded answers,
+including explicit uncertainty or inapplicability. The public
+adopter indicator does not show a frequency breakdown.}
+\end{center}
+
+The catalog describes adjusted weights, unavailable in these public
+frequency tables. We report no estimate of prevalence in India. Equal
+item totals do not establish identical responding cases or a count of
+adopters. A yes is one establishment regardless of how many workers
+were hired or affected.
+
+\subsection{Counting a broader set of contraction decisions}
+
+Let $L$ denote affirmative layoffs and $F$ affirmative slowing or
+freezing of recruitment. Their union has 25--37 cases because $|L|=12$
+and $|F|=25$. A layoffs-only item misses $1-12/|L\cup F|$, or
+52.0--67.6\% of establishments reporting either action. This lower
+bound already exceeds half in these records. A business could
+simultaneously hire and slow hiring, for instance by changing the
+roles recruited. It need not have reduced employment.
+
+Even counting every explicit unknown and inapplicable layoff answer
+as affirmative leaves at least eight more affirmative slowdowns
+than possible layoffs. Doing so for both contraction questions
+gives at most 46 cases, still 17 fewer than the affirmative hiring
+count. These comparisons leave the system missings outside.
+
+\nextpage{Can the follow-up question identify the overlap?}
+
+The occupation item V79 has 31 coded observations. If it covered
+exactly the union above, the two sets would overlap in six cases,
+leaving nineteen affirmative slowdowns without layoffs. The
+missed share would be $19/31=61.29\%$. Allowing a discrepancy of
+two cases either way gives 58.62--63.64\%. A concrete wording
+difference limits this deduction. The occupation label names
+freezes alongside layoffs while V77 also names slowdowns. We
+could inspect the variable pages but not verify the questionnaire
+routing. The 63 coded occupations for hires match 63 affirmative
+hiring cases. That correspondence cannot settle how V79 was routed.
+
+\subsection{How unequal would weights have to be?}
+
+For two affirmative sets with sizes $a>b$ and overlap $k$, common
+cases cancel from the weighted difference. Setting the larger
+set's exclusive cases to weight one and the smaller set's to $M$
+minimizes the difference at $(a-k)-M(b-k)$. A tie first becomes
+possible at $M=(a-k)/(b-k)$, infinite when $k=b$. This gives a
+sharp threshold over weights with a bounded maximum-to-minimum
+ratio. Actual sampling weights may satisfy other restrictions.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrr@{}}
+\toprule
+Minimum ratio permitting a tie & Free overlap & Exact V79 route\\
+\midrule
+Slowing or freezing versus layoffs & $25/12=2.08$&$19/6=3.17$\\
+Hires versus either contraction & $63/37=1.70$&$63/31=2.03$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Extremes over possible overlaps of affirmative cases.
+The second row permits hires to be entirely disjoint from contraction.
+These are thresholds, without evidence on realized weights.}
+\end{center}
+
+\subsection{What the file reveals about autonomy}
+
+Among 1,355 cases, 222 report chatbots, 68 agents that execute
+tasks, 50 workflow automation or decision support and 21 autonomous
+physical movement. If 237 coded chatbot-or-agent follow-ups exhaust
+that union, 53 used both and 15 used only agents of the two. The
+same caveat on routing applies. Separately, 139 cases report
+AI-related training and 16 attempted AI-skilled hiring in the last
+three months. The employment and technology margins cannot establish
+that one of the 68 agent users laid off a worker.
+
+\newsection{Evidence that challenges this interpretation}
+
+\noindent A weak aggregate forecast can hide sharp changes for
+particular workers and firms. Three competing designs place more
+weight on distribution, intensity or adoption timing than our
+industry test can. Their outcomes are sufficiently different that
+they can all move as reported.
+
+\subsection{Early careers and a fall in the hiring flow}
+
+Tucker \ev{U3} reports a 12\% regression-adjusted employment decline
+for US workers aged 22--24 in the most exposed fifth of industry-state
+cells over ten quarters following ChatGPT's introduction. The decline
+is concentrated in hiring. A hiring \emph{rate} can recover because
+its denominator is smaller. The study discusses earlier shifts
+around the pandemic and a role for monetary shocks. Exposure is a
+property of work in a cell. We measure intentions to use AI across
+enterprises, including for complementary work. Neither measure
+records actual automation of an entry-level task.
+
+In Canadian labour force data, Mehdi and Frenette \ev{A13} find
+a decline from 4.0\% to 3.3\% in hiring rates for workers aged
+15--29 in less exposed occupations, comparing the six months to
+November 2022 and to August 2026. Highly exposed, less complementary
+occupations move from 3.2\% to 3.0\%. The coding-intensive subset
+drops from 2.5\% to 1.9\%. A broad slowdown and a specific adverse
+exposure effect can coexist. Age range, occupation, measure and
+country all differ from the US design.
+
+\subsection{Spending intensity and employment growth}
+
+Kharazian, Simon and Stevens \ev{U4, Table 3} link Ramp payments to
+Revelio workforce records. Their event-time comparisons within
+eventual intensity groups give an average log headcount coefficient
+of 0.097 (SE 0.022) over months 0--24 for the top third and $-0.006$
+(0.016) for the other two thirds. Firms that have yet to adopt
+serve as comparators. The high group's pre-period diagnostics flag
+three of eleven comparisons. Timing and intensity are informative,
+but spending in the first three months per baseline employee may
+also reveal expected expansion. Defining groups using realized
+future intensity selects for firms with observable purchases.
+Expanding users can gain at competitors' expense. A positive
+adopter effect need not appear in sector payrolls.
+
+\nextpage{Composition, output and the meaning of labour demand}
+
+\record{Multinational affiliates.}{Chandar and Klein Teeselink
+\ev{U5} identify adoption through job postings and instrument it
+with adoption among other multinational parents in the same
+headquarters metropolitan area. They examine foreign affiliates,
+reducing direct exposure to a shared local labour market. By March
+2026 the estimated junior share is 1.9 percentage points lower in
+treated affiliates. Senior employment is 6.7\% higher and the
+junior level estimate of $-2.5$\% is imprecise. A share decline
+can therefore be driven by growth elsewhere. Common parent-city
+financing or customer shocks transmitted to affiliates would
+challenge the exclusion restriction even with geography and
+sector matching.}
+
+\record{Output and selection.}{Li and Liu \ev{A14, Figure 2}
+describe a Canadian labour productivity premium of 16.8\% for
+adopters. With initial productivity it is 10.2\%. With additional
+capabilities it falls to a statistically imprecise 5.1\%. The study
+draws on earlier digital technology surveys. Controlling for cloud
+services, training and other complements may remove pre-existing
+selection or part of a joint investment. The model change alone
+cannot assign the difference to either.}
+
+\record{Expected and required staffing.}{Chawla and Arnburg
+\ev{A15} report Canadian firms expecting declines more often than
+increases, roughly 11\% against 8\% at twelve months and 18\%
+against 9\% at three years. The OECD surveyed more than 5,000
+SMEs in Austria, Canada, Germany, Ireland, Japan, Korea and the UK
+\ev{G1}. Among generative AI users, 83\% report unchanged staff
+needs, 9.1\% lower and 5.5\% higher needs. In June 2026 just under
+7\% of medium-sized UK businesses in the ONS user comparison report
+a headcount reduction \ev{G2}. A desired workforce can adjust
+before staff leave. Plans can remain unrealized.}
+
+\record{Seven economies.}{Davies and co-authors \ev{G3--G4} report
+survey evidence from 4,205 firms in India, Jordan, Kenya, Mexico,
+Nigeria, Thailand and the United States. The abstract describes
+more frequent US layoffs and freezes and slower spread of
+sophisticated applications. Two public descriptions count nine
+or ten stylized facts. We treat these as one source family and
+use only the common qualitative contrast. The package does not
+include all source files. The Indian metadata exercise cannot
+validate its cross-country estimates.}
+
+\newsection{A test whose outcomes are still unknown}
+
+\noindent The previous year's reversal explains why a single historical
+evaluation is insufficient. The study therefore fixes numerical
+predictions for 2027 in a separate file with its own scoring program.
+They are issued for evaluation. We have no 2027 observations.
+
+\subsection{Use of AI in production}
+
+Across sixteen CSBC industries, compare Q2 2027 use with the Q3 2026
+plan and all four previous alternatives, rolling origins one year.
+The raw plan must have lower equal-industry MAE than each alternative.
+For orientation, national predictions are 25.2\% for the plan,
+19.2\% for persistence, 26.2\% for continuing the earlier national
+increase or the country's own trend, and 29.9\% for correcting the
+plan by the previous national miss. The country alone does not
+determine the result.
+
+\subsection{Payroll growth and open positions}
+
+Refit all six temporal models on 2026 changes, using information
+available by 26 November 2026. Apply them to the following Q3. Some
+of the most informative disagreements concern the sectors below.
+
+\begin{center}
+\begin{tabularx}{\linewidth}{@{}Yrrr@{}}
+\toprule
+Industry & AI plan (\%) & Two lags & With plan\\
+\midrule
+Mining and extraction &14.8&$-0.253$&$+0.302$\\
+Information and culture &48.0&$+0.159$&$-0.517$\\
+Professional and technical services &54.8&$+0.162$&$-0.533$\\
+Accommodation and food &17.4&$+0.033$&$+0.515$\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{Selected Q3 2027 predictions of annual vacancy-rate
+changes, percentage points, strict equal-weight fits. The plan is
+observed in Q3 2026. All sectors, forecasts and omissions are frozen.}
+\end{center}
+
+We score payrolls and vacancies separately. The plan addition must
+reduce MAE and RMSE under both weights against two lags and reduce
+MAE in every strict omission. We use first published official figures.
+A suppression leaves that complete-support criterion unresolved.
+A material change to the universe, definition or denominator retires
+the affected test. Revisions belong in a separate comparison. The
+issue manifest, repository history and blank release templates make
+the exercise auditable. The forecast can only count as prospective
+if issued before the target observations become available.
+
+\newsection{What evidence would change the conclusion?}
+
+\noindent We find a specific predictive failure amid a clear rise in
+reported use. A new wave with plans beating the common gain and the
+other trend rules would strengthen the interpretation of stated
+intentions as a guide to use. An improvement over lagged vacancies
+in the separate 2027 exercise would show that the adverse transfer
+result need not recur. Neither success would establish the effect
+of removing a worker or delaying a hire.
+
+\subsection{An informative unit for the next study}
+
+Begin with establishments eligible before adoption, including
+nonusers, departed respondents and closures. Record the timing
+of pilots, sustained production use, actual autonomy and withdrawal
+for specific tasks. For the same establishments, match the dates to
+payroll hours and contract hours, hires by experience, separations,
+vacancies opened, withdrawn and filled, output quantities and quality.
+A low vacancy stock with many successful hires carries a different
+implication from the same stock after planned roles are cancelled.
+
+To see which measurements discriminate, write $N$ for employment,
+$h$ for paid hours per employee, $Q$ for comparable output and
+$\ell$ for all paid employee hours per unit. With common boundaries,
+\[
+ \Delta N=H-S,\qquad
+ \Delta\log N=\Delta\log Q+\Delta\log\ell-\Delta\log h .
+\]
+Here $H$ and $S$ count entries and exits including transfers across
+the boundary. Gross hiring and separations can fall together.
+A fall in $\ell$ can be absorbed by rising output or shorter hours.
+Outsourcing can reduce measured employee hours with no reduction
+in total labour input. Track subcontracting, imports and group
+transfers before interpreting such a fall as technical progress.
+
+\subsection{A discriminating comparison}
+
+Where a phased deployment is assigned by a documented lottery among
+eligible units, compare outcomes by assignment before conditioning
+on actual use. Track spillovers into other sites and supplier firms.
+A fall in entry hiring concentrated in newly autonomous tasks,
+relative to assigned later adopters, would strengthen a displacement
+account even at constant total staffing. A sustained drop in total
+labour per quality-adjusted unit with expanding output and stable
+entry opportunities would support a demand offset. Credible evidence
+of neither change at useful precision would bound both accounts.
+The present margins leave them open.
+
+\newsection{Evidence, disclosure and reproducibility}
+
+\noindent This is an empirical measurement chapter in the public
+research series. Source selection was targeted. The electronic
+records distinguish discovery, repeated links, direct quantitative
+checks, partial access and abstract-only context. The study uses
+published aggregates and metadata. No restricted unit records,
+confidential survey weights or original-author estimation programs
+were used. Numerical transcription checks cannot certify all
+upstream collection and processing.
+
+\subsection{What the internal review established}
+
+A separate AI agent in the same project received the design and
+inputs before inspecting the corresponding implementation. It raised
+Brazilian routing before the main lock. Four dated reconstruction
+stages cover the original comparisons, calendar, cycle and India.
+The second implementation compares 4,842 rows in 35 tables,
+including 26,594 fields, and checks the displayed fields and flags
+for 585 Canadian sector-months. The cycle check separately solves
+the omitted fits. An additional transfer review compares all 96
+score rows, 440 paired MAE comparisons and 440 forecast mixtures.
+The methods, manifests and disagreements are public with the study.
+
+The tests share selection, some transcriptions and prior study
+knowledge. The country scale calculation, extra CSLS comparisons,
+common-shift and rounding countercases, Brazilian fieldwork
+sensitivities and future issue receive local tests outside those
+review totals. None of these checks constitutes human peer review.
+The record of design versions explains the sequencing of exploratory
+analyses. Hashes identify content and cannot certify the original
+date of an unobserved private calculation.
+
+\subsection{Access and attribution}
+
+\noindent\href{\gitroot/tree/main/studies/wp01-measurement/business}
+{Study files, response record, run instructions and prospective scoring
+templates} \enspace$\cdot$\enspace
+\href{\gitroot/tree/main/studies/wp01-measurement/global}
+{WP01-G geographic frame}. The country comparison uses World Bank
+World Development Indicators and ILO modelled employment for 2024.
+Original source terms and exact units are in the data records.
+
+\minor{Adapted from Statistics Canada, Canadian Survey on Business
+Conditions, second and third quarters of 2024--2026, Survey of
+Employment, Payrolls and Hours and Job Vacancy and Wage Survey,
+July 2023--September 2026. This does not constitute an endorsement
+by Statistics Canada of this product.}
+
+\clearpage
+\section*{Sources \enspace / \enspace Canada}
+\minor{Entries link to the originals or recorded access copies.
+Identifiers correspond to the source register. Reading date 15 December 2026.
+Statistics Canada is the publisher except where indicated.}
+\begingroup\small\setlength{\parskip}{4pt}
+\source{A1}{Bryan, Sood and Johnston (20 June 2024). Analysis in Brief
+2024008, Q2 AI use and task reductions, Tables 1--2.}
+\source{A2}{Bryan, Sood and Johnston (16 June 2025). Analysis in Brief
+2025008, Q2 employment and operations across two years, Tables 2--3.}
+\source{A3}{Do, Sood and Johnston (11 June 2026). Analysis in Brief
+2026010, Q2 use and training by size, Table 2 and hiring discussion.}
+\source{A4}{Bryan, Sood and Johnston (12 September 2024). Analysis in Brief
+2024013, plans by size and expected staffing, Table 3 and Chart 1.}
+\source{A5}{Bryan, Sood and Johnston (11 September 2025). Analysis in Brief
+2025011, plans in 2024 and 2025, Table 2, Chart 1 and Table 4.}
+\source{A6}{Li, Fair and Johnston (1 October 2026). Analysis in Brief
+2026013. Use Tables 1, 2 and 4, including the corrected size locator.}
+\source{A7}{Canadian Survey on Business Conditions, programme 5318.
+Q2 2025 methodology. The source key links six questionnaires.}
+\source{A8}{ITL. Canada AI Adoption Tracker. Secondary transcription of the
+industry and size percentages and grades.}
+\source{A9}{Shariati (2026). Tracking AI Diffusion in Canada. Centre for
+the Study of Living Standards, 2026-04, sections 4B, 4C and 8A--B.}
+\source{A10}{Guide to the Survey of Employment, Payrolls and Hours
+(2024). Concepts, annual and monthly revisions.}
+\source{A11}{Guide to the Job Vacancy and Wage Survey (2024).
+Vacancy, denominator, active recruitment and reference period.}
+\source{A12}{Boulanger, Bridekirk and Kim (13 March 2026).
+Vacancy declines after the 2022 peak. Charts 1--3.}
+\source{A13}{Mehdi and Frenette (28 October 2026). Hiring and job separation
+rates in the era of generative artificial intelligence. Chart 1.}
+\source{A14}{Li and Liu (22 April 2026). Artificial intelligence adoption
+and productivity in Canadian firms. Figure 2 and accompanying estimates.}
+\source{A15}{Chawla and Arnburg (June 2026). Survey Evidence on Firm AI
+Adoption and its Implications. Bank of Canada, 2026-22, Chart 6.}
+\source{A16}{The Daily. Payroll employment and vacancies. July 2026
+release linked here. Monthly source register lists 39 issues and 78 tables.}
+\source{A17}{Statistics Canada Open Licence. Terms for adaptations.}
+\source{A18}{CSBC 33-10-1209-01. Q3 2026 expected employment.
+Release identity, with numerical values obtained from A9.}
+\endgroup
+
+\clearpage
+\section*{Sources \enspace / \enspace United States, China and comparisons}
+\begingroup\small\setlength{\parskip}{5pt}
+\source{U1}{Bonney et al. (March 2024). Tracking Firm Use of AI in Real Time.
+US Census CES 24-16. Table 6, panels A and B and the surrounding discussion.}
+\source{U2}{Bonney et al. (April 2026). The Microstructure of AI Diffusion.
+US Census CES 26-25, Tables 4, 8, 9 and 12, Figure 14 and Appendices A and B.}
+\source{U3}{Tucker (April 2026). You're (not) Hired. US Census CES 26-27.
+Opening results on early careers, hiring and monetary conditions.}
+\source{U4}{Kharazian, Simon and Stevens (30 June 2026). A New Look at AI's
+Impact on Jobs. Ramp and Revelio data, intensity definitions and Table 3.}
+\source{U5}{Chandar and Klein Teeselink (5 November 2026 revision).
+How Does AI Change Labor Demand? Foreign affiliates, identification and Table 3.}
+
+\source{C1}{Jiang Kaifeng (2026). AI-driven HR management, three rounds
+of Chinese enterprise surveys, 2024--2026. Peking University Guanghua
+project. Chinese announcement of 16 September, sections I, II, VI and VII.
+Sohu copy with indexed university text separately recorded.}
+\source{C2}{National Bureau of Statistics of China (4 June 2026).
+Tertiary sector report 11, digital technology applications.}
+\source{C3}{International Labour Organization (2026). Chinese research
+brief on enterprise AI applications. Firm and professional samples.}
+\source{C4}{ILO (15 September 2026). Artificial intelligence adoption in
+Chinese enterprises. English summary and examples from the same study.}
+\source{C5}{Now Hiring, Firm-Level Adoption of Generative AI in China
+(2026). World Bank research abstract on recruitment advertisements.}
+
+\source{G1}{OECD (2025). Generative AI and the SME Workforce.
+Sample description and Figures 3.5--3.6.}
+\source{G2}{Office for National Statistics (20 July 2026). Artificial
+intelligence in UK businesses. Business Insights and Conditions Survey,
+June 2026, Figure 7.}
+\source{G3}{Davies, Francis, Jolevski, Nayyar, Stapleton and Yu
+(3 August 2026). Adopting Fast and Slow. World Bank, posted abstract.}
+\source{G4}{World Bank (November 2026). Associated reproducibility
+package, DOI 10.60572/ewt2-d383. Source requirements and abstract.}
+\endgroup
+\minor{The US Census papers are research contributions. Payment and
+workforce platforms have a commercial interest in their proprietary
+measures. We use the authors' results with their original units and
+record where only selected sections were available.}
+
+\clearpage
+\section*{Sources \enspace / \enspace Brazil and India}
+\begingroup\small\setlength{\parskip}{5pt}
+\source{B1}{Cetic.br and NIC.br (2026). TIC Empresas 2025 presentation.
+Frame, phone interviews, dates. The source key links tables A1A, F1A,
+H9, H9A and H10 as available for 2021, 2023, 2024 and 2025.}
+\source{B2}{TIC Empresas 2025. Resumo Executivo.
+Survey scope and methods.}
+\source{B3}{Cetic.br, TIC Empresas microdata catalog. Documentation
+and licensing. No respondent file is used.}
+\source{B4}{IBGE. PINTEC Semestral 2024, advanced digital technologies.
+Industrial coverage and comparison with 2022.}
+\source{B5}{CGI.br (2025). TIC Empresas 2024, Relatório metodológico.
+Modules and weighting by collection wave, PDF pp. 10--11.}
+\source{B6}{CGI.br (2025). TIC Empresas 2024, Relatório de coleta de dados.
+Fieldwork and response, PDF pp. 3 and 12.}
+\source{B7}{CGI.br (2026). TIC Empresas 2025, Relatório metodológico.
+Stratification, module timing and weighting, PDF pp. 8--12.}
+\source{B8}{CGI.br (2026). TIC Empresas 2025, Relatório de coleta de dados.
+Field periods, interview count and Table 4.}
+\source{B9}{Núcleo de Informação e Coordenação do Ponto BR (NIC.br)
+(2026). Pesquisa TIC Empresas, ano 2025, Tabelas. Table archive
+catalog, version 1.0 and CC BY 4.0 terms.}
+
+\source{I1}{World Bank Group (2026). India, World Bank Enterprise Survey,
+Follow-up on Artificial Intelligence (WBES-OS).
+IND\_2026\_WBES-OS\_v01\_M. Study description and access policy.}
+\source{I2}{World Bank Microdata Library. Catalog 8552, F1 data dictionary.
+Public category counts for 23 variables or their available metadata,
+with item links in the Indian source key.}
+\source{I3}{India AI follow-up. Related materials and links to field
+documents. The linked questionnaire and technical report were
+unavailable through the access route used.}
+\endgroup
+\minor{Brazilian facts are extracted and transformed from NIC.br annual
+tables. The 2024 and 2025 table packages list
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+World Bank public metadata accessed 15 December 2026. No Indian
+microdata downloaded. The original collectors, distributors and funding
+agencies bear no responsibility for these calculations or interpretations.}
+
+\end{document}

@@ -1,0 +1,6 @@
+outcome,printed,recomputed,min_mean,max_mean,rounding_possible,raw_user_gap_pp,indicator_pp,indicator_se_pp,profile_mean_pp
+performance,32.2,32.260960961,32.21015,32.3143,1,8.3,3.21,0.4,32.21
+expected_performance,30.6,30.6483483483,30.5959,30.70265,1,13.3,8.31,0.4,30.62
+sales_up,12.8,12.8043043043,12.75265,12.85675,1,7.3,6.38,0.3,12.79
+down,9.9,9.8928928929,9.84285,9.94295,1,-0.1,1.79,0.2,9.86
+expected_down,8.7,8.7356356356,8.68515,8.78585,1,0.3,1.68,0.2,8.75

@@ -1,0 +1,9 @@
+pair,discrepancy,feasible_tables,union_min,union_max,both_min,both_max,first_only_min,first_only_max,second_only_min,second_only_max,missed_pct_min,missed_pct_max
+layoff_slowdown,free,13,25,37,0,12,0,12,13,25,52,67.5675675676
+layoff_slowdown,0,1,31,31,6,6,6,6,19,19,61.2903225806,61.2903225806
+layoff_slowdown,1,3,30,32,5,7,5,7,18,20,60,62.5000000000
+layoff_slowdown,2,5,29,33,4,8,4,8,17,21,58.6206896552,63.6363636364
+chatbot_agent,free,69,222,290,0,68,154,222,0,68,0,23.4482758621
+chatbot_agent,0,1,237,237,53,53,169,169,15,15,6.3291139241,6.3291139241
+chatbot_agent,1,3,236,238,52,54,168,170,14,16,5.9322033898,6.7226890756
+chatbot_agent,2,5,235,239,51,55,167,171,13,17,5.5319148936,7.1129707113

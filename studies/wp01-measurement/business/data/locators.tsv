@@ -1,0 +1,50 @@
+id	input	url	location	fields	read_id
+CN1	china	https://www.gsm.pku.edu.cn/info/1022/31807.htm	Peking University Guanghua summary I, plus B022.2 brief 356 figure 1 discussion	waves and first-last percentages and matched n, indexed text	B001.6
+CN2	china	https://www.gsm.pku.edu.cn/info/1740/31806.htm	Guanghua summary study dates and requested citation	wave n, indexed text	B024.3
+CN3	china	https://www.gsm.pku.edu.cn/alumni/info/1172/10020.htm	Guanghua alumni edition opening	records and firms observed in multiple rounds, indexed text	B028.3
+CN4	china	https://www.gsm.pku.edu.cn/info/1022/31807.htm	Guanghua summary VI and VII, also B027.1	HR staffing answers, balanced panel stocks and gross events, indexed text	B022.1
+CN5	china	https://www.stats.gov.cn/sj/zxfbhjd/202606/t20260604_1963887.html	NBS 4 June 2026 tertiary sector, digital applications subsection	above-threshold tertiary enterprises	BN1
+BR21H9	br_enterprises	https://cetic.br/pt/tics/pesquisa/2021/empresas/H9/expandido/	TIC Empresas 2021 H9 rows TOTAL and PORTE	Sim, see denominator footnote	BRH9y21
+BR21H9A	br_enterprises	https://cetic.br/pt/tics/pesquisa/2021/empresas/H9A/expandido/	TIC Empresas 2021 H9A rows TOTAL and PORTE	last two type columns	BRH9ay21
+BR21H10	br_enterprises	https://cetic.br/pt/tics/pesquisa/2021/empresas/H10/expandido/	TIC Empresas 2021 H10 rows TOTAL and PORTE	last column	BRH10y21
+BR21A1A	br_enterprises	https://www.cetic.br/en/tics/pesquisa/2021/empresas/A1A/expandido/	TIC Empresas 2021 A1A rows TOTAL and PORTE	all four responses	BRA21a
+BR23H9	br_enterprises	https://cetic.br/pt/tics/pesquisa/2023/empresas/H9/expandido/	TIC Empresas 2023 H9 rows TOTAL and PORTE	Sim, see denominator footnote	BRH9y23
+BR23H9A	br_enterprises	https://cetic.br/pt/tics/pesquisa/2023/empresas/H9A/expandido/	TIC Empresas 2023 H9A rows TOTAL and PORTE	last two type columns	BRH9ay23
+BR23H10	br_enterprises	https://cetic.br/pt/tics/pesquisa/2023/empresas/H10/expandido/	TIC Empresas 2023 H10 rows TOTAL and PORTE	last column	BRH10y23
+BR23A1A	br_enterprises	https://cetic.br/pt/tics/pesquisa/2023/empresas/A1A/expandido/	TIC Empresas 2023 A1A rows TOTAL and PORTE	all four responses	BRA23
+BR24H9	br_enterprises	https://cetic.br/pt/tics/pesquisa/2024/empresas/H9/expandido/	TIC Empresas 2024 H9 rows TOTAL and PORTE	Sim, see denominator footnote	BRH9y24
+BR24H9A	br_enterprises	https://cetic.br/pt/tics/pesquisa/2024/empresas/H9A/expandido/	TIC Empresas 2024 H9A rows TOTAL and PORTE	last two type columns	BRH9ay24
+BR24H10	br_enterprises	https://cetic.br/pt/tics/pesquisa/2024/empresas/H10/expandido/	TIC Empresas 2024 H10 rows TOTAL and PORTE	last column	BRH10y24
+BR24A1A	br_enterprises	https://cetic.br/pt/tics/pesquisa/2024/empresas/A1A/expandido/	TIC Empresas 2024 A1A rows TOTAL and PORTE	all four responses	BRA24
+BR24F1A	br_enterprises	https://cetic.br/pt/tics/pesquisa/2024/empresas/F1A/expandido/	TIC Empresas 2024 F1A rows TOTAL and PORTE	Sim among no IT department	BRF24
+BR25H9	br_enterprises	https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/expandido/	TIC Empresas 2025 H9 rows TOTAL and PORTE	Sim, see denominator footnote	BRH9y25
+BR25H9A	br_enterprises	https://cetic.br/pt/tics/pesquisa/2025/empresas/H9A/expandido/	TIC Empresas 2025 H9A rows TOTAL and PORTE	last two type columns	BR09a
+BR25H10	br_enterprises	https://cetic.br/pt/tics/pesquisa/2025/empresas/H10/expandido/	TIC Empresas 2025 H10 rows TOTAL and PORTE	last column	BRH10y25
+BR25A1A	br_enterprises	https://www.cetic.br/pt/tics/pesquisa/2025/empresas/A1A/expandido/	TIC Empresas 2025 A1A rows TOTAL and PORTE	all four responses	BRA25a
+BR25F1A	br_enterprises	https://cetic.br/en/tics/pesquisa/2025/empresas/F1A/expandido/	TIC Empresas 2025 F1A rows TOTAL and PORTE	Sim among no IT department	BRF25a
+BR24Q	br_enterprises	https://cetic.br/media/microdados/872/tic_empresas_2024_questionario_v1.0.pdf	TIC Empresas 2024 questionnaire before H9	IT gate	BRq24
+BR25Q	br_enterprises	https://cetic.br/media/microdados/1040/tic_empresas_2025_questionario_v1.0.pdf	TIC Empresas 2025 questionnaire before H9	IT gate	BRq25
+CA23J2	ca_labour	https://www150.statcan.gc.ca/n1/daily-quotidien/230928/t002a-eng.htm	July 2023 The Daily table 2 by sector (seasonally adjusted)	prior July and current July employees, year-over-year percent	cj232
+CA23J3	ca_labour	https://www150.statcan.gc.ca/n1/daily-quotidien/230928/t003a-eng.htm	July 2023 The Daily table 3 by sector (seasonally adjusted)	July JVWS payroll, vacancies, rate and E flags	cj233
+CA24J2	ca_labour	https://www150.statcan.gc.ca/n1/daily-quotidien/240926/t002a-eng.htm	July 2024 The Daily table 2 by sector (seasonally adjusted)	prior July and current July employees, year-over-year percent	cj242
+CA24J3	ca_labour	https://www150.statcan.gc.ca/n1/daily-quotidien/240926/t003a-eng.htm	July 2024 The Daily table 3 by sector (seasonally adjusted)	July JVWS payroll, vacancies, rate and E flags	cj243
+CA25J2	ca_labour	https://www150.statcan.gc.ca/n1/daily-quotidien/250925/t002a-eng.htm	July 2025 The Daily table 2 by sector (seasonally adjusted)	prior July and current July employees, year-over-year percent	cj252
+CA25J3	ca_labour	https://www150.statcan.gc.ca/n1/daily-quotidien/250925/t003a-eng.htm	July 2025 The Daily table 3 by sector (seasonally adjusted)	July JVWS payroll, vacancies, rate and E flags	cj253
+CA26J2	ca_labour	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/t002b-eng.htm	July 2026 The Daily table 2 by sector (seasonally adjusted)	prior July and current July employees, year-over-year percent	cj262
+CA26J3	ca_labour	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/t003b-eng.htm	July 2026 The Daily table 3 by sector (seasonally adjusted)	July JVWS payroll, vacancies, rate and E flags	cj263
+CA24U	ca_waves|ca_use	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024008-eng.htm	CSBC Q2 2024 methodology and use by industry. Selected 2024 industry and staffing text	frame and selected use rates, retrospective	CA24
+CA24P	ca_waves|ca_plans	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024013-eng.htm	CSBC Q3 2024 methodology. Table 3 and chart 1 cross-check	plans	CAp24
+CA24Q2	ca_waves|ca_responses	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V17	CSBC 2024 questionnaire Q2	AI module and response categories	caq24
+CA24Q3	ca_waves|ca_responses	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V18	CSBC 2024 questionnaire Q3	AI module and response categories	capq24
+CA25U	ca_waves|ca_use|ca_responses	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025008-eng.htm	CSBC Q2 2025 methodology and use by industry. Tables 2 and 3 for both 2024 and 2025	frame and selected use rates, retrospective	CA25
+CA25P	ca_waves|ca_plans|ca_responses	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-eng.htm	CSBC Q3 2025 methodology. Chart 1 and Table 4 for 2024 and 2025	plans	CAp25
+CA25Q2	ca_waves|ca_responses	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V21	CSBC 2025 questionnaire Q2	AI module and response categories	caq25
+CA25Q3	ca_waves|ca_responses	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V22	CSBC 2025 questionnaire Q3	AI module and response categories	capq25
+CA26U	ca_waves|ca_use|ca_training_2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm	CSBC Q2 2026 methodology and use by industry. Table 2 and training or staffing text	frame and selected use rates, retrospective	BC7
+CA26P	ca_waves|ca_plans	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.htm	CSBC Q3 2026 methodology. Tables 1, 2 and 3 for all plans	plans	CAp26
+CA26Q2	ca_waves|ca_responses	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V25	CSBC 2026 questionnaire Q2	AI module and response categories	caq26
+CA26Q3	ca_waves|ca_responses	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V26	CSBC 2026 questionnaire Q3	AI module and response categories	capq26
+CAITL	ca_use	https://www.itl-inc.ca/en/research/canada-ai-adoption	ITL mirror, use over time, industry and size tables	all rates and grades Q2 2024–26. 33-10-0825-01, 33-10-1004-01, 33-10-1167-01	cafull
+CAframe	ca_waves	https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1566926	CSBC Q2 2025, target population and data accuracy	exclusions and letter grade thresholds	csbcmet2
+US1	us_attribution	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf	CES WP 24-16 Table 6 and preceding discussion of panel B	six-month responses and plans by weight	US06
+US2	us_attribution|us_outcomes|us_controls	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	CES WP 26-25 Tables 4, 8, 9, 12	attribution and SE, profiles, regressions and outcomes	USb

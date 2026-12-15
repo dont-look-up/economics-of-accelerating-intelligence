@@ -1,0 +1,5 @@
+# India · additional checks after inspecting the categories
+
+The available adopter indicator is shown as a continuous binary variable with no frequency table. Its data dictionary entry therefore cannot confirm the number of adopters. Report valid answer bases for the application and labour items. Report individual code counts without attributing the base mechanically to the adopter flag. A second routing diagnostic applies the same union identity to chatbot and agent users and their three common follow-ups if each has the same valid base. This additional diagnostic was suggested by the observed routing counts.
+
+As an exploratory sensitivity for the missing follow-up weights, bound the largest possible ratio of any two positive weights by a common constant. Report the smallest ratio that permits a tie in the case count ordering of hiring slowdowns versus layoffs and reported hires versus the union of negative responses. Distinguish the thresholds with and without an exact route. These contrasts concern the reweighted cases only. They do not identify Indian employer population frequencies or permit counting the number of employees affected.

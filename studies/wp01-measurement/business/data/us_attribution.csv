@@ -1,0 +1,7 @@
+wave,weight,period,up,down,same,se_up,se_down,se_same
+2023-24,firm,last6,2.8,2.6,94.6,,,
+2023-24,firm,next6,6.5,6.1,87.4,,,
+2025-26,firm,last6,2.3,2.0,95.7,0.08,0.09,0.14
+2023-24,employment,last6,1.6,1.2,97.2,,,
+2023-24,employment,next6,4.4,3.3,92.3,,,
+2025-26,employment,last6,3.7,2.4,93.9,1.51,0.52,1.35

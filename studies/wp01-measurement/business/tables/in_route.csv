@@ -1,0 +1,9 @@
+pair,deviations,min_union,max_union,min_overlap,max_overlap,min_missed_pct,max_missed_pct
+layoff_slow,none,25,37,0,12,52,67.5675675676
+layoff_slow,0,31,31,6,6,61.2903225806,61.2903225806
+layoff_slow,1,30,32,5,7,60,62.5
+layoff_slow,2,29,33,4,8,58.6206896552,63.6363636364
+chat_agent,none,222,290,0,68,0,23.4482758621
+chat_agent,0,237,237,53,53,6.3291139241,6.3291139241
+chat_agent,1,236,238,52,54,5.9322033898,6.7226890756
+chat_agent,2,235,239,51,55,5.5319148936,7.1129707113

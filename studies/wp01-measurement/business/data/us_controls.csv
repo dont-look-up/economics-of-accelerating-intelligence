@@ -1,0 +1,6 @@
+outcome,use_indicator_pp,use_indicator_se_unit,firm_pp,worker_pp,investment_pp,mean_pct
+performance,3.21,0.004,1.92,1.02,1.57,32.21
+expected_performance,8.31,0.004,5.18,3.84,3.06,30.62
+sales_up,6.38,0.003,3.50,3.45,2.52,12.79
+down,1.79,0.002,0.92,-0.18,2.00,9.86
+expected_down,1.68,0.002,0.82,0.21,1.58,8.75

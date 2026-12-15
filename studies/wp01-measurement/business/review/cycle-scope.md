@@ -1,0 +1,3 @@
+# Additional check of the proposed sector cycle adjustment
+
+The extra calendar outcomes are known. I have read cycle.md, with no access to the author's corresponding code or fitted estimates before writing this check. Fit the four models on the same Q3 means and samples using exact weighted orthogonal projections of the columns, with each held-out industry removed before recomputing the basis. Verify the prediction errors independently from full-sample residuals and leverages. Use descriptive holdout losses with the same weights as the fits. The held-out observations share aggregate shocks and survey sources. No independent forecast claim follows.

@@ -1,0 +1,11 @@
+group,attribute,conditional,frame_equivalent
+1-4,employee_training,24,4.7760000000
+1-4,executive_training,15.6000000000,3.1044000000
+1-4,hire_skilled,8.2000000000,1.6318000000
+1-4,consultant,10.7000000000,2.1293000000
+100+,employee_training,68.1000000000,18.9318000000
+100+,executive_training,51.7000000000,14.3726000000
+100+,hire_skilled,32.8000000000,9.1184000000
+100+,consultant,30.2000000000,8.3956000000
+all,employee_training,32,6.1440000000
+all,executive_training,21.6000000000,4.1472000000

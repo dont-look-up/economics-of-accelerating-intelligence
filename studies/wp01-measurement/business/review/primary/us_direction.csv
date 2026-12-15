@@ -1,0 +1,7 @@
+paper,weight,period,up,down,same,se_up,se_down,se_same
+24-16,firm,past,2.8,2.6,94.6,,,
+24-16,firm,plan,6.5,6.1,87.4,,,
+24-16,jobs,past,1.6,1.2,97.2,,,
+24-16,jobs,plan,4.4,3.3,92.3,,,
+26-25,firm,past,2.3,2.0,95.7,0.08,0.09,0.14
+26-25,jobs,past,3.7,2.4,93.9,1.51,0.52,1.35

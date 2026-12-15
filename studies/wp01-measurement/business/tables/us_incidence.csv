@@ -1,0 +1,7 @@
+wave,weight,period,change_pp,balance_pp,break_even_ratio
+2023-24,firm,last6,5.4,0.2,1.0769230769
+2023-24,firm,next6,12.6,0.4,1.0655737705
+2025-26,firm,last6,4.3,0.3,1.15
+2023-24,employment,last6,2.8,0.4,1.3333333333
+2023-24,employment,next6,7.7,1.1,1.3333333333
+2025-26,employment,last6,6.1,1.3,1.5416666667

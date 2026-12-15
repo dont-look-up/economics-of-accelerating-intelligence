@@ -1,0 +1,1006 @@
+hit	batch	rank	title	url	prior_url	disposition	reference	opens
+B001.1	B001	1	国际劳工组织（International Labour Organization）	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf		same source elsewhere	C3	
+B001.2	B001	2	中国企业人工智能应用：生产力效应、劳动力与就业影响及政策挑战 | International Labour Organization	https://www.ilo.org/zh-hans/publications/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%BA%94%E7%94%A8%EF%BC%9A%E7%94%9F%E4%BA%A7%E5%8A%9B%E6%95%88%E5%BA%94%E3%80%81%E5%8A%B3%E5%8A%A8%E5%8A%9B%E4%B8%8E%E5%B0%B1%E4%B8%9A%E5%BD%B1%E5%93%8D%E5%8F%8A%E6%94%BF%E7%AD%96%E6%8C%91%E6%88%98		not advanced		
+B001.3	B001	3	服务业经济稳中向好 发展动能持续增强——“十四五”经济社会发展成就系列报告之十一 - 国家统计局	https://www.stats.gov.cn/sj/zxfbhjd/202606/t20260604_1963887.html		same source elsewhere	C2	
+B001.4	B001	4	《研究简报》第356期 人工智能驱动的人力资源管理 中国企业三轮追踪调查报告（2024-2026）-北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/1007/3686.htm		context or access check		BP1
+B001.5	B001	5	中国企业人工智能应用　　　　　　　　　　　　　　　　　　　　　　　　　2	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf	B001.1	repeat URL	C3	
+B001.6	B001	6	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1022/31807.htm		indexed text	C1	BP2
+B001.7	B001	7	中国企业人工智能行业应用：生产力效应、劳动力与就业影响及政策__新浪财经_新浪网	https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/search/rptid/850160812146/index.phtml		not advanced		
+B001.8	B001	8	中国“人工智能+”应用发展报告（2025）	https://xxb.sdtbu.edu.cn/__local/7/1D/15/F9ACB2543FE8CF46678DACD0DE2_588D6BFF_766774.pdf		not advanced		
+B001.9	B001	9	国家统计局信息公开	https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202505/t20250516_1959826.html		not advanced		
+B001.10	B001	10	中国互联网络信息中心-互联网行业：第57次中国互联网络发展状况统计报告-260309.pdf	https://pdf.dfcfw.com/pdf/H3_AP202603101820433901_1.pdf?1773128536000.pdf=		not advanced		
+B002.1	B002	1	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100601		context or access check		BC1
+B002.2	B002	2	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://www150.statcan.gc.ca/n1/en/catalogue/33101006		not advanced		
+B002.3	B002	3	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://www150.statcan.gc.ca/n1/en/catalogue/33100826		not advanced		
+B002.4	B002	4	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.htm		same source elsewhere	A6	
+B002.5	B002	5	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://www150.statcan.gc.ca/n1/en/catalogue/3310082601		not advanced		
+B002.6	B002	6	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf		context or access check		BC6
+B002.7	B002	7	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm		checked family	A3	BC7
+B002.8	B002	8	Canadian employment trends in the era of generative artificial intelligence: Early evidence	https://www150.statcan.gc.ca/n1/en/pub/36-28-0001/2026001/article/00003-eng.pdf		not advanced		
+B002.9	B002	9	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310082601		not advanced		
+B002.10	B002	10	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.pdf		not advanced		
+B003.1	B003	1	## Abstract	https://www2.census.gov/ces/wp/2026/CES-WP-26-25R.pdf		not advanced		
+B003.2	B003	2	The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks	https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html		not advanced		
+B003.3	B003	3	You’re (not) Hired: Artificial Intelligence and Early Career Hiring in the Quarterly Workforce Indicators	https://www.census.gov/library/working-papers/2026/adrm/CES-WP-26-27.html		context or access check		newhire
+B003.4	B003	4	The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks	https://cdn.www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html		context or access check		BU1
+B003.5	B003	5	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/paper-profile/1459		not advanced		
+B003.6	B003	6	You’re (not) Hired: Artificial Intelligence and Early Career Hiring in the Quarterly Workforce Indicators	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-27.pdf		same source elsewhere	U3	
+B003.7	B003	7	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/paper-profile/1413		not advanced		
+B003.8	B003	8	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/paper-profile/1119		not advanced		
+B003.9	B003	9	You’re (not) Hired: Artificial Intelligence and Early Career Hiring in the Quarterly Workforce Indicators	https://www.alpha.cms.adsd.census.gov/library/working-papers/2026/adrm/CES-WP-26-27.html		not advanced		
+B003.10	B003	10	You’re (not) Hired: Artificial Intelligence and Early Career Hiring in the Quarterly Workforce Indicators	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-27.pdf	B003.6	repeat URL	U3	
+B004.1	B004	1	服务业经济稳中向好 发展动能持续增强——“十四五”经济社会发展成就系列报告之十一 - 国家统计局	https://www.stats.gov.cn/sj/zxfbhjd/202606/t20260604_1963887.html	B001.3	checked family	C2	BN1
+B004.2	B004	2	国家统计局：规模以上制造业人工智能技术重点场景应用普及率超过1/3_行业资讯_数字中国建设峰会	https://www.digitalchina.gov.cn/2026/szzg/xyzx/202610/t20261019_5383449.htm		not advanced		
+B004.3	B004	3	中国人民大学国家发展与战略研究院执行院长刘青：大力推动人工智能和制造业 “双向奔赴”	https://www.miit.gov.cn/ztzl/rdzt/xxgyhqk/tjyd/zjlt/art/2026/art_dc2e9a92877e4bca83b9f0f1539d1523.html		not advanced		
+B004.4	B004	4	专家解读 | 发挥工业数据“领头羊”作用 加快推动数据要素价值释放-国家数据局	https://www.nda.gov.cn/sjj/zwgk/zjjd/0612/20260612223644037990529_pc.html		not advanced		
+B004.5	B004	5	中国外商投资报告 2025｜行业篇	https://cif.mofcom.gov.cn/cif/html/upload/20251110093026894_%E4%B8%AD%E5%9B%BD%E5%A4%96%E5%95%86%E6%8A%95%E8%B5%84%E6%8A%A5%E5%91%8A2025.pdf		not advanced		
+B004.6	B004	6	从“能对话”到“能干活”——人工智能，让千行百业大变样_数字快讯_数字中国建设峰会	https://www.digitalchina.gov.cn/2026/xwzx/szkx/202607/t20260730_5351971.htm		not advanced		
+B004.7	B004	7	新型工业化迈出坚实步伐 新质生产力积蓄强劲动力——“十四五”经济社会发展成就系列报告之十 - 国家统计局	https://www.stats.gov.cn/sj/sjjd/202606/t20260604_1963888.html		not advanced		
+B004.8	B004	8	锚定新一代智能制造主攻方向_数字快讯_数字中国建设峰会	https://www.digitalchina.gov.cn/2026/xwzx/szkx/202610/t20261013_5381061.htm		not advanced		
+B004.9	B004	9	产业“智”变，引领创新活力奔涌_数字快讯_数字中国建设峰会	https://www.digitalchina.gov.cn/2026/xwzx/szkx/202609/t20260910_5369981.htm		not advanced		
+B004.10	B004	10	以人工智能牵引新应用——我国人工智能产业发展透视 - 湖南省工业和信息化厅	https://gxt.hunan.gov.cn/gxt/xxgk_71033/gzdt/rdjj/202607/t20260715_34026568.html		not advanced		
+B005.1	B005	1	Cetic.br - Uso de Inteligência Artificial por empresas brasileiras avança e atinge 17%, aponta pesquisa do Cetic.br	https://cetic.br/pt/noticia/uso-de-inteligencia-artificial-por-empresas-brasileiras-avanca-e-atinge-17-aponta-pesquisa-do-cetic-br/		checked family	B1	BR1
+B005.2	B005	2	IBGE - Educa | Crianças | Inteligência artificial	https://educa.ibge.gov.br/criancas/voce-sabia/23116-inteligencia-artificial.html		not advanced		
+B005.3	B005	3	# Resumo Executivo	https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf		same source elsewhere	B2	
+B005.4	B005	4	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf		same source elsewhere	B1	
+B005.5	B005	5	**Gráfico 3 – Percentual de empresas com informação predominantemente digital nas áreas/funções de negócios das empresas, segundo as faixas de pessoal ocupado, para o tot	https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/58ab6f34051f3fa2b73b75cc6e926067.pdf		not advanced		
+B005.6	B005	6	RESUMO EXECUTIVO	https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf	B005.3	repeat URL	B2	
+B005.7	B005	7	Indicadores	https://www.cetic.br/pt/tics/pesquisa/2024/empresas/H10/expandido/		same source elsewhere	B1	
+B005.8	B005	8	Pesquisa TIC Empresas 2024	https://cetic.br/media/docs/publicacoes/2/20250512122204/tic_empresas_2024_livro_eletronico.pdf		not advanced		
+B005.9	B005	9	Indicadores	https://www.cetic.br/pt/tics/pesquisa/2025/empresas/H9/expandido/		same source elsewhere	B1	
+B005.10	B005	10	Indicadores	https://cetic.br/pt/tics/pesquisa/2025/empresas/H9A/expandido/		same source elsewhere	B1	
+B006.1	B006	1	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2024	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024008-eng.htm		checked family	A1	CA24
+B006.2	B006	2	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2024	https://www150.statcan.gc.ca/n1/en/pub/11-621-m/11-621-m2024008-eng.pdf		not advanced		
+B006.3	B006	3	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2024	https://www150.statcan.gc.ca/n1/en/pub/11-621-m/11-621-m2024008-eng.pdf	B006.2	repeat URL		
+B006.4	B006	4	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm	B002.7	repeat URL	A3	
+B006.5	B006	5	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-621-M2025008		not advanced		
+B006.6	B006	6	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2024	https://www150.statcan.gc.ca/n1/en/catalogue/11-621-M2024008		not advanced		
+B006.7	B006	7	Analysis on expected use of artificial intelligence by businesses in Canada, third quarter of 2025	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-eng.htm		checked family	A5	CAp25 CAp25h
+B006.8	B006	8	Analysis on expected use of artificial intelligence by businesses in Canada, third quarter of 2024	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024013-eng.htm		checked family	A4	CAp24
+B006.9	B006	9	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B006.10	B006	10	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B007.1	B007	1	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.htm	B002.4	checked family	A6	CAp26
+B007.2	B007	2	Analysis on expected use of artificial intelligence by businesses in Canada, third quarter of 2025	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-eng.htm	B006.7	repeat URL	A5	
+B007.3	B007	3	Analysis on expected use of artificial intelligence by businesses in Canada, third quarter of 2024	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024013-eng.htm	B006.8	repeat URL	A4	
+B007.4	B007	4	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2024	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024008-eng.htm	B006.1	repeat URL	A1	
+B007.5	B007	5	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.pdf	B002.10	repeat URL		
+B007.6	B007	6	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.pdf	B002.10	repeat URL		
+B007.7	B007	7	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.pdf	B002.10	repeat URL		
+B007.8	B007	8	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.pdf	B002.10	repeat URL		
+B007.9	B007	9	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.pdf	B002.10	repeat URL		
+B007.10	B007	10	Analysis on expected use of artificial intelligence by businesses in Canada, third quarter of 2024	https://www150.statcan.gc.ca/n1/en/pub/11-621-m/11-621-m2024013-eng.pdf		not advanced		
+B008.1	B008	1	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100601	B002.1	repeat URL		
+B008.2	B008	2	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100601	B002.1	repeat URL		
+B008.3	B008	3	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B008.4	B008	4	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2024	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024008-eng.htm	B006.1	repeat URL	A1	
+B008.5	B008	5	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm	B002.7	repeat URL	A3	
+B008.6	B008	6	Hiring and job separation rates in the era of generative artificial intelligence: Early evidence	https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm		checked family	A13	CAL CALh
+B008.7	B008	7	Analysis on expected use of artificial intelligence by businesses in Canada, third quarter of 2025	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-eng.htm	B006.7	repeat URL	A5	
+B008.8	B008	8	Hiring and job separation rates in the era of generative artificial intelligence: Early evidence	https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.pdf		not advanced		
+B008.9	B008	9	Hiring and job separation rates in the era of generative artificial intelligence: Early evidence	https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.pdf	B008.8	repeat URL		
+B008.10	B008	10	Use of generative artificial intelligence tools among Canadian workers, March 2026	https://www150.statcan.gc.ca/n1/en/daily-quotidien/260730/dq260730b-eng.pdf		not advanced		
+B009.1	B009	1	The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks	https://www.nber.org/papers/w35141		not advanced		
+B009.2	B009	2	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf		checked family	U2	US12 US12b US9 US9a USQ USa USb USc USd USf USfull USg USindex USm USp USprev USt USz us14 us26
+B009.3	B009	3	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/paper-profile/1413	B003.7	repeat URL		
+B009.4	B009	4	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B009.5	B009	5	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B009.6	B009	6	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B009.7	B009	7	The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks	https://cdn.www.census.gov/library/working-papers/2026/adrm/CES-WP-26-25.html	B003.4	repeat URL		
+B009.8	B009	8	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B009.9	B009	9	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B009.10	B009	10	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/paper-profile/1237		not advanced		
+B010.1	B010	1	Use of artificial intelligence by businesses and organizations in producing goods or delivering services over the last 12 months, second quarter of 2026	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701		not advanced		
+B010.2	B010	2	Use of artificial intelligence by businesses and organizations in producing goods or delivering services over the last 12 months, second quarter of 2026	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?geocode=A000011124&pid=3310116701		not advanced		
+B010.3	B010	3	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm	B002.7	repeat URL	A3	
+B010.4	B010	4	Use of AI by Canadian retailers, applications and… | Deploi	https://deploi.ca/shopify/data/datasets/canada-retail-ai-use		not advanced		
+B010.5	B010	5	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B010.6	B010	6	Canadian retailers using AI, 2025 and 2026 | Deploi	https://deploi.ca/shopify/data/charts/canada-retail-ai-use-by-year		not advanced		
+B010.7	B010	7	Canada AI Adoption Tracker: Business AI Use 2024–2026 | ITL	https://www.itl-inc.ca/en/research/canada-ai-adoption		checked family	A8	cafull
+B010.8	B010	8	Data	https://www150.statcan.gc.ca/n1/en/type/data?HPA=1&geoname=A0000&p=1-data%2Ftables&subject_levels=2703%2C270301		not advanced		
+B010.9	B010	9	Data	https://www150.statcan.gc.ca/n1/en/type/data?HPA=1&geoname=A0000&p=6-data%2Ftables&subject_levels=27%2C270301		not advanced		
+B010.10	B010	10	Workforce insights: Demographics in the retail trade sector, 2017 to 2024	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026015-eng.pdf		not advanced		
+B011.1	B011	1	Use of artificial intelligence by businesses and organizations in producing goods or delivering services over the last 12 months, second quarter of 2026 - Open Government	https://open.canada.ca/data/en/dataset/ee419d96-5ce3-4995-9c96-7ac5f391975a		not advanced		
+B011.2	B011	2	Use of artificial intelligence by businesses and organizations in producing goods or delivering services over the last 12 months, second quarter of 2026	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116701	B010.1	repeat URL		
+B011.3	B011	3	Use of artificial intelligence by businesses and organizations in producing goods or delivering services over the last 12 months, second quarter of 2026	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?geocode=A000011124&pid=3310116701	B010.2	repeat URL		
+B011.4	B011	4	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100601	B002.1	repeat URL		
+B011.5	B011	5	Web Data Service (WDS) User Guide	https://www.statcan.gc.ca/en/developers/wds/user-guide		context or access check		caapi
+B011.6	B011	6	Use of artificial intelligence by businesses or organizations in producing goods or delivering services over the next 12 months, third quarter of 2026 - Open Government P	https://open.canada.ca/data/en/dataset/1b3f5723-3f29-413f-b82d-a39913aecf64		not advanced		
+B011.7	B011	7	Web Data Service (WDS)	https://www.statcan.gc.ca/en/developers/wds		not advanced		
+B011.8	B011	8	Powering Intelligence: AI-Driven Change in Canada's Electricity Workforce	https://ehrc.ca/wp-content/uploads/2026/02/EHRC-Powering_Intelligence-2025.pdf		not advanced		
+B011.9	B011	9	Open Government Portal	https://search.open.canada.ca/opendata/?owner_org=statcan&page=13&sort=metadata_modified+desc&wbdisable=false		not advanced		
+B011.10	B011	10	Tracking AI Diffusion in Canada	https://csls.ca/research/tracking-ai-diffusion-in-canada/		same source elsewhere	A9	
+B012.1	B012	1	Canadian Survey on Business Conditions, second quarter of 2025	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V21		checked family	A7	caq25
+B012.2	B012	2	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100601	B002.1	repeat URL		
+B012.3	B012	3	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://open.canada.ca/data/en/dataset/951c6608-8b23-4e02-a76a-89cd6e099357		context or access check		caopen
+B012.4	B012	4	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://open.canada.ca/data/en/dataset/951c6608-8b23-4e02-a76a-89cd6e099357/resource/a3a28b41-7c90-4076-b660-a574d9754695		not advanced		
+B012.5	B012	5	Canadian Survey on Business Conditions, third quarter of 2025	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V22		checked family	A7	capq25
+B012.6	B012	6	Analysis on expected use of artificial intelligence by businesses in Canada, third quarter of 2025	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-eng.htm	B006.7	repeat URL	A5	
+B012.7	B012	7	Archived - Canadian Survey on Business Conditions, second quarter of 2024	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V17		checked family	A7	caq24
+B012.8	B012	8	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2024	https://www150.statcan.gc.ca/n1/en/pub/11-621-m/11-621-m2024008-eng.pdf	B006.2	repeat URL		
+B012.9	B012	9	Extent to which artificial intelligence has reduced tasks previously performed by employees and the impact of artificial intelligence use on total employment, second quar	https://open.canada.ca/data/dataset/24dd125d-1a66-4794-a2ff-4f429d097654		not advanced		
+B012.10	B012	10	Canadian Survey on Business Conditions, third quarter of 2025	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V22	B012.5	repeat URL	A7	
+B013.1	B013	1	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B013.2	B013	2	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm	B002.7	repeat URL	A3	
+B013.3	B013	3	Archived - Canadian Survey on Business Conditions, third quarter of 2024	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V18		checked family	A7	capq24
+B013.4	B013	4	Business conditions in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026028-eng.htm		not advanced		
+B013.5	B013	5	Business conditions in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026028-eng.pdf		not advanced		
+B013.6	B013	6	Analysis on small businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026008-eng.htm		not advanced		
+B013.7	B013	7	Canadian Survey on Business Conditions, second quarter 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260527/dq260527a-eng.pdf		not advanced		
+B013.8	B013	8	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.pdf	B002.10	repeat URL		
+B013.9	B013	9	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B013.10	B013	10	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B014.1	B014	1	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.htm		context or access check		seph26
+B014.2	B014	2	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf		not advanced		
+B014.3	B014	3	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B014.4	B014	4	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B014.5	B014	5	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B014.6	B014	6	Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-eng.pdf		not advanced		
+B014.7	B014	7	Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.pdf		not advanced		
+B014.8	B014	8	The Daily — Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-eng.htm		not advanced		
+B014.9	B014	9	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.htm?HPA=1		not advanced		
+B014.10	B014	10	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.htm		not advanced		
+B015.1	B015	1	Job vacancies, payroll employees, and job vacancy rate by industry sector, quarterly, adjusted for seasonality	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410040001		context or access check		jv26
+B015.2	B015	2	Job vacancies, payroll employees, and job vacancy rate by industry sector, quarterly, adjusted for seasonality	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?geocode=A000011124&pid=1410040001		context or access check		jv26a
+B015.3	B015	3	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.htm?HPA=1		not advanced		
+B015.4	B015	4	Job vacancies, payroll employees, job vacancy rate, and average offered hourly wage by industry sub-sector, quarterly, unadjusted for seasonality	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410044201		not advanced		
+B015.5	B015	5	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B015.6	B015	6	Job vacancies, payroll employees, and job vacancy rate by industry sector, monthly, adjusted for seasonality	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?geocode=A000011124&pid=1410040601		not advanced		
+B015.7	B015	7	Job vacancies, second quarter 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260915/dq260915a-eng.pdf		context or access check		jv26b
+B015.8	B015	8	Job vacancies, second quarter 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260915/dq260915a-eng.pdf	B015.7	repeat URL		
+B015.9	B015	9	Job vacancies, second quarter 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260915/dq260915a-eng.pdf	B015.7	repeat URL		
+B015.10	B015	10	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf		not advanced		
+B016.1	B016	1	Employment by class of worker and industry, seasonally adjusted	https://www150.statcan.gc.ca/n1/daily-quotidien/260605/t002a-eng.htm		context or access check		lfs26
+B016.2	B016	2	Employment change by industry, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260508/cg-a003-eng.htm		not advanced		
+B016.3	B016	3	Employment change by industry, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260605/cg-a003-eng.htm		not advanced		
+B016.4	B016	4	Labour Force Survey, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260605/dq260605a-eng.pdf		not advanced		
+B016.5	B016	5	Employment by class of worker and industry, seasonally adjusted	https://www150.statcan.gc.ca/n1/daily-quotidien/260508/t002a-eng.htm		not advanced		
+B016.6	B016	6	Labour Force Survey, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260508/dq260508a-eng.pdf		not advanced		
+B016.7	B016	7	Labour Force Survey, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260605/dq260605a-eng.pdf	B016.4	repeat URL		
+B016.8	B016	8	Labour Force Survey, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260605/dq260605a-eng.pdf	B016.4	repeat URL		
+B016.9	B016	9	Labour Force Survey, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260605/dq260605a-eng.pdf	B016.4	repeat URL		
+B016.10	B016	10	Employment by class of worker and industry, seasonally adjusted	https://www150.statcan.gc.ca/n1/daily-quotidien/260410/t002a-eng.htm		not advanced		
+B017.1	B017	1	Surveys and statistical programs - Canadian Survey on Business Conditions (CSBC)	https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=5318		checked family	A7	csbcmet0
+B017.2	B017	2	Surveys and statistical programs - Canadian Survey on Business Conditions (CSBC)	https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1541992		checked family	A7	csbcmet1
+B017.3	B017	3	Canadian Survey on Business Conditions, second quarter of 2026	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V25		checked family	A7	caq26
+B017.4	B017	4	Business conditions in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026022-eng.pdf		not advanced		
+B017.5	B017	5	Review of business conditions since 2021	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026012-eng.htm		not advanced		
+B017.6	B017	6	Surveys and statistical programs - Canadian Survey on Business Conditions (CSBC)	https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1566926		checked family	A7	csbcmet2
+B017.7	B017	7	Canadian Survey on Business Conditions, second quarter of 2025	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V21	B012.1	repeat URL	A7	
+B017.8	B017	8	Canadian Survey on Business Conditions (CSBC)	https://www.statcan.gc.ca/en/survey/business/5318		not advanced		
+B017.9	B017	9	Business conditions in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026028-eng.pdf	B013.5	repeat URL		
+B017.10	B017	10	Business Conditions in Canada, first quarter 2025	https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2025025-eng.htm		not advanced		
+B018.1	B018	1	Payroll employment, earnings and hours, and job vacancies, July 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.pdf		same source elsewhere	A16	
+B018.2	B018	2	Payroll employment, earnings and hours, and job vacancies, July 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250925/dq250925a-eng.pdf		not advanced		
+B018.3	B018	3	Payroll employment, earnings and hours, and job vacancies, July 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.pdf	B018.1	repeat URL	A16	
+B018.4	B018	4	Payroll employment, earnings and hours, and job vacancies July 2026	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20262673555		not advanced		
+B018.5	B018	5	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250925/dq250925a-cansim-eng.htm		not advanced		
+B018.6	B018	6	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.htm		not advanced		
+B018.7	B018	7	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.htm	B018.6	repeat URL		
+B018.8	B018	8	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf		not advanced		
+B018.9	B018	9	Payroll employment, earnings and hours, and job vacancies, July 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.pdf	B018.1	repeat URL	A16	
+B018.10	B018	10	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.htm	B018.6	repeat URL		
+B019.1	B019	1	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.htm	B014.10	repeat URL		
+B019.2	B019	2	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240627/dq240627a-eng.htm		not advanced		
+B019.3	B019	3	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-cansim-eng.htm		not advanced		
+B019.4	B019	4	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-info-eng.htm		not advanced		
+B019.5	B019	5	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/230928/dq230928a-eng.htm		not advanced		
+B019.6	B019	6	Payroll employment, earnings and hours, and job vacancies, July 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/230928/dq230928a-eng.pdf		not advanced		
+B019.7	B019	7	Payroll employment, earnings and hours, and job vacancies, July 2023	https://www150.statcan.gc.ca/n1/en/daily-quotidien/230928/dq230928a-eng.pdf		not advanced		
+B019.8	B019	8	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/230928/dq230928a-cansim-eng.htm		not advanced		
+B019.9	B019	9	Payroll employment, earnings and hours, and job vacancies, July 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/230928/dq230928a-eng.pdf	B019.6	repeat URL		
+B019.10	B019	10	Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.pdf	B014.7	repeat URL		
+B020.1	B020	1	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B020.2	B020	2	Analysis on expected use of artificial intelligence by businesses in Canada, third quarter of 2025	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-eng.htm	B006.7	repeat URL	A5	
+B020.3	B020	3	Use of artificial intelligence by businesses and organizations in producing goods or delivering services over the last 12 months, second quarter of 2025	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310100401		not advanced		
+B020.4	B020	4	Analyse de l'utilisation prévue de l'intelligence artificielle par les entreprises au Canada, troisième trimestre de 2025	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-fra.pdf		not advanced		
+B020.5	B020	5	Analyse de l'utilisation prévue de l'intelligence artificielle par les entreprises au Canada, troisième trimestre de 2025	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-fra.htm		not advanced		
+B020.6	B020	6	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm	B002.7	repeat URL	A3	
+B020.7	B020	7	Union status by industry	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action%3Fpid%3D1410013201		not advanced		
+B020.8	B020	8	Labour Force Survey, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250711/dq250711a-eng.pdf		not advanced		
+B020.9	B020	9	Opérations internationales du Canada en valeurs mobilières	https://www150.statcan.gc.ca/n1/daily-quotidien/260917/cg-a001-fra.htm		not advanced		
+B020.10	B020	10	Canada's international transactions in securities	https://www150.statcan.gc.ca/n1/daily-quotidien/251217/cg-a001-eng.htm		not advanced		
+B021.1	B021	1	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/230629/dq230629a-eng.htm		not advanced		
+B021.2	B021	2	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240926/dq240926a-cansim-eng.htm		not advanced		
+B021.3	B021	3	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240926/dq240926a-info-eng.htm		not advanced		
+B021.4	B021	4	Payroll employment, earnings and hours, and job vacancies, April 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/230629/dq230629a-eng.pdf		not advanced		
+B021.5	B021	5	Payroll employment, earnings and hours, and job vacancies, July 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250925/dq250925a-eng.pdf	B018.2	repeat URL		
+B021.6	B021	6	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240926/dq240926a-eng.htm		not advanced		
+B021.7	B021	7	Payroll employment, earnings and hours, and job vacancies, April 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/230629/dq230629a-eng.pdf	B021.4	repeat URL		
+B021.8	B021	8	Payroll employment, earnings and hours, and job vacancies, April 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/230629/dq230629a-eng.pdf	B021.4	repeat URL		
+B021.9	B021	9	Payroll employment, earnings and hours, and job vacancies, April 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/230629/dq230629a-eng.pdf	B021.4	repeat URL		
+B021.10	B021	10	Payroll employment, earnings and hours, and job vacancies April 2023 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20231803555		not advanced		
+B022.1	B022	1	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1022/31807.htm	B001.6	indexed text	C1	CNp1
+B022.2	B022	2	《研究简报》第356期 人工智能驱动的人力资源管理 中国企业三轮追踪调查报告（2024-2026）-北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/1007/3686.htm	B001.4	indexed text	C1	CNp2
+B022.3	B022	3	《研究简报》第356期 人工智能驱动的人力资源管理 中国企业三轮追踪调查报告（2024-2026）-北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/9044/3687.htm		context or access check		CNp3
+B022.4	B022	4	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1740/31806.htm		indexed text	C1	CNp4
+B022.5	B022	5	刊物报告 - 智享会	https://www.hrecchina.org/publication/		not advanced		
+B022.6	B022	6	北大光华:《人工智能驱动的人力资源管理：中国企业三轮追踪调查报告（2024—2026）｜投资分析》-发现报告	https://www.fxbaogao.com/detail/5727824		not advanced		
+B022.7	B022	7	北大光华:《人工智能驱动的人力资源管理:中国企业三轮追踪调查报告｜投资分析》-发现报告	https://www.fxbaogao.com/detail/5708453		not advanced		
+B022.8	B022	8	中国企业人工智能应用　　　　　　　　　　　　　　　　　　　　　　　　　2	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf	B001.1	repeat URL	C3	
+B022.9	B022	9	《研究简报》第350期 人工智能在人力资源管理应用中的风险隐患、治理挑战及对策建议 -北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/9319/3646.htm		not advanced		
+B022.10	B022	10	北大光华发布中国企业AI人力资源管理三年追踪报告_应用_人工智能_采纳率	https://www.sohu.com/a/1076936330_99982005		same source elsewhere	C1	
+B023.1	B023	1	Indicadores	https://cetic.br/pt/tics/pesquisa/2025/empresas/H9A/expandido/	B005.10	checked family	B1	BR09a
+B023.2	B023	2	Indicadores	https://cetic.br/en/tics/pesquisa/2025/empresas/H10/expandido/		checked family	B1	BR10
+B023.3	B023	3	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	checked family	B1	BRf
+B023.4	B023	4	Indicadores	https://cetic.br/es/tics/pesquisa/2025/empresas/H10/expandido/		not advanced		
+B023.5	B023	5	Indicadores	https://www.cetic.br/es/tics/pesquisa/2025/empresas/H9A/expandido/		not advanced		
+B023.6	B023	6	Indicadores	https://www.cetic.br/es/tics/pesquisa/2025/empresas/H10/expandido/	B023.4	repeat URL		
+B023.7	B023	7	Indicadores	https://www.cetic.br/pt/tics/pesquisa/2024/empresas/H10/expandido/	B005.7	checked family	B1	BR1024
+B023.8	B023	8	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B023.9	B023	9	Indicadores	https://www.cetic.br/pt/tics/pesquisa/2024/empresas/H9A/expandido/		same source elsewhere	B1	
+B023.10	B023	10	Indicadores	https://cetic.br/pt/tics/pesquisa/2025/empresas/H9/expandido/	B005.9	repeat URL	B1	
+B024.1	B024	1	《研究简报》第356期 人工智能驱动的人力资源管理 中国企业三轮追踪调查报告（2024-2026）-北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/9044/3687.htm	B022.3	repeat URL		
+B024.2	B024	2	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1022/31807.htm	B001.6	repeat URL		
+B024.3	B024	3	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1740/31806.htm	B022.4	indexed text	C1	
+B024.4	B024	4	北大光华发布中国企业AI人力资源管理三年追踪报告-校友事务中心|光华管理学院	https://www.gsm.pku.edu.cn/alumni/info/1172/10020.htm		not advanced		
+B024.5	B024	5	北京大学光华管理学院	https://www.gsm.pku.edu.cn/202106gb/ssjg.jsp?a=1&currentnum=27&currentnum=3036&searchScope=0&sitenewskeycode=&skipsize=0&wbtreeid=1318		not advanced		
+B024.6	B024	6	北京大学光华管理学院	https://www.gsm.pku.edu.cn/202106gb/ssjg.jsp?a=1&currentnum=&currentnum=3006&searchScope=0&sitenewskeycode=&skipsize=0&tagname=&wbtreeid=1929		not advanced		
+B024.7	B024	7	Guanghua School of Management	https://en.gsm.pku.edu.cn/ssjgy.jsp?currentnum=12&currentnum=1960&wbtreeid=1001		not advanced		
+B024.8	B024	8	企业人力资源管理：为何做得多却不见得有效果？-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1318/30525.htm		not advanced		
+B024.9	B024	9	《研究简报》第350期 人工智能在人力资源管理应用中的风险隐患、治理挑战及对策建议 -北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/9044/3660.htm		not advanced		
+B024.10	B024	10	北大光华发布中国企业AI人力资源管理三年追踪报告-校友事务中心|光华管理学院	https://www.gsm.pku.edu.cn/alumni/info/1172/10015.htm		not advanced		
+B025.1	B025	1	Cetic.br - Centro Regional para o Desenvolvimento da Sociedade da Informação	https://www.cetic.br/es/tics/pesquisa/2025/empresas/H10/		not advanced		
+B025.2	B025	2	Cetic.br - Centro Regional para o Desenvolvimento da Sociedade da Informação	https://cetic.br/es/tics/pesquisa/2025/empresas/H9/		not advanced		
+B025.3	B025	3	Indicadores	https://cetic.br/es/tics/pesquisa/2025/empresas/H10/expandido/	B023.4	repeat URL		
+B025.4	B025	4	Cetic.br - Centro Regional para o Desenvolvimento da Sociedade da Informação	https://cetic.br/pt/tics/pesquisa/2024/empresas/H10/		not advanced		
+B025.5	B025	5	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B025.6	B025	6	Indicadores	https://cetic.br/pt/tics/pesquisa/2025/empresas/H9A/expandido/	B005.10	repeat URL	B1	
+B025.7	B025	7	Cetic.br - Centro Regional para o Desenvolvimento da Sociedade da Informação	https://www.cetic.br/es/tics/pesquisa/2024/empresas/H9/		not advanced		
+B025.8	B025	8	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B025.9	B025	9	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B025.10	B025	10	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B026.1	B026	1	RESUMO EXECUTIVO	https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf	B005.3	checked family	B2	BRmeth
+B026.2	B026	2	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	checked family	B1	BRmetf
+B026.3	B026	3	Cetic.br - TIC Empresas	https://www.cetic.br/pesquisa/empresas/indicadores/		not advanced		
+B026.4	B026	4	Cetic.br - Microdados	https://www.cetic.br/pt/pesquisa/empresas/microdados/		checked family	B3	BRmicro
+B026.5	B026	5	# Resumo Executivo	https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf	B005.3	repeat URL	B2	
+B026.6	B026	6	Cetic.br - Microdados	https://cetic.br/pt/arquivos/privacidade-e-protecao-de-dados-pessoais/2025/empresas/		not advanced		
+B026.7	B026	7	# Acesse os dados completos da pesquisa!	https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf	B005.3	repeat URL	B2	
+B026.8	B026	8	Cetic.br - TIC Empresas	https://cetic.br/pesquisa/empresas/indicadores/	B026.3	repeat URL		
+B026.9	B026	9	Cetic.br - TIC Empresas	https://cetic.br/pt/pesquisa/empresas/indicadores/		same source elsewhere	B1	
+B026.10	B026	10	Cetic.br - Microdados	https://cetic.br/es/arquivos/privacidade-e-protecao-de-dados-pessoais/2025/empresas/		not advanced		
+B027.1	B027	1	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1022/31807.htm	B001.6	indexed text	C1	
+B027.2	B027	2	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1740/31806.htm	B022.4	repeat URL		
+B027.3	B027	3	北大光华发布中国企业AI人力资源管理三年追踪报告-校友事务中心|光华管理学院	https://www.gsm.pku.edu.cn/alumni/info/1172/10020.htm	B024.4	repeat URL		
+B027.4	B027	4	人工智能驱动的人力资源管理：中国企业三轮追踪调查报告（2024—2026） - 远瞻慧库	https://www.baogaobox.com/reports/260921000119579.html		not advanced		
+B027.5	B027	5	《研究简报》第356期 人工智能驱动的人力资源管理 中国企业三轮追踪调查报告（2024-2026）-北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/1007/3686.htm	B001.4	repeat URL		
+B027.6	B027	6	人工智能驱动的人力资源管理：中国企业三轮追踪调查报告（2024—2026）-20260921181809.pptx-原创力文档	https://max.book118.com/html/2026/0921/6230014050012224.shtm		not advanced		
+B027.7	B027	7	北大光华发布中国企业AI人力资源管理三年追踪报告_应用_人工智能_采纳率	https://www.sohu.com/a/1076936330_99982005	B022.10	repeat URL	C1	
+B027.8	B027	8	人工智能驱动的人力资源管理中国企业三轮追踪调查报告（2024—2026）-校友事务中心|光华管理学院	https://www.gsm.pku.edu.cn/alumni/info/1172/9948.htm		not advanced		
+B027.9	B027	9	人工智能驱动的人力资源管理：中国企业三轮追踪调查报告（2024—2026）.pptx-原创力文档	https://max.book118.com/html/2026/0921/7144062034011154.shtm		not advanced		
+B027.10	B027	10	北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/		not advanced		
+B028.1	B028	1	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1022/31807.htm	B001.6	repeat URL		
+B028.2	B028	2	《研究简报》第356期 人工智能驱动的人力资源管理 中国企业三轮追踪调查报告（2024-2026）-北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/9044/3687.htm	B022.3	repeat URL		
+B028.3	B028	3	北大光华发布中国企业AI人力资源管理三年追踪报告-校友事务中心|光华管理学院	https://www.gsm.pku.edu.cn/alumni/info/1172/10020.htm	B024.4	indexed text	C1	
+B028.4	B028	4	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1740/31806.htm	B022.4	repeat URL		
+B028.5	B028	5	《研究简报》第356期 人工智能驱动的人力资源管理 中国企业三轮追踪调查报告（2024-2026）-北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/1007/3686.htm	B001.4	repeat URL		
+B028.6	B028	6	《研究简报》第356期 人工智能驱动的人力资源管理 中国企业三轮追踪调查报告（2024-2026）-北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/9319/3685.htm		not advanced		
+B028.7	B028	7	北大光华发布中国企业AI人力资源管理三年追踪报告_应用_人工智能_采纳率	https://www.sohu.com/a/1076936330_99982005	B022.10	repeat URL	C1	
+B028.8	B028	8	领导AI符号化与AI驱动员工创新行为：一个有调节的双中介模型	https://www.kjjb.org/article/2025/1001-7348/2025-42-21-014.htm		not advanced		
+B028.9	B028	9	企业人力资源管理：为何做得多却不见得有效果？-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1318/30525.htm	B024.8	repeat URL		
+B028.10	B028	10	人工智能驱动的人力资源管理：中国企业三轮追踪调查报告（2024—2026）.pptx-原创力文档	https://max.book118.com/html/2026/0921/7144062034011154.shtm	B027.9	repeat URL		
+B029.1	B029	1	Tracking Firm Use of AI in Real Time: A Snapshot from the Business Trends and Outlook Survey	https://www.census.gov/library/working-papers/2024/adrm/CES-WP-24-16.html		not advanced		
+B029.2	B029	2	Tracking Firm Use of AI in Real Time: A Snapshot from the Business Trends and	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf		checked family	U1	US0 US06 US06h US1
+B029.3	B029	3	Tracking Firm Use of AI in Real Time: A Snapshot from the Business Trends and	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf	B029.2	repeat URL	U1	
+B029.4	B029	4	Tracking Firm Use of AI in Real Time: A Snapshot from the Business Trends and	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf	B029.2	repeat URL	U1	
+B029.5	B029	5	Tracking Firm Use of AI in Real Time: A Snapshot from the Business Trends and	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf	B029.2	repeat URL	U1	
+B029.6	B029	6	Tracking Firm Use of AI in Real Time: A Snapshot from the Business Trends and	https://www2.census.gov/library/working-papers/2024/adrm/ces/CES-WP-24-16.pdf	B029.2	repeat URL	U1	
+B029.7	B029	7	Tracking Firm Use of AI in Real Time: A Snapshot from the Business Trends and Outlook Survey	https://www.nber.org/papers/w32319		not advanced		
+B029.8	B029	8	Tracking Firm Use of AI in Real Time: A Snapshot from the Business Trends and Outlook Survey	https://www.nber.org/system/files/working_papers/w32319/w32319.pdf		not advanced		
+B029.9	B029	9	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/paper-profile/1244		not advanced		
+B029.10	B029	10	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbyauthor?authors=214		not advanced		
+B030.1	B030	1	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B030.2	B030	2	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B030.3	B030	3	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B030.4	B030	4	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B030.5	B030	5	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B030.6	B030	6	The Microstructure of AI Diffusion: Evidence From Firms, Business Functions, and Worker Tasks	https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf	B009.2	repeat URL	U2	
+B030.7	B030	7	Business Trends and Outlook Survey (BTOS) Data	https://www.test.census.gov/data/experimental-data-products/business-trends-and-outlook-survey.html		not advanced		
+B030.8	B030	8	BTOS - Downloads	https://www.census.gov/hfp/btos/data_downloads		not advanced		
+B030.9	B030	9	Business Trends and Outlook Survey (BTOS)	https://www.alpha.cms.adsd.census.gov/programs-surveys/btos.html		not advanced		
+B030.10	B030	10	BTOS - Help	https://www.census.gov/hfp/btos/help		not advanced		
+B031.1	B031	1	TIC GOVERNO ELETRÔNICO 2021	https://cetic.br/media/microdados/634/tic_egov_2021_prefeituras_questionario_v1.0.pdf		not advanced		
+B031.2	B031	2	TIC GOVERNO ELETRÔNICO 2021	https://cetic.br/media/microdados/634/tic_egov_2021_prefeituras_questionario_v1.0.pdf	B031.1	repeat URL		
+B031.3	B031	3	TIC GOVERNO ELETRÔNICO 2021	https://cetic.br/media/microdados/635/tic_egov_2021_orgaos_federais_e_estaduais_questionario_v1.0.pdf		not advanced		
+B032.1	B032	1	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.htm	B002.4	repeat URL	A6	
+B032.2	B032	2	Business conditions in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026028-eng.htm	B013.4	repeat URL		
+B032.3	B032	3	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.pdf	B002.10	repeat URL		
+B032.4	B032	4	Canadian Survey on Business Conditions, third quarter 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260831/dq260831a-eng.pdf		not advanced		
+B032.5	B032	5	Business conditions in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026028-eng.pdf	B013.5	repeat URL		
+B032.6	B032	6	Canadian Survey on Business Conditions, third quarter 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260831/dq260831a-eng.pdf	B032.4	repeat URL		
+B032.7	B032	7	Tracking AI Diffusion in Canada	https://csls.ca/research/tracking-ai-diffusion-in-canada/	B011.10	repeat URL	A9	
+B032.8	B032	8	Canadian Survey on Business Conditions, third quarter of 2026	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V26		same source elsewhere	A7	
+B032.9	B032	9	Hiring and job separation rates in the era of generative artificial intelligence: Early evidence	https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm	B008.6	repeat URL	A13	
+B032.10	B032	10	Economic and Social Reports - MONTH 2026	https://www150.statcan.gc.ca/n1/pub/36-28-0001/362800012026010-eng.htm		not advanced		
+B033.1	B033	1	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B033.2	B033	2	Changes to training or staffing practices made by businesses or organizations due to use of artificial intelligence, second quarter of 2026	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310116801		context or access check		CAch26
+B033.3	B033	3	Changes to training or staffing practices made by businesses or organizations due to use of artificial intelligence, second quarter of 2026	https://www150.statcan.gc.ca/n1/en/catalogue/33101168		not advanced		
+B033.4	B033	4	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm	B002.7	repeat URL	A3	
+B033.5	B033	5	Is it getting harder to start a working life in Canada? — Countability	https://countability.ca/big-questions/starting-work/		not advanced		
+B033.6	B033	6	AI Adoption Statistics 2026: Business and Workers	https://www.aiadoptionstatistics.com/		not advanced		
+B033.7	B033	7	Data	https://www150.statcan.gc.ca/n1/en/type/data?geoname=A0000%2CA0002&p=0-data%2Ftables&sourcecode=5318&subject_levels=14		not advanced		
+B033.8	B033	8	Data	https://www150.statcan.gc.ca/n1/en/type/data?HPA=1&geoname=A0002%2CA0000&p=2-data%2Ftables%2C0-All&subject_levels=27%2C2703		not advanced		
+B033.9	B033	9	Data	https://www150.statcan.gc.ca/n1/en/type/data?HPA=1&archived=2&geoname=A0002%2CA0000&p=1-data%2Ftables&subject_levels=27%2C2703%2C270301		not advanced		
+B033.10	B033	10	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B034.1	B034	1	### SOMENTE PARA AS EMPRESAS QUE POSSUEM AREA DE TI (CÓD. 1 NA PERGUNTA P03) OU POSSUEM ESPECIALISTA DE TI (CÓD.1 NA PERGUNTA F8)	https://cetic.br/media/microdados/872/tic_empresas_2024_questionario_v1.0.pdf		checked family	B1	BRq24
+B034.2	B034	2	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B034.3	B034	3	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B034.4	B034	4	Pesquisa TIC Empresas 2024	https://cetic.br/media/docs/publicacoes/2/20250512122204/tic_empresas_2024_livro_eletronico.pdf	B005.8	repeat URL		
+B034.5	B034	5	Pesquisa TIC Empresas 2024	https://www.cetic.br/media/docs/publicacoes/2/20250512122204/tic_empresas_2024_livro_eletronico.pdf	B005.8	repeat URL		
+B034.6	B034	6	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B034.7	B034	7	Cetic.br - Microdados	https://www.cetic.br/en/arquivos/pesquisa/2024/empresas/		not advanced		
+B034.8	B034	8	Indicadores	https://cetic.br/pt/tics/pesquisa/2024/empresas/H9A/expandido/	B023.9	repeat URL	B1	
+B034.9	B034	9	Cetic.br - Centro Regional para o Desenvolvimento da Sociedade da Informação	https://cetic.br/en/tics/pesquisa/2024/empresas/H9A/		not advanced		
+B034.10	B034	10	Indicadores	https://www.cetic.br/pt/tics/pesquisa/2024/empresas/H9/expandido/		same source elsewhere	B1	
+B035.1	B035	1	Surveys and statistical programs - Job Vacancy and Wage Survey (JVWS)	https://www23.statcan.gc.ca/imdb-bmdi/pub/5217-eng.htm		context or access check		jmethod
+B035.2	B035	2	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B035.3	B035	3	Payroll employment, earnings and hours, and job vacancies, July 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.pdf	B018.1	checked family	A16	djul26
+B035.4	B035	4	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B035.5	B035	5	Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-eng.pdf		context or access check		djan26
+B035.6	B035	6	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B035.7	B035	7	Guide to the Job Vacancy and Wage Survey, 2024	https://www150.statcan.gc.ca/n1/en/pub/75-514-g/75-514-g2024001-eng.pdf		same source elsewhere	A11	
+B035.8	B035	8	Guide to the Job Vacancy and Wage Survey, 2023	https://www150.statcan.gc.ca/n1/pub/75-514-g/75-514-g2023001-eng.htm		not advanced		
+B035.9	B035	9	Guide to the Survey of Employment, Payrolls and Hours	https://www150.statcan.gc.ca/n1/pub/72-203-g/72-203-g2024001-eng.htm		same source elsewhere	A10	
+B035.10	B035	10	Surveys and statistical programs - Job Vacancy and Wage Survey (JVWS)	https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=1584211&wbdisable=true		not advanced		
+B036.1	B036	1	Guide to the Survey of Employment, Payrolls and Hours	https://www150.statcan.gc.ca/n1/pub/72-203-g/72-203-g2024001-eng.htm	B035.9	checked family	A10	smethod
+B036.2	B036	2	Surveys and statistical programs - Business Payrolls Survey (BPS)	https://www23.statcan.gc.ca/imdb-bmdi/pub/2614-eng.htm		not advanced		
+B036.3	B036	3	Guide to the Survey of Employment, Payrolls and Hours	https://www150.statcan.gc.ca/n1/pub/72-203-g/72-203-g2025001-eng.pdf		not advanced		
+B036.4	B036	4	Guide to the Survey of Employment, Payrolls and Hours	https://www150.statcan.gc.ca/n1/pub/72-203-g/72-203-g2025001-eng.pdf	B036.3	repeat URL		
+B036.5	B036	5	Payroll employment, earnings and hours, and job vacancies, January 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260326/dq260326a-eng.pdf		not advanced		
+B036.6	B036	6	Payroll employment, earnings and hours, and job vacancies, January 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240328/dq240328b-eng.pdf		not advanced		
+B036.7	B036	7	Guide to the Survey of Employment, Payrolls and Hours	https://www150.statcan.gc.ca/n1/en/pub/72-203-g/72-203-g2023001-eng.pdf		not advanced		
+B036.8	B036	8	Guide to the Survey of Employment, Payrolls and Hours	https://www150.statcan.gc.ca/n1/pub/72-203-g/72-203-g2019001-eng.htm		not advanced		
+B036.9	B036	9	Guide to the Survey of Employment, Payrolls and Hours	https://www150.statcan.gc.ca/n1/pub/72-203-g/72-203-g2017001-eng.htm		not advanced		
+B036.10	B036	10	Surveys and statistical programs - Survey of Employment, Payrolls and Hours (SEPH)	https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=201982		not advanced		
+B037.1	B037	1	Survey Evidence on Firm AI Adoption and its Implications - Bank of Canada	https://www.bankofcanada.ca/2026/06/staff-analytical-paper-2026-22/		context or access check		boc1
+B037.2	B037	2	Hiring and job separation rates in the era of generative artificial intelligence: Early evidence	https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm	B008.6	repeat URL	A13	
+B037.3	B037	3	Canadian businesses’ use of AI: What the evidence shows - Bank of Canada	https://www.bankofcanada.ca/2026/08/sparks-at-bank-article-2026-20/		context or access check		boc2
+B037.4	B037	4	Artificial intelligence adoption and productivity in Canadian firms	https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026004/article/00002-eng.htm		checked family	A14	cprod
+B037.5	B037	5	Job vacancies, payroll employees, and job vacancy rate by industry sector, quarterly, adjusted for seasonality	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410040001	B015.1	repeat URL		
+B037.6	B037	6	Job vacancies, payroll employees, and job vacancy rate by industry sector, quarterly, adjusted for seasonality	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?geocode=A000011124&pid=1410040001	B015.2	repeat URL		
+B037.7	B037	7	Survey Evidence on Firm AI Adoption and its Implications	https://www.bankofcanada.ca/wp-content/uploads/2026/05/sap2026-22.pdf		same source elsewhere	A15	
+B037.8	B037	8	Job vacancies, payroll employees, job vacancy rate, and average offered hourly wage by industry sub-sector, quarterly, unadjusted for seasonality	https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410044201	B015.4	repeat URL		
+B037.9	B037	9	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-eng.htm		not advanced		
+B037.10	B037	10	Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-eng.pdf	B035.5	repeat URL		
+B038.1	B038	1	Payroll employment, earnings and hours, and job vacancies, July 2021	https://www150.statcan.gc.ca/n1/daily-quotidien/210928/dq210928a-eng.pdf		context or access check		jold
+B038.2	B038	2	Payroll employment, earnings and hours, and job vacancies, July 2022	https://www150.statcan.gc.ca/n1/daily-quotidien/220929/dq220929b-eng.pdf		not advanced		
+B038.3	B038	3	Analysis on labour challenges in Canada, second quarter of 2023	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2023009-eng.pdf		not advanced		
+B038.4	B038	4	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2022	https://www150.statcan.gc.ca/n1/daily-quotidien/220929/dq220929b-cansim-eng.htm		context or access check		jold2
+B038.5	B038	5	Analysis on labour challenges in Canada, second quarter of 2023	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2023009-eng.htm		not advanced		
+B038.6	B038	6	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2021	https://www150.statcan.gc.ca/n1/daily-quotidien/210928/dq210928a-eng.htm		not advanced		
+B038.7	B038	7	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2021	https://www150.statcan.gc.ca/n1/daily-quotidien/210928/dq210928a-cansim-eng.htm		not advanced		
+B038.8	B038	8	Payroll employment, earnings and hours, and job vacancies, July 2021	https://www150.statcan.gc.ca/n1/daily-quotidien/210928/dq210928a-eng.pdf	B038.1	repeat URL		
+B038.9	B038	9	The Daily — Payroll employment, earnings and hours, and job vacancies, July 2022	https://www150.statcan.gc.ca/n1/daily-quotidien/220929/dq220929b-eng.htm		not advanced		
+B038.10	B038	10	Despite uptick in payroll employment since March 2023, the continued decline in job vacancies has resulted in a gradual decline of overall labour demand	https://www150.statcan.gc.ca/n1/daily-quotidien/231130/g-c001-eng.htm		not advanced		
+B039.1	B039	1	Guide to the Job Vacancy and Wage Survey, 2023	https://www150.statcan.gc.ca/n1/pub/75-514-g/75-514-g2023001-eng.htm	B035.8	repeat URL		
+B039.2	B039	2	Guide to the Job Vacancy and Wage Survey, 2023	https://www150.statcan.gc.ca/n1/pub/75-514-g/75-514-g2023001-eng.pdf		not advanced		
+B039.3	B039	3	Guide to the Job Vacancy and Wage Survey, 2024	https://www150.statcan.gc.ca/n1/en/pub/75-514-g/75-514-g2024001-eng.pdf	B035.7	checked family	A11	jguide
+B039.4	B039	4	Surveys and statistical programs - Job Vacancy and Wage Survey (JVWS)	https://www23.statcan.gc.ca/imdb-bmdi/pub/5217-eng.htm	B035.1	repeat URL		
+B039.5	B039	5	Payroll employment, earnings and hours, and job vacancies, January 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/230330/dq230330a-eng.pdf		not advanced		
+B039.6	B039	6	Guide to the Job Vacancy and Wage Survey, 2023	https://www150.statcan.gc.ca/n1/pub/75-514-g/75-514-g2023001-eng.pdf	B039.2	repeat URL		
+B039.7	B039	7	Guide to the Job Vacancy and Wage Survey	https://www150.statcan.gc.ca/n1/en/catalogue/75-514-G		not advanced		
+B039.8	B039	8	Guide to Job Vacancy Statistics: Section 2: Methodology	https://www150.statcan.gc.ca/n1/pub/72-210-g/2013001/part-partie2-eng.htm		not advanced		
+B039.9	B039	9	Payroll employment, earnings and hours, and job vacancies, September 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/dq241128b-eng.pdf		not advanced		
+B039.10	B039	10	Guide to the Job Vacancy and Wage Survey, 2023	https://www150.statcan.gc.ca/n1/pub/75-514-g/75-514-g2023001-eng.pdf	B039.2	repeat URL		
+B040.1	B040	1	Job vacancies after the peak: A look at the changing educational composition since 2022	https://www150.statcan.gc.ca/n1/pub/71-222-x/71-222-x2026001-eng.htm		checked family	A12	calpeak
+B040.2	B040	2	Job vacancies after the peak—a look at the changing educational composition since 2022	https://www150.statcan.gc.ca/n1/daily-quotidien/260313/dq260313h-eng.pdf		not advanced		
+B040.3	B040	3	Payroll employment, earnings and hours, and job vacancies, February 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/dq260430b-eng.pdf		not advanced		
+B040.4	B040	4	Job vacancies, second quarter 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260915/dq260915a-eng.pdf	B015.7	repeat URL		
+B040.5	B040	5	Year-over-year job vacancies in July up in four sectors and down in two	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/cg-b003-eng.htm		not advanced		
+B040.6	B040	6	Review of business conditions since 2021	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026012-eng.pdf		not advanced		
+B040.7	B040	7	Recent developments in the Canadian economy: Fall 2025	https://www150.statcan.gc.ca/n1/pub/36-28-0001/2025010/article/00004-eng.htm		not advanced		
+B040.8	B040	8	Job vacancies after the peak—a look at the changing educational composition since 2022	https://www150.statcan.gc.ca/n1/daily-quotidien/260313/dq260313h-eng.pdf	B040.2	repeat URL		
+B040.9	B040	9	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.htm		not advanced		
+B040.10	B040	10	Payroll employment, earnings and hours, and job vacancies, July 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.pdf	B018.1	repeat URL	A16	
+B041.1	B041	1	中国企业人工智能应用：生产力效应、劳动力与就业影响及政策挑战 | International Labour Organization	https://www.ilo.org/zh-hans/publications/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%BA%94%E7%94%A8%EF%BC%9A%E7%94%9F%E4%BA%A7%E5%8A%9B%E6%95%88%E5%BA%94%E3%80%81%E5%8A%B3%E5%8A%A8%E5%8A%9B%E4%B8%8E%E5%B0%B1%E4%B8%9A%E5%BD%B1%E5%93%8D%E5%8F%8A%E6%94%BF%E7%AD%96%E6%8C%91%E6%88%98	B001.2	repeat URL		
+B041.2	B041	2	中国企业人工智能应用	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf	B001.1	checked family	C3	iloCN
+B041.3	B041	3	Now Hiring: Firm-Level Adoption of Generative AI in China	https://thedocs.worldbank.org/en/doc/cbdef4ef57efdbb3c29aa4c07edf860b-0050062026/		checked family	C5	wch
+B041.4	B041	4	国际劳工组织（International Labour Organization）	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf	B001.1	repeat URL	C3	
+B041.5	B041	5	《研究简报》第356期 人工智能驱动的人力资源管理 中国企业三轮追踪调查报告（2024-2026）-北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/1007/3686.htm	B001.4	repeat URL		
+B041.6	B041	6	人工智能关注、劳动力技能结构与就业需求创造——来自上市企业人工智能招聘数据的经验证据 - 中国学术期刊网络出版总库	https://cnki.istiz.org.cn/kcms/detail/detail.aspx?dbcode=CJFQ&dbname=CJFD2026&filename=RKYZ202601006		not advanced		
+B041.7	B041	7	The impact of corporate artificial intelligence adoption on labor employment in competitive strategic contexts - ScienceDirect	https://www.sciencedirect.com/science/article/pii/S037872062600100X		not advanced		
+B041.8	B041	8	中国人力资源开发	https://zrzk.cbpt.cnki.net/portal/journal/portal/client/paper/e42dcb85a9b660f22b0d36646f24c72f		not advanced		
+B041.9	B041	9	Artificial intelligence, occupational adjustment and labor income share: Firm-level evidence from China1 - ScienceDirect	https://www.sciencedirect.com/science/article/abs/pii/S0313592626001694		not advanced		
+B041.10	B041	10	Artificial intelligence adoption in Chinese enterprises: Productivity effects, workforce implications, and policy challenges | International Labour Organization	https://www.ilo.org/publications/artificial-intelligence-adoption-chinese-enterprises-productivity-effects		same source elsewhere	C4	
+B042.1	B042	1	中国企业人工智能应用：生产力效应、劳动力与就业影响及政策挑战 | International Labour Organization	https://www.ilo.org/zh-hans/publications/%E4%B8%AD%E5%9B%BD%E4%BC%81%E4%B8%9A%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%BA%94%E7%94%A8%EF%BC%9A%E7%94%9F%E4%BA%A7%E5%8A%9B%E6%95%88%E5%BA%94%E3%80%81%E5%8A%B3%E5%8A%A8%E5%8A%9B%E4%B8%8E%E5%B0%B1%E4%B8%9A%E5%BD%B1%E5%93%8D%E5%8F%8A%E6%94%BF%E7%AD%96%E6%8C%91%E6%88%98	B001.2	repeat URL		
+B042.2	B042	2	服务业经济稳中向好 发展动能持续增强——“十四五”经济社会发展成就系列报告之十一 - 国家统计局	https://www.stats.gov.cn/sj/sjjd/202606/t20260604_1963887.html		not advanced		
+B042.3	B042	3	服务业经济稳中向好 发展动能持续增强——“十四五”经济社会发展成就系列报告之十一 - 国家统计局	https://www.stats.gov.cn/sj/zxfbhjd/202606/t20260604_1963887.html	B001.3	repeat URL	C2	
+B042.4	B042	4	国际劳工组织（International Labour Organization）	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf	B001.1	repeat URL	C3	
+B042.5	B042	5	Artificial intelligence adoption in Chinese enterprises: Productivity effects, workforce implications, and policy challenges | International Labour Organization	https://www.ilo.org/publications/artificial-intelligence-adoption-chinese-enterprises-productivity-effects	B041.10	checked family	C4	iloEN
+B042.6	B042	6	中国企业人工智能应用　　　　　　　　　　　　　　　　　　　　　　　　　2	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf	B001.1	repeat URL	C3	
+B042.7	B042	7	AI adoption in Chinese enterprises boosts productivity but raises concerns about jobs and skills | International Labour Organization	https://www.ilo.org/resource/news/ai-adoption-chinese-enterprises-boosts-productivity-raises-concerns-about		not advanced		
+B042.8	B042	8	中国企业人工智能应用　　　　　　　　　　　　　　　　　　　　　　　　　8	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf	B001.1	repeat URL	C3	
+B042.9	B042	9	中国企业人工智能应用　　　　　　　　　　　　　　　　　　　　　　　　　4	https://www.ilo.org/sites/default/files/2026-11/Artificial%20intelligence%20adoption%20in%20Chinese%20enterprises%20CH.pdf	B001.1	repeat URL	C3	
+B042.10	B042	10	国家统计局信息公开	https://www.stats.gov.cn/xxgk/jd/sjjd2020/202412/t20241226_1957908.html		not advanced		
+B043.1	B043	1	IA reduz espaço para juniores e aumenta demanda por seniores	https://economia.uol.com.br/colunas/aline-sordili/2026/12/02/ia-reduz-espaco-para-juniores-e-aumenta-demanda-por-seniores.ghtm		context or access check		BRj
+B043.2	B043	2	ADOÇÃO DE INTELIGÊNCIA ARTIFICIAL E A DIVISÃO DIGITAL DE SEGUNDO NÍVEL NAS ORGANIZAÇÕES: EVIDÊNCIAS LONGITUDINAIS DE EMPRESAS BRASILEIRAS (2021-2025)	https://engemausp.submissao.com.br/28/anais/arquivos/70.pdf?v=1797251710		not advanced		
+B043.3	B043	3	ADOÇÃO DE INTELIGÊNCIA ARTIFICIAL E A DIVISÃO DIGITAL DE SEGUNDO NÍVEL NAS ORGANIZAÇÕES: EVIDÊNCIAS LONGITUDINAIS DE EMPRESAS BRASILEIRAS (2021-2025)	https://engemausp.submissao.com.br/28/anais/arquivos/70.pdf?v=1797251710	B043.2	repeat URL		
+B043.4	B043	4	A última milha digital · PMEs, software e inteligência artificial no Brasil	https://www.prattatech.com.br/estudos/ultima-milha-digital/		not advanced		
+B043.5	B043	5	Automação e mercado de trabalho : análise da literatura e evidências empíricas	https://repositorio.ipea.gov.br/entities/publication/c44de4a1-1846-415d-bb06-d1b7322d8b35		not advanced		
+B043.6	B043	6	SONDAGEM ECONÔMICA	https://portalibre.fgv.br/system/files?file=divulgacao%2Freleases%2F2026-12%2FSondagem+Econ%C3%B4mica+da+Am%C3%A9rica+Latina_2026T3+-+PORT.pdf		checked family	B1	BRFGV
+B043.7	B043	7	Adoção de IA nas empresas brasileiras sobe para 50%, mas só 15% chegaram ao estágio avançado | Exame	https://exame.com/tecnologia/adocao-de-ia-nas-empresas-brasileiras-sobe-para-50-mas-mas-so-15-chegaram-ao-estagio-avancado/		not advanced		
+B043.8	B043	8	INTELIGÊNCIA ARTIFICIAL, PRODUTIVIDADE, P&D E TRABALHO - IVEPESP	https://ivepesp.org.br/produtividade-pd-trabalho/		not advanced		
+B043.9	B043	9	41% das indústrias brasileiras usam IA, mas ainda enfrentam barreiras à adoção | Exame	https://exame.com/bussola/41-das-industrias-brasileiras-usam-ia-mas-gargalos-retardam-avanco-significativo//		not advanced		
+B043.10	B043	10	Empregos mais expostos à IA no Brasil: ranking e dados	https://www.tripletrad.com.br/empregos-expostos-a-ia/		not advanced		
+B044.1	B044	1	Business insights and impact on the UK economy	https://backup.ons.gov.uk/wp-content/uploads/sites/3/2026/01/Business-insights-and-impact-on-the-UK-economy-8-January-2026.pdf		not advanced		
+B044.2	B044	2	Business insights and impact on the UK economy - Office for National Statistics	https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/2april2026		context or access check		ukbics
+B044.3	B044	3	Artificial intelligence in UK businesses - Office for National Statistics	https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026		checked family	G2	UKh onsemp onst
+B044.4	B044	4	Artificial intelligence in UK businesses - Office for National Statistics	https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026	B044.3	repeat URL	G2	
+B044.5	B044	5	Business insights and impact on the UK economy - Office for National Statistics	https://cy.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/8october2026		not advanced		
+B044.6	B044	6	Artificial intelligence in UK businesses - Office for National Statistics	https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026?%2F=		not advanced		
+B044.7	B044	7	Business insights and impact on the UK economy - Office for National Statistics	https://cy.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/8january2026		not advanced		
+B044.8	B044	8	Artificial intelligence in UK businesses - Office for National Statistics	https://cy.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026		not advanced		
+B044.9	B044	9	Business insights and impact on the UK economy - Office for National Statistics	https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/bulletins/businessinsightsandimpactontheukeconomy/8january2026?hl=en-GB		not advanced		
+B044.10	B044	10	Artificial Intelligence and the Labour Market in Korea (EN)	https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/artificial-intelligence-and-the-labour-market-in-korea_af668423/68ab1a5a-en.pdf		not advanced		
+B045.1	B045	1	Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://thedocs.worldbank.org/en/doc/ec0b4de6941eb645d2ef5d99a6e43799-0050062026/		checked family	G3	wslow
+B045.2	B045	2	AI Adoption in Developing Countries: Lessons from the Adoption of other Advanced Digital Technologies	https://thedocs.worldbank.org/en/doc/d531dfdd855a57988e33c464d780cae1-0050062026/ai-adoption-in-developing-countries-lessons-from-the-adoption-of-other-advanced-digital-technologies		not advanced		
+B045.3	B045	3	AI Adoption Among Frontier Firms in Emerging Markets	https://thedocs.worldbank.org/en/doc/eb0c4ff411fe0b8cca09c4587ba27eb7-0050062026/ai-adoption-among-frontier-firms-in-emerging-markets		context or access check		wfront
+B045.4	B045	4	Now Hiring: Firm-Level Adoption of Generative AI in China	https://thedocs.worldbank.org/en/doc/cbdef4ef57efdbb3c29aa4c07edf860b-0050062026/	B041.3	repeat URL	C5	
+B045.5	B045	5	World - Reproducibility package for AI Readiness, Adoption, and Productivity: Firm-Level Evidence from Low- and Middle-Income Countries	https://reproducibility.worldbank.org/catalog/714		context or access check		wrepro
+B045.6	B045	6	71% of surveyed emerging-market firms use AI. How deeply are they adopting it?	https://blogs.worldbank.org/en/opendata/71--of-surveyed-emerging-market-firms-use-ai--how-deeply-are-the		not advanced		
+B045.7	B045	7	World - Reproducibility package for Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://reproducibility.worldbank.org/catalog/712		same source elsewhere	G4	
+B045.8	B045	8	Generative AI and labour markets in AS	https://www.ilo.org/sites/default/files/2026-07/ILO%20Brief%20ASEAN%20AI%20v11%20clean.pdf		not advanced		
+B045.9	B045	9	ILO Policy brief	https://www.ilo.org/sites/default/files/2026-01/05%20AI.pdf		not advanced		
+B045.10	B045	10	Policy Brief_AI and developing economies	https://www.ilo.org/sites/default/files/2026-11/Policy%20Brief_AI%20and%20developing%20economies.pdf		not advanced		
+B046.1	B046	1	Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://thedocs.worldbank.org/en/doc/ec0b4de6941eb645d2ef5d99a6e43799-0050062026/	B045.1	repeat URL	G3	
+B046.2	B046	2	World - Reproducibility package for Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://reproducibility.worldbank.org/catalog/712	B045.7	checked family	G4	Wread wrep
+B046.3	B046	3	World - Reproducibility package for Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://reproducibility.worldbank.org//catalog/712		not advanced		
+B046.4	B046	4	World - Reproducibility package for Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://reproducibility.worldbank.org/catalog/712/study-description		not advanced		
+B046.5	B046	5	The changing contribution of FDI to prosperity: Global Investment Outlook | OECD	https://www.oecd.org/en/publications/global-investment-outlook_77e85b04-en/full-report/the-changing-contribution-of-fdi-to-prosperity_9f88eab5.html?wcmmode=jsonjavascript%3Aalert%28qsxss9k7z%29		not advanced		
+B046.6	B046	6	Adopting Fast and Slow: Business Adoption of Artificial Intelligence | World Needs AI Research	https://worldneedsai.com/en/research/adopting-fast-and-slow-business-adoption-of-artificial-intelligence-09300d8f7788/		not advanced		
+B046.7	B046	7	World - Reproducibility package for Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://reproducibility.worldbank.org/catalog/712/related-materials		not advanced		
+B046.8	B046	8	AI Infrastructure in Africa: The Economics of Compute | Resonance Nova	https://www.resonancenova.uk/articles/ai-infrastructure-africa-economics-compute		not advanced		
+B046.9	B046	9	Data Catalog	https://reproducibility.worldbank.org/index.php/catalog/prwp		not advanced		
+B046.10	B046	10	Research candidates for evaluation - The Unjournal	https://uj-prioritization-dashboard.netlify.app/?showHistorical=1&showLegal=1&showMini=1&targeted=group%3Atransformative-ai-global-health-wellbeing-2026-07-24		not advanced		
+B047.1	B047	1	How Does AI Change Labor Demand? Evidence from 41 Countries	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf		checked family	U5	scab scrit smodel smodel2 sres
+B047.2	B047	2	How Does AI Change Labor Demand? Evidence from 41 Countries - Stanford Digital Economy Lab	https://digitaleconomy.stanford.edu/publication/how-does-ai-change-labor-demand/		checked family	U5	sab
+B047.3	B047	3	How Does AI Change Labor Demand? Evidence from 41 Countries	https://papers.ssrn.com/sol3/Delivery.cfm/7498743.pdf?abstractid=7498743		not advanced		
+B047.4	B047	4	How Does AI Change Labor Demand? Evidence from 41 Countries	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf	B047.1	repeat URL	U5	
+B047.5	B047	5	How Does AI Change Labor Demand? Evidence from 41 Countries	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf	B047.1	repeat URL	U5	
+B047.6	B047	6	How Does AI Change Labor Demand? Evidence from 41 Countries	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf	B047.1	repeat URL	U5	
+B047.7	B047	7	How Does AI Change Labor Demand? Evidence from 41 Countries	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf	B047.1	repeat URL	U5	
+B047.8	B047	8	How Does AI Change Labor Demand? Evidence from 41 Countries	https://digitaleconomy.stanford.edu/app/uploads/2026/11/Does-AI-Change-Labor-Demand.pdf	B047.1	repeat URL	U5	
+B047.9	B047	9	How Does AI Change Labor Demand? Evidence from 41 Countries · AI Economics	https://ai-economics.fynnvanriessen.com/events/ai-adoption-workforce-seniority/		not advanced		
+B047.10	B047	10	AI Use at Companies is Adding Jobs, But Mostly in Senior Roles - Bloomberg	https://bloomberg.com/news/articles/2026-09-21/ai-use-at-companies-is-adding-jobs-but-mostly-in-senior-roles		not advanced		
+B048.1	B048	1	Now Hiring: Firm-Level Adoption of Generative AI in China	https://thedocs.worldbank.org/en/doc/cbdef4ef57efdbb3c29aa4c07edf860b-0050062026/	B041.3	repeat URL	C5	
+B048.2	B048	2	Artificial intelligence, occupational adjustment and labor income share: Firm-level evidence from China1	https://www.sciencedirect.com/science/article/pii/S0313592626001694		not advanced		
+B048.3	B048	3	He Wang | World Bank - Research	https://www.wang-he.com/research		checked family	C5	he
+B048.4	B048	4	Artificial intelligence, occupational adjustment and labor income share: Firm-level evidence from China1 - ScienceDirect	https://www.sciencedirect.com/science/article/abs/pii/S0313592626001694	B041.9	repeat URL		
+B048.5	B048	5	Artificial intelligence, occupational adjustment and labor income share: Firm-level evidence from China1	https://ideas.repec.org/a/eee/ecanpo/v91y2026icp1322-1341.html		not advanced		
+B048.6	B048	6	AI and labor market outcomes: evidence from China	https://doi.org/10.1007/s11123-026-00817-2?urlappend=%3Futm_source%3Dresearchgate.net%26utm_medium%3Darticle		not advanced		
+B048.7	B048	7	Generative AI, perceived job displacement, and policy preferences: Experimental evidence from China - ScienceDirect	https://www.sciencedirect.com/science/article/pii/S0167268126001216		not advanced		
+B048.8	B048	8	AI and Labor Market Outcomes: Evidence from China	https://digitalcommons.bucknell.edu/fac_journ/2330/		not advanced		
+B048.9	B048	9	AI and Labor Market Outcomes: Evidence from China | IZA - Institute of Labor Economics	https://www.iza.org/de/publications/dp/18740/ai-and-labor-market-outcomes-evidence-from-china		not advanced		
+B048.10	B048	10	Artificial intelligence and the within-firm polarization of employment: Evidence from Chinese listed firms	https://www.sciencedirect.com/science/article/pii/S1059056026009731		not advanced		
+B049.1	B049	1	Generative AI and the SME Workforce (EN)	https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/generative-ai-and-the-sme-workforce_83bafdfb/2d08b99d-en.pdf		checked family	G1	br0
+B049.2	B049	2	Artificial Intelligence and the Labour Market in Korea (EN)	https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/artificial-intelligence-and-the-labour-market-in-korea_af668423/68ab1a5a-en.pdf	B044.10	repeat URL		
+B049.3	B049	3	Generative AI and the SME Workforce (EN)	https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/generative-ai-and-the-sme-workforce_83bafdfb/2d08b99d-en.pdf	B049.1	repeat URL	G1	
+B049.4	B049	4	How is generative AI impacting SMEs’ skill and labour needs?: Generative AI and the SME Workforce | OECD	https://www.oecd.org/en/publications/generative-ai-and-the-sme-workforce_2d08b99d-en/full-report/component-5.html		checked family	G1	osme
+B049.5	B049	5	Monetary Policy Report - July 2026 | Bank of England – the UK's central bank	https://www.bankofengland.co.uk/monetary-policy-report/2026/july-2026		not advanced		
+B049.6	B049	6	Generative AI and the SME Workforce: New Survey Evidence	https://www.oecd.org/en/publications/generative-ai-and-the-sme-workforce_2d08b99d-en.html		not advanced		
+B049.7	B049	7	Adopting Artificial Intelligence: From technological promise to economic gains: OECD Economic Outlook, Volume 2026 Issue 2 | OECD	https://www.oecd.org/en/publications/2026/12/oecd-economic-outlook-volume-2026-issue-2_a0662bef/full-report/adopting-artificial-intelligence-from-technological-promise-to-economic-gains_0eaa0e7c.html		not advanced		
+B049.8	B049	8	Bank of England Monetary Policy Report November 2026	https://www.bankofengland.co.uk/-/media/boe/files/monetary-policy-report/2026/november/monetary-policy-report-november-2026		not advanced		
+B049.9	B049	9	Generative AI and the SME Workforce (EN)	https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/11/generative-ai-and-the-sme-workforce_83bafdfb/2d08b99d-en.pdf	B049.1	repeat URL	G1	
+B049.10	B049	10	Artificial Intelligence and the Labour Market in Korea (EN)	https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/10/artificial-intelligence-and-the-labour-market-in-korea_af668423/68ab1a5a-en.pdf	B044.10	repeat URL		
+B050.1	B050	1	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1740/31806.htm	B022.4	repeat URL		
+B050.2	B050	2	《研究简报》第356期 人工智能驱动的人力资源管理 中国企业三轮追踪调查报告（2024-2026）-北大光华思想力	https://www.gsm.pku.edu.cn/thought_leadership/info/1007/3686.htm	B001.4	repeat URL		
+B050.3	B050	3	北大光华发布中国企业AI人力资源管理三年追踪报告-北京大学光华管理学院	https://www.gsm.pku.edu.cn/info/1022/31807.htm	B001.6	repeat URL		
+B050.4	B050	4	领导AI符号化与AI驱动员工创新行为：一个有调节的双中介模型	https://www.kjjb.org/article/2025/1001-7348/2025-42-21-014.htm	B028.8	repeat URL		
+B050.5	B050	5	北大光华发布中国企业AI人力资源管理三年追踪报告_应用_人工智能_采纳率	https://www.sohu.com/a/1076936330_99982005	B022.10	repeat URL	C1	
+B050.6	B050	6	北大光华发布中国企业AI人力资源管理三年追踪报告-校友事务中心|光华管理学院	https://www.gsm.pku.edu.cn/alumni/info/1172/10020.htm	B024.4	repeat URL		
+B050.7	B050	7	北京大学光华管理学院	https://www.gsm.pku.edu.cn/202106gb/ssjg.jsp?a=1&currentnum=1&currentnum=75&searchScope=0&sitenewskeycode=&skipsize=0&wbtreeid=1318		not advanced		
+B050.8	B050	8	北京大学光华管理学院	https://www.gsm.pku.edu.cn/202106gb/ssjg.jsp?a=1&currentnum=27&currentnum=3036&searchScope=0&sitenewskeycode=&skipsize=0&wbtreeid=1318	B024.5	repeat URL		
+B050.9	B050	9	北大光华发布中国企业AI人力资源管理三年追踪报告_应用_人工智能_采纳率	https://www.sohu.com/a/1077120600_121123779		not advanced		
+B050.10	B050	10	北大光华:《人工智能驱动的人力资源管理：中国企业三轮追踪调查报告（2024—2026）｜投资分析》-发现报告	https://www.fxbaogao.com/detail/5727824	B022.6	repeat URL		
+B051.1	B051	1	Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://thedocs.worldbank.org/en/doc/ec0b4de6941eb645d2ef5d99a6e43799-0050062026/	B045.1	repeat URL	G3	
+B051.2	B051	2	World - Reproducibility package for Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://reproducibility.worldbank.org/catalog/712	B045.7	repeat URL	G4	
+B051.3	B051	3	World - Reproducibility package for Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://reproducibility.worldbank.org//catalog/712	B046.3	repeat URL		
+B051.4	B051	4	The changing contribution of FDI to prosperity: Global Investment Outlook | OECD	https://www.oecd.org/en/publications/global-investment-outlook_77e85b04-en/full-report/the-changing-contribution-of-fdi-to-prosperity_9f88eab5.html?wcmmode=jsonjavascript%3Aalert%28qsxss9k7z%29	B046.5	repeat URL		
+B051.5	B051	5	Adopting Fast and Slow: Business Adoption of Artificial Intelligence | World Needs AI Research	https://worldneedsai.com/en/research/adopting-fast-and-slow-business-adoption-of-artificial-intelligence-09300d8f7788/	B046.6	repeat URL		
+B051.6	B051	6	The Promise of Artificial Intelligence	https://digitallibrary.un.org/record/4130922/files/World_Development_Report_2026_The_Promise_of_Artificial_Intelligence.pdf		not advanced		
+B051.7	B051	7	AI Infrastructure in Africa: The Economics of Compute | Resonance Nova	https://www.resonancenova.uk/articles/ai-infrastructure-africa-economics-compute	B046.8	repeat URL		
+B051.8	B051	8	AI to the rescue: How the countries of Europe and Central Asia can grow more prosperous as they grow older | CEPR	https://cepr.org/voxeu/columns/ai-rescue-how-countries-europe-and-central-asia-can-grow-more-prosperous-they-grow		not advanced		
+B051.9	B051	9	Catalog History	https://reproducibility.worldbank.org//catalog/history?sort_by=title&sort_order=asc		not advanced		
+B051.10	B051	10	AI Adoption in Business 2026: Evidence on Use, Integration and Impact | Granotic	https://granotic.com/research/ai-adoption		not advanced		
+B052.1	B052	1	Plano de Comunicação 2022	https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/4f2d03df99c5640c1dd621bdb34b50f5.pdf		checked family	B4	bri2
+B052.2	B052	2	IBGE - Educa | Crianças | Inteligência artificial	https://educa.ibge.gov.br/criancas/voce-sabia/23116-inteligencia-artificial.html	B005.2	context or access check		bri
+B052.3	B052	3	aditiva: e Robótica. Isso indica um percentual de 89,1% do total de empresas do âmbito da pesquisa.	https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/58ab6f34051f3fa2b73b75cc6e926067.pdf	B005.5	repeat URL		
+B052.4	B052	4	respectivamente. Para o setor de *Administração* a maior taxa é das empresas de 100 a 249 pessoas ocupadas (95,6%), superior às taxas das empresas com 250 a 499 (94,3%) e	https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/58ab6f34051f3fa2b73b75cc6e926067.pdf	B005.5	repeat URL		
+B052.5	B052	5	se destacou como a tecnologia digital avançada, utilizada por mais da metade das empresas de todos os tamanhos investigados.	https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/58ab6f34051f3fa2b73b75cc6e926067.pdf	B005.5	repeat URL		
+B052.6	B052	6	Plano de Comunicação 2022	https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/4f2d03df99c5640c1dd621bdb34b50f5.pdf	B052.1	repeat URL	B4	
+B052.7	B052	7	**Gráfico 3 – Percentual de empresas com informação predominantemente digital nas áreas/funções de negócios das empresas, segundo as faixas de pessoal ocupado, para o tot	https://agenciadenoticias.ibge.gov.br/media/com_mediaibge/arquivos/58ab6f34051f3fa2b73b75cc6e926067.pdf	B005.5	repeat URL		
+B052.8	B052	8	IBGE divulgará, em 24 de setembro, como Estatísticas Experimentais, a Pesquisa de Inovação Semestral 2024: Indicadores temáticos: Tecnologias digitais avançadas, teletrab	https://www.ibge.gov.br/comunicados/44249		not advanced		
+B052.9	B052	9	Pesquisa de Inovação Semestral | IBGE	https://www.ibge.gov.br/estatisticas/todos-os-produtos-estatisticas/35867-pesquisa-de-inovacao-semestral.html		not advanced		
+B052.10	B052	10	Pesquisar | Agência de Notícias	https://agenciadenoticias.ibge.gov.br/busca-avancada.html?contem=digital&start=210		not advanced		
+B053.1	B053	1	TÍTULO DA APRESENTAÇÃO	https://cetic.br/media/pdf/analises/20260908180916_pt_br_apresentacao-principais-resultados-privacidade-protecao-dados-pessoais-2025.pdf		context or access check		brterms
+B053.2	B053	2	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	checked family	B1	brd2
+B053.3	B053	3	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B053.4	B053	4	# TIC EMPRESAS 2025	https://cetic.br/media/microdados/1040/tic_empresas_2025_questionario_v1.0.pdf		checked family	B1	brd
+B053.5	B053	5	# PANEL TIC	https://cetic.br/media/docs/publicacoes/2/20240923114255/painel_tic_residuos_eletronicos.pdf		not advanced		
+B053.6	B053	6	C  | | --- | --- | ---ELETRÔNICOS None | --- | -	https://www.cetic.br/media/docs/publicacoes/2/20240923114255/painel_tic_residuos_eletronicos.pdf	B053.5	repeat URL		
+B053.7	B053	7	Cetic.br - Centro Regional para o Desenvolvimento da Sociedade da Informação	https://www.cetic.br/es/tics/osfil/2025/geral/B7D/		not advanced		
+B053.8	B053	8	Cetic.br - Dados de pesquisas realizadas pelo Cetic.br|NIC.br embasam relatório sobre inclusão e alfabetização digital no Brasil contemporâneo	https://cetic.br/pt/noticia/dados-de-pesquisas-realizadas-pelo-cetic-br-nic-br-embasam-relatorio-sobre-inclusao-e-alfabetizacao-digital-no-brasil-contemporaneo/		not advanced		
+B053.9	B053	9	Cetic.br - Datos de encuestas realizadas por Cetic.br|NIC.br fundamentan informe sobre inclusión y alfabetización digital en el Brasil contemporáneo	https://www.cetic.br/es/noticia/dados-de-pesquisas-realizadas-pelo-cetic-br-nic-br-embasam-relatorio-sobre-inclusao-e-alfabetizacao-digital-no-brasil-contemporaneo/		not advanced		
+B053.10	B053	10	Cetic.br - Data from surveys conducted by Cetic.br|NIC.br support the report on digital inclusion and literacy in contemporary Brazil	https://www.cetic.br/en/noticia/dados-de-pesquisas-realizadas-pelo-cetic-br-nic-br-embasam-relatorio-sobre-inclusao-e-alfabetizacao-digital-no-brasil-contemporaneo/		not advanced		
+B054.1	B054	1	Statistics Canada Open Licence	https://www.statcan.gc.ca/en/terms-conditions/open-licence		checked family	A17	lic
+B054.2	B054	2	Statistics Canada Open Licence - Frequently Asked Questions (FAQ)	https://www.statcan.gc.ca/en/terms-conditions/open-licence-faq		not advanced		
+B054.3	B054	3	Sourcing toolkit	https://www.statcan.gc.ca/en/reference/source		not advanced		
+B054.4	B054	4	Finding and Using Statistics: Citing the data	https://www150.statcan.gc.ca/n1/pub/11-533-x/using-utiliser/4072259-eng.htm		not advanced		
+B054.5	B054	5	# PANEL TIC	https://cetic.br/media/docs/publicacoes/2/20240923114255/painel_tic_residuos_eletronicos.pdf	B053.5	repeat URL		
+B054.6	B054	6	Prefeitura do Município de São Paulo,	https://www.cetic.br/media/docs/publicacoes/13/cartilha-w3cbr-acessibilidade-web-fasciculo-II.pdf		not advanced		
+B054.7	B054	7	C  | | --- | --- | ---ELETRÔNICOS None | --- | -	https://www.cetic.br/media/docs/publicacoes/2/20240923114255/painel_tic_residuos_eletronicos.pdf	B053.5	repeat URL		
+B054.8	B054	8	# /Créditos	https://cetic.br/media/docs/publicacoes/6/20221117180637/psi-ano14-n3-novas_tecnologias-e-inovacao-em-empresas.pdf		not advanced		
+B054.9	B054	9	How to Cite Statistics Canada Products	https://www150.statcan.gc.ca/n1/pub/12-591-x/12-591-x2021001-eng.htm		not advanced		
+B054.10	B054	10	# TIC DOMICÍLIOS EMPRESAS 2013	https://www.cetic.br/media/pdfs/Infografico-tic-dom-emp-2013.pdf		not advanced		
+B055.1	B055	1	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbytag?tags=352		not advanced		
+B055.2	B055	2	# A New Look at AI’s Impact on Jobs:	https://ramp.com/data/ai-jobs-impact/paper		checked family	U4	ramp rf rr
+B055.3	B055	3	A New Look at AI's Impact on Jobs: Firm-Level AI Spending and Workforce Adjustment	https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7024799		context or access check		ramp2
+B055.4	B055	4	Firm Data on AI	https://www.nber.org/papers/w34836		context or access check		yot
+B055.5	B055	5	Global Evidence on Business Use of AI | NBER	https://www.nber.org/digest/202605/global-evidence-business-use-ai		not advanced		
+B055.6	B055	6	Mind the Gap: AI Adoption in Europe and the U.S.	https://www.nber.org/papers/w34995		not advanced		
+B055.7	B055	7	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbykeyword?keywords=772		not advanced		
+B055.8	B055	8	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbykeyword?end_year=2026&keywords=170&page=1&start_year=1990		not advanced		
+B055.9	B055	9	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbykeyword?end_year=2026&keywords=682&page=1&start_year=2009		not advanced		
+B055.10	B055	10	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbykeyword?keywords=642		not advanced		
+B056.1	B056	1	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/paper-profile/1445		not advanced		
+B056.2	B056	2	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/paper-profile/1402		not advanced		
+B056.3	B056	3	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbytag?tags=142		not advanced		
+B056.4	B056	4	Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence - Stanford Digital Economy Lab	https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/		not advanced		
+B056.5	B056	5	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbytag?tags=352	B055.1	repeat URL		
+B056.6	B056	6	Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence	https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf		not advanced		
+B056.7	B056	7	Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence - Stanford Digital Economy Lab	https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/?sck=a6946b44-4a69-4d67-ae5d-fd7d45b5c634%7Ca2558009-020f-4c88-a129-752d1dd9990e%7Cfb.1.1790614981284.2108759317%7C%7Ca6946b44-4a69-4d67-ae5d-fd7d45b5c634%7C12968c96-2c30-469c-a8f7-7356400d2566%7Cfb.1.1790614953606.1958539503%7C		not advanced		
+B056.8	B056	8	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbykeyword?keywords=642	B055.10	repeat URL		
+B056.9	B056	9	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbykeyword?keywords=772	B055.7	repeat URL		
+B056.10	B056	10	Census Research Exploration and Analysis Tool | U.S. Census Bureau	https://lehd.ces.census.gov/applications/creat/viewbykeyword?end_year=2026&keywords=168&page=1&start_year=1990		not advanced		
+B057.1	B057	1	Survey Evidence on Firm AI Adoption and its Implications - Bank of Canada	https://www.bankofcanada.ca/2026/06/staff-analytical-paper-2026-22/	B037.1	repeat URL		
+B057.2	B057	2	Analysis on planned use of artificial intelligence by businesses in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026013-eng.htm	B002.4	repeat URL	A6	
+B057.3	B057	3	Survey Evidence on Firm AI Adoption and its Implications	https://www.bankofcanada.ca/wp-content/uploads/2026/05/sap2026-22.pdf	B037.7	checked family	A15	bocF
+B057.4	B057	4	Survey Evidence on Firm AI Adoption and its Implications	https://www.bankofcanada.ca/wp-content/uploads/2026/05/sap2026-22.pdf	B037.7	repeat URL	A15	
+B057.5	B057	5	Survey Evidence on Firm AI Adoption and its Implications	https://www.bankofcanada.ca/wp-content/uploads/2026/05/sap2026-22.pdf	B037.7	repeat URL	A15	
+B057.6	B057	6	Survey Evidence on Firm AI Adoption and its Implications	https://www.bankofcanada.ca/wp-content/uploads/2026/05/sap2026-22.pdf	B037.7	repeat URL	A15	
+B057.7	B057	7	Canadian businesses’ use of AI: What the evidence shows - Bank of Canada	https://www.bankofcanada.ca/2026/08/sparks-at-bank-article-2026-20/	B037.3	repeat URL		
+B057.8	B057	8	Survey Evidence on Firm AI Adoption and its Implications	https://www.bankofcanada.ca/wp-content/uploads/2026/05/sap2026-22.pdf	B037.7	repeat URL	A15	
+B057.9	B057	9	Survey Evidence on Firm AI Adoption and its Implications	https://www.bankofcanada.ca/wp-content/uploads/2026/05/sap2026-22.pdf	B037.7	repeat URL	A15	
+B057.10	B057	10	Staff research - Bank of Canada	https://www.bankofcanada.ca/research/browse/?content_type%5B%5D=20191&content_type%5B%5D=22840&content_type%5B%5D=22842&content_type%5B%5D=31&content_type%5B%5D=33&content_type%5B%5D=35&profile_post%5B%5D=22537		not advanced		
+B058.1	B058	1	Analyse de l’utilisation de l’intelligence artificielle par les entreprises au Canada, deuxième trimestre de 2025	https://www150.statcan.gc.ca/n1/fr/pub/11-621-m/11-621-m2025008-fra.pdf		context or access check		fr25
+B058.2	B058	2	Canadian Survey on Business Conditions, third quarter of 2026	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V26	B032.8	repeat URL	A7	
+B058.3	B058	3	Analyse de l'utilisation prévue de l'intelligence artificielle par les entreprises au Canada, troisième trimestre de 2025	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2025011-fra.htm	B020.5	repeat URL		
+B058.4	B058	4	Mesure dans laquelle l’intelligence artificielle a réduit les tâches effectuées précédemment par les employés et incidence du recours à l’intelligence artificielle sur l’	https://www150.statcan.gc.ca/t1/tbl1/fr/tv.action?pid=3310100601		context or access check		frcube
+B058.5	B058	5	Survey on Technology Use by Businesses 2026	https://www.statcan.gc.ca/en/statistical-programs/instrument/4225_Q2_V1		not advanced		
+B058.6	B058	6	Canadian Survey on Business Conditions, third quarter of 2025	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V22	B012.5	repeat URL	A7	
+B058.7	B058	7	Analyse de l'utilisation de l'intelligence artificielle par les entreprises au Canada, deuxième trimestre de 2024	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2024008-fra.htm		not advanced		
+B058.8	B058	8	Survey of Innovation and Business Strategy, 2025	https://www.statcan.gc.ca/en/statistical-programs/instrument/5171_Q1_V6		not advanced		
+B058.9	B058	9	Canadian Survey on Business Conditions, second quarter of 2025	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V21	B012.1	repeat URL	A7	
+B058.10	B058	10	Archived - Canadian Survey on Business Conditions, second quarter of 2024	https://www.statcan.gc.ca/en/statistical-programs/instrument/5318_Q1_V17	B012.7	repeat URL	A7	
+B059.1	B059	1	Cetic.br - Microdados	https://cetic.br/pt/pesquisa/empresas/microdados/	B026.4	repeat URL	B3	
+B059.2	B059	2	Cetic.br - Microdados	https://www.cetic.br/pt/pesquisa/empresas/microdados/	B026.4	repeat URL	B3	
+B059.3	B059	3	Cetic.br - Microdados	https://cetic.br/es/arquivos/privacidade-e-protecao-de-dados-pessoais/2025/empresas/	B026.10	repeat URL		
+B059.4	B059	4	Cetic.br - Microdados	https://www.cetic.br/en/pesquisa/empresas/microdados/		not advanced		
+B059.5	B059	5	Cetic.br - Microdados	https://www.cetic.br/es/arquivos/privacidade-e-protecao-de-dados-pessoais/2025/empresas/	B026.10	repeat URL		
+B059.6	B059	6	Cetic.br - Microdados	https://cetic.br/en/arquivos/privacidade-e-protecao-de-dados-pessoais/2025/empresas/		not advanced		
+B059.7	B059	7	Cetic.br - Microdados	https://cetic.br/es/pesquisa/empresas/microdados/		not advanced		
+B059.8	B059	8	Cetic.br - TIC Domicílios	https://cetic.br/pesquisa/domicilios/indicadores/		not advanced		
+B059.9	B059	9	Cetic.br - TIC Domicílios	https://www.cetic.br/pesquisa/domicilios/indicadores/	B059.8	repeat URL		
+B059.10	B059	10	Cetic.br - Centro Regional para o Desenvolvimento da Sociedade da Informação	https://www.cetic.br/pt/tics/domicilios/2025/individuos/		not advanced		
+B060.1	B060	1	Business conditions in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026028-eng.htm	B013.4	repeat URL		
+B060.2	B060	2	Business conditions in Canada, third quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-627-m/11-627-m2026028-eng.pdf	B013.5	repeat URL		
+B060.3	B060	3	Canadian Survey on Business Conditions, third quarter 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260831/dq260831a-eng.pdf	B032.4	repeat URL		
+B060.4	B060	4	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B060.5	B060	5	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.htm	B002.7	repeat URL	A3	
+B060.6	B060	6	Tracking AI Diffusion in Canada	https://csls.ca/research/tracking-ai-diffusion-in-canada/	B011.10	checked family	A9	ccf18 ccf3 cctab cl0 cl1 cl2 cl291 cl423 clappend cldata clgraph clpdf cltable csl
+B060.7	B060	7	Analysis on artificial intelligence use by businesses in Canada, second quarter of 2026	https://www150.statcan.gc.ca/n1/pub/11-621-m/11-621-m2026010-eng.pdf	B002.6	repeat URL		
+B060.8	B060	8	Canadian Survey on Business Conditions, third quarter 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260831/dq260831a-eng.pdf	B032.4	repeat URL		
+B060.9	B060	9	Canadian Survey on Business Conditions, third quarter 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260831/dq260831a-eng.pdf	B032.4	repeat URL		
+B060.10	B060	10	Data	https://www150.statcan.gc.ca/n1/en/type/data?HPA=1&p=3-data%2Ftables&sourcecode=5318		not advanced		
+B061.1	B061	1	北大光华发布中国企业AI人力资源管理三年追踪报告-校友事务中心|光华管理学院	https://www.gsm.pku.edu.cn/alumni/info/1172/10020.htm	B024.4	context or access check		cnp5
+B061.2	B061	2	北大光华发布中国企业AI人力资源管理三年追踪报告_应用_人工智能_采纳率	https://www.sohu.com/a/1076936330_99982005	B022.10	checked family	C1	cns
+B061.3	B061	3	北大光华发布中国企业AI人力资源管理三年追踪报告	https://weibo.com/2/detail/5344072426061914		not advanced		
+B061.4	B061	4	北京大学光华管理学院	https://www.gsm.pku.edu.cn/202106gb/ssjg.jsp?a=1&currentnum=1&currentnum=75&searchScope=0&sitenewskeycode=&skipsize=0&wbtreeid=1318	B050.7	repeat URL		
+B061.5	B061	5	北京大学光华管理学院	https://www.gsm.pku.edu.cn/202106gb/ssjg.jsp?a=1&currentnum=27&currentnum=3036&searchScope=0&sitenewskeycode=&skipsize=0&wbtreeid=1318	B024.5	repeat URL		
+B061.6	B061	6	Guanghua School of Management	https://en.gsm.pku.edu.cn/ssjgy.jsp?currentnum=12&currentnum=1960&wbtreeid=1001	B024.7	repeat URL		
+B061.7	B061	7	校友动态-校友事务中心|光华管理学院	https://www.gsm.pku.edu.cn/alumni/xydt1/635.htm		not advanced		
+B061.8	B061	8	学院新闻-北京大学光华管理学院	https://www.gsm.pku.edu.cn/index/xyxw/772.htm		not advanced		
+B061.9	B061	9	首页热点-北京大学光华管理学院	https://www.gsm.pku.edu.cn/index/syrd/183.htm		not advanced		
+B061.10	B061	10	北京大学光华管理学院	https://www.gsm.pku.edu.cn/202106gb/ssjg.jsp?a=1&currentnum=&currentnum=3019&searchScope=0&sitenewskeycode=&skipsize=0&tagname=&wbtreeid=1001		not advanced		
+B062.1	B062	1	Adopting Fast and Slow: Cross-Country Evidence on Business Adoption of Artificial Intelligence	https://thedocs.worldbank.org/en/doc/ec0b4de6941eb645d2ef5d99a6e43799-0050062026/	B045.1	repeat URL	G3	
+B062.2	B062	2	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/study-description		checked family	I1	ind1
+B062.3	B062	3	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V79?name=ai_c1c		checked family	I2	ind2
+B062.4	B062	4	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/related-materials		checked family	I3	impdf iqpdf iref
+B062.5	B062	5	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V77?name=ai_c1a3		checked family	I2	indA
+B062.6	B062	6	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/V80		checked family	I2	indB
+B062.7	B062	7	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org//catalog/8552/variable/V69		checked family	I2	indC
+B062.8	B062	8	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/data-dictionary/F1		checked family	I2	idict
+B062.9	B062	9	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/V65		not advanced		
+B062.10	B062	10	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/get-microdata		not advanced		
+B063.1	B063	1	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V77?name=ai_c1a3	B062.5	repeat URL	I2	
+B063.2	B063	2	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/index.php/catalog/8552		not advanced		
+B063.3	B063	3	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/V80	B062.6	repeat URL	I2	
+B063.4	B063	4	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V78?name=ai_c1a4		same source elsewhere	I2	
+B063.5	B063	5	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/data-dictionary/F1	B062.8	repeat URL	I2	
+B063.6	B063	6	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V76?name=ai_c1a2		same source elsewhere	I2	
+B063.7	B063	7	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V75?name=ai_c1a1		same source elsewhere	I2	
+B063.8	B063	8	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V92?name=ai_e1		not advanced		
+B063.9	B063	9	Data Catalog	https://microdata.worldbank.org/catalog/?collection%5B%5D=&page=74&sk=enterprise+survey+%5Bacc%C3%A9d%C3%A9+le+11+ao%C3%BBt+2019%5D		not advanced		
+B063.10	B063	10	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V93?name=ai_e2		not advanced		
+B064.1	B064	1	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/data-dictionary/F1	B062.8	repeat URL	I2	
+B064.2	B064	2	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V79?name=ai_c1c	B062.3	repeat URL	I2	
+B064.3	B064	3	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org//catalog/8552/variable/V80		not advanced		
+B064.4	B064	4	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/V82		not advanced		
+B064.5	B064	5	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V77?name=ai_c1a3	B062.5	repeat URL	I2	
+B064.6	B064	6	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V78?name=ai_c1a4	B063.4	repeat URL	I2	
+B064.7	B064	7	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V70?name=e1a		not advanced		
+B064.8	B064	8	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V86?name=ai_c1i2		not advanced		
+B064.9	B064	9	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V82?name=ai_c1f		same source elsewhere	I2	
+B064.10	B064	10	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V90?name=ai_c1i6		not advanced		
+B065.1	B065	1	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V75?name=ai_c1a1	B063.7	repeat URL	I2	
+B065.2	B065	2	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/data-dictionary/F1	B062.8	repeat URL	I2	
+B066.1	B066	1	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V79?name=ai_c1c	B062.3	repeat URL	I2	
+B066.2	B066	2	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/study-description	B062.2	repeat URL	I1	
+B066.3	B066	3	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/data-dictionary/F1	B062.8	repeat URL	I2	
+B066.4	B066	4	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/get-microdata	B062.10	repeat URL		
+B066.5	B066	5	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/related-materials	B062.4	repeat URL	I3	
+B066.6	B066	6	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org//catalog/8552/variable/V69	B062.7	repeat URL	I2	
+B066.7	B066	7	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/V54		not advanced		
+B066.8	B066	8	Data Updates | Enterprise Surveys - World Bank Group	https://www.enterprisesurveys.org/en/data/data-updates		not advanced		
+B066.9	B066	9	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/data-dictionary		not advanced		
+B066.10	B066	10	India - World Bank Enterprise Survey - Follow-up on Artificial Intelligence 2026	https://microdata.worldbank.org/catalog/8552/variable/F1/V93?name=ai_e2	B063.10	repeat URL		
+B081.1	B081	1	Cetic.br - TIC Empresas	https://www.cetic.br/pesquisa/empresas/indicadores/	B026.3	repeat URL		
+B081.2	B081	2	Cetic.br - TIC Empresas	https://cetic.br/pesquisa/empresas/indicadores/	B026.3	repeat URL		
+B081.3	B081	3	Cetic.br - TIC Empresas	https://cetic.br/pt/pesquisa/empresas/indicadores/	B026.9	checked family	B1	BRH9cat BRH9cat24 BRH9coll BRH9coll24 BRH9entry BRH9meth BRH9meth24 BRH9results BRH9zip BRH9zip24
+B081.4	B081	4	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B081.5	B081	5	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B081.6	B081	6	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B081.7	B081	7	Apresentação do PowerPoint	https://cetic.br/media/analises/TIC-Empresas-2025-lancamento.pdf	B005.4	repeat URL	B1	
+B081.8	B081	8	# Resumo Executivo	https://cetic.br/media/docs/publicacoes/2/pt-br/20260831091252/TIC_EMPRESAS_2025_PT_RE.pdf	B005.3	repeat URL	B2	
+B081.9	B081	9	Cetic.br - Microdados	https://cetic.br/pt/pesquisa/empresas/microdados/	B026.4	repeat URL	B3	
+B081.10	B081	10	Cetic.br - TIC Empresas	https://www.cetic.br/pt/pesquisa/empresas/indicadores/	B026.9	repeat URL	B1	
+B108.1	B108	1	Payroll employment, earnings and hours, and job vacancies, August 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231026/dq231026a-eng.pdf		release locator	A16	
+B108.2	B108	2	Payroll employment, earnings and hours, and job vacancies, August 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231026/dq231026a-eng.pdf	B108.1	repeat URL		
+B108.3	B108	3	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231026/dq231026a-info-eng.htm		not advanced		
+B108.4	B108	4	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B108.5	B108	5	Payroll employment, earnings and hours, and job vacancies, August 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231026/dq231026a-eng.pdf	B108.1	repeat URL		
+B108.6	B108	6	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231026/dq231026a-eng.htm		not advanced		
+B108.7	B108	7	Payroll employment, earnings and hours, and job vacancies, August 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231026/dq231026a-eng.pdf	B108.1	repeat URL		
+B108.8	B108	8	Payroll employment, earnings and hours, and job vacancies, August 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241031/dq241031b-eng.pdf		not advanced		
+B108.9	B108	9	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231026/dq231026a-cansim-eng.htm		not advanced		
+B108.10	B108	10	Payroll employment, earnings and hours, and job vacancies August 2023 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20232993555		not advanced		
+B109.1	B109	1	Payroll employment, earnings and hours, and job vacancies, September 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231130/dq231130c-eng.pdf		release locator	A16	
+B109.2	B109	2	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231130/dq231130c-eng.htm		not advanced		
+B109.3	B109	3	Payroll employment, earnings and hours, and job vacancies, September 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231130/dq231130c-eng.pdf	B109.1	repeat URL		
+B109.4	B109	4	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B109.5	B109	5	Payroll employment, earnings and hours, and job vacancies, September 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231130/dq231130c-eng.pdf	B109.1	repeat URL		
+B109.6	B109	6	Payroll employment, earnings and hours, and job vacancies, September 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/dq241128b-eng.pdf	B039.9	repeat URL		
+B109.7	B109	7	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.htm		not advanced		
+B109.8	B109	8	Payroll employment, earnings and hours, and job vacancies, September 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231130/dq231130c-eng.pdf	B109.1	repeat URL		
+B109.9	B109	9	Payroll employment, earnings and hours, and job vacancies September 2023 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20233343555		not advanced		
+B109.10	B109	10	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.htm	B109.7	repeat URL		
+B110.1	B110	1	Payroll employment, earnings and hours, and job vacancies, October 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231221/dq231221a-eng.pdf		release locator	A16	
+B110.2	B110	2	Payroll employment, earnings and hours, and job vacancies, October 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231221/dq231221a-eng.pdf	B110.1	repeat URL		
+B110.3	B110	3	Payroll employment, earnings and hours, and job vacancies, October 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231221/dq231221a-eng.pdf	B110.1	repeat URL		
+B110.4	B110	4	The Daily — Payroll employment, earnings and hours, and job vacancies, October 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231221/dq231221a-eng.htm		not advanced		
+B110.5	B110	5	Payroll employment, earnings and hours, and job vacancies, October 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231221/dq231221a-eng.pdf	B110.1	repeat URL		
+B110.6	B110	6	Payroll employment, earnings and hours, and job vacancies, October 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231221/dq231221a-eng.pdf	B110.1	repeat URL		
+B110.7	B110	7	Payroll employment, earnings and hours, and job vacancies, October 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/231221/dq231221a-eng.pdf	B110.1	repeat URL		
+B110.8	B110	8	Payroll employment, earnings and hours, and job vacancies October 2023 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20233553555		not advanced		
+B110.9	B110	9	The Business and Community Newsletter	https://www150.statcan.gc.ca/n1/pub/11-632-x/11-632-x2024001-eng.htm		not advanced		
+B110.10	B110	10	The Daily — Payroll employment, earnings and hours, and job vacancies, October 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/dq241219a-eng.htm		not advanced		
+B111.1	B111	1	The Daily — Payroll employment, earnings and hours, and job vacancies, November 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240125/dq240125a-eng.htm		release locator	A16	
+B111.2	B111	2	Payroll employment, earnings and hours, and job vacancies, November 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240125/dq240125a-eng.pdf		not advanced		
+B111.3	B111	3	Payroll employment, earnings and hours, and job vacancies, November 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240125/dq240125a-eng.pdf	B111.2	repeat URL		
+B111.4	B111	4	Payroll employment, earnings and hours, and job vacancies, November 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240125/dq240125a-eng.pdf	B111.2	repeat URL		
+B111.5	B111	5	# 2024 Release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2024-eng.pdf		not advanced		
+B111.6	B111	6	Payroll employment, earnings and hours, and job vacancies, November 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240125/dq240125a-eng.pdf	B111.2	repeat URL		
+B111.7	B111	7	Payroll employment, earnings and hours, and job vacancies, November 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240125/dq240125a-eng.pdf	B111.2	repeat URL		
+B111.8	B111	8	Payroll employment, earnings and hours, and job vacancies November 2023 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20240253555		not advanced		
+B111.9	B111	9	The Daily — Payroll employment, earnings and hours, and job vacancies, November 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/dq260129c-eng.htm?HPA=1		not advanced		
+B111.10	B111	10	The Daily — Payroll employment, earnings and hours, and job vacancies, November 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250130/dq250130b-eng.htm		not advanced		
+B112.1	B112	1	Payroll employment, earnings and hours, and job vacancies, December 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240228/dq240228a-eng.pdf		release locator	A16	
+B112.2	B112	2	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240228/dq240228a-eng.htm		not advanced		
+B112.3	B112	3	Payroll employment, earnings and hours, and job vacancies, December 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240228/dq240228a-eng.pdf	B112.1	repeat URL		
+B112.4	B112	4	Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-eng.pdf		not advanced		
+B112.5	B112	5	Payroll employment, earnings and hours, and job vacancies, December 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240228/dq240228a-eng.pdf	B112.1	repeat URL		
+B112.6	B112	6	Payroll employment, earnings and hours, and job vacancies December 2023 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20240593555		not advanced		
+B112.7	B112	7	Payroll employment, earnings and hours, and job vacancies, December 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240228/dq240228a-eng.pdf	B112.1	repeat URL		
+B112.8	B112	8	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240228/dq240228a-cansim-eng.htm		not advanced		
+B112.9	B112	9	Payroll employment, earnings and hours, and job vacancies, December 2023	https://www150.statcan.gc.ca/n1/daily-quotidien/240228/dq240228a-eng.pdf	B112.1	repeat URL		
+B112.10	B112	10	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-info-eng.htm		not advanced		
+B113.1	B113	1	Payroll employment, earnings and hours, and job vacancies, January 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240328/dq240328b-eng.pdf	B036.6	release locator	A16	
+B113.2	B113	2	Payroll employment, earnings and hours, and job vacancies, January 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240328/dq240328b-eng.pdf	B036.6	repeat URL		
+B113.3	B113	3	The Daily — Payroll employment, earnings and hours, and job vacancies, January 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240328/dq240328b-eng.htm		not advanced		
+B113.4	B113	4	Payroll employment, earnings and hours, and job vacancies, January 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240328/dq240328b-eng.pdf	B036.6	repeat URL		
+B113.5	B113	5	Payroll employment, earnings and hours, and job vacancies, January 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240328/dq240328b-eng.pdf	B036.6	repeat URL		
+B113.6	B113	6	# 2024 Release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2024-eng.pdf	B111.5	repeat URL		
+B113.7	B113	7	Payroll employment, earnings and hours, and job vacancies, January 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240328/dq240328b-eng.pdf	B036.6	repeat URL		
+B113.8	B113	8	Payroll employment, earnings and hours, and job vacancies January 2024 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20240883555		not advanced		
+B113.9	B113	9	The Daily — Payroll employment, earnings and hours, and job vacancies, January 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240328/dq240328b-cansim-eng.htm		not advanced		
+B113.10	B113	10	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.htm	B040.9	repeat URL		
+B114.1	B114	1	Payroll employment, earnings and hours, and job vacancies, February 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240425/dq240425a-eng.pdf		release locator	A16	
+B114.2	B114	2	The Daily — Payroll employment, earnings and hours, and job vacancies, February 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240425/dq240425a-eng.htm		not advanced		
+B114.3	B114	3	Payroll employment, earnings and hours, and job vacancies, February 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240425/dq240425a-eng.pdf	B114.1	repeat URL		
+B114.4	B114	4	The Daily — Payroll employment, earnings and hours, and job vacancies, February 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240425/dq240425a-cansim-eng.htm		not advanced		
+B114.5	B114	5	Payroll employment, earnings and hours, and job vacancies, February 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240425/dq240425a-eng.pdf	B114.1	repeat URL		
+B114.6	B114	6	Payroll employment, earnings and hours, and job vacancies February 2024 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20241163555		not advanced		
+B114.7	B114	7	Payroll employment, earnings and hours, and job vacancies, February 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240425/dq240425a-eng.pdf	B114.1	repeat URL		
+B114.8	B114	8	# 2024 Release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2024-eng.pdf	B111.5	repeat URL		
+B114.9	B114	9	2024 Release dates	https://www150.statcan.gc.ca/n1/release-diffusion/2024-eng.pdf		not advanced		
+B114.10	B114	10	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.htm	B040.9	repeat URL		
+B115.1	B115	1	Payroll employment, earnings and hours, and job vacancies, March 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240530/dq240530b-eng.pdf		release locator	A16	
+B115.2	B115	2	The Daily — Payroll employment, earnings and hours, and job vacancies, March 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240530/dq240530b-eng.htm		not advanced		
+B115.3	B115	3	Payroll employment, earnings and hours, and job vacancies, March 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240530/dq240530b-eng.pdf	B115.1	repeat URL		
+B115.4	B115	4	Payroll employment, earnings and hours, and job vacancies March 2024 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20241513555		not advanced		
+B115.5	B115	5	Payroll employment, earnings and hours, and job vacancies, March 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240530/dq240530b-eng.pdf	B115.1	repeat URL		
+B115.6	B115	6	Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-eng.pdf	B014.6	repeat URL		
+B115.7	B115	7	2024 Release dates	https://www150.statcan.gc.ca/n1/release-diffusion/2024-eng.pdf	B114.9	repeat URL		
+B115.8	B115	8	Payroll employment, earnings and hours, and job vacancies, March 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240530/dq240530b-eng.pdf	B115.1	repeat URL		
+B115.9	B115	9	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.htm	B109.7	repeat URL		
+B115.10	B115	10	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240627/dq240627a-eng.htm	B019.2	repeat URL		
+B116.1	B116	1	Payroll employment, earnings and hours, and job vacancies, April 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240627/dq240627a-eng.pdf		release locator	A16	
+B116.2	B116	2	Payroll employment, earnings and hours, and job vacancies, April 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240627/dq240627a-eng.pdf	B116.1	repeat URL		
+B116.3	B116	3	Payroll employment, earnings and hours, and job vacancies, April 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240627/dq240627a-eng.pdf	B116.1	repeat URL		
+B116.4	B116	4	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240627/dq240627a-eng.htm	B019.2	repeat URL		
+B116.5	B116	5	Payroll employment, earnings and hours, and job vacancies, April 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240627/dq240627a-eng.pdf	B116.1	repeat URL		
+B116.6	B116	6	Payroll employment, earnings and hours, and job vacancies, April 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240627/dq240627a-eng.pdf	B116.1	repeat URL		
+B116.7	B116	7	# 2024 Release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2024-eng.pdf	B111.5	repeat URL		
+B116.8	B116	8	Payroll employment, earnings and hours, and job vacancies April 2024 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20241793555		not advanced		
+B116.9	B116	9	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.htm?HPA=1	B015.3	repeat URL		
+B116.10	B116	10	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.htm	B014.10	repeat URL		
+B117.1	B117	1	Payroll employment, earnings and hours, and job vacancies, May 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240725/dq240725a-eng.pdf		release locator	A16	
+B117.2	B117	2	Payroll employment, earnings and hours, and job vacancies, May 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240725/dq240725a-eng.pdf	B117.1	repeat URL		
+B117.3	B117	3	Payroll employment, earnings and hours, and job vacancies, May 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240725/dq240725a-eng.pdf	B117.1	repeat URL		
+B117.4	B117	4	Payroll employment, earnings and hours, and job vacancies, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/dq260730a-eng.pdf		not advanced		
+B117.5	B117	5	Payroll employment, earnings and hours, and job vacancies, May 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240725/dq240725a-eng.pdf	B117.1	repeat URL		
+B117.6	B117	6	Payroll employment, earnings and hours, and job vacancies, May 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240725/dq240725a-eng.pdf	B117.1	repeat URL		
+B117.7	B117	7	The Daily — Payroll employment, earnings and hours, and job vacancies, May 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240725/dq240725a-eng.htm		not advanced		
+B117.8	B117	8	The Daily — Payroll employment, earnings and hours, and job vacancies, May 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240725/dq240725a-eng.htm?HPA=1		not advanced		
+B117.9	B117	9	Payroll employment, earnings and hours, and job vacancies May 2024 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20242073555		not advanced		
+B117.10	B117	10	The Daily — Payroll employment, earnings and hours, and job vacancies, May 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240725/dq240725a-cansim-eng.htm		not advanced		
+B118.1	B118	1	Payroll employment, earnings and hours, and job vacancies, June 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240829/dq240829b-eng.pdf		release locator	A16	
+B118.2	B118	2	Payroll employment, earnings and hours, and job vacancies, June 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240829/dq240829b-eng.pdf	B118.1	repeat URL		
+B118.3	B118	3	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240829/dq240829b-eng.htm		not advanced		
+B118.4	B118	4	Payroll employment, earnings and hours, and job vacancies, June 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240829/dq240829b-eng.pdf	B118.1	repeat URL		
+B118.5	B118	5	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/dq260827b-eng.htm		not advanced		
+B118.6	B118	6	Payroll employment, earnings and hours, and job vacancies, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/dq250828b-eng.pdf		not advanced		
+B118.7	B118	7	Payroll employment, earnings and hours, and job vacancies, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/dq250828b-eng.pdf	B118.6	repeat URL		
+B118.8	B118	8	2024 Release dates	https://www150.statcan.gc.ca/n1/release-diffusion/2024-eng.pdf	B114.9	repeat URL		
+B118.9	B118	9	Payroll employment, earnings and hours, and job vacancies June 2024 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20242423555		not advanced		
+B118.10	B118	10	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/240829/dq240829b-cansim-eng.htm		not advanced		
+B120.1	B120	1	Payroll employment, earnings and hours, and job vacancies, August 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241031/dq241031b-eng.pdf	B108.8	release locator	A16	
+B120.2	B120	2	Payroll employment, earnings and hours, and job vacancies, August 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241031/dq241031b-eng.pdf	B108.8	repeat URL		
+B120.3	B120	3	Payroll employment, earnings and hours, and job vacancies, August 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241031/dq241031b-eng.pdf	B108.8	repeat URL		
+B120.4	B120	4	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.htm	B040.9	repeat URL		
+B120.5	B120	5	Payroll employment, earnings and hours, and job vacancies, August 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241031/dq241031b-eng.pdf	B108.8	repeat URL		
+B120.6	B120	6	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241031/dq241031b-eng.htm		not advanced		
+B120.7	B120	7	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241031/dq241031b-cansim-eng.htm		not advanced		
+B120.8	B120	8	Payroll employment, earnings and hours, and job vacancies, August 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241031/dq241031b-eng.pdf	B108.8	repeat URL		
+B120.9	B120	9	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B120.10	B120	10	Payroll employment, earnings and hours, and job vacancies August 2024 - ARCHIVED	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20243053555		not advanced		
+B121.1	B121	1	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/dq241128b-eng.htm		release locator	A16	
+B121.2	B121	2	Payroll employment, earnings and hours, and job vacancies, September 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/dq241128b-eng.pdf	B039.9	repeat URL		
+B121.3	B121	3	Payroll employment, earnings and hours, and job vacancies, September 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/dq241128b-eng.pdf	B039.9	repeat URL		
+B121.4	B121	4	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B121.5	B121	5	Payroll employment, earnings and hours, and job vacancies, September 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/dq241128b-eng.pdf	B039.9	repeat URL		
+B121.6	B121	6	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/dq241128b-info-eng.htm		not advanced		
+B121.7	B121	7	Payroll employment, earnings and hours, and job vacancies, September 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/dq241128b-eng.pdf	B039.9	repeat URL		
+B121.8	B121	8	Payroll employment, earnings and hours, and job vacancies, September 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/dq241128b-eng.pdf	B039.9	repeat URL		
+B121.9	B121	9	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241128/dq241128b-cansim-eng.htm		not advanced		
+B121.10	B121	10	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.htm	B109.7	repeat URL		
+B122.1	B122	1	Payroll employment, earnings and hours, and job vacancies, October 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/dq241219a-eng.pdf		release locator	A16	
+B122.2	B122	2	The Daily — Payroll employment, earnings and hours, and job vacancies, October 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/dq241219a-eng.htm	B110.10	repeat URL		
+B122.3	B122	3	Payroll employment, earnings and hours, and job vacancies October 2024	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20243543555		not advanced		
+B122.4	B122	4	Payroll employment, earnings and hours, and job vacancies, October 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/dq241219a-eng.pdf	B122.1	repeat URL		
+B122.5	B122	5	Payroll employment, earnings and hours, and job vacancies, October 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/dq241219a-eng.pdf	B122.1	repeat URL		
+B122.6	B122	6	Payroll employment, earnings and hours, and job vacancies, October 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/dq241219a-eng.pdf	B122.1	repeat URL		
+B122.7	B122	7	Payroll employment, earnings and hours, and job vacancies, October 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/dq241219a-eng.pdf	B122.1	repeat URL		
+B122.8	B122	8	The Daily — Payroll employment, earnings and hours, and job vacancies, October 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/dq241219a-cansim-eng.htm		not advanced		
+B122.9	B122	9	Payroll employment, earnings and hours, and job vacancies, October 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/241219/dq241219a-eng.pdf	B122.1	repeat URL		
+B122.10	B122	10	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/dq250227b-eng.htm		not advanced		
+B123.1	B123	1	The Daily — Payroll employment, earnings and hours, and job vacancies, November 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250130/dq250130b-eng.htm	B111.10	release locator	A16	
+B123.2	B123	2	Payroll employment, earnings and hours, and job vacancies, November 2024	https://www150.statcan.gc.ca/n1/en/daily-quotidien/250130/dq250130b-eng.pdf		not advanced		
+B123.3	B123	3	Payroll employment, earnings and hours, and job vacancies, November 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250130/dq250130b-eng.pdf		not advanced		
+B123.4	B123	4	Payroll employment, earnings and hours, and job vacancies, November 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250130/dq250130b-eng.pdf	B123.3	repeat URL		
+B123.5	B123	5	Payroll employment, earnings and hours, and job vacancies November 2024	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20250303555		not advanced		
+B123.6	B123	6	Payroll employment, earnings and hours, and job vacancies, November 2024	https://www150.statcan.gc.ca/n1/en/daily-quotidien/250130/dq250130b-eng.pdf	B123.2	repeat URL		
+B123.7	B123	7	Payroll employment, earnings and hours, and job vacancies, November 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250130/dq250130b-eng.pdf	B123.3	repeat URL		
+B123.8	B123	8	Payroll employment, earnings and hours, and job vacancies, November 2024	https://www150.statcan.gc.ca/n1/en/daily-quotidien/250130/dq250130b-eng.pdf	B123.2	repeat URL		
+B123.9	B123	9	The Daily — Payroll employment, earnings and hours, and job vacancies, November 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250130/dq250130b-cansim-eng.htm		not advanced		
+B123.10	B123	10	The Daily — Payroll employment, earnings and hours, and job vacancies, November 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/dq260129c-eng.htm?HPA=1	B111.9	repeat URL		
+B124.1	B124	1	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/dq250227b-eng.htm	B122.10	release locator	A16	
+B124.2	B124	2	Payroll employment, earnings and hours, and job vacancies, December 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/dq250227b-eng.pdf		not advanced		
+B124.3	B124	3	Payroll employment, earnings and hours, and job vacancies, December 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/dq250227b-eng.pdf	B124.2	repeat URL		
+B124.4	B124	4	Payroll employment, earnings and hours, and job vacancies, December 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/dq250227b-eng.pdf	B124.2	repeat URL		
+B124.5	B124	5	Payroll employment, earnings and hours, and job vacancies December 2024	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20250583555		not advanced		
+B124.6	B124	6	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/dq250227b-info-eng.htm		not advanced		
+B124.7	B124	7	Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-eng.pdf	B112.4	repeat URL		
+B124.8	B124	8	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/dq250227b-cansim-eng.htm		not advanced		
+B124.9	B124	9	Payroll employment, earnings and hours, and job vacancies, December 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/dq250227b-eng.pdf	B124.2	repeat URL		
+B124.10	B124	10	Payroll employment, earnings and hours, and job vacancies, December 2024	https://www150.statcan.gc.ca/n1/daily-quotidien/250227/dq250227b-eng.pdf	B124.2	repeat URL		
+B125.1	B125	1	Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-eng.pdf	B035.5	release locator	A16	
+B125.2	B125	2	Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-eng.pdf	B035.5	repeat URL		
+B125.3	B125	3	The Daily — Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-eng.htm		not advanced		
+B125.4	B125	4	The Daily — Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-info-eng.htm		not advanced		
+B125.5	B125	5	Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-eng.pdf	B035.5	repeat URL		
+B125.6	B125	6	The Daily — Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-cansim-eng.htm		not advanced		
+B125.7	B125	7	Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-eng.pdf	B035.5	repeat URL		
+B125.8	B125	8	Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-eng.pdf	B035.5	repeat URL		
+B125.9	B125	9	Payroll employment, earnings and hours, and job vacancies January 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20250863555		not advanced		
+B125.10	B125	10	Payroll employment, earnings and hours, and job vacancies, January 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250327/dq250327a-eng.pdf	B035.5	repeat URL		
+B126.1	B126	1	Payroll employment, earnings and hours, and job vacancies, February 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250424/dq250424a-eng.pdf		release locator	A16	
+B126.2	B126	2	The Daily — Payroll employment, earnings and hours, and job vacancies, February 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250424/dq250424a-eng.htm		not advanced		
+B126.3	B126	3	Payroll employment, earnings and hours, and job vacancies, February 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250424/dq250424a-eng.pdf	B126.1	repeat URL		
+B126.4	B126	4	The Daily — Payroll employment, earnings and hours, and job vacancies, February 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250424/dq250424a-info-eng.htm		not advanced		
+B126.5	B126	5	Payroll employment, earnings and hours, and job vacancies February 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20251143555		not advanced		
+B126.6	B126	6	Payroll employment, earnings and hours, and job vacancies, February 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250424/dq250424a-eng.pdf	B126.1	repeat URL		
+B126.7	B126	7	Payroll employment, earnings and hours, and job vacancies, February 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250424/dq250424a-eng.pdf	B126.1	repeat URL		
+B126.8	B126	8	Payroll employment, earnings and hours, and job vacancies, February 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250424/dq250424a-eng.pdf	B126.1	repeat URL		
+B126.9	B126	9	Payroll employment, earnings and hours, and job vacancies, February 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250424/dq250424a-eng.pdf	B126.1	repeat URL		
+B126.10	B126	10	Payroll employment, earnings and hours, and job vacancies December 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20260573555		not advanced		
+B127.1	B127	1	Payroll employment, earnings and hours, and job vacancies, March 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250529/dq250529b-eng.pdf		release locator	A16	
+B127.2	B127	2	Payroll employment, earnings and hours, and job vacancies, March 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250529/dq250529b-eng.pdf	B127.1	repeat URL		
+B127.3	B127	3	Payroll employment, earnings and hours, and job vacancies, March 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250529/dq250529b-eng.pdf	B127.1	repeat URL		
+B127.4	B127	4	Payroll employment, earnings and hours, and job vacancies March 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20251493555		not advanced		
+B127.5	B127	5	The Daily — Payroll employment, earnings and hours, and job vacancies, March 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250529/dq250529b-info-eng.htm		not advanced		
+B127.6	B127	6	The Daily — Payroll employment, earnings and hours, and job vacancies, March 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250529/dq250529b-cansim-eng.htm		not advanced		
+B127.7	B127	7	Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-eng.pdf	B014.6	repeat URL		
+B127.8	B127	8	Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-eng.pdf	B014.6	repeat URL		
+B127.9	B127	9	Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-eng.pdf	B112.4	repeat URL		
+B127.10	B127	10	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.htm	B014.10	repeat URL		
+B128.1	B128	1	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.htm	B014.10	release locator	A16	
+B128.2	B128	2	Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.pdf	B014.7	repeat URL		
+B128.3	B128	3	Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.pdf	B014.7	repeat URL		
+B128.4	B128	4	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-info-eng.htm	B019.4	repeat URL		
+B128.5	B128	5	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B128.6	B128	6	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-cansim-eng.htm	B019.3	repeat URL		
+B128.7	B128	7	Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.pdf	B014.7	repeat URL		
+B128.8	B128	8	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B128.9	B128	9	Payroll employment, earnings and hours, and job vacancies, April 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250626/dq250626a-eng.pdf	B014.7	repeat URL		
+B128.10	B128	10	Payroll employment, earnings and hours, and job vacancies April 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20251773555		not advanced		
+B129.1	B129	1	Payroll employment, earnings and hours, and job vacancies, May 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250731/dq250731b-eng.pdf		release locator	A16	
+B129.2	B129	2	Payroll employment, earnings and hours, and job vacancies, May 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250731/dq250731b-eng.pdf	B129.1	repeat URL		
+B129.3	B129	3	Payroll employment, earnings and hours, and job vacancies, May 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250731/dq250731b-eng.pdf	B129.1	repeat URL		
+B129.4	B129	4	Payroll employment, earnings and hours, and job vacancies, May 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250731/dq250731b-eng.pdf	B129.1	repeat URL		
+B129.5	B129	5	The Daily — Payroll employment, earnings and hours, and job vacancies, May 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250731/dq250731b-info-eng.htm		not advanced		
+B129.6	B129	6	Payroll employment, earnings and hours, and job vacancies, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/dq260730a-eng.pdf	B117.4	repeat URL		
+B129.7	B129	7	Payroll employment, earnings and hours, and job vacancies, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/dq260730a-eng.pdf	B117.4	repeat URL		
+B129.8	B129	8	The Daily — Payroll employment, earnings and hours, and job vacancies, May 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250731/dq250731b-cansim-eng.htm		not advanced		
+B129.9	B129	9	Payroll employment, earnings and hours, and job vacancies May 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20252123555		not advanced		
+B129.10	B129	10	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/dq260827b-eng.htm	B118.5	repeat URL		
+B130.1	B130	1	Payroll employment, earnings and hours, and job vacancies, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/dq250828b-eng.pdf	B118.6	release locator	A16	
+B130.2	B130	2	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/dq250828b-eng.htm?HPA=1		not advanced		
+B130.3	B130	3	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/dq250828b-eng.htm		not advanced		
+B130.4	B130	4	Payroll employment, earnings and hours, and job vacancies, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/dq250828b-eng.pdf	B118.6	repeat URL		
+B130.5	B130	5	Payroll employment, earnings and hours, and job vacancies, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/dq250828b-eng.pdf	B118.6	repeat URL		
+B130.6	B130	6	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/dq250828b-info-eng.htm		not advanced		
+B130.7	B130	7	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/dq250828b-cansim-eng.htm		not advanced		
+B130.8	B130	8	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/dq260827b-eng.htm	B118.5	repeat URL		
+B130.9	B130	9	Payroll employment, earnings and hours, and job vacancies June 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20252403555		not advanced		
+B130.10	B130	10	Payroll employment, earnings and hours, and job vacancies, June 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/250828/dq250828b-eng.pdf	B118.6	repeat URL		
+B132.1	B132	1	Payroll employment, earnings and hours, and job vacancies, August 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251030/dq251030a-eng.pdf		release locator	A16	
+B132.2	B132	2	Payroll employment, earnings and hours, and job vacancies, August 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251030/dq251030a-eng.pdf	B132.1	repeat URL		
+B132.3	B132	3	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.htm	B040.9	repeat URL		
+B132.4	B132	4	Payroll employment, earnings and hours, and job vacancies, August 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251030/dq251030a-eng.pdf	B132.1	repeat URL		
+B132.5	B132	5	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B132.6	B132	6	Payroll employment, earnings and hours, and job vacancies, August 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251030/dq251030a-eng.pdf	B132.1	repeat URL		
+B132.7	B132	7	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251030/dq251030a-info-eng.htm		not advanced		
+B132.8	B132	8	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B132.9	B132	9	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251030/dq251030a-cansim-eng.htm		not advanced		
+B132.10	B132	10	Payroll employment, earnings and hours, and job vacancies August 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20253033555		not advanced		
+B133.1	B133	1	Payroll employment, earnings and hours, and job vacancies, September 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251127/dq251127c-eng.pdf		release locator	A16	
+B133.2	B133	2	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251127/dq251127c-eng.htm?HPA=1		not advanced		
+B133.3	B133	3	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B133.4	B133	4	Payroll employment, earnings and hours, and job vacancies, September 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251127/dq251127c-eng.pdf	B133.1	repeat URL		
+B133.5	B133	5	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B133.6	B133	6	Payroll employment, earnings and hours, and job vacancies, September 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251127/dq251127c-eng.pdf	B133.1	repeat URL		
+B133.7	B133	7	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B133.8	B133	8	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251127/dq251127c-info-eng.htm		not advanced		
+B133.9	B133	9	Payroll employment, earnings and hours, and job vacancies September 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20253313555		not advanced		
+B133.10	B133	10	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251127/dq251127c-cansim-eng.htm		not advanced		
+B134.1	B134	1	The Daily — Payroll employment, earnings and hours, and job vacancies, October 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/dq251218a-eng.htm		release locator	A16	
+B134.2	B134	2	Payroll employment, earnings and hours, and job vacancies, October 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/dq251218a-eng.pdf		not advanced		
+B134.3	B134	3	Payroll employment, earnings and hours, and job vacancies, October 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/dq251218a-eng.pdf	B134.2	repeat URL		
+B134.4	B134	4	The Daily — Payroll employment, earnings and hours, and job vacancies, October 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/dq251218a-info-eng.htm		not advanced		
+B134.5	B134	5	Payroll employment, earnings and hours, and job vacancies October 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20253523555		not advanced		
+B134.6	B134	6	Payroll employment, earnings and hours, and job vacancies, October 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/dq251218a-eng.pdf	B134.2	repeat URL		
+B134.7	B134	7	The Daily — Payroll employment, earnings and hours, and job vacancies, October 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/dq251218a-cansim-eng.htm		not advanced		
+B134.8	B134	8	The Daily — Payroll employment, earnings and hours, and job vacancies, October 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/dq251218a-eng.htm?HPA=1		not advanced		
+B134.9	B134	9	Payroll employment, earnings and hours, and job vacancies, October 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/dq251218a-eng.pdf	B134.2	repeat URL		
+B134.10	B134	10	Payroll employment, earnings and hours, and job vacancies, October 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/251218/dq251218a-eng.pdf	B134.2	repeat URL		
+B135.1	B135	1	Payroll employment, earnings and hours, and job vacancies, November 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/dq260129c-eng.pdf		release locator	A16	
+B135.2	B135	2	Payroll employment, earnings and hours, and job vacancies, November 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/dq260129c-eng.pdf	B135.1	repeat URL		
+B135.3	B135	3	The Daily — Payroll employment, earnings and hours, and job vacancies, November 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/dq260129c-eng.htm?HPA=1	B111.9	repeat URL		
+B135.4	B135	4	Payroll employment, earnings and hours, and job vacancies, November 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/dq260129c-eng.pdf	B135.1	repeat URL		
+B135.5	B135	5	The Daily — Payroll employment, earnings and hours, and job vacancies, November 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/dq260129c-info-eng.htm		not advanced		
+B135.6	B135	6	Payroll employment, earnings and hours, and job vacancies November 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20260293555		not advanced		
+B135.7	B135	7	Payroll employment, earnings and hours, and job vacancies, November 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/dq260129c-eng.pdf	B135.1	repeat URL		
+B135.8	B135	8	The Daily — Payroll employment, earnings and hours, and job vacancies, November 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/dq260129c-cansim-eng.htm		not advanced		
+B135.9	B135	9	Payroll employment, earnings and hours, and job vacancies, November 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260129/dq260129c-eng.pdf	B135.1	repeat URL		
+B135.10	B135	10	Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-eng.pdf	B112.4	repeat URL		
+B136.1	B136	1	Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-eng.pdf	B112.4	release locator	A16	
+B136.2	B136	2	Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-eng.pdf	B112.4	repeat URL		
+B136.3	B136	3	Payroll employment, earnings and hours, and job vacancies December 2025	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20260573555	B126.10	repeat URL		
+B136.4	B136	4	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-eng.htm?HPA=1		not advanced		
+B136.5	B136	5	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-info-eng.htm	B112.10	repeat URL		
+B136.6	B136	6	The Daily — Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-cansim-eng.htm		not advanced		
+B136.7	B136	7	Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-eng.pdf	B112.4	repeat URL		
+B136.8	B136	8	Payroll employment, earnings and hours, and job vacancies, December 2025	https://www150.statcan.gc.ca/n1/daily-quotidien/260226/dq260226b-eng.pdf	B112.4	repeat URL		
+B136.9	B136	9	# 2026-2027 release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2026-eng.pdf		not advanced		
+B136.10	B136	10	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B137.1	B137	1	The Daily — Payroll employment, earnings and hours, and job vacancies, January 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260326/dq260326a-eng.htm		release locator	A16	
+B137.2	B137	2	Payroll employment, earnings and hours, and job vacancies, January 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260326/dq260326a-eng.pdf	B036.5	repeat URL		
+B137.3	B137	3	The Daily — Payroll employment, earnings and hours, and job vacancies, January 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260326/dq260326a-info-eng.htm		not advanced		
+B137.4	B137	4	# 2026-2027 release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2026-eng.pdf	B136.9	repeat URL		
+B137.5	B137	5	Payroll employment, earnings and hours, and job vacancies, January 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260326/dq260326a-eng.pdf	B036.5	repeat URL		
+B137.6	B137	6	Payroll employment, earnings and hours, and job vacancies, January 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260326/dq260326a-eng.pdf	B036.5	repeat URL		
+B137.7	B137	7	Payroll employment, earnings and hours, and job vacancies January 2026	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20260853555		not advanced		
+B137.8	B137	8	Payroll employment, earnings and hours, and job vacancies, January 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260326/dq260326a-eng.pdf	B036.5	repeat URL		
+B137.9	B137	9	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.htm	B040.9	repeat URL		
+B137.10	B137	10	Payroll employment, earnings and hours, and job vacancies, January 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260326/dq260326a-eng.pdf	B036.5	repeat URL		
+B138.1	B138	1	Payroll employment, earnings and hours, and job vacancies, February 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/dq260430b-eng.pdf	B040.3	release locator	A16	
+B138.2	B138	2	Payroll employment, earnings and hours, and job vacancies, February 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/dq260430b-eng.pdf	B040.3	repeat URL		
+B138.3	B138	3	Payroll employment, earnings and hours, and job vacancies February 2026	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20261203555		not advanced		
+B138.4	B138	4	The Daily — Payroll employment, earnings and hours, and job vacancies, February 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/dq260430b-eng.htm		not advanced		
+B138.5	B138	5	The Daily — Payroll employment, earnings and hours, and job vacancies, February 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/dq260430b-info-eng.htm		not advanced		
+B138.6	B138	6	# 2026-2027 release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2026-eng.pdf	B136.9	repeat URL		
+B138.7	B138	7	Payroll employment, earnings and hours, and job vacancies, February 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/dq260430b-eng.pdf	B040.3	repeat URL		
+B138.8	B138	8	Payroll employment, earnings and hours, and job vacancies, February 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/dq260430b-eng.pdf	B040.3	repeat URL		
+B138.9	B138	9	The Daily — Payroll employment, earnings and hours, and job vacancies, February 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/dq260430b-cansim-eng.htm		not advanced		
+B138.10	B138	10	Payroll employment, earnings and hours, and job vacancies, February 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260430/dq260430b-eng.pdf	B040.3	repeat URL		
+B139.1	B139	1	Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-eng.pdf	B014.6	release locator	A16	
+B139.2	B139	2	The Daily — Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-eng.htm	B014.8	repeat URL		
+B139.3	B139	3	Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-eng.pdf	B014.6	repeat URL		
+B139.4	B139	4	The Daily — Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-info-eng.htm		not advanced		
+B139.5	B139	5	# 2026-2027 release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2026-eng.pdf	B136.9	repeat URL		
+B139.6	B139	6	The Daily — Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-cansim-eng.htm		not advanced		
+B139.7	B139	7	2026-2027 release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2026-eng.pdf	B136.9	repeat URL		
+B139.8	B139	8	Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-eng.pdf	B014.6	repeat URL		
+B139.9	B139	9	Payroll employment, earnings and hours, and job vacancies, March 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260528/dq260528b-eng.pdf	B014.6	repeat URL		
+B139.10	B139	10		https://www150.statcan.gc.ca/n1/en/panels_mini_ajax/ajax/geo?p=5-Analysis%2C2655-All%2C196-Reference%2C1322-Data		not advanced		
+B140.1	B140	1	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.htm?HPA=1	B015.3	release locator	A16	
+B140.2	B140	2	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B140.3	B140	3	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.htm	B014.1	repeat URL		
+B140.4	B140	4	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B140.5	B140	5	# 2026-2027 release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2026-eng.pdf	B136.9	repeat URL		
+B140.6	B140	6	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B140.7	B140	7	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B140.8	B140	8	The Daily — Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-cansim-eng.htm		not advanced		
+B140.9	B140	9	Payroll employment, earnings and hours, and job vacancies April 2026	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20261763555		not advanced		
+B140.10	B140	10	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B141.1	B141	1	Payroll employment, earnings and hours, and job vacancies, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/dq260730a-eng.pdf	B117.4	release locator	A16	
+B141.2	B141	2	Payroll employment, earnings and hours, and job vacancies, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/dq260730a-eng.pdf	B117.4	repeat URL		
+B141.3	B141	3	Payroll employment, earnings and hours, and job vacancies, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/dq260730a-eng.pdf	B117.4	repeat URL		
+B141.4	B141	4	Payroll employment, earnings and hours, and job vacancies, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/dq260730a-eng.pdf	B117.4	repeat URL		
+B141.5	B141	5	Payroll employment, earnings and hours, and job vacancies May 2026	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20262113555		not advanced		
+B141.6	B141	6	The Daily — Payroll employment, earnings and hours, and job vacancies, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/dq260730a-info-eng.htm		not advanced		
+B141.7	B141	7	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B141.8	B141	8	The Daily — Payroll employment, earnings and hours, and job vacancies, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/dq260730a-cansim-eng.htm		not advanced		
+B141.9	B141	9	Payroll employment, earnings and hours, and job vacancies, May 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260730/dq260730a-eng.pdf	B117.4	repeat URL		
+B141.10	B141	10	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/dq260827b-eng.htm	B118.5	repeat URL		
+B142.1	B142	1	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/dq260827b-eng.htm	B118.5	release locator	A16	
+B142.2	B142	2	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/dq260827b-eng.htm?HPA=1		not advanced		
+B142.3	B142	3	Payroll employment, earnings and hours, and job vacancies June 2026	https://www150.statcan.gc.ca/n1/en/catalogue/11-001-X20262393555		not advanced		
+B142.4	B142	4	# 2026-2027 release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2026-eng.pdf	B136.9	repeat URL		
+B142.5	B142	5	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/dq260827b-info-eng.htm		not advanced		
+B142.6	B142	6	Payroll employment, earnings and hours, and job vacancies, July 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.pdf	B018.1	repeat URL	A16	
+B142.7	B142	7	Payroll employment, earnings and hours, and job vacancies, July 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260924/dq260924b-eng.pdf	B018.1	repeat URL	A16	
+B142.8	B142	8	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/dq260827b-cansim-eng.htm		not advanced		
+B142.9	B142	9	2026-2027 release dates	https://www150.statcan.gc.ca/n1/en/release-diffusion/2026-eng.pdf	B136.9	repeat URL		
+B142.10	B142	10	Payroll employment, earnings and hours, and job vacancies, April 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260625/dq260625a-eng.pdf	B014.2	repeat URL		
+B144.1	B144	1	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.htm	B040.9	release locator	A16	
+B144.2	B144	2	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B144.3	B144	3	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B144.4	B144	4	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B144.5	B144	5	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B144.6	B144	6	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.htm?HPA=1		not advanced		
+B144.7	B144	7	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-cansim-eng.htm		not advanced		
+B144.8	B144	8	Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-eng.pdf	B018.8	repeat URL		
+B144.9	B144	9	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B144.10	B144	10	The Daily — Payroll employment, earnings and hours, and job vacancies, August 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261029/dq261029a-info-eng.htm		not advanced		
+B145.1	B145	1	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.htm	B109.7	release locator	A16	
+B145.2	B145	2	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B145.3	B145	3	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B145.4	B145	4	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B145.5	B145	5	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.htm	B109.7	repeat URL		
+B145.6	B145	6	The Daily — Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-cansim-eng.htm		not advanced		
+B145.7	B145	7	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B145.8	B145	8	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B145.9	B145	9	Payroll employment, earnings and hours, and job vacancies, September 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/261126/dq261126a-eng.pdf	B015.10	repeat URL		
+B145.10	B145	10	The Daily — Payroll employment, earnings and hours, and job vacancies, June 2026	https://www150.statcan.gc.ca/n1/daily-quotidien/260827/dq260827b-eng.htm	B118.5	repeat URL		

@@ -23,3 +23,8 @@ studies/wp06-fiscal/banks/model-design.md whitespace=-blank-at-eof
 # Selection record hashed before looking up the two pension systems.
 studies/wp04-distribution/pensions/selection.md whitespace=-blank-at-eol
 studies/wp04-distribution/pensions/blind.md whitespace=-blank-at-eol
+# Preserve original checksums from the two WP01-B independent reviews.
+studies/wp01-measurement/business/review-transfer/verify.py whitespace=-blank-at-eof
+studies/wp01-measurement/business/review/canada_compare.py whitespace=-blank-at-eof
+studies/wp01-measurement/business/review/compare_tables.py whitespace=-blank-at-eof
+studies/wp01-measurement/business/review/other_compare.py whitespace=-blank-at-eof

@@ -20,3 +20,5 @@ studies/wp05-trade/supply/supply.py whitespace=-blank-at-eof
 # Keep the dated bank benchmark design byte-identical to its sealed digest.
 studies/wp06-fiscal/banks/benchmark-design.md whitespace=-blank-at-eof
 studies/wp06-fiscal/banks/model-design.md whitespace=-blank-at-eof
+# Selection record hashed before looking up the two pension systems.
+studies/wp04-distribution/pensions/selection.md whitespace=-blank-at-eol

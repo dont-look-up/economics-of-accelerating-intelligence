@@ -1,0 +1,25 @@
+source,vintage,unit,target,signed_terms,reported,rebuilt,residual,allowance,test
+U1,March,GBP bn,gross,central_cash gilt_due sukuk_due prior_purchases adjustment,273.4,273.4,0.0,0.30,ok
+U1,March,GBP bn,remit,gross -savings -green -other,257.1,257.1,0.0,0.25,ok
+U1,March,GBP bn,remit,gilts bills_net,257.1,257.1,0.0,0.15,ok
+U1,April,GBP bn,gross,central_cash gilt_due sukuk_due prior_purchases adjustment,268.0,268.0,0.0,0.30,ok
+U1,April,GBP bn,remit,gross -savings -green -other,251.2,251.3,-0.1,0.25,ok
+U1,April,GBP bn,remit,gilts bills_net,251.2,251.2,0.0,0.15,ok
+U1,October,GBP bn,gross,central_cash gilt_due sukuk_due prior_purchases adjustment,274.8,274.9,-0.1,0.30,ok
+U1,October,GBP bn,remit,gross -savings -green -other,258.6,258.5,0.1,0.25,ok
+U1,October,GBP bn,remit,gilts bills_net,258.6,258.6,0.0,0.15,ok
+S1,2025-26_budget,ZAR mn,redeem,dom_due fx_due,-171705,-171706,1,1.5,ok
+S1,2025-26_budget,ZAR mn,need,balance redeem eskom gfecra_net,-588249,-588249,0,2.5,ok
+S1,2025-26_budget,ZAR mn,balances,cash misc,106913,106913,0,1.5,ok
+S1,2025-26_budget,ZAR mn,funded,short long external balances,588249,588249,0,2.5,ok
+S1,2025-26_budget,ZAR mn,funded,-need,588249,588249,0,1.0,ok
+S1,2025-26_revised,ZAR mn,redeem,dom_due fx_due,-159520,-159521,1,1.5,ok
+S1,2025-26_revised,ZAR mn,need,balance redeem eskom gfecra_net,-563430,-563430,0,2.5,ok
+S1,2025-26_revised,ZAR mn,balances,cash misc,25375,25375,0,1.5,ok
+S1,2025-26_revised,ZAR mn,funded,short long external balances,563430,563430,0,2.5,ok
+S1,2025-26_revised,ZAR mn,funded,-need,563430,563430,0,1.0,ok
+S1,2026-27_plan,ZAR mn,redeem,dom_due fx_due,-134753,-134753,0,1.5,ok
+S1,2026-27_plan,ZAR mn,need,balance redeem eskom gfecra_net,-380003,-380003,0,2.0,ok
+S1,2026-27_plan,ZAR mn,balances,cash misc,56868,56868,0,1.5,ok
+S1,2026-27_plan,ZAR mn,funded,short long external balances,380003,380003,0,2.5,ok
+S1,2026-27_plan,ZAR mn,funded,-need,380003,380003,0,1.0,ok

@@ -1,0 +1,27 @@
+source,from,to,item,unit,initial,end,revision
+U1,April,October,central_cash,GBP bn,137.2,144.1,6.9
+U1,April,October,gilt_due,GBP bn,140.2,140.2,0.0
+U1,April,October,sukuk_due,GBP bn,0.5,0.5,0.0
+U1,April,October,prior_purchases,GBP bn,0.7,0.7,0.0
+U1,April,October,adjustment,GBP bn,-10.6,-10.6,0.0
+U1,April,October,gross,GBP bn,268.0,274.8,6.8
+U1,April,October,savings,GBP bn,15.0,15.0,0.0
+U1,April,October,green,GBP bn,0.2,-0.4,-0.6
+U1,April,October,other,GBP bn,1.5,1.7,0.2
+U1,April,October,remit,GBP bn,251.2,258.6,7.4
+U1,April,October,gilts,GBP bn,246.2,250.6,4.4
+U1,April,October,bills_net,GBP bn,5.0,8.0,3.0
+S1,2025-26_budget,2025-26_revised,balance,ZAR mn,-361321,-348910,12411
+S1,2025-26_budget,2025-26_revised,redeem,ZAR mn,-171705,-159520,12185
+S1,2025-26_budget,2025-26_revised,dom_due,ZAR mn,-111357,-102905,8452
+S1,2025-26_budget,2025-26_revised,fx_due,ZAR mn,-60349,-56616,3733
+S1,2025-26_budget,2025-26_revised,eskom,ZAR mn,-80223,-80000,223
+S1,2025-26_budget,2025-26_revised,gfecra_net,ZAR mn,25000,25000,0
+S1,2025-26_budget,2025-26_revised,need,ZAR mn,-588249,-563430,24819
+S1,2025-26_budget,2025-26_revised,short,ZAR mn,37162,39583,2421
+S1,2025-26_budget,2025-26_revised,long,ZAR mn,345300,387900,42600
+S1,2025-26_budget,2025-26_revised,external,ZAR mn,98874,110572,11698
+S1,2025-26_budget,2025-26_revised,balances,ZAR mn,106913,25375,-81538
+S1,2025-26_budget,2025-26_revised,cash,ZAR mn,92795,16017,-76778
+S1,2025-26_budget,2025-26_revised,misc,ZAR mn,14118,9358,-4760
+S1,2025-26_budget,2025-26_revised,funded,ZAR mn,588249,563430,-24819

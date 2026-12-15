@@ -1,0 +1,692 @@
+\documentclass[11pt,a4paper]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\renewcommand{\draftdate}{15 December 2026}
+\ifdefined\pdfcompresslevel\pdfcompresslevel=9\pdfobjcompresslevel=3\fi
+\hypersetup{pdftitle={When job losses bunch together},pdfsubject={Household arrears, creditor guarantees and government financing}}
+\paperhead{WP06\enspace / \enspace F}{Job loss and public borrowing \enspace / \enspace Research draft 0.2}
+\colorlet{navy}{ink}
+\colorlet{teal}{sea}
+\colorlet{rust}{coral}
+\captionsetup{hypcap=false}
+\newcommand{\lead}[1]{\par\smallskip\noindent{\sffamily\bfseries\color{sea}#1}\enspace}
+\newcommand{\id}[1]{\textsf{\small\color{blue}[#1]}}
+\newcommand{\src}[2]{\href{#1}{#2}}
+\newcommand{\tabstart}{\par\smallskip\noindent\begin{minipage}{\linewidth}\sffamily\small\renewcommand{\arraystretch}{1.16}}
+\newcommand{\tabend}{\end{minipage}\par\smallskip}
+\linespread{1.065}
+\setlength{\parskip}{3pt plus .6pt}
+\begin{document}
+\opening{WP06-F \quad / \quad PUBLIC FINANCE}{When job losses bunch together}{Household arrears, creditor guarantees and public borrowing}{Research draft 0.2 \quad / \quad \draftdate}
+
+\noindent A treasury can carry less debt over time and still need larger bond sales in its busiest quarter. In one severe stress, concentrating the same job losses in four quarters instead of twenty lowers the sum of excess opening debt stocks by 7.66 units of quarterly output times quarters. Yet the largest quarterly sale rises from .124 to .133 of one quarter's output. The distinction matters to anyone asking whether a faster transition puts public finances under greater strain.
+
+We ask which features of the credit contract and the tax response produce such differences. At a fixed interest rate a cap on collection can reverse the ranking of two displacement paths. Applying the cap to individual earners can remove the difference altogether. If two earners share a claim, the result depends on when both are without work. Even when every missed payment is recovered, an advance can leave a financing burden. Its size depends on how the fiscal rule treats the public receivable.
+
+\section{What is being compared?}
+\noindent Suppose AI adoption accelerates a given set of separations. The counterfactual holds the number of people affected and their re-employment process fixed. It rules out new tasks, faster matching and secondary layoffs as explanations for the timing difference. The size and existence of such an AI shock are open empirical questions.
+
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Who shares income before collection? & $D=.10$ & $D=.30$\\
+\midrule
+Each earner separately & $0$ & $0$\\
+Two earners with independent incidence and onsets & $-.00783$ & $-.07044$\\
+All workers together & $+1.30988$ & $-4.05979$\\
+\bottomrule
+\end{tabular*}
+\tabend
+\minor{Table 1. Four minus twenty quarters in the sum of opening excess debt. Each cell uses fixed interest, an owner levy, a low claim and a guarantee on expiring instalments. $D$ is the displaced share. Sections 7--8 explain the change in collection unit. The opening example allows arrears and fixed-maturity refinancing, as in Sections 14--18.}
+
+\noindent Hsu, Matsa and Melzer study unemployment insurance and US mortgage distress \id{L1}. Acharya, Drechsler and Schnabl examine risk transfers between banks and sovereigns \id{L2a}. Ghosh et al.\ examine fiscal fatigue \id{L3}. We isolate the role of collection, fiscal feedback and the observation window. Official tables discipline definitions. All policy responses and displacement paths are synthetic.
+\minor{Sections 2--8 and 14--18 derive the conditional results. Sections 9--13 and 19--20 compare them with the evidence. Section 21 connects the accounts to hiring, income and trade.}
+\minor{\statusline}
+
+\newpage
+\section{Timing, contracts and gross budgets}
+
+Quarterly GDP and the price level are one. There is no investment, growth or external funding. A mass $d_t$ of initially employed workers loses work each quarter. Each enters once. Prior spells survive with probability $\rho=.85$ and $u_{-1}=0$. Thus
+\[
+ u_t=\rho u_{t-1}+d_t,\qquad
+ \sum_{t\ge0}u_t=\frac{D}{1-\rho},\qquad
+ d_t=\frac Dn\,\mathbf 1\{0\le t<n\}.
+\]
+Use $D=.10$ with stresses $.03,.30$ and $n=4,20$. The two paths have the same lifetime worker-quarters out of work. They need not have the same exposure inside a finite window. Each spell lasts $1/(1-\rho)$ quarters on average. The model suppresses repeat spells, migration, hours adjustments and variation in initial wages. On this stationary baseline an idle start interval leaves full-response sums unchanged.
+
+\lead{Workers.} In the main model everyone in the worker group shares income. The wage bill $w_t=W(1-u_t)$ starts at $W=.6$. Owners receive $1-w_t$ as profit. The wage and profit tax rates are $\tau=.25$ and $\pi=.15$, so $Y=(1-\tau)W=.45$. Government pays replacement $T_t=\beta Y u_{t-j}$ with $j=0$ or $1$. A late entitlement survives re-entry. Opening public debt is $B+x_t$, $B=2$, with $x_0=x_{-1}=0$. An extra levy $L_t=kx_{t-\ell}$, $k=.04$, is immediate or delayed one quarter, $\ell=0,1$. Workers pay fraction $a=0$ or $.5$.
+
+A pre-existing income claim promises $c$ each quarter, with $c/Y=.054$ or $.157$ (Section 10). Unpaid instalments expire without principal or arrears carryover. The collection exemption is $e=Y-c-s$ with headroom $s=.015Y$. For worker cash $y_t=(1-\tau)w_t+T_t-aL_t$,
+\[
+ z_t=[Yu_t-T_t+aL_t-s]_+,\quad q_t=\min(c,z_t),\quad
+ P_t=c-q_t=\min(c,[y_t-e]_+).
+\]
+Here $z_t$ is the positive shortfall before the cap, $q_t$ the missed payment and $P_t$ the collection. A public guarantee pays $H_t=hq_t$ to creditors. Owners receive $P_t+H_t$ through a costless intermediary and lose $(1-h)q_t$ against the promise. The exemption limits collection. It cannot maintain consumption when $y_t<e$.
+
+\lead{Treasury and owners.} All opening debt reprices at $i_t=i+\eta x_t$ with $i=.005$ per quarter and $\eta=0,.004$. Government purchases $G=\tau W+\pi(1-W)-iB=.20$ keep baseline debt stationary. Owners absorb all net issuance $N_t$.
+\begin{align*}
+ S_t&=\tau w_t+\pi(1-w_t)+L_t-G-T_t-H_t,\\
+ N_t&=i_t(B+x_t)-S_t,\qquad x_{t+1}=x_t+N_t,\\
+ C^w_t&=y_t-P_t,\\
+ C^o_t&=(1-\pi)(1-w_t)-(1-a)L_t+P_t+H_t+i_t(B+x_t)-N_t .
+\end{align*}
+Substitution gives $C^w_t+C^o_t+G=1$. Holding worker payments fixed, guarantees and interest enter the same owners' receipts and bond purchases. Their direct effects on current consumption cancel. With $a=0$ debt has no route back to worker distress here.
+
+\lead{Units.} Baseline debt $B=2$ equals half a year's output at a constant flow of one per quarter. Carrying an extra .05 for eight quarters contributes .40 to the stock sum. The same sum arises from carrying .10 for four quarters. Dividing by the window length gives an average stock. No summation of debt stocks measures the principal borrowed.
+
+\newpage
+\section{Stability, admissibility and the tail}
+
+Set $A=1+i+\eta B$ and $f=(\tau-\pi)W=.06$. The wage tax loses $.15u_t$ while the profit tax recovers $.09u_t$ because production stays fixed. The debt equation is
+\begin{equation}
+ x_{t+1}=A x_t-kx_{t-\ell}+\eta x_t^2+f u_t+T_t+h q_t. \tag{1}
+\end{equation}
+Near zero the buffer prevents missed payments. Employment is stable. Immediate correction is locally stable for $|A-k|<1$. With delay the polynomial is $\lambda^2-A\lambda+k$. Both roots lie inside the unit disk iff $1-A+k>0$, $1+A+k>0$ and $k<1$. For instance $A=1.013,k=1.05$ stabilizes the immediate signed extension but destabilizes the delayed one. Negative levies would need economic interpretation outside this grid. In partial default a marginal worker levy raises guaranteed claims, reducing the effective response to $k(1-ha)$. When collection is zero its full marginal force returns.
+
+\lead{A bound for these paths.} Let $M=1.6$, $A^+=A+\eta M$, $k^-=k(1-ha)$. Until the first exit from $[0,M]$, $q_t\le Yu_t+akx_{t-\ell}$. The upper comparison has coefficients $A^+,k^-$ and input $v_t=(f+hY)u_t+T_t$. Its negative lag coefficient precludes a simple monotone iteration. Instead use the impulse kernel.
+
+For $(A,k)$ and $(A^+,k^-)$ the first coefficient lies in $[1.005,1.0194]$ and the correction lies in $[.024,.04]$. The delayed polynomial is positive at zero and one and negative at $.95$. Thus $0<\lambda_-<.95<\lambda_+<1$ and
+\[
+ K_j=\lambda_+^j\sum_{m=0}^j(\lambda_-/\lambda_+)^m \in [0,1.1],
+ \qquad \lambda_-/\lambda_+\le .04/.95^2 .
+\]
+The immediate kernel is a nonnegative geometric sequence. Relative to $(A,k)$ the forcing is nonnegative. Relative to the upper recursion the residual forcing is nonpositive before exit. Convolution gives, including the proposed exit date,
+\[
+ 0\le x_t\le 1.1\sum v_t
+ =1.1[f+(h+\beta)Y]D/(1-\rho)\le1.4685<M .
+\]
+This excludes exit. The summable upper kernel gives a finite stock sum. For the remainder beyond quarter $T$, sum the upper recurrence and drop the nonpositive lag carry $-k^-\ell x_T$ to get
+\[
+ \sum_{t>T}x_t\le\frac{x_{T+1}+\sum_{t>T}v_t}{k^-+1-A^+}.
+\]
+The smallest margin is $.0046$. Future spells decay geometrically after arrivals end. Delayed benefits may still be due on $u_T$. This bounds truncation conditional on the state, excluding rounding error.
+
+Outside the corridor, with immediate levy and $\eta=.004$, an unforced gap exceeding $(k+1-A)/\eta=6.75$ grows even without a guarantee. Consumption or funding feasibility can fail first. Local contraction does not establish global recovery.
+
+\newpage
+\section{Finite windows and a sign restriction}
+
+Write $X_N=\sum_{t=0}^{N-1}x_t$, $F_t=fu_t+T_t+hq_t+\eta x_t^2$ and $m=k+1-A$. Summing (1) at zero prehistory gives an exact identity for opening stocks,
+\begin{equation}
+ mX_N=\sum_{t=0}^{N-1}F_t-x_N+\ell k x_{N-1}. \tag{2a}
+\end{equation}
+The last opening stock has yet to attract a levy under the lagged rule. A benefit on $u_{N-1}$ paid in period $N$ also lies outside the cash window. Recording it early would mix accrual and cash treatment. In the limit both boundary terms vanish by Section 3. Set $X=\sum x_t$, $Q=\sum q_t$, $J=\eta\sum x_t^2$ and write $\Delta$ for fast minus slow. Then
+\begin{align}
+ m X&=(f+\beta Y)D/(1-\rho)+hQ+J,\nonumber\\
+ m\Delta X&=h\Delta Q+\Delta J . \tag{2b}
+\end{align}
+The sum measures debt held over time, in units of one quarter's GDP times quarters. It is distinct from net issuance, discounted resource cost and household welfare. With positive forcing a positive margin is necessary for finite recovery on a nonnegative path. Section 3 supplies the stronger conditions used here.
+
+\lead{Proposition 1.} In the pooled regimes of this grid, if the four-quarter path avoids upper clipping ($z_t\le c$ throughout), then $\Delta X\ge0$. If $h=\eta=0$ the difference is zero for every schedule, even if private payments are clipped.
+
+\textit{Proof.} Remove the cap algebraically, setting $q_t=z_t$. The same upper bound holds even though the resulting contract need not be feasible. Express $x_t$ as convolution of the nonnegative $(A,k)$ kernel with $fu+T+\eta x^2+h z$. Inductively $x_t$ is convex in the inflow vector. The terms $u,T$ are linear, the square is convex increasing on nonnegative stocks, and $z_t$ is the positive part of an affine term plus a nonnegative multiple of a convex stock.
+
+The long inflow is the mean of five short pulses shifted by $0,4,8,12,16$ quarters. Jensen's inequality bounds its debt path by the mean of those five paths. Each shift preserves both the full sum and the absence of clipping. Convexity of $z_t$ gives $z_t\le c$ on the long path too. The capped and uncapped solutions therefore coincide. Summation proves the inequality. The equality case follows directly from (2b). \hfill $\square$
+
+Clipping is necessary here for a negative contrast, but can coexist with a positive one. With $E=\sum(z_t-c)_+$ the exact reversal criterion is
+\[
+ h\Delta E>h\Delta\!\sum z_t+\Delta J .
+\]
+These quantities share the same endogenous debt path. They are an accounting decomposition. The proof need not extend to nonstationary rates, negative impulse weights, changed durations or different collection units.
+
+\lead{How the cap changes the comparison.} If a worker group has already stopped paying, an extra dollar of lost wages cannot increase the creditor's current shortfall. The same dollar spread over dates with partial payment can still reduce collections. At the other end, wages can fall within the headroom without creating any missed payment at all. The relative time spent on those margins determines which effect dominates.
+
+\newpage
+\section{The pooled stress test}
+
+Use $a=.5$, $\ell=1$, $\eta=.004$ and $c=.054Y$. The pairs $(h,\beta)$ are $(0,0)$, $(.8,0)$, $(0,.55)$ and $(.8,.55)$. The last also appears with replacement paid one quarter late. All numeric differences below use fast minus slow with common starts. The consumption column compares separate path minima of the worker group's aggregate spending. It is neither a guaranteed floor nor the loss of an individual.
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.14}
+\sffamily\begin{tabular}{lrrrrr}
+\toprule
+$D=.10$ & $\Delta X_{20}$ & $\Delta X$ & $h\Delta Q$ & $\Delta J$ & $\Delta\min C^w$\\
+\midrule
+Private & .2179 & .0003 & .0000 & .000008 & $-.0049$\\
+Guarantee & 1.5407 & 1.8948 & .0499 & .001263 & $-.0052$\\
+Replacement & 1.1209 & .0081 & .0000 & .000218 & .0000\\
+Both & 1.6129 & 1.2401 & .0322 & .001298 & .0000\\
+Both, late & 1.6663 & 1.3669 & .0355 & .001380 & .0000\\
+\midrule
+$D=.30$, guarantee & 1.3898 & $-6.8197$ & $-.1727$ & $-.011397$ & $-.0590$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\lead{A reversal.} For the severe guarantee pulse the fast and slow debt peaks are $.34235$ and $.42917$. Worker consumption bottoms out at $.34141$ and $.40042$. The sum of raw shortfalls falls by $.00844$ after levy feedback. The sum above the cap rises by $.20747$. Consequently calls fall by $.17274$ and the repricing term falls by $.01140$. Equation (2b) gives $-.18413233/.027=-6.81972$.
+
+The result survives a fixed financing cost ($\Delta X=-4.61885$). Raising the claim to $.157Y$ with the same headroom and debt-sensitive financing shrinks the reversal to $-.12605$. This changes the exemption as well. At $D=.10$ adding prompt replacement to the guarantee cuts fast-path calls from $.15014$ to $.04189$ but raises its debt exposure from $7.13721$ to $9.29930$. The policies have different fiscal costs.
+
+\lead{Payment timing can work either way.} Now fix the interest rate and charge the entire immediate levy to owners, retaining $.054Y$, $h=.8$ and $\beta=.55$. A delay moves cash from the initial loss toward recovery. The following entries are cumulative public settlements, in quarterly output units.
+\begin{center}
+\small
+\sffamily\begin{tabular}{lrrr}
+\toprule
+Ramp and mass & Prompt & One quarter late & Late minus prompt\\
+\midrule
+Four quarters, $.10$ & .028300 & .034974 & $+.006674$\\
+Four quarters, $.30$ & .174896 & .160988 & $-.013907$\\
+Twenty quarters, $.30$ & .154194 & .158291 & $+.004097$\\
+\bottomrule
+\end{tabular}
+\end{center}
+In the severe fast case much of the first missed instalment is already capped. Later replacement arrives when it can still prevent calls. The opposite timing effect in the slow path rules out a uniform recommendation on the basis of guarantee spending alone.
+
+\lead{A zero in the last column.} While collections remain positive and the exemption binds, workers consume exactly $e$. A change in income can pass entirely to the creditor. Equal consumption minima across policies in that range can therefore hide a change in receipts and funding needs.
+
+\newpage
+\section{What the five-year comparison misses}
+
+\lead{Severe pooled guarantee.} The bottom row of Section 5 has $m=.027$. At twenty quarters, $\Delta\sum F_t=.02675967$. The closing debt difference is already negative, $\Delta x_{20}=-.01043821$. Subtracting it and adding the uncollected levy difference $.00032574$ gives a boundary contribution of $.01076394$. Equation (2a) therefore gives $\Delta X_{20}=1.38976$. The cumulative gap first turns negative at quarter 34.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=.95\linewidth,height=4.6cm,xmin=0,xmax=80,ymin=0,ymax=.46,
+ xtick={0,10,20,30,40,50,60,70,80},ytick={0,.1,.2,.3,.4},
+ tick label style={font=\footnotesize},grid=major,grid style={gray!14},
+ axis line style={gray!60},axis lines=left, ylabel={Opening debt gap},
+ ylabel style={font=\small},legend style={font=\footnotesize,draw=none,fill=white,at={(.98,.98)},anchor=north east}]
+\addplot[teal,very thick] table[x=N,y=fast_open,col sep=comma]{trajectory.csv};
+\addlegendentry{Four quarters}
+\addplot[rust,very thick,dashed] table[x=N,y=slow_open,col sep=comma]{trajectory.csv};
+\addlegendentry{Twenty quarters}
+\draw[navy!70,densely dotted] (axis cs:20,0)--(axis cs:20,.45);
+\end{axis}
+\end{tikzpicture}
+
+\begin{tikzpicture}
+\begin{axis}[width=.95\linewidth,height=4.9cm,xmin=0,xmax=80,ymin=-5.2,ymax=2,
+ xtick={0,10,20,30,40,50,60,70,80},ytick={-5,-4,-3,-2,-1,0,1,2},
+ tick label style={font=\footnotesize},grid=major,grid style={gray!14},
+ axis line style={gray!60},axis lines=left, ylabel={$\Delta X_N$},
+ xlabel={Quarters observed $N$},label style={font=\small}]
+\draw[gray!80] (axis cs:0,0)--(axis cs:80,0);
+\draw[navy!70,densely dotted] (axis cs:20,-5.2)--(axis cs:20,2);
+\addplot[navy,very thick] table[x=N,y=area,col sep=comma]{trajectory.csv};
+\addplot[only marks,mark=*,mark size=2pt,teal] coordinates {(20,1.38976363)};
+\addplot[only marks,mark=*,mark size=2pt,rust] coordinates {(34,-.00703593)};
+\node[anchor=west,font=\footnotesize,color=navy] at (axis cs:24,1.7) {Five years};
+\node[anchor=east,font=\footnotesize,color=rust] at (axis cs:33,-.95) {First negative sum};
+\end{axis}
+\end{tikzpicture}
+
+\parbox{.92\linewidth}{\footnotesize\textbf{Figure 1.} The top panel plots $x_{N-1}$, the opening stock in the $N$th quarter. The lower panel adds the differences in those stocks from quarter 1 onward. Output is one per quarter. Both panels use the same synthetic paths in \texttt{trajectory.csv}.}
+\end{center}
+
+\begin{center}
+\small
+\sffamily\begin{tabular}{lrrrrrr}
+\toprule
+Months & 6 & 12 & 24 & 60 & 120 & 240\\
+\midrule
+$\Delta X_N$ & $.0230$ & $.1326$ & $.5149$ & $1.3898$ & $-.9219$ & $-4.8653$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\lead{Calendar alignment.} Leave the long ramp in quarters 1--20. Moving the fast ramp to quarters 9--12 or 17--20 changes $\Delta X_{20}$ to $-1.23189$ or $-2.86315$. Lifetime exposure stays unchanged because the idle baseline is stationary. These alignments match midpoints or ends. They were checked after inspecting the common-start result.
+
+Even the linear benchmark distinguishes timing from persistence. With $D=.10$, no cover or replacement, an immediate owner levy and fixed interest, both lifetime sums are $.006/(.15\times.035)=8/7$. Until the fourth quarter the fast inflow is five times the slow one, so its four-quarter opening sum is exactly five times as large.
+
+\newpage
+\section{Whose instalment is capped?}
+
+\lead{A direct counterexample.} Use $D=.30$, $c=.054Y=.0243$, $h=.8$, $\beta=a=\ell=\eta=0$. Keep total wages, output, tax rules, promised claims and per-person exemptions fixed. Applying the collection rule to one large pool gives fast and slow public calls of $.285367$ and $.427460$. The lifetime contrast is $-4.05979$.
+
+Now let each worker owe $c$ and collect against that worker's own resources. Employed workers pay $c$ and workers without a wage pay zero. The missed flow is $cu_t$. Both paths generate $hcD/(1-\rho)=.03888$ of calls, hence $\Delta X=0$. This is a stress case with zero consumption during nonemployment. It demonstrates how aggregation can create the reversal. An individual with no savings or support need not resemble a household with two earners.
+
+\lead{Two earners.} Keep the same financial regime, allowing all three masses and both claim scales. Both partners initially earn the same wage and share what remains equally. The household promise and exemption are $2c,2e$. Since $s+c<Y/2$, one missing wage suffices to eliminate all collection. A second missing wage in that household adds no further claim. With $b_t$ the fraction of households in which both earners are out, missed payments per initial worker are
+\[
+ q_t=c\,\Pr(\text{at least one out})=c(2u_t-b_t).
+\]
+The share with exactly one out is $2(u_t-b_t)$. The normalization divides the household obligation by two. This formulation conserves aggregate claims and wages. A household with one wage left consumes $Y/2$ per member, one with none consumes zero.
+
+Let $p$ denote the fraction of households in which both earners ever lose their jobs. The other three type probabilities are $D-p,D-p,1-2D+p$, so $\max(0,2D-1)\le p\le D$. Conditional on type, an affected person's onset is uniform on $\{0,\ldots,n-1\}$. Conditional on two onsets $i_1,i_2$, durations are independent geometric spells. Expected overlap is
+\[
+ \sum_{t\ge \max(i_1,i_2)}\rho^{t-i_1}\rho^{t-i_2}
+ =\frac{\rho^{|i_1-i_2|}}{1-\rho^2}.
+\]
+Write $K_n=E[\rho^{|i_1-i_2|}\mid\text{both affected}]$. Holding $p$ fixed across speeds, equation (2b) reduces to
+\begin{equation}
+ \Delta X=-C(K_4-K_{20}),\qquad C=\frac{hcp}{(k-i)(1-\rho^2)} .\tag{3}
+\end{equation}
+If $p=0$, the contrast is zero regardless of the unused onset law. With positive $p$, more overlap reduces the number of household-quarters triggering calls. This testable prediction comes from the contract. The first wage loss exhausts the whole household claim. A less protected second earner, partial collection or arrears carryover can break that prediction.
+
+If the fraction of jointly affected households itself changes, replace $p(K_4-K_{20})$ by $p_4K_4-p_{20}K_{20}$. Keeping both marginal shares equal to $D$ does not hold this expression fixed. A change in sorting across employers can therefore confound an observed change in overlap.
+
+\newpage
+\section{Sharp bounds from the onset calendar}
+
+\lead{Proposition 2.} With the two-earner terms of Section 7 and only uniform marginal dates known, the sharp interval is
+\[
+ C(\rho^{10}-1)\ \le\ \Delta X\ \le\ C(1-\rho^2).
+\]
+If each earner keeps the same quantile of the onset calendar in both experiments, the sharp interval at $\rho=.85$ becomes $[-.547770509250804\ldots\, C,0]$.
+
+\textit{Proof for unrestricted matching.} For even $n$ the triangle inequality around the midpoint gives $E|i_1-i_2|\le 2E|i_1-(n-1)/2|=n/2$. Since $\rho^g$ is convex and decreasing, Jensen gives $\rho^{n/2}\le K_n\le1$. A half-turn $i_2=(i_1+n/2)\bmod n$ attains the lower bound and coincident starts the upper. Pick opposite extremes across speeds and use (3). Mixtures preserve both uniform marginals and interpolate continuously.
+
+\textit{Proof for common ranks.} Write $i,j$ for slow dates. Fast dates are $\lfloor i/5\rfloor,\lfloor j/5\rfloor$. This weakly shrinks every pairwise distance, so
+\[
+ M_{ij}=\rho^{|\lfloor i/5\rfloor-\lfloor j/5\rfloor|}-\rho^{|i-j|}\ge0.
+\]
+Coincident starts give zero. To maximize the mean, write $w_{ij}$ for joint masses with row and column sums $1/20$. If $a_i+b_j\ge M_{ij}$ for all cells, then $\sum w_{ij}M_{ij}\le\sum_i(a_i+b_i)/20$. Equality is achieved by assigning mass $1/20$ to each cell of a permutation with tight inequalities. The archived certificate supplies that permutation and both potential vectors, all values scaled by $20^{19}$. Checking 400 integer inequalities and 20 equalities gives the stated mean. Every such date law lifts to uniform ranks by drawing within each date bin. Symmetrizing preserves the value. Mixtures attain all intervening values. \hfill $\square$
+
+\begin{center}
+\small\renewcommand{\arraystretch}{1.12}
+\sffamily\begin{tabular}{lrrr}
+\toprule
+$c=.054Y,\ p=D^2$ & $D=.10$ & $D=.30$ & Sign allowed\\
+\midrule
+Unrestricted minimum & $-.016075$ & $-.144674$ & \\
+Unrestricted maximum & $+.005554$ & $+.049989$ & Either\\
+Common-rank minimum & $-.010964$ & $-.098675$ & \\
+Common-rank maximum & $.000000$ & $.000000$ & Nonpositive\\
+Independent ranks & $-.007827$ & $-.070442$ & \\
+Same half-turn & $-.010521$ & $-.094686$ & \\
+\bottomrule
+\end{tabular}
+\end{center}
+The positive endpoint requires changing how partners' onset dates are related across speeds. It cannot be attributed to compressing a fixed calendar alone. The half-turn is feasible under common ranks but misses the extremum. The main pooled model at the same fixed-rate terms gives $+1.30988$ for $D=.10$, while the individual model gives zero. The unit of collection changes even the direction of the comparison.
+
+\lead{Scope of sharpness.} These bounds allow any joint date law with the stated margins. Correlated spell lengths would replace the product of survival probabilities in Section 7 by a joint survival curve. In that model coincident starts need not maximise the incremental overlap if the length distribution also changes with the calendar.
+
+\newpage
+\section{What a family table can identify}
+
+\lead{A US bound from published counts.} The Bureau of Labor Statistics reports families with at least one unemployed spouse, $U$, and among them families in which one spouse is employed, $E$. The residual $U-E$ includes an unemployed person paired with someone outside the labour force. An opposite-sex subtable identifies some of those pairs. Let $W$ count unemployed wives with husbands employed or outside the labour force and $A$ the subset with employed husbands. Then $W-A$ is a known subset of the inactive-partner cases. If $B^{uu}$ counts both-unemployed families, a valid outer bound is
+\[
+ 0\le B^{uu}\le U-E-(W-A).
+\]
+\begin{center}
+\small\renewcommand{\arraystretch}{1.1}
+\sffamily\begin{tabular}{lrrrrrr}
+\toprule
+Annual average & $U$ & $E$ & $W$ & $A$ & Upper count & Upper share of $U$\\
+\midrule
+2024 & 1,642 & 1,210 & 744 & 637 & 325 & 19.79\%\\
+2025 & 1,781 & 1,302 & 794 & 680 & 365 & 20.49\%\\
+\bottomrule
+\end{tabular}
+\end{center}
+\smallskip
+{\small\id{D5} CPS, Table 3, thousands of married-couple families. October 2025 is missing. The second average spans eleven months. The rows are displayed separately, without a trend estimate.}
+
+For 2025 the unclassified $479$ thousand include at least $114$ thousand with husbands outside the labour force. Allowing independent half-thousand rounding per cell raises the conservative upper fraction to $367/1781.5$, about $20.60\%$. Sampling error is additional. These are bounds on the published cross-sectional arithmetic. They identify neither the fraction $p$ ever exposed over a ramp nor the joint distribution of onset dates and contract terms.
+
+A tempting shortcut is to subtract the number of affected families from all unemployed married people with a spouse present. The published universes fail a necessary check for that calculation. The 2025 person table covers $132.941$ million married people with a spouse present \id{D6}. Twice the married-couple family count in Table 2 is $125.280$ million \id{D5}. We therefore reject that subtraction.
+
+\lead{A direct challenge from Denmark.} Andersen et al.\ link bank and administrative data for job losses in July 2010--December 2015 \id{L4}. Over event months $-5$ through $24$, estimated wage loss is $6.92$ months of prior disposable income and government transfers rise $4.56$, leaving $2.36$ (bootstrap SE $.14$). Spending falls by $30.3\%$ of the net loss (SE $6.5$ percentage points) and net saving in liquid assets by $49.2\%$ (SE $12.0$). Spousal wages rise by $6.6\%$ (SE $2.9$) \id{L4a}, Table A2.
+
+These event-study estimates challenge the assumption that all cash beyond the instalment is consumed. The main sample requires stable households and active bank customers and excludes couples working at the same firm before job loss. The authors report robustness to relaxing this exclusion (p.\ 9, note 10). Stability of an average spending response cannot validate the overlap channel after a common employer shock. The US annual averages and the Danish event study have different denominators, dates and time scales. Combining them into a single estimate of $p$ would require a joint sampling frame and a model of spells.
+
+\newpage
+\section{Fiscal bases, prices and demand}
+
+\lead{What the claim scale measures.} The two ratios $c/Y=.054,.157$ borrow magnitudes from the BIS household and non-profit institutions serving households (NPISH) debt-service ratios for Germany and Australia, 2026 Q1 \id{D1--D3}. The BIS approximates interest plus amortisation relative to sector income using an instalment formula. Its documentation cautions about comparing levels across countries. Our expiring flow is scaled to baseline net wages. Neither observation measures displaced borrowers' debt, exposure to guarantees or collection exemptions.
+
+\lead{Separate receipts before estimating losses.} For a single childless worker at the average wage, the OECD reports these components as percentages of employer labour cost \id{D4}.
+\begin{center}
+\small
+\sffamily\begin{tabular}{lrrrr}
+\toprule
+2025 & Income tax & Employee SSC & Employer SSC & Total wedge\\
+\midrule
+Germany & 14.2 & 17.8 & 17.3 & 49.3\\
+Australia & 22.2 & 0.0 & 5.7 & 27.9\\
+\bottomrule
+\end{tabular}
+\end{center}
+Employer social security contributions (SSC) include payroll taxes where applicable. These average wedges do not supply marginal tax rates on the model's wage base. For a fiscal bridge, let $\Delta_b$ denote change from baseline and express the primary financing need as
+\begin{align*}
+ \Delta_b{\cal F}={}&
+ \Delta_b(T+H+\text{pensions}+\text{health purchases}+G_{\rm other})\\
+ &-\Delta_b(\text{income tax}+\text{employee SSC}+\text{employer SSC})\\
+ &-\Delta_b(\text{profit tax}+\text{consumption tax}+L).
+\end{align*}
+Losing a job can remove contributions while accrued pensions continue. Health purchases need their own prices and utilisation. Germany's employment agency describes direct payments to insurance funds during covered benefit receipt, including pension contributions \id{I1}. A transfer between agencies cancels on consolidation. It is distinct from an external medical purchase or a household pension. Australia's JobSeeker income test can depend on partner income \id{I2}. Holding replacement proportional to own wages may therefore miss an interaction with overlap. The core uses only $G$, the two proportional taxes, $T,H,L$ and interest.
+
+\lead{Who spends the productivity gain?} For nominal disposable cash $y$ after collections and consumption deflator $P^c$, real purchasing power rises exactly when $y_1/y_0>P^c_1/P^c_0$ at positive baselines. Lower prices can preserve real consumption even as nominal cash falls. They do not release a fixed nominal debt payment. Falling nominal income raises the payment-to-income ratio. Indexation, import prices and tax bases determine which effect reaches cash receipts.
+
+If a transfer of purchasing power $R$ moves from workers to owners with spending propensities $m_w,m_o$, the first-round demand loss is $(m_w-m_o)R$. Extra domestic investment, exports or purchasing power can offset it. Count only spending additional to that already included in $R$. Finance investment from saving or new claims and deduct its import content. Section 2 forces full absorption and so cannot estimate this multiplier.
+
+\newpage
+\section{From missed payments to bank capital}
+
+\lead{Liquidity, delinquency and foreclosure differ.} At the US modification threshold studied by Ganong and Noel, an extra one percent reduction in the mortgage payment reduces the estimated probability of reaching 90 days in arrears within two years by $.38$ percentage points (SE $.08$). This local instrumental variables estimate comes from the payment-to-income cutoff in their preferred sample \id{L5}, Figure 5B. Renegotiating a payment changes the very cap held fixed here.
+
+Hsu, Matsa and Melzer also study an outcome conditional on already being 90 days delinquent. In their 2009 state-level regression for entry into foreclosure within 24 months, an additional \$1,000 of potential extended benefits is associated with a change of $-.87$ basis points (robust SE $13.52$), across 51 observations \id{L1a}, p.\ A-1 and Table A13, column 4. The estimate is imprecise. Conditioning on delinquency changes the population at risk, so it cannot test the unconditional prevention of arrears. Neither estimate identifies the public settlement fraction $h$.
+
+\lead{A loss waterfall outside the core.} Replace the expiring promise with a secured loan in default. Let $E$ be the admitted exposure at resolution, $V$ collateral proceeds after sale costs and $R$ other recoveries. In a contract that guarantees residual loss, write
+\[
+ L^*=[E-V-R]_+,\quad H^*=hL^*,\quad L^b=(1-h)L^*.
+\]
+Cap recoveries at exposure for the creditor and return any surplus to the borrower. If a guarantor pays before sale, book its claim on later recoveries. Charging a full guarantee on missed instalments and again on the same principal shortfall would double count. This waterfall replaces the original contract.
+
+For a bank with loans, securities and reserves financed by deposits, other debt and equity, mark the realized incremental loss against equity only once. Given pre-loss retained earnings $R^b$, signed security valuation change $\Delta V^b$ and fresh owner and state capital $K^o,K^g$, a simplified change is
+\[
+ \Delta E^b=R^b-L^b+\Delta V^b+K^o+K^g.
+\]
+Deduct only losses not previously provisioned. Subscriptions exchange cash for equity. A state purchase adds a financial asset as well as a borrowing need. Its net fiscal cost depends on dividends and disposal values. A central-bank loan adds liquidity against a liability. At a binding capital ratio $\kappa$, one unit less equity cuts permissible risk-weighted assets by $1/\kappa$ before adjustment. Capital raising or portfolio changes can prevent a fall in loan volume.
+
+\lead{A collateral sensitivity.} The Bank of England's 2025 stress test puts five-year UK mortgage impairments at \pounds12.3 billion, $1.0\%$ of average gross exposures. An additional ten percentage points of house-price decline roughly doubles impairments in its sensitivity exercise \id{L6}, Table 5.C and Chart 5.2. These are conditional bank projections. They cannot be inserted as observed household losses or sovereign cash calls.
+
+\newpage
+\section{When can the channels amplify one another?}
+
+The experiment closes the spending and bank feedbacks by assumption. A separate local diagnostic makes that exclusion explicit. Around an active, differentiable stress regime let $y$ be a demand shortfall, $z$ a bank capital shortfall and $x$ an excess public debt stock. For this section only, suppress the direct levy lag and use
+\[
+ \begin{pmatrix}y'\\z'\\x'\end{pmatrix}=
+ \underbrace{\begin{pmatrix}d&b&a_f\\ c_b&e_b&v\\g&m_b&r\end{pmatrix}}_{\mathcal M}
+ \begin{pmatrix}y\\z\\x\end{pmatrix}
+ +\begin{pmatrix}S-O\\ -K^o\\ R^g\end{pmatrix}.
+\]
+Here $S$ is the initial spending loss, $O$ additional domestic demand and $R^g$ a direct financing need. All matrix entries are nonnegative local derivatives. Persistence is on the diagonal. Credit restraint and fiscal tightening affect demand through $b,a_f$. Demand losses hit banks and budgets through $c_b,g$. Sovereign valuation losses affect banks through $v$. Public recapitalisation raises financing needs through $m_b$, with the resulting relief already netted in $e_b$. Use this as an alternative reduced form. It must not be added to the already simulated cash flows.
+
+In the immediate partial-payment regime of (1), the corresponding debt slope would be $r=A+2\eta x-k(1-ha)$. At full nonpayment it loses the $hak$ term. Automatic support can lower $d$ or $c_b$ while raising $g$. Lower import prices and new investment enter $O$ only to the extent that they generate domestic spending. The sign of the net response is an empirical question.
+
+\lead{Local test.} For $e_b,r<1$ put $D_b=(1-e_b)(1-r)-vm_b$. A necessary condition for all roots to lie inside the unit circle is $D_b>0$. Given this condition the exact remaining test is
+\[
+ \Gamma=d+
+ \frac{b[(1-r)c_b+vg]+a_f[m_b c_b+(1-e_b)g]}{D_b}<1 .\tag{4}
+\]
+To see this, denote the lower-right block by $B_b$. Nonnegative matrices have a real nonnegative dominant root. If $D_b\le0$ the lower block alone has a root at least one, and adding nonnegative links cannot reduce it. Otherwise $(\lambda I-B_b)^{-1}$ is nonnegative and weakly decreasing entrywise for $\lambda\ge1$ by its geometric expansion. Eliminate $z,x$ from the eigenvalue equation. Its right side $d+(b,a_f)(\lambda I-B_b)^{-1}(c_b,g)^\top$ falls weakly from $\Gamma$, while the left side $\lambda$ increases. They intersect at or above one exactly when $\Gamma\ge1$.
+
+A unit root here is a local boundary. It does not establish a persistent crisis after contracts or policy change. An externally funded offset affects the forcing, while altered behavioural responses can move the boundary. Delays require additional state variables. The experiment does not estimate $\mathcal M$.
+
+A check uses $(b,a_f,c_b,e_b,v,g,m_b,r)=(1/4,1/4,1/4,1/2,1/4,1/8,1/8,3/4)$. At $d=1/2$ every row sums to one and $\Gamma=1$. Below or above that value the row sums of $\mathcal M^2$ lie strictly on the corresponding side of one, confirming the boundary independently.
+
+\newpage
+\section{Financing regimes and rejection tests}
+
+\lead{Maturity and monetary policy.} Section 2 reprices all government paper each quarter. Sections 14--18 replace that rule. For a fixed-rate portfolio with face values $B_{v,t}$ and contractual coupons $i_v$, interest is $\sum_v i_v B_{v,t}$. A new rate applies to new vintages as old principal matures. Gross placement must cover maturities plus net issuance. Substituting the new rate for every vintage would overstate immediate cash transmission after a rate rise. Marking down a bank's bond holdings can hurt its capital before the issuer pays a higher coupon. Interest rate risk and refinancing risk can occur on different dates \id{M1}.
+
+Household resets have their own calendar. In the ECB Consumer Expectations Survey covering eleven countries, adjustable rates account for $32\%$ of mortgages in the lowest within-country income quintile versus $17\%$ in the highest \id{L7}, Chart 2a, February 2025 data. Income ranks are defined across all households in each country. The shares concern mortgage holders. They do not identify government rollover. In a domestic monetary regime, easing may reduce reset costs and creditor interest income. Under a common currency the local treasury cannot set an independent policy rate in the model. With a peg, intervention needs an explicit reserve or funding counterpart. If external debt is in foreign currency, depreciation by a fraction $\delta$ raises the local value of unhedged face amount $B^{fx}$ by $\delta e_0B^{fx}$ at initial exchange rate $e_0$. Domestic bond absorption and the consumption cancellation in Section 2 no longer follow.
+
+\lead{Sovereign risk.} In the European cross-section of Acharya et al., a regression of March 2010 log sovereign CDS on September 2008 log bank CDS and initial debt/GDP gives a bank coefficient $.941$ (robust SE $.299$, 15 countries) \id{L2a}, Table II, column 4. Shared shocks or selection can generate an association. This is no estimate of $\eta$ or $v$. Ghosh et al.\ allow fiscal adjustment to weaken as debt grows \id{L3,L3a}. Under a borrowing limit, a failed bond placement must trigger a stated alternative such as a tax change, spending cut, official facility or restructuring. Equation (1) silently assumes none is needed.
+
+\lead{What would overturn the interpretation?} Link both partners' payroll spells to predetermined loan schedules, liquid balances, exemption rules, benefits due and paid, recoveries and treasury settlements. The timing sequence is onset, household cash, collection, guarantee, next opening debt and future levy. Distinguish common employer shocks, local recessions, refinancing, selection into coverage and anticipation. Do not condition the total effect on arrears or refinancing realised after displacement.
+
+Within the two-earner regime, equal total lost worker-quarters imply that the difference in calls must equal $-hc\,\Delta\sum b_t$. Higher calls despite greater overlap would reject that joint mechanism. A second loss generating another payment would reject the one-loss cap directly. To test amplification, trace exposed and unexposed lenders' credit to otherwise comparable firms, subsequent payrolls and local tax receipts. Common demand shocks can mimic credit supply. Without credible variation in exposure, connected data and precision calculations, the feedback test remains prospective.
+
+\newpage
+\section{When a missed payment remains due}
+\noindent The original claim expires each quarter. This makes an unpaid instalment simultaneously a cash shortfall and a final loss. To separate the two, restore the pooled regime of Section 7, with an immediate levy on owners and no wage replacement. Change only the treatment of unpaid instalments, the tax base for the levy and the maturity of government debt. The promise $c$ is a scheduled payment. There is no new loan origination, collateral or interest on arrears.
+
+\lead{Two different public commitments.} UK mortgage guarantee rules require the lender to report a loss after the property is sold. For an eligible loss, the 2025 rules apply 95\% to the nonnegative part of the least of three quantities. These are net loss, the original loan-to-value share above 80\% times property value, and a loss calculated by substituting 80\% of that value for sale proceeds. Later recoveries go first towards allowed costs and a lender priority, then to reimburse the Treasury, with the remainder going to the lender \id{K1}. A first missed payment by itself cannot determine this payout.
+
+Under a US Federal Housing Administration partial claim, reimbursement to the servicer gives rise to a subordinate mortgage and a borrower obligation to HUD. The fact sheet describes no interest and payment deferred until sale or mortgage payoff \id{K2}. Cash leaves the public sector before final recovery is known. The examples motivate different ledgers. Neither country's eligibility rules, costs or recovery order appear in the simulations.
+
+\lead{Borrower ledger.} Let $A_t$ denote opening arrears, initially zero, and $\Lambda_t$ a final write-off. The parameter $\delta$ is a fraction of old debt left after attempted collection. Current service has priority. Only a surplus beyond that service and the exemption can retire past debt. With $[v]_+=\max(v,0)$,
+\begin{align}
+ q_t&=\min(c,[Yu_t-s]_+), & R_t&=\min(A_t,[s-Yu_t]_+),\nonumber\\
+ \Lambda_t&=\delta(A_t-R_t), & A_{t+1}&=A_t+q_t-R_t-\Lambda_t .\tag{5}
+\end{align}
+The borrower pays $P^*_t=c-q_t+R_t$ and consumes $Y(1-u_t)-P^*_t$. In particular $\delta=1$ still allows one attempt to recover a missed payment next quarter. Immediate expiry is a distinct control with $\Lambda_t=q_t$ and $R_t=A_t=0$.
+
+\lead{Settlement and advance.} A loss guarantee pays $H_t=h\Lambda_t$. Under an advance, the treasury pays $hq_t$ now and receives $hR_t$ later. It holds fraction $b=h$ of arrears, versus $b=0$ under settlement. Both regimes satisfy
+\[
+ H_t=h\Lambda_t+b(A_{t+1}-A_t),\qquad
+ P^*_t+H_t+(1-b)(A_{t+1}-A_t)+(1-h)\Lambda_t=c.
+\]
+Private cash receipts, growth of the privately held receivable and private losses reconcile to the promise. The household owes the whole receivable. A public advance changes who holds the claim. When $A$ runs off, the two programmes have the same undiscounted cash total for a given schedule. The borrowing needed in the meantime can differ.
+
+\newpage
+\section{Who finances the arrears?}
+\noindent The treasury sells bonds to the domestic owner group, which also holds the private claims. Let $x_t$ remain excess debt at face value. Deducting the public arrears asset gives $\tilde x_t=x_t-bA_t$. In the first exercise the owner levy is $k\tilde x_t$. This is a choice of fiscal rule. The net measure subtracts a risky asset at face value. Expected losses, liquidity and discounting matter to an economic valuation.
+
+\lead{Funding the principal.} Start with equal tranches of face $B/d$ maturing after one through $d$ quarters, all paying coupon $i$. Let $M_t$ be the face maturing at $t$. Each replacement sale of face $V_t$ is priced at par and pays $i+\eta x_{t+1}$ from the next opening for $d$ periods. All obligations are redeemed in full. Thus
+\[
+ M_t=\begin{cases} B/d,& t<d,\\ V_{t-d},& t\ge d,\end{cases}
+ \qquad V_t=M_t+x_{t+1}-x_t,\qquad
+ \Pi_t=\eta\!\sum_{j=\max(0,t-d)}^{t-1} x_{j+1}V_j .
+\]
+Interest is $i(B+x_t)+\Pi_t$. When $d=1$, $V_{t-1}=B+x_t$ for $t>0$ and the repricing clock in (1) returns. At longer terms the rates on existing bonds stay fixed until maturity. The sale rate depends on the stock after the sale, which is determined by current spending and already promised coupons. No intra-quarter fixed point is needed.
+
+\lead{Two cancellations.} Relative to Section 2, give owners $P_t^*+H_t$, coupon income and maturing principal, charge $k\tilde x_t$ and subtract $V_t$. Substitution again gives $C^w_t+C^o_t+G=1$. The second cancellation is less obvious. Subtracting the change in the public receivable from net issuance removes the advance itself, leaving the cost of carrying it,
+\begin{align}
+ x_{t+1}-x_t &= f u_t+H_t+i x_t+\Pi_t-k\tilde x_t,\nonumber\\
+ \tilde x_{t+1}&=(1+i-k)\tilde x_t+f u_t+h\Lambda_t+i b A_t+\Pi_t .\tag{6}
+\end{align}
+Write $\mathcal A=\sum A_t$, $\mathcal L=\sum\Lambda_t$, $\tilde X=\sum\tilde x_t$ and $\Pi=\sum\Pi_t$. With complete runoff, summation yields
+\begin{align}
+ (k-i)\tilde X&=fD/(1-\rho)+h\mathcal L+i b\mathcal A+\Pi,\nonumber\\
+ (k-i)X&=fD/(1-\rho)+h\mathcal L+k b\mathcal A+\Pi .\tag{7}
+\end{align}
+The difference between the sums is precisely $b\mathcal A$. At a finite cutoff the first line also subtracts closing net exposure. The second line has the same boundary term because $X_N-\tilde X_N=b\sum_{t<N}A_t$. Ignoring the asset while subtracting closing gross debt gives the wrong result.
+
+\lead{A small example.} Suppose a missed payment is 100 and a later collection is 30, with 70 finally written off. At $h=.8$, settlement pays 56. The advance pays 80 now and recovers 24 later. The lender ultimately loses 14 under either contract. Its interim cash position differs. A servicer with a binding liquidity limit may care about that difference.
+
+\newpage
+\section{Recovery can remove a timing difference}
+\noindent Keep the fixed rate, immediate owner levy, $h=.8$ and $c=.054Y$. At $D=.30$ the fast path misses .35671 of payments and the slow path .53433. Those totals alone tell us little about the public exposure. With $\delta=.10$ the two paths recover .04811 and .05228. Final losses are .30860 and .48205. With $\delta=0$ both eventually recover every missed payment.
+
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Mass & Write-off & $\Delta\mathcal A$ & Settlement $\Delta X$ & Advance $\Delta X$ & Advance $\Delta\tilde X$\\
+\midrule
+.10 & Immediate & 0 & 1.310 & 1.310 & 1.310\\
+    & .10 & .476 & 1.064 & 1.500 & 1.119\\
+    & 0 & 1.845 & 0 & 1.687 & .211\\
+\midrule
+.30 & Immediate & 0 & $-4.060$ & $-4.060$ & $-4.060$\\
+    & .10 & $-1.739$ & $-3.964$ & $-5.554$ & $-4.163$\\
+    & 0 & $-17.129$ & 0 & $-15.661$ & $-1.958$\\
+\bottomrule
+\end{tabular*}
+\tabend
+\minor{Four minus twenty quarters. Units are quarterly GDP times quarters. Settlement carries no public asset. Under expiry the two programmes coincide. With full recovery, (7) gives zero under settlement.}
+
+\noindent With complete recovery the severe advance paths carry arrears areas of 16.123 and 33.252. The difference multiplied by $.8$ accounts for 13.703 of the gap between gross and net comparisons. The remaining 1.958 is the debt response to interest on the advances. Worker consumption still reaches a lower minimum on the fast path, .34245 versus .40674. Changing who funds the missed payments leaves workers' collections unchanged in this regime.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.1cm},journal,
+ width=.48\linewidth,height=5.8cm,xmin=0,xmax=75,xtick={0,15,30,45,60,75},xlabel={Opening quarter $t$},
+ tick label style={font=\sffamily\scriptsize},legend style={font=\sffamily\scriptsize,draw=none,fill=none}]
+\nextgroupplot[title={Unpaid instalments},ymin=0,ymax=.25,ytick={0,.05,.1,.15,.2,.25},yticklabels={0,.05,.10,.15,.20,.25},legend pos=north east]
+\addplot[a] table[x=t,y=A4,col sep=comma]{arrears/plot.csv};
+\addlegendentry{Four}
+\addplot[b] table[x=t,y=A20,col sep=comma]{arrears/plot.csv};
+\addlegendentry{Twenty}
+\nextgroupplot[title={Public advance, twenty quarters},ymin=0,ymax=.50,ytick={0,.1,.2,.3,.4,.5},legend pos=north east]
+\addplot[blue,thick,no marks] table[x=t,y=x20,col sep=comma]{arrears/plot.csv};
+\addlegendentry{Gross}
+\addplot[sea,thick,dashed,no marks] table[x=t,y=z20,col sep=comma]{arrears/plot.csv};
+\addlegendentry{Net}
+\end{groupplot}
+\end{tikzpicture}
+\end{center}
+\minor{Figure 2. Synthetic opening stocks at fixed rates, $D=.30$ and $\delta=.10$. The gap between the public debt series equals 80\% of the twenty-quarter arrears stock. Both panels use quarterly GDP as the unit.}
+
+\newpage
+\section{Can the fiscal rule create the result?}
+\noindent Start with a borrower who eventually repays the entire advance. One treasury raises levies on all debt, including the borrowing that finances the advance. Another deducts the arrears asset before setting levies. They pay the creditor the same amount on the same date. The first collects taxes sooner. As recoveries arrive it can move below its baseline debt level.
+
+\lead{Proposition 3.} Let the levy be $k(x_t-\lambda bA_t)$, where $0\le\lambda\le1$, and keep the reported net stock $\tilde x_t=x_t-bA_t$. Use a fixed coupon and let $k>i$. Compare an advance to settlement on the \emph{same} displacement and collection path. Denote this difference by $D_a$, distinct from the comparison $\Delta$ between schedules. With complete runoff,
+\[
+ D_a X=\frac{k\lambda h}{k-i}\mathcal A,\qquad
+ D_a\tilde X=\frac{[i-k(1-\lambda)]h}{k-i}\mathcal A.
+ \tag{8}
+\]
+\textit{Proof.} Summing the gross debt changes makes the cash from new advances cancel recoveries plus final public losses. The levy adds $k\lambda b\mathcal A$ to the right side of the gross equation relative to gross-based collection. Both programmes have the same losses. Subtract $h\mathcal A$ to obtain the net result. \hfill$\square$
+
+For $\lambda=0$ the gross difference vanishes. At $\lambda=1-i/k=.875$ the net difference vanishes. Below this threshold, cumulative net debt can be smaller under the advance even when the discounted cost of its payments is higher. With $v=1/(1+i)$, summation by parts gives
+\[
+ D_a\sum_{t\ge0}v^t H_t
+ =h\sum_{t\ge0}v^t(A_{t+1}-A_t)=ih\sum_{t\ge0}v^t A_t .
+\]
+This compares payments net of recoveries before induced levies. It prices at a constant funding rate and makes no welfare comparison.
+
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Share deducted $\lambda$ & 0 & .50 & .875 & 1\\
+\midrule
+$\delta=.10$, gross $\Delta X$ & $-3.964$ & $-4.759$ & $-5.355$ & $-5.554$\\
+$\delta=.10$, net $\Delta\tilde X$ & $-2.574$ & $-3.368$ & $-3.964$ & $-4.163$\\
+$\delta=0$, gross $\Delta X$ & $0^*$ & $-7.830^*$ & $-13.703$ & $-15.661$\\
+$\delta=0$, net $\Delta\tilde X$ & $13.703^*$ & $5.873^*$ & $0$ & $-1.958$\\
+\bottomrule
+\end{tabular*}
+\tabend
+\minor{Four minus twenty quarters under advances at $D=.30$, $c=.054Y$. Stars require below-baseline debt and a rebate to owners. These signed cases are outside the initial nonnegative corridor.}
+
+\noindent This follow-up was designed after viewing Section 16. Eight of 40 histories require rebates. All keep total debt and private consumption positive. Prohibiting rebates or discarding the public claim on default would require a new law of motion. A positive starred result cannot establish a reversal under the initial restrictions.
+
+\newpage
+\section{Peak borrowing and peak debt}
+\noindent Return to $\lambda=1$, $D=.30$, $\delta=.10$, $c=.054Y$ and an advance. Let each new sale carry the premium $\eta x_{t+1}$ with $\eta=.004$. A shorter ramp creates more pressure to borrow at the beginning. The concentration of the cash need can raise the peak sale even when the payment cap lowers the peak stock and cumulative exposure.
+
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrrr@{}}
+\toprule
+Term $d$ & Ramp $n$ & Peak $x$ & Peak sale & Above $2/d$ & $\Pi$ & $X$\\
+\midrule
+1 & 4  & .3612 & 2.3612 & .3612 & .1580 & 17.863\\
+1 & 20 & .4772 & 2.4772 & .4772 & .2334 & 25.572\\
+4 & 4  & .3575 & .5963  & .0963 & .1578 & 17.855\\
+4 & 20 & .4724 & .6199  & .1199 & .2330 & 25.558\\
+20 & 4 & .3429 & .1331  & .0331 & .1549 & 17.775\\
+20 & 20& .4515 & .1243  & .0243 & .2288 & 25.439\\
+\bottomrule
+\end{tabular*}
+\tabend
+\minor{Maturities and separation ramps in quarters. Gross sales include principal rollover and exclude coupon income to the buyer. $\Pi$ sums coupon costs above the floor, in units of quarterly GDP. The last column sums opening debt gaps in quarterly GDP times quarters.}
+
+\noindent At one quarter the entire portfolio rolls each period and the ranking of peak placements must follow peak debt. At twenty quarters, the fast path's largest sale occurs at $t=3$, before any new bond matures. The slow path's peak occurs at $t=21$, when one early sale comes due. A lower peak stock fails to guarantee an easier largest placement. The owners absorb every sale by assumption. No demand curve identifies the price at which these volumes could be placed.
+
+\lead{Where the observation window ends.} Now set $\eta=0$. The same advance experiment gives the following results after 80 quarters measured from a common start. An entry into nonemployment during the last quarter changes closing debt, yet it adds no opening debt during the observed window.
+
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Ramp $n$ & 2 & 4 & 8 & 20 & 40 & 80\\
+\midrule
+Opening sum $X_{80}$ & 11.600 & 12.322 & 13.474 & 16.992 & 16.513 & 7.841\\
+Peak opening $x$ & .317 & .333 & .359 & .432 & .383 & .168\\
+Closing $x$ & .033 & .036 & .042 & .067 & .104 & .169\\
+Closing arrears & 0 & 0 & 0 & 0 & 0 & .045\\
+\bottomrule
+\end{tabular*}
+\tabend
+
+\noindent Aligning the ends of the ramps instead leaves only four active quarters for the fast case. The four- and twenty-quarter sums then become .158 and 3.132. With common centres they are 9.379 and 13.343. The observation boundary changes what has been collected and which obligations are still outstanding. The complete-response gap of $-5.554$ is unchanged. All three alignments and all six durations are in \texttt{arrears/calendar.csv}.
+
+\newpage
+\section{From the cash deficit to a financing plan}
+\noindent Gross sales equal net issuance plus principal due in the model. A debt office must also reconcile cash balances, savings products, previous purchases and changes to the funding remit. Two official tables make the distinction observable. Their years, currencies and institutional perimeters differ. Each calculation stays within one table.
+
+\lead{United Kingdom.} HM Treasury's Budget 2026 reports three plans for 2026--27 \id{U1}. Start with the central government net cash requirement excluding NRAM, Bradford \& Bingley and Network Rail. Add gilt and sovereign sukuk redemptions, funding of prior-year secondary-market purchases and the signed adjustment carried forward. Subtract National Savings \& Investments net financing, its green savings bonds and other financing from the gross requirement to obtain the Debt Management Office remit.
+
+\tabstart
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Selected planned flows, \pounds{} billion & March & April & October\\
+\midrule
+Cash requirement & 137.2 & 137.2 & 144.1\\
+Gilt redemptions & 140.7 & 140.2 & 140.2\\
+Gross financing requirement & 273.4 & 268.0 & 274.8\\
+Debt Management Office remit & 257.1 & 251.2 & 258.6\\
+Gilt sales & 252.1 & 246.2 & 250.6\\
+Net Treasury bill financing & 5.0 & 5.0 & 8.0\\
+\bottomrule
+\end{tabular*}
+\tabend
+\minor{Source \id{U1}, Table A.1. All columns describe financing plans for the same year.}
+
+\noindent Between April and October the remit rose by \pounds7.4 billion. Gilt sales rose by \pounds4.4 billion and net bill financing by \pounds3.0 billion. Even the term \emph{redemption} requires a convention. For reopened index-linked gilts, the debt report allocates some inflation uplift to principal and some to the cash requirement according to when it accrues \id{U2}. Counting the full uplift in both would overstate financing needs.
+
+\lead{South Africa.} In the February 2026 Budget Review \id{S1}, the estimated 2025/26 national government borrowing requirement fell from R588.249 billion in the budget to R563.430 billion in the revision. Domestic long-term financing rose by R42.600 billion. Short-term and foreign financing rose by R2.421 and R11.698 billion. Planned use of cash and other balances fell by R81.538 billion. These four changes sum to $-24.819$ billion rand. A smaller overall requirement can coincide with larger borrowing in each instrument category.
+
+For 2026/27 the same table projects R380.003 billion. The main budget deficit of R301.250 billion plus redemptions of R134.753 billion is reduced by a net R56 billion settlement from the Gold and Foreign Exchange Contingency Reserve Account. This is a distinct financing item. The model has no equivalent buffer.
+
+\lead{What survives the comparison.} Both plans require a sources-and-uses account. Their labels differ. The South African table enters a deficit as a negative balance and a draw on cash as positive finance. The UK remit already nets out specified channels. Treating both as the change in debt would lose the principal coming due and the distinction between cash and securities.
+
+\newpage
+\section{Which part of the debt is exposed?}
+\noindent A maturity schedule gives no complete account of which coupons can change. One way to see the missing information is to ask how much of the debt stock is both floating-rate and associated with payments beyond the next year.
+
+\lead{Brazil.} At end-2025 the National Treasury classified 48.3\% of federal public debt as floating-rate. Its twelve-month indicator was 17.5\% \id{B1}. The methodology \id{B2} defines the latter using the present value of interest and principal payments in the coming twelve months divided by the stock. It discounts by the instrument's average internal rate of return. A long bond can contribute to both time intervals through coupons.
+
+Let $F$ be the share of stock value assigned to the floating-rate category and $J$ the share attached to cash flows within twelve months. Split each instrument's stock contribution by its discounted flows and keep the rate classification attached to each part. For nonnegative contributions on that common stock, the share $Q$ in the floating category beyond twelve months satisfies
+\[
+ \max(0,F-J)\le Q\le\min(F,1-J).
+\]
+The lower endpoint puts as much of the short window as possible in the floating category. The upper endpoint puts as little there as possible. Both allocations are attainable using the two margins alone. Additional contract restrictions could narrow the interval.
+
+\statement{What the two margins imply}{At reported precision, between 30.8\% and 48.3\% of stock value sits in the floating category beyond the twelve-month window. Allowing each margin to move by .05 percentage points gives a conservative interval of 30.70--48.35\%.}
+
+\noindent The calculation measures discounted payment weights. It counts neither individual bonds nor reset events. The two shares do not identify the next interest-setting date or the sensitivity of public cash costs to a rate change. The experiment in Section 18 omits floating coupons, inflation-linked principal, currency exposure and cash management. Giving every obligation the same maturity would be inadequate for this portfolio.
+
+\lead{Two other quantities to keep separate.} For standardised guarantees Eurostat distinguishes the stock covered, which is contingent, from the provision for expected calls, which is a liability \id{M2}. The cash payment $H_t$ in this study measures neither quantity. A payment to acquire a borrower claim also needs a separate asset entry. Measuring its expected loss requires collection prospects and the timing of receipt.
+
+Access can change repayment itself. Kim et al.\ use differences across US mortgage servicers in pandemic forbearance \id{K3}. Easier access increased missed mortgage payments while reducing delinquencies outside forbearance. Servicer capacity, borrower selection and the pandemic setting limit transfer to a different shock. In (5), changing only the public payer cannot affect the borrower. If access or behaviour changes, both $\mathcal A$ and $\mathcal L$ must be re-estimated before applying (8).
+
+\newpage
+\section{What can travel between studies?}
+\noindent A wage decline need not mean unemployment. A household missing a payment can later cure it. A guarantee can create a public claim. Each transition needs evidence before a result from one study can enter another.
+
+\lead{Employment and entry.} The inflow $d_t$ counts people separating for the first time, divided by the initially employed population. A hiring shortfall can also reduce the stock employed. It changes who ever earns a first wage, who has an employment record and who already owes an instalment. A hiring series by age alone cannot set $D$. A linked worker panel would need starts, separations, hours, re-entry, wage paths and previous programme eligibility. Replace geometric survival by a cohort schedule if hazards vary with duration.
+
+\lead{Income and ownership.} WP04's household purchasing-power calculation can receive dated net cash after collections, owner income after levies, bond receipts, purchases of new claims and a household-specific price index. A rise in portfolio value requires a sale, dividend or borrowing to support current spending. Match households' earnings, ownership and contractual liabilities to avoid giving every displaced worker the mean dividend. A set of marginal asset shares cannot identify the collection unit or spousal onset ranks.
+
+\lead{Trade and tax bases.} The service-export calculation in WP05 can supply a change in foreign receipts and imported inputs under a given price and quantity scenario. To turn that into $f u_t$ requires the domestic wage bill, profits taxable in the jurisdiction, loss offsets, exchange rates and tax payment dates. A replacement of an old foreign service by a new one enters through the change in net payments. Charging the new import cost again against a profit measure already net of imports would overstate the fiscal loss. Net foreign borrowing also breaks the domestic owner cancellation.
+
+\lead{Access and services.} The companion WP06 coverage study distinguishes potential reach from timely payment. For a beneficiary $j$, use the amount paid at $t$ in worker cash and in the treasury outflow. Record any accrued unpaid entitlement separately. A regional coverage fraction cannot identify the intersection of recipients, borrowers and those actually displaced. The childcare allocation in WP08 requires separate entries for a facility contract, any fee waiver and screened cash. A new place belongs in a service account. Only cash or actual fees saved can fund an instalment, and the same saving cannot also be credited as a transfer.
+
+\lead{A practical test.} Reconcile originator, servicer and treasury records by a shared claim identifier. Match the missed amount to later repayments, write-offs and recoveries. Separately link gross sovereign sales to scheduled principal, tax remittances, buffer changes and guarantee settlements. An unexplained cash discrepancy points to measurement error or a missing source or use of funds. Even a perfect match cannot identify the causal effect of AI without a defensible counterfactual for jobs, prices, credit and policy.
+
+\newpage
+\section{What has been verified?}
+
+The original design spans $3\times2\times5\times2\times2\times2=240$ pairs. All twenty-quarter contrasts were positive for common starts. Lifetime exposure increased in 156, was unchanged within $10^{-9}$ in 64 and fell in 20. These are counts under chosen assumptions, without probability weights. No path failed the consumption, debt corridor or tail checks. Over 4,000 iterations per path the maximum accounting residual was below $5\times10^{-16}$, the sum identity error below $10^{-15}$ and the evaluated analytical tail bound below $2\times10^{-45}$. The long horizon verifies convergence, with no calendar forecast.
+
+A separate internal AI review reconstructed gross budgets in 55-digit decimal arithmetic and matched 14 paths across five columns within $10^{-12}$. It identified the finite boundary, the variable effect of a benefit delay and the individual collection counterexample. The two-earner exercise was designed after that review and before its own calculation. Its 108 comparisons verify (3) against quarterly budgets. The integer certificate checks (and does not estimate) the common-rank bound. The source arithmetic and (4) are exploratory additions. No human review or linked microdata replication has taken place.
+
+\lead{Arrears and maturity grid.} Cross three masses, two claim sizes, immediate expiry or $\delta=0,.025,.10,.25,1$, two settlement labels, two premium slopes and $d=1,4,20$. For each combination use $n=2,4,8,20,40,80$. Across the 432 four-minus-twenty comparisons, gross exposure rises in 348, is unchanged in 18 and falls in 66. In 22 of the latter it coexists with a larger maximum sale. These counts were calculated after observing the paths. They include duplicate controls such as the two labels under expiry. Grid density carries no frequency information.
+
+Every opening vintage pays once per period. Total premiums paid plus the remaining promised premiums at the cutoff equal $d$ times the sum of the premium rates multiplied by each new principal. All 2,592 histories passed the period identities and positivity checks. The largest period and cumulative discrepancies were below $2\times10^{-14}$ and $5\times10^{-13}$. A separate 55-digit calculation rebuilt cash, gross debt and the queue of outstanding bonds on twelve paths. Twenty-four immediate-expiry histories matched the original engine under identical terms. Section 17 uses a separate signed calculation.
+
+\lead{A certificate for the unobserved tail.} At $T=1600$, $A_T=0$ and $Yu_T<s$. No new misses occur. Let $\alpha=.99$ and $L=\max_{0\le j<d}x_{T-j}+100fu_T$. For every path we check
+\[
+ .965+\eta(2+L)\alpha^{-(d-1)}+.01\le\alpha .
+\]
+Assume $x_{T+j}\le L\alpha^j$ through date $t=T+j$, including the preceding $d-1$ observations. The premium is at most $\eta(2+L)L\alpha^{j-d+1}$ because the nonnegative principal weights sum to $2+x_t$. The tax loss is at most $.01L\alpha^j$. Equation (6) proves the induction step. Each renewal can reduce a tranche by at most $.035x_t$. The smallest tranche at $T$ exceeds $.035L/(1-\alpha)$, so renewal stays positive. The bound $L/(1-\alpha)$ on the omitted stock sum is below $3\times10^{-15}$ on every path. This bound concerns truncation, leaving arithmetic precision as a separate check.
+
+\lead{Source arithmetic.} Five of 24 financing identities miss exact equality at reported precision, by \pounds0.1 billion or R1 million. A subsequent check assigns offsets no larger than .49 of a displayed unit. It obtains simultaneous exact equality including reused subtotals, with a printed dash held at zero. The archived solutions establish rounding compatibility. They cannot reveal the underlying unrounded figures.
+
+\newpage
+\section{Sources and reproduction}
+\noindent The \src{\gitroot/tree/main/studies/wp06-fiscal/balances}{study directory} contains the designs, code and data. Run \texttt{python3 -B replicate.py} to reconstruct the calculations offline. Exact locators, source terms, search dates and exclusions accompany the manuscript. The searches on 14--15 December 2026 were targeted.
+
+{\small
+\lead{Official data and institutions.}
+
+\id{D1--D3} BIS, WS\_DSR, \src{https://data.bis.org/topics/DSR/BIS\%2CWS_DSR\%2C1.0/Q.DE.H?view=observations}{Q.DE.H} and \src{https://data.bis.org/topics/DSR/BIS\%2CWS_DSR\%2C1.0/Q.AU.H?view=observations}{Q.AU.H}, 31 March 2026 rows and \src{https://www.bis.org/pages/statistics/dsr-documentation.pdf}{data documentation}, 1 June 2023, pp.\ 1--2. \id{D4} OECD, \src{https://doi.org/10.1787/3a5169ef-en}{Taxing Wages 2026}, Table 1.2.
+
+\id{D5--D6} US Bureau of Labor Statistics, \src{https://www.bls.gov/news.release/archives/famee_04232026.pdf}{Employment Characteristics of Families, 2025}, Tables 2--3, and \src{https://www.bls.gov/cps/cpsaat56.htm}{CPS annual averages, Table 56}. \id{I1} Bundesagentur f\"ur Arbeit, \src{https://www.arbeitsagentur.de/api/download/datei/merkblatt-fuer-arbeitslose_ba036520.pdf}{Merkblatt 1}, 2026, Section 9. \id{I2} Services Australia, \src{https://www.servicesaustralia.gov.au/income-test-for-jobseeker-payment?context=51411}{JobSeeker income test}, 29 October 2026.
+
+\lead{Research and stress exercises.}
+
+\id{L1,L1a} Hsu, Matsa and Melzer (2018), \src{https://doi.org/10.1257/aer.20140989}{Unemployment Insurance as a Housing Market Stabilizer}, AER 108, 49--81, \src{https://websites.umich.edu/~jwhsu/AER-2014-0989_Online_appendix.pdf}{online appendix}, A13.
+
+\id{L2,L2a} Acharya, Drechsler and Schnabl (2014), \src{https://doi.org/10.1111/jofi.12206}{A Pyrrhic Victory? Bank Bailouts and Sovereign Credit Risk}, Journal of Finance 69, 2689--2739. Table II uses the \src{https://pages.stern.nyu.edu/~pschnabl/research/ADS_Dec2013.pdf}{author manuscript}.
+
+\id{L3,L3a} Ghosh et al.\ (2013), \src{https://doi.org/10.1111/ecoj.12010}{Fiscal Fatigue, Fiscal Space and Debt Sustainability in Advanced Economies}, Economic Journal 123, F4--F30. Also \src{https://www.imf.org/external/np/res/seminars/2010/arc/pdf/agjkemjomq.pdf}{2010 conference draft}, Table 1.
+
+\id{L4,L4a} Andersen et al.\ (2023), \src{https://doi.org/10.1257/app.20210206}{How Do Households Respond to Job Loss?}, AEJ Applied Economics 15, 1--29 and online appendix A2. \id{L5} Ganong and Noel (2020), \src{https://doi.org/10.1257/aer.20181243}{Liquidity versus Wealth in Household Debt Obligations}, AER 110, 3100--3138.
+
+\id{L6} Bank of England, \src{https://www.bankofengland.co.uk/financial-stability-report/2025/december-2025}{Financial Stability Report}, December 2025, Section 5. \id{L7} Baptista et al., \src{https://www.ecb.europa.eu/press/economic-bulletin/articles/2025/html/ecb.ebart202504_01~b621c01098.en.html}{The transmission of monetary policy}, ECB Economic Bulletin 4/2025, Section 2.
+
+\lead{Financing and arrears.}
+
+\id{U1--U2} HM Treasury, \src{https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html}{Budget 2026}, 28 October, Table A.1, and \src{https://www.gov.uk/government/publications/debt-management-report-2026-27/debt-management-report-2026-27}{Debt Management Report 2026--27}, Table 3.A, note 3. \id{S1} South African National Treasury, \src{https://www.treasury.gov.za/documents/National\%20Budget/2026/review/FullBR.pdf}{Budget Review 2026}, 25 February, Table 7.2, p.\ 70.
+
+\id{B1--B2} Brazil, Secretaria do Tesouro Nacional, \src{https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/53715_2522283/RAD_2026.pdf}{Relat\'orio Anual da D\'ivida 2025}, Table 4, p.\ 17 and \src{https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/42075_2161443/Nota_Metodologica__nova_portugues_.pdf}{Nota Metodol\'ogica n.\ 1}, December 2023, Sections 2.1--2.4.
+
+\id{K1} HM Treasury, \src{https://www.gov.uk/government/publications/2025-mortgage-guarantee-scheme/2025-mortgage-guarantee-scheme-rules-accessible}{2025 Mortgage Guarantee Scheme Rules}, definitions and rules 11--14. \id{K2} US HUD, \src{https://answers.hud.gov/FHA/sfc/servlet.shepherd/version/renditionDownload?operationContext=CHATTER\&rendition=pdf\&versionId=068SJ00001ISrBc}{Servicing Fact Sheet on Partial Claims}, first question. \id{K3} Kim, Lee, Scharlemann and Vickery (2024), \src{https://doi.org/10.1016/j.jfineco.2024.103873}{Intermediation Frictions in Debt Relief}, Journal of Financial Economics, 103873. See also \src{https://www.newyorkfed.org/research/staff_reports/sr1035.html}{New York Fed Staff Report 1035}.
+
+\id{M1} IMF and World Bank, \src{https://www.imf.org/external/np/pp/eng/2014/040114.pdf}{Revised Guidelines for Public Debt Management}, 2014, Box 1. \id{M2} Eurostat, \src{https://ec.europa.eu/eurostat/statistics-explained/SEPDF/cache/94125.pdf?v=9596163819940009}{Contingent liabilities and non-performing loans}, January 2026 data extraction, definitions of guarantees.
+}
+\minor{BIS statistics are cited for scale. OECD tax components are from OECD (2026), CC BY 4.0. UK public sector information is used under the Open Government Licence v3.0. No official endorsement is implied.}
+\end{document}

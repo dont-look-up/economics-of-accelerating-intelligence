@@ -1,0 +1,16 @@
+.10 private base pool delta4,delta20,deltaLife,fastCalls,slowCalls 0.0109247700 0.1982370722 0.0000000000 0.0000000000 0.0000000000
+.10 both base pool delta4,delta20,deltaLife,fastCalls,slowCalls 0.0651198338 1.3555665603 0.8085851420 0.0283004800 0.0000000000
+.10 late base pool delta4,delta20,deltaLife,fastCalls,slowCalls 0.0612099300 1.4472355298 0.9992643027 0.0349742506 0.0000000000
+.30 both base pool delta4,delta20,deltaLife,fastCalls,slowCalls 0.2396639700 4.2203763067 0.5914724233 0.1748956544 0.1541941196
+.30 late base pool delta4,delta20,deltaLife,fastCalls,slowCalls 0.1971889740 3.9737829253 0.0770549474 0.1609883830 0.1582914598
+.30 guarantee stress pool delta4,delta20,deltaLife,fastCalls,slowCalls 0.1326108103 1.3897636269 -6.8197159407 0.3554679982 0.5282031375
+direct20 fast minus slow 0.026759674628
+boundary20 fast minus slow 0.010763943298
+direct4000 fast minus slow -0.184132330399
+boundary4000 fast minus slow 0.000000000000
+worker_floor fast minus slow -0.059003958316
+offset 8 delta20 -1.2318871974
+offset 16 delta20 -2.8631496206
+.30 guarantee base pool delta4,delta20,deltaLife,fastCalls,slowCalls 0.1292056740 1.1222922176 -4.0597933588 0.2853673432 0.4274601107
+.30 guarantee base individual delta4,delta20,deltaLife,fastCalls,slowCalls 0.0433931864 0.7873976510 0.0000000000 0.0388800000 0.0388800000
+14 rows compared with source table

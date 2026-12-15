@@ -1,0 +1,18 @@
+quantity,value,unit
+tax_wedge_de,49.3,percent of labour cost
+claim_scale_de,0.054,fraction for stress design only
+tax_wedge_au,27.9,percent of labour cost
+claim_scale_au,0.157,fraction for stress design only
+unclassified_2024,432,thousand families
+identified_inactive_2024,107,thousand families
+both_unemployed_upper_2024,325,thousand families
+upper_share_2024,19.79293544457978075517661389,percent of families with an unemployed spouse
+rounded_upper_share_2024,19.90867579908675799086757991,percent allowing half-thousand rounding per cell
+unclassified_2025,479,thousand families
+identified_inactive_2025,114,thousand families
+both_unemployed_upper_2025,365,thousand families
+upper_share_2025,20.49410443571027512633352049,percent of families with an unemployed spouse
+rounded_upper_share_2025,20.60061745719898961549256245,percent allowing half-thousand rounding per cell
+population_mismatch_2025,7661,thousand persons
+dk_net_loss,2.36,months of ex ante disposable income
+us_payment,-0.3800,percentage points per 1 percent reduction

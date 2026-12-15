@@ -1,0 +1,37 @@
+id,source,period,variable,value,se,unit
+dsr_de,D1,2026Q1,sector debt service ratio,5.400,,percent of sector income
+dsr_au,D2,2026Q1,sector debt service ratio,15.700,,percent of sector income
+tax_de,D4,2025,income tax,14.2,,percent of labour cost
+employee_de,D4,2025,employee contributions,17.8,,percent of labour cost
+employer_de,D4,2025,employer contributions including payroll taxes if applicable,17.3,,percent of labour cost
+wedge_de,D4,2025,total tax wedge,49.3,,percent of labour cost
+tax_au,D4,2025,income tax,22.2,,percent of labour cost
+employee_au,D4,2025,employee contributions,0.0,,percent of labour cost
+employer_au,D4,2025,employer contributions including payroll taxes if applicable,5.7,,percent of labour cost
+wedge_au,D4,2025,total tax wedge,27.9,,percent of labour cost
+u24,D5,2024,at least one spouse unemployed,1642,,thousand families
+e24,D5,2024,of which one spouse employed,1210,,thousand families
+w24,D5,2024,opposite-sex wife unemployed husband employed or outside labor force,744,,thousand families
+a24,D5,2024,of which husband employed,637,,thousand families
+u25,D5,2025,at least one spouse unemployed,1781,,thousand families
+e25,D5,2025,of which one spouse employed,1302,,thousand families
+w25,D5,2025,opposite-sex wife unemployed husband employed or outside labor force,794,,thousand families
+a25,D5,2025,of which husband employed,680,,thousand families
+couples,D5,2025,married-couple families,62640,,thousand families
+persons,D6,2025,married spouse present civilian noninstitutional population,132941,,thousand persons
+unemployed,D6,2025,married spouse present unemployed,2025,,thousand persons
+dk_wage,L4a,-5 to +24,main earner wage change,-6.92,0.14,months of ex ante disposable income
+dk_transfers,L4a,-5 to +24,government transfer change,4.56,0.08,months of ex ante disposable income
+dk_loss,L4a,-5 to +24,net loss,2.36,0.14,months of ex ante disposable income
+dk_spouse,L4a,-5 to +24,spousal wage change,6.6,2.9,percent of net loss
+dk_spending,L4a,-5 to +24,spending change,-30.3,6.5,percent of net loss
+dk_saving,L4a,-5 to +24,liquid net saving change,-49.2,12.0,percent of net loss
+us_payment,L5,24 months,effect of extra one percent payment reduction on default,-0.0038,0.0008,probability
+us_ui,L1a,2009,foreclosure transition regression column 4,-0.87,13.52,basis points per 1000 US dollars of maximum extended benefits
+us_ui_n,L1a,2009,observations column 4,51,,aggregates
+eu_cds,L2a,2010-03,bank distress slope column 4,0.941,0.299,log CDS per log CDS
+eu_n,L2a,2010-03,observations column 4,15,,countries
+uk_mortgage,L6,2025 stress,UK mortgages projected impairment,12.3,,GBP billion over five years
+uk_rate,L6,2025 stress,UK mortgages projected impairment rate,1.0,,percent of average gross balance
+arm_low,L7,2025-02,adjustable rate share lowest quintile,32,,percent
+arm_high,L7,2025-02,adjustable rate share highest quintile,17,,percent

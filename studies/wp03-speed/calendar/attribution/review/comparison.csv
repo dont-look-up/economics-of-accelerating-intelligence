@@ -1,0 +1,8 @@
+file,rows,fields_checked,decimal_fields,max_abs_difference
+kernel,60,180,0,0
+curve,310,930,618,2E-12
+channels,502,9036,7530,1E-12
+masks,502,9036,8032,1E-12
+summary,20,240,80,4.627659574468085106E-13
+reference,251,2008,502,1E-12
+all,1645,21430,16762,2E-12

@@ -1,0 +1,9 @@
+comparison,sample,n,top_index_change,top_origin_change,sum_origin_change,block_origin_change,any_sign_change,largest_shift,where,block_max_shift
+reference_first_E,all,251,3,3,3,3,2,0.025395192050,2006-12,0.012731840251
+reference_first_E,material,188,1,1,2,2,2,0.025395192050,2006-12,0.012731840251
+reference_first_stay,all,251,8,7,2,3,10,0.012312418059,2005-05,0.012731840251
+reference_first_stay,material,188,5,4,2,2,10,0.012312418059,2005-05,0.012731840251
+factorisation_full,all,251,89,44,0,0,239,0.828086579186,2006-12,0.000000000000
+factorisation_full,material,188,45,15,0,0,178,0.828086579186,2006-12,0.000000000000
+factorisation_pre08,all,251,88,38,1,0,241,0.809119557108,2006-12,0.000000000000
+factorisation_pre08,material,188,45,12,0,0,180,0.809119557108,2006-12,0.000000000000

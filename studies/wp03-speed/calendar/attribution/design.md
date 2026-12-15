@@ -1,0 +1,16 @@
+# C6 · What gives the historical comparison its sign?
+
+15 December 2026 UTC. Within WP03-C, C6 denotes this exploratory mechanism appendix. It is unrelated to the WP06 chapter. We know the first-order timing results, the October 2004 minimum and December 2006 maximum, and that exits to nonparticipation matter. No attribution below has yet been computed. All historical starts and inclusion rules in the [original design](../design.md) stay fixed. The new purpose is to explain the first-order comparison, even though a survey test challenges it.
+
+## Question
+
+In the centered 12 versus 60 comparison with 60 observations per cohort, how much of the signed difference in waiting time can be associated algebraically with calendar movement in each of four conditional rates? At each date for each live origin U and N separate the next-E probability and the probability of U conditional on no E. These four varying inputs are mutually sufficient. No E-origin movement can change the first wait. Neither displaced-worker behavior nor a causal effect of a recession is inferred.
+
+## Two exact decompositions
+
+1. Write the signed schedule weights $a_i$ for 60 consecutive origins starting at zero. They sum to zero and have zero first moment. Show that the fast-minus-slow mean wait is a negative weighted sum of interior second differences of the 60 cohort-specific expected waits, with known weights derived from the schedules. Confirm the coefficient with quadratic, linear and arbitrary impulse examples. This is a timing identity distinct from a curvature assumption on an aggregate matching rule.
+2. The reference is the observed calendar pooled over all 369 months by origin counts, the same as the constant comparison. Toggle each of the four complete probability series separately between the reference and the original dated values, preserving both row totals. Compute all 16 set functions. Average the marginal contributions over every order (Shapley value). Also retain the ranges across orders to expose dependence on the other channels. The four terms must sum to the first-order gap for every start. Repeat with a fixed reference pooled from 1995 through 2007 inclusive. Each original series must reproduce the original waits at full inclusion and eliminate timing gaps at zero inclusion.
+
+## Reporting and checks
+
+Give largest absolute channel, number of starts matching the overall sign, and mean absolute contribution by channel. Report by start the full order bounds and terms, including a version using only U-to-E variation. Counts include ties under the original tolerance $10^{-10}$. Check changes under the alternative reference and in the 0.1-month materiality subset defined by the **original gap**. In the two known extreme starts report the four contributions and show the sequence of cohort waits. No pre-specified test of significance is meaningful for these deterministic counterfactuals on a single revised calendar. Report all channels. Stop at maximum absolute reconstruction error above $10^{-9}$ month, failure of monotonic survival or invalid probabilities. Verify by factorial and subset formulas and against the source tables. This decomposition does not identify primitive shocks and is specific to the selected conditional factors and reference periods.

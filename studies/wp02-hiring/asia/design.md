@@ -1,6 +1,6 @@
 # WP02-A · Work after school in Korea and Japan
 
-Frozen at 2026-12-15 03:56:33 UTC, after source screening and reading selected published results, before calculating new contrasts. This content lock does not establish blinding. We saw, among other results, the Korean summary on work experience and average waits and rows of the Japanese information and communications table. This is an exploratory analysis of public aggregates.
+Frozen on 2026-12-15, after source screening and reading selected published results, before calculating new contrasts. This content lock does not establish blinding. We saw, among other results, the Korean summary on work experience and average waits and rows of the Japanese information and communications table. This is an exploratory analysis of public aggregates.
 
 ## Target and scope
 

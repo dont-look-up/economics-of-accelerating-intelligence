@@ -1,0 +1,355 @@
+\documentclass[11pt,a4paper]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\captionsetup{hypcap=false}
+\ifdefined\pdfcompresslevel\pdfcompresslevel=9\pdfobjcompresslevel=3\fi
+\linespread{1.06}
+\setlength{\parskip}{2.5pt plus .4pt}
+\renewcommand{\arraystretch}{1.13}
+\pgfplotsset{every axis legend/.append style={/tikz/every even column/.append style={column sep=7pt}}}
+\hypersetup{pdftitle={Before and after a first job},
+  pdfsubject={WP02-A. Youth employment in South Korea and insured graduate starts in Japan}}
+\renewcommand{\draftdate}{15 December 2026}
+\paperhead{WP02 \enspace / \enspace A}{Before and after a first job}
+\newcommand{\tbl}[1]{\par\smallskip\noindent{\sffamily\bfseries\small\color{ink}#1}\par\smallskip}
+\newcommand{\auditurl}{\gitroot/tree/main/studies/wp02-hiring/asia}
+\newcommand{\eapsurl}{https://mods.go.kr/boardDownload.es?bid=210&list_no=446080&seq=3}
+\newcommand{\japanurl}{https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000137940.html}
+\makeatletter
+\let\getrows\@@input
+\makeatother
+\begin{document}
+\opening{WP02-A \quad / \quad LABOUR}{Before and after a first job}{Youth employment in South Korea and graduate hiring in Japan}{Research draft 0.2\quad / \quad\draftdate}
+
+\noindent A shorter average wait for a first job can conceal a rise in the share of young people who have never held one. A measure of completed waits leaves out those whose waits have yet to end.
+
+\section*{A shorter wait for whom?}
+In South Korea the reported mean time to a first wage job slipped from 11.3 to 11.2 months between May 2025 and May 2026. Among those whose first job was wage work, the share starting before six months rose 0.80 percentage points. Among all school leavers aged 15--29, the share already reporting the same history \emph{fell} 0.31 points. Neither statistic measures the chance that a newly departing class will find work in six months.
+
+\tbl{Figure 1 \quad Same reported starts, different denominators}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.98\linewidth,height=4.95cm,ybar=2pt,bar width=12pt,
+  xtick={1,2,3,4,5},xticklabels={3,6,12,24,36},xmin=.5,xmax=5.5,
+  ymin=-1.6,ymax=1.45,ytick={-1.5,-1,-.5,0,.5,1},
+  legend style={at={(.5,1.02)},anchor=south,legend columns=2},
+  xlabel={First wage job began in fewer than this many months},ylabel={Change in points}]
+\addplot[fill=sea,draw=sea] table[x expr=\coordindex+1,y=given,col sep=comma]{checks/wait_plot.csv};
+\addplot[fill=coral,draw=coral] table[x expr=\coordindex+1,y=all,col sep=comma]{checks/wait_plot.csv};
+\legend{Among wage-first leavers,Among all leavers}
+\draw[ink,thin] (axis cs:.5,0) -- (axis cs:5.5,0);
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\minor{May 2025 to May 2026, K26. Histories observed by interview. The five cutoffs overlap.}
+
+From 2022 to 2026 the share without any post-school work rose 2.93 points, more than the rise in nonemployment. Changes in three broad age weights alone cannot explain it. The count waiting at least a year could have risen or fallen.
+
+Japan lets us look \emph{after} a start. Its information and communications industry added insured graduate starters faster than the rest between the 2022 and 2024 intakes. The advantage persisted to the following March. Both gains fell short of 2015--19 relative trends. Neither national comparison identifies an effect of AI.
+
+\minor{\statusline}
+\newpage
+\section{Three Korean measures of employment}
+
+A first-job bottleneck would matter for technological adjustment even if employment of established workers stayed high. Fewer starts in training-intensive roles today could reduce the later supply of experienced workers. The first obstacle to testing this mechanism is that a worker count mixes recruitment with continued work, exits from jobs, demographic change and entry into or exit from coverage.
+
+\subsection{Where the administrative decline appears}
+
+Han and Oh (B25) report 211,000 fewer young employees in Korean workplace pension records from July 2022 to July 2025. Of that net decrease, 208,000 were in the two higher quartiles of industry exposure, using Felten occupational scores. Oh and Oh (B26) report a decline of 285,000 between June 2022 and June 2026, of which 268,000 were in more exposed industries. Their figure 1 uses Eloundou exposure. Their automation and augmentation comparisons use a separate index.
+
+The latter ratio, about 94\%, allocates a net change across industries. It can exceed 100\% if the remaining industries expand. It gives neither an individual's risk nor a fraction caused by automation. Subtracting the two Bank headlines would also change the comparison months and industry classification. We have no matched employer exposures or common denominator linking either study to school-leaver histories.
+
+\tbl{Table 1 \quad A second administrative frame, June employment insurance}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule June &2022 &2023 &2024 &2025 &2026\\
+\midrule
+All ages, thousands &14,808 &15,183 &15,409 &15,590 &15,855\\
+Aged 29 or below, annual change & Rise &$-24$ &$-99$ & Fall &$-63$\\
+\bottomrule
+\end{tabular*}
+\minor{Ministry briefings I22--I26, month-end regular subscribers. Changes in thousands since the preceding June. I23 uses a later ministry table. The two words indicate verified direction where a magnitude was recovered only from press reports.}
+
+The ministry dates the run of year-on-year declines to September 2022, before the public release of ChatGPT. Such a comparison spans a year and cannot date the underlying shock. The 21,000 decline mentioned in the June 2025 briefing concerns information and communications alone. Insurance coverage also changes, including coverage of foreign workers. A pension count cannot be substituted for an employment-insurance count.
+
+\subsection{What a household survey adds}
+
+The May Economically Active Population Survey (EAPS) includes employment outside these payroll systems. It also counts leavers who are out of the labour force. The Bank's October 2026 study (B27) uses this supplement for a particularly informative comparison. Among leavers aged 25--29 it finds fewer recent first-job permanent employees per thousand, and more recent experienced entrants, comparing 2014--19 with 2023--26 after adjusting for characteristics including time since leaving school.
+
+We ask a complementary question. Does rising nonemployment reflect a lack of post-school experience or absence from work after an earlier job? We include all work types, count leavers aged 15--29 and retain both those who never started and those who started and left. This broadens the outcome but gives up B27's individual adjustment and its focus on permanent work.
+
+\newpage
+\section{Which leavers are out of work?}
+
+Each May let $P$ be the population aged 15--29 and $T$ the number employed. Among those who have left their most recent school, $G$, let $U$ count those currently out of work, including inactive people. Of these, $N$ have no recorded employment since leaving, and $X=U-N$ have some experience. Current work counts as experience. On each year's leaver denominator,
+\[
+   u=\frac{U}{G}=n+x,\qquad n=\frac{N}{G},\qquad x=\frac{X}{G}.
+\]
+When $u$ rises, the sign of $\Delta n-\Delta x$ identifies which share contributes more. It need not be the larger group. A contribution can be negative.
+
+\tbl{Table 2 \quad Repeated May stocks, ages 15--29}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrrr@{}}
+\toprule
+ &\multicolumn{6}{c}{Thousands} &\multicolumn{3}{c}{Percent of leavers}\\
+\cmidrule(lr){2-7}\cmidrule(l){8-10}
+May &$P$ &$T$ &$G$ &$U$ &$N$ &$X$ &$u$ &$n$ &$x$\\
+\midrule
+\getrows{checks/levels.tex}
+\bottomrule
+\end{tabular*}
+\minor{K18--K26. Graduation, withdrawal and completion conventions follow each release. School-time work alone does not qualify. Eight overlapping annual observations agree on the main counts. A change in survey routing cannot be ruled out by overlap alone.}
+
+From 2022 to 2026 there were 688,000 fewer leavers, 87,000 fewer out of work, 33,000 more without experience and 120,000 fewer experienced people out of work. The nonemployment share nevertheless rose 2.700 points. The contribution of $n$ was $+2.927$ points and that of $x$ was $-0.228$. The groups still ranked in the opposite order by size in 2026.
+
+Over the last year $U$ rose by 31,000. A rise of 39,000 in $N$ accompanied a fall of 8,000 in $X$. With a shrinking $G$, both shares rose, by 1.559 and 0.463 points. Their difference was 1.096 points, compared with 3.155 in the four-year change.
+
+\subsection{How unusual was this path?}
+The four-year rise in $n$ was the largest of six overlapping windows. The two ending by 2022 showed changes of $+0.493$ and $-1.298$ points. The final one-year increase also exceeded the $+1.183$ in 2019--20, after a small decline in 2024--25. But the low 2022 base matters. In 2020 $n$ had already reached 14.98\% and $u$ was well above its 2026 level. A repeated cross-section with ten dates and a pandemic cannot identify a structural break from this ranking.
+
+\newpage
+\section{Why were 677,000 fewer young people working?}
+
+The household survey counted 677,000 fewer employed young people in May 2026 than in May 2022. A person leaving the age range can lower that count without a job disappearing. A change in the fraction still enrolled can also move employment even with unchanged job prospects after school.
+
+Write $s=G/P$, $e=1-n-x$ and $O=T-(G-U)$. Then
+\[
+                    T=Pse+O.
+\]
+For each of the six orders in which we can replace $P,s,e$ by their final values, take the change at the step when the corresponding factor is replaced. The mean over all orders divides the interaction terms without privileging a base date. For example, the coefficient on $\Delta e$ is
+\[
+       A=\frac{2P_0s_0+P_0s_1+P_1s_0+2P_1s_1}{6}.
+\]
+Its contributions are $-A\Delta n$ and $-A\Delta x$. The analogous expressions for $P$ and $s$ use the other two factors. $O$ includes employment outside the leaver population and any discrepancy from using printed counts.
+
+\tbl{Table 3 \quad Change in employed youth, thousands}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule Contribution &2022--26 &2025--26\\
+\midrule
+Youth population $P$ & $-287.4$ & $-55.1$\\
+Leavers as a share of youth $s$ & $-196.4$ & $-65.3$\\
+No post-school experience $n$ & $-127.1$ & $-63.7$\\
+Experienced but out of work $x$ & $+9.9$ & $-18.9$\\
+Employment outside leavers $O$ & $-76.0$ & $-52.0$\\
+\midrule
+All employed youth $T$ & $-677.0$ & $-255.0$\\
+\bottomrule
+\end{tabular*}
+\minor{Exact before rounding. The employment change among leavers implied by $G-U$ in the final year is $-203$ thousand. Directly printed employment levels imply $-202$ thousand.}
+
+Population and the school-leaver share together contribute 483.8 thousand of the four-year decline. Over the last year they account for less than half. A difference in these contributions across time does not establish that a demographic process has given way to a demand shock. Poor prospects could themselves keep people at school.
+
+\subsection{What printed precision allows}
+
+Allowing each of $G,U,N$ to move by half a thousand gives ranges for $\Delta n-\Delta x$ of 3.085 to 3.225 points and 1.022 to 1.170 points respectively, rounded here. Replacing $N$ by $G-H$ and $U$ by $G-E$, where $H$ is experience and $E$ current work, preserves both rankings.
+
+Requiring all five counts to add up simultaneously puts the one-year $\Delta u$ between 1.994 and 2.031 points. The published $+2.1$ agrees with $31.1-29.0$ using rounded rates. It cannot come from a single nearest-tenth rounding of a change in that interval. We retain both readings. Neither interval accounts for sampling variation.
+
+\newpage
+\section{Can a changing mix explain the increase?}
+The age distribution of youth shifted towards teenagers. Within each five-year group $i$, write the fraction employed as $t_i$ and its population weight as $w_i$. With a bar for the arithmetic mean of the two dates, the exact change in the age-cell aggregate is
+\[
+       \Delta\sum_i w_i t_i=\sum_i \bar w_i\Delta t_i+\sum_i \bar t_i\Delta w_i.
+\]
+Weights sum to one using the age cells. A residual reconciles rounded cells to the published total. We also apply this identity to $G/P$ by age and to $N/G$ by educational attainment among leavers.
+
+\tbl{Table 4 \quad Midpoint contributions, 2022--26, percentage points}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule Measure and grouping & Within & Mix & Rounding & Change\\
+\midrule
+Employed, by age & $-2.936$ & $-1.018$ & $+0.017$ & $-3.936$\\
+Leavers, by age & $-2.522$ & $-0.862$ & $-0.018$ & $-3.402$\\
+No experience, by education & $+3.123$ & $-0.202$ & $+0.006$ & $+2.927$\\
+\bottomrule
+\end{tabular*}
+\minor{Age bands are 15--19, 20--24 and 25--29. Tertiary includes short-cycle college. We lack a joint age-by-education table for these outcomes.}
+
+Among 20--24-year-olds, the share who had left school fell from 46.91\% to 38.82\%. Holding the three population weights fixed at their 2022 values leaves $T/P$ falling from 47.77\% to 44.79\% and $G/P$ from 54.57\% to 51.90\%. Most of each fall survives.
+
+Among leavers with high school or less, $n$ rose from 14.60\% to 21.90\%. Among tertiary leavers it rose from 10.82\% to 11.58\%. The two within-group contributions are 2.635 and 0.488 points. The Bank's evidence on higher unemployment among degree holders concerns labour-force participants and a narrower education category. Both patterns can coexist.
+
+\subsection{A check without the missing age cross-tabulation}
+
+The tables give leavers $G_i$ by age but lack $N_i$. Could unchanged rates $r_i$ produce the 2026 total through age weights alone? A supplementary calculation favours that explanation by relaxing every count in its preferred direction, in thousands,
+\[
+  M=\max_{0\leq r_i\leq1}\sum_i (G_{1i}+0.5)r_i
+   \quad\text{subject to}\quad \sum_i(G_{0i}-0.5)r_i\leq N_0+0.5 .
+\]
+Fill groups in decreasing order of their coefficient ratios. Moving one unit of baseline mass from a lower to a higher ratio raises the objective until the preferred cell fills. Even this upper bound gives only 554.76 thousand from 2022 or 577.53 from 2025, against at least 606.5 thousand observed in 2026.
+
+Reversing the exercise and averaging the two implied rate bounds gives at least 1.248 and 0.716 points of within-band increase at midpoint weights. These are lower bounds on the survey estimates. Finer ages, time since leaving and selection within bands remain open. Extending the age range also matters. For ages 30--34 by subtraction, $n$ fell 0.466 points in the last year, leaving a rise of just 0.447 points for ages 15--34.
+
+\newpage
+\section{Why the average wait can fall}
+Of $W$ leavers whose first post-school job was wage work, $B(c)$ began in fewer than $c$ months. A non-wage first job excludes a person even after a later wage job. Write $q=W/G$ and $b=B(c)/W$. Then
+\[
+       \Delta[B(c)/G]=\bar b\,\Delta q+\bar q\,\Delta b.
+\]
+In 2025 and 2026 there were respectively 2,008 and 1,913 thousand such starts before six months. Relative to $W$, their share rose from 57.24\% to 58.04\%. Relative to $G$, it fell from 48.10\% to 47.79\%. The reach of wage-first histories shrank enough to outweigh faster observed timing.
+
+\tbl{Table 5 \quad Changes in the fraction reporting a start below each cutoff, points}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{2025--26} &\multicolumn{2}{c}{2022--26}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-6}
+Months & Reach & Timing & All leavers & Given $W$ & All leavers\\
+\midrule
+\getrows{checks/waits.tex}
+\bottomrule
+\end{tabular*}
+\minor{Reach is $\bar b\,\Delta q$, timing $\bar q\,\Delta b$. The one-year changes conditional on $W$ are plotted in figure 1. Every sign survives the joint waiting-bin rounding check.}
+
+At three months the shift towards very rapid starts shows up even on the wider denominator. Across four years every comparison is adverse.
+
+\tbl{Table 6 \quad How many still hold the first wage job?}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+May &$W$ &$W/G$ & Mean wait &$R$ &$R/W$ &$R/G$ & Others working\\
+\midrule
+\getrows{checks/wage.tex}
+\bottomrule
+\end{tabular*}
+\minor{Counts in thousands, ratios in percent, mean months conditional on $W$. $R$ counts those still in that first wage job. Other working leavers equal $G-U-R$.}
+
+A rise in $R/W$ can reflect less elapsed time to leave the first job. Likewise, the share $B(c)/G$ includes recent leavers whose histories are censored before $c$. It is an observed stock share, even when $c$ is short.
+
+\subsection{Could long waits have fallen?}
+For those with no experience, current nonemployment runs from school exit. Among all $U$, the count out for at least a year rose from 565 to 605 thousand. The unknown intersection with $N$ ranges from zero to that entire count at both printed margins. The review constructs allocations consistent with the rounded duration and employment cells producing either a rise of 604.6 thousand or a fall of 565.4 thousand. A joint table could rule out these extreme examples.
+
+\newpage
+\section{Japan follows entrants across a cutoff}
+
+What happens to an intake after hiring? The Japanese Ministry of Health, Labour and Welfare (MHLW) follows the establishment that filed an employment-insurance registration. It supplies the time anchor missing from the Korean persistence statistic. Its risk set begins on the other side of a selection decision. It contains people who secured a covered start.
+
+For the March 2023 university group, for instance, MHLW selects those recorded as new graduates who joined between 1 March and 30 June 2023 and were born by 1 April 2001. This age rule permits older entrants. The classification is a proxy. Neither a verified degree nor lack of previous work is assured. By 31 March 2024, the first cutoff, exposure to departure varies from roughly nine to thirteen months. Two later March ends give longer follow-up.
+
+Let $S$ count starts, $L_h$ cumulative departures from the filing establishment by cutoff $h$ and $K_h=S-L_h$ the count continuing there under that rule. A move straight to a better job counts as a departure. Use information and communications, $I$, and the all-industry residual, $R$, formed by subtraction. The industry includes nontechnical occupations. Throughout this section $R$ denotes the residual industry group.
+
+\tbl{Table 7 \quad Insured university-proxy intakes in the industry table}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+&&\multicolumn{3}{c}{Information and communications}&\multicolumn{3}{c}{All remaining industries}\\
+\cmidrule(lr){3-5}\cmidrule(l){6-8}
+March & File & $S$ & $K_1$ & $100 K_1/S$ & $S$ & $K_1$ & $100 K_1/S$\\
+\midrule
+\getrows{checks/entrants.tex}
+\bottomrule
+\end{tabular*}
+\minor{J1, persons. File indicates the latest June extract in that edition. The two files agree through 2022. Rows shown twice reflect the change in edition. A later file is available at the same official URL. The next section uses the earlier file first and checks the newer one.}
+
+\subsection{Why this industry?}
+A 2026 establishment survey (J4) reports AI use in 58\% of information and communications establishments, compared with 31\% overall. This is useful context for examining a sector often discussed in connection with AI. The survey covers selected private establishments with at least 30 regular workers and postdates these intakes. We impose no historical AI ranking on workers or their employers.
+
+\newpage
+\section{More starts, more continuations, less of a lead}
+
+In the 2025 file, information and communications starts grew 9.16\% between the 2022 and 2024 cohorts, versus 1.78\% elsewhere. Continuing counts grew 10.05\% and 4.10\%. Thus the industry advantage fell from 7.38 to 5.94 points when we require continued attachment. To see why, write $a=K_1/S$ and use
+\[
+       \Delta K_1=\bar a\,\Delta S+\bar S\,\Delta a.
+\]
+Of 4,709 additional continuations in information and communications, 4,313 came from the volume term and 396 from the rate term. The remaining industries added 14,290, split 6,281 and 8,009. Continuation rates rose by 0.75 and 1.99 points, narrowing the industry lead by 1.25 points. Composition of hires could explain this catch-up even at constant retention for comparable workers.
+
+The newer file gives a starts growth gap of 7.83 points and a continuing-count growth gap of 6.42 points. By the second March the latter gap was 5.11 points. A third cutoff for 2024 is still missing. For the latest pair with three cutoffs, 2021--23, the third-cutoff gap was 11.70 points. Comparing that number directly with 5.11 would change both intake years and horizon.
+
+\tbl{Figure 2 \quad The industry grew faster in earlier windows too}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.98\linewidth,height=5.25cm,xtick={2017,...,2025},
+  xmin=2016.82,xmax=2025.18,xticklabel style={/pgf/number format/1000 sep={}},
+  ymin=0,ymax=19,ytick={0,4,8,12,16},
+  legend style={at={(.5,1.02)},anchor=south,legend columns=2},
+  xlabel={End of the two-year cohort comparison},ylabel={Growth gap in points}]
+\addplot[sea,thick,mark=*,mark size=2.2pt] table[x=end,y=starts,col sep=comma]{checks/trend_plot.csv};
+\addplot[coral,thick,dashed,mark=square*,mark size=1.8pt] table[x=end,y=attached,col sep=comma]{checks/trend_plot.csv};
+\legend{Starts,Continuing to first March}
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\minor{June 2026 file. Percentage growth in information and communications less growth in the remaining industries. Each comparison uses a fixed horizon and overlapping cohort windows.}
+
+\subsection{Which baseline would make this a slowdown?}
+For $Y=S,K_1$, let $z_t=100\log(Y_{It}/Y_{Rt})$. The 2025 file gives $z_{2024}-z_{2022}$ of 7.00 and 5.55 log points. A flat relative baseline makes both gains positive. Subtracting $2(z_{2019}-z_{2015})/4$ instead leaves $-3.97$ and $-5.71$. Subtracting $2(z_{2022}-z_{2019})/3$ leaves $+1.31$ and $-1.43$. The update preserves each sign. A claim of unusually strong recruitment depends on the trend. Neither slope is an identified path without AI.
+
+\newpage
+\section{How much do the Japanese tables settle?}
+
+The newer file adds March 2025 with exactly 55,713 information and communications starts, the same as in 2024. Summing the other 17 top-level industries and subtracting from all starts reproduces both numbers. Continuing counts rose by 76. With slightly faster growth elsewhere, the one-year growth gap for continuations was $-0.04$ points. An advantage over two cohorts need not survive a change to one year.
+
+\subsection{Two official timings for the same departure total}
+
+The ministry's industry table J1 shows cumulative losses. Its duration table J2 separates annual losses. Starts and the final available cumulative losses agree in each matched cohort and file. Earlier losses can differ.
+
+\tbl{Table 8 \quad National departures from the filing establishment, persons}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule Cohort & File & Cutoff & J1 & J2, cumulated & Difference J2$-$J1\\
+\midrule
+2022 & Both & 1 & 53,840 & 54,237 & 397\\
+2022 & Both & 2 & 107,215 & 107,482 & 267\\
+2022 & Both & 3 & 151,911 & 151,911 & 0\\
+2024 & 2025 & 1 & 46,598 & 46,598 & 0\\
+2024 & 2026 & 1 & 46,598 & 46,904 & 306\\
+2024 & 2026 & 2 & 93,219 & 93,219 & 0\\
+\bottomrule
+\end{tabular*}
+
+We could not establish the reason. A complete reconciliation that preserves every later industry count is impossible given the 267-person second-cutoff discrepancy. A sensitivity test asks how far the first-cutoff growth result travels if the national first loss is replaced by J2.
+
+Let $A$ be that replacement and $C_I,C_R$ the two sector losses at the next fixed cumulative cutoff. The admissible first loss in $I$ satisfies
+\[
+             \max(0,A-C_R)\le i\le\min(A,C_I).
+\]
+A residual assignment attains each endpoint. If only the last cutoff is fixed, residual losses can be spread across subsequent years up to their national totals. If all later cumulative sector counts are fixed, drop conflicting annual totals. Preserve the reported split where the first cutoff is also final. The growth gap falls with $i$ in 2024 and rises with $i$ in 2022, so opposite extremes suffice.
+
+\tbl{Table 9 \quad First-cutoff growth gap in points after changing national totals}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule Additional restrictions & 2025 file & 2026 file\\
+\midrule
+First losses may only rise or stay fixed & $5.82$ to $6.88$ & $5.65$ to $7.46$\\
+Allow offsets, preserve later sector counts & $-3.91$ to $19.84$ & $-13.91$ to $30.82$\\
+Allow offsets, preserve only final sector counts & $-3.91$ to $38.13$ & $-13.91$ to $50.44$\\
+\bottomrule
+\end{tabular*}
+
+Erasing the positive gap while preserving later sector counts requires downward revisions of at least 2,294 or 2,226 first losses respectively, offset by larger increases elsewhere. These are exact thresholds under the stated rules. The sign survives both published vintages. It remains vulnerable to unobserved revisions in opposite directions.
+
+\newpage
+\section{What would identify a failure of entry?}
+
+Access to a first job and persistence after a start are distinct adjustment margins. Korea gives us nonparticipants, unsuccessful searchers and experienced workers together. Japan follows a specific attachment after hiring. Combining the Korean stock without experience and the Japanese continuation rate into a single probability would silently change country, age, school type, insurance coverage, elapsed time and outcome.
+
+\subsection{Three competing accounts}
+\textbf{Employers raise the experience threshold.} A firm that automates novice tasks may cut beginner hiring while continuing to employ experienced staff. Korean job postings studied by Kang, Kang and Kim (L1) and recent permanent employment in B27 support parts of this account. Yet our largest rise in the share without experience occurs among less educated leavers. That order is difficult to predict from a story confined to graduate office jobs. Earlier Korean regional estimates on digital adoption (L2) concern a different education gradient, period and outcome.
+
+\textbf{The school-to-work calendar moves.} Weak demand, education choices, military service, exam preparation or re-enrolment may change the mix of time since leaving school. Young people interviewed sooner after leaving have had less time both to start and to leave a first job. This can jointly raise $N/G$ and $R/W$ even at fixed hazards. Earlier Korean cohorts already exhibited delayed and nonlinear transitions (L3). The broad-age calculation rules out one mechanical explanation but cannot rule out this one.
+
+\textbf{Demand expands, but unevenly.} A growing sector may hire more graduates even if a technology reduces the number needed for a fixed output. More entrants can also mean a different mix of firms or jobs. Japan's positive count differences and weaker growth relative to some historical slopes fit this account. A decline in separations can reflect better matching or fewer attractive outside offers. The data used here cannot rank those welfare outcomes.
+
+\subsection{A measurement design that could change the conclusion}
+Start with every person leaving school in a given month and record prior work, exact completion status and subsequent schooling. At 3, 6, 12 and 24 months distinguish no start, wage and non-wage starts, same-employer continuation, job-to-job moves and nonemployment after separation. Retain competing transitions such as return to school. Document how military service, emigration and missing links change the population at risk.
+
+To test the experience mechanism, link dated employer adoption, applicant experience, offers, acceptances, payroll and reasons for separation, with industry demand and local recruiting conditions. Compare entrants with similar elapsed time and several pre-periods. Use a credible independently timed rollout or randomized access where available, checking spillovers to untreated employers. A stable start probability after standardizing time since exit would weaken the entry interpretation of the stock change. A fall concentrated among otherwise similar applicants at affected employers, with no prior divergence, would strengthen it.
+
+\statement{Decision for the series}{Retain the rise in the share without post-school work as a warning worth following. Keep the Japanese growth comparison as evidence against a universal fall in starts. Use neither number as a causal calibration of AI displacement.}
+
+\newpage
+\section{Evidence and reproducibility}
+
+\noindent\textbf{Status.} This is an exploratory comparison of public aggregates. The
+\href{\gitroot/blob/main/studies/wp02-hiring/asia/design.md}{dated design}
+was fixed after seeing published results and before calculating the main contrasts. The vintage and age notes preceded their calculations. The coupled rounding audit, age restriction, duration witnesses and departure-revision thresholds arose during internal review. The latter exercises are sensitivity analyses.
+
+\subsection{Primary sources}
+\record{K18--K26, KM.}{Statistics Korea and Ministry of Data and Statistics. May youth supplements to the Economically Active Population Survey, 2018--26 editions. \href{\eapsurl}{2026 release}, printed pp.\ 4--6, 12, 14--16, 21, 26--28 and 31--33. The \href{\gitroot/blob/main/studies/wp02-hiring/asia/inputs.md}{table dictionary} identifies each pair, overlap year and translation.}
+\record{I22--I26.}{Korean Ministry of Employment and Labor. June insurance briefings, July 2022--26, and December 2023 tables. The \href{https://www.korea.kr/briefing/policyBriefingView.do?newsId=156770597}{2026 briefing} and the source ledger identify age restrictions and exceptions.}
+\record{J1--J4.}{Japan, Ministry of Health, Labour and Welfare. \href{\japanurl}{New graduate separations}, \href{https://www.mhlw.go.jp/content/11800000/001319024.pdf}{industry}, pp.\ 4--6, \href{https://www.mhlw.go.jp/content/11800000/001318985.pdf}{duration}, university rows, and \href{https://www.mhlw.go.jp/toukei/itiran/roudou/koyou/keizai/2602/dl/4kekkagaiyo.pdf}{February 2026 labour economy survey}, table 7. Our processing of Ministry counts.}
+
+\subsection{Closest work}
+\record{B25, B26.}{Han and Oh, \href{https://www.bok.or.kr/eng/bbs/B0000354/view.do?menuNo=400409&nttId=10095207}{AI Diffusion and Youth Employment}, Bank of Korea 2025-30, figure 4. Oh and Oh, \href{https://www.bok.or.kr/eng/bbs/B0000354/view.do?menuNo=400409&nttId=11064434}{Who Moved the Career Ladder?}, Bank of Korea 2026-19, summaries and \href{https://www.bok.or.kr/portal/bbs/B0000347/view.do?depth=201106&menuNo=201106&nttId=11064157}{authors' figures 1--3}.}
+\record{B27.}{Hwang and coauthors, \href{https://www.bok.or.kr/portal/bbs/P0002353/view.do?menuNo=200433&nttId=11065913}{Bank of Korea 2026-27}, paragraphs 19 and 21, figures 26 and 30. The panel transition analysis and the repeated survey comparisons use distinct populations.}
+\record{L1--L3.}{Kang, Kang and Kim, \href{https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7621242}{Raising the Bar}, 2026, abstract. Aum and Shin, \href{https://www.nber.org/papers/w33469}{The Labor Market Impact of Digital Technologies}, NBER 33469, 2025. Byun, \href{https://doi.org/10.1016/j.childyouth.2024.108114}{Children and Youth Services Review 169}, 2025, abstract.}
+
+\subsection{What can be checked}
+The \href{\auditurl}{replication package} includes the Korean and Japanese source register, extraction dictionary, search strategy, claims, ten input tables, two separate computational implementations and a review response. Run \texttt{python3 -B replicate.py} from the chapter directory using the standard library. Run \texttt{sh build-paper.sh} with the series preamble and pdfLaTeX to rebuild this document.
+
+A second AI-assisted calculation used a separate implementation without access to the first implementation's output. The check is one-directional. Both calculations share source tables. It covers 5,284 numeric cells across 994 rows of the fifteen result files. Agreement speaks to calculation and transcription checks. Sampling error, selection and causal attribution remain open.
+
+\minor{Public material accessed 15 December 2026. No separate funding, purchased data or identifiable records. Human methodological and language review remain pending.}
+\end{document}

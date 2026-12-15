@@ -13,3 +13,5 @@ studies/wp01-measurement/field/design.md whitespace=-blank-at-eof
 studies/wp01-measurement/exposure/audit/before.txt -whitespace
 # A terminal tab encodes an empty final field.
 *.tsv whitespace=-blank-at-eol
+# Preserve the final space in this frozen program transcript.
+studies/synthesis/history/review/before.txt -whitespace

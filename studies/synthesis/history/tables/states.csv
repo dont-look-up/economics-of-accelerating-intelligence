@@ -1,0 +1,26 @@
+tractor,pc,n,codes
+absent,absent,8,BLZ ERI ISL LUX MNE MWI SRB SUR
+absent,right,0,
+absent,left,1,HKG
+absent,both,0,
+absent,complete,0,
+right,absent,10,AFG COD DOM GNB HTI LBR LSO RWA SLE SOM
+right,right,12,AGO BDI BEN BFA BGD ETH GHA KHM MLI NER NPL UGA
+right,left,32,BOL CIV CMR COG ECU EGY GIN GNQ HND HRV IRQ KWT LBN MAR MDG MMR MRT MYS NGA NIC OMN PAK PAN PER PHL PNG SAU SGP SLV TGO THA ZMB
+right,both,3,CAF LAO TCD
+right,complete,14,CHN GAB GMB GTM IDN IND KEN LKA MOZ MUS SDN SEN VNM YEM
+left,absent,8,AZE BIH BLR KAZ MKD TJK TKM UZB
+left,right,0,
+left,left,49,ALB ARG ARM AUS AUT BEL BGR BWA CAN CHE CHL CUB CZE DEU DNK ESP EST FIN FRA GBR GEO GRC GUY HUN IRL ISR ITA KGZ LBY LTU LVA MDA MNG NLD NOR NZL POL PRT ROU SVK SVN SWE SWZ TUN TUR UKR URY USA ZAF
+left,both,0,
+left,complete,1,RUS
+both,absent,0,
+both,right,0,
+both,left,9,ARE COL CRI JOR MEX NAM PRY TZA VEN
+both,both,0,
+both,complete,2,DZA ZWE
+complete,absent,0,
+complete,right,0,
+complete,left,5,BRA IRN JPN KOR SYR
+complete,both,0,
+complete,complete,0,

@@ -1,0 +1,40 @@
+pc {'absent': 26, 'eligible': 17, 'left': 96, 'left_and_right': 3, 'right': 12}
+pc eligible CHN,DZA,GAB,GMB,GTM,IDN,IND,KEN,LKA,MOZ,MUS,RUS,SDN,SEN,VNM,YEM,ZWE
+tractor {'absent': 9, 'eligible': 5, 'left': 58, 'left_and_right': 11, 'right': 71}
+line {'absent': 8, 'eligible': 47, 'left': 88, 'left_and_right': 2, 'right': 9}
+power {'absent': 12, 'eligible': 64, 'left': 40, 'right': 38}
+all comparison support 0
+tractor band count 21 also-eligible 0 quadruple PC 11 other 0 regions 6 present pop 0.324587
+band sample ALB,ARM,BRA,DZA,ECU,EGY,GAB,IND,LKA,MAR,MNG,PAK,POL,ROU,THA,TUN,TUR,TZA,VNM,ZAF,ZWE
+tractor near count 7 also-eligible 0 quadruple PC 3 other 0 regions 5 present pop 0.064046
+tractor band_full count 20 also-eligible 0 quadruple PC 10 other 0 regions 6 present pop 0.321895
+tractor first count 100 also-eligible 0 quadruple PC 41 other 0 regions 7 present pop 0.854605
+tractor shared_band count 12 also-eligible 0 quadruple PC 4 other 0 regions 6 present pop 0.253057
+line band count 34 also-eligible 7 quadruple PC 18 other 0 regions 6 present pop 0.581486
+line near count 15 also-eligible 3 quadruple PC 10 other 0 regions 6 present pop 0.300772
+line band_full count 24 also-eligible 5 quadruple PC 11 other 0 regions 5 present pop 0.336624
+line first count 62 also-eligible 3 quadruple PC 28 other 1 regions 7 present pop 0.483703
+line shared_band count 2 also-eligible 0 quadruple PC 0 other 0 regions 2 present pop 0.004597
+power band count 36 also-eligible 8 quadruple PC 18 other 1 regions 6 present pop 0.594132
+power near count 13 also-eligible 4 quadruple PC 7 other 0 regions 5 present pop 0.467821
+power band_full count 33 also-eligible 7 quadruple PC 16 other 1 regions 6 present pop 0.580704
+power first count 78 also-eligible 7 quadruple PC 34 other 0 regions 7 present pop 0.759872
+power shared_band count 7 also-eligible 1 quadruple PC 3 other 0 regions 5 present pop 0.046775
+PC-eligible with tractor records
+CHN right
+DZA left_and_right
+GAB right
+GMB right
+GTM right
+IDN right
+IND right
+KEN right
+LKA right
+MOZ right
+MUS right
+RUS left
+SDN right
+SEN right
+VNM right
+YEM right
+ZWE left_and_right

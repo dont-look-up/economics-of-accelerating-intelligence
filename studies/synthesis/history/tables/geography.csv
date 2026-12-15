@@ -1,0 +1,43 @@
+code,EU27,probe,region,income,pc,tractor,line,power,separate_bands,year,gap,band_year,band_gap,in_balanced,worker_lower20,worker_radius
+USA,0,1,North America,High income,left,left,complete,complete,0,1981,3.867817736,,,1,0.166666667,11.836001005
+CHN,0,1,East Asia & Pacific,Upper middle income,complete,right,complete,complete,0,1988,2.489368184,,,1,1,39.334405692
+DEU,1,1,Europe & Central Asia,High income,left,left,complete,complete,0,1988,1.286815352,,,1,0.166666667,18.746162041
+GBR,0,1,Europe & Central Asia,High income,left,left,complete,complete,0,1985,1.617739732,,,1,0,7.393187106
+JPN,0,1,East Asia & Pacific,High income,left,complete,complete,complete,0,1985,1.611022398,,,1,0.833333333,21.41627766
+KOR,0,1,East Asia & Pacific,High income,left,complete,complete,complete,0,1988,1.057560553,,,1,0,4.212320958
+IND,0,1,South Asia,Lower middle income,complete,right,complete,complete,1,1988,1.223958202,1995,1.765943283,1,1,27.737468241
+IDN,0,1,East Asia & Pacific,Upper middle income,complete,right,complete,right,0,1988,1.264328731,,,1,0.166666667,16.65416182
+PHL,0,1,East Asia & Pacific,Upper middle income,left,right,complete,complete,0,1988,1.199324222,,,1,0.333333333,15.300375854
+BRA,0,1,Latin America & Caribbean,Upper middle income,left,complete,complete,complete,1,1988,2.279258798,,,1,1,24.968067563
+MEX,0,1,Latin America & Caribbean,Upper middle income,left,both,left,complete,0,1988,1.750323586,,,1,0.166666667,12.703419024
+ZAF,0,1,Sub-Saharan Africa,Upper middle income,left,left,left,left,1,1988,2.346547457,,,1,1,36.226119522
+NGA,0,1,Sub-Saharan Africa,Lower middle income,left,right,complete,right,0,1993,0.623813579,,,0,,
+EGY,0,1,Middle East & North Africa,Lower middle income,left,right,left,complete,1,1994,1.845764902,1994,1.845764902,0,,
+TUR,0,1,Europe & Central Asia,Upper middle income,left,left,left,complete,1,1988,2.308986792,,,1,0.166666667,15.541862392
+SAU,0,1,Middle East & North Africa,High income,left,right,left,complete,0,1990,0.250301181,,,1,0,9.889742921
+AUT,1,0,Europe & Central Asia,High income,left,left,complete,left,0,1988,1.435287262,,,1,0.166666667,17.464524763
+BEL,1,0,Europe & Central Asia,High income,left,left,left,left,0,1988,1.54891458,,,1,0,4.713770605
+BGR,1,0,Europe & Central Asia,High income,left,left,complete,complete,0,1992,1.923640735,,,0,,
+CYP,1,0,Europe & Central Asia,High income,no match,no match,no match,no match,0,,,,,0,,
+CZE,1,0,Europe & Central Asia,High income,left,left,left,left,0,1993,1.378060153,,,0,,
+DNK,1,0,Europe & Central Asia,High income,left,left,left,complete,0,1988,1.749685728,,,1,0.166666667,14.839459644
+ESP,1,0,Europe & Central Asia,High income,left,left,complete,complete,0,1988,1.156116209,,,1,0.166666667,12.838022301
+EST,1,0,Europe & Central Asia,High income,left,left,left,left,0,1996,1.166197661,,,0,,
+FIN,1,0,Europe & Central Asia,High income,left,left,left,left,0,1990,1.572239322,,,1,0.5,16.482595403
+FRA,1,0,Europe & Central Asia,High income,left,left,complete,complete,0,1988,1.235495881,,,1,0.166666667,13.719434629
+GRC,1,0,Europe & Central Asia,High income,left,left,left,complete,0,1988,0.987690628,,,1,0.166666667,13.53550248
+HRV,1,0,Europe & Central Asia,High income,left,right,left,left,0,1992,1.903531932,,,0,,
+HUN,1,0,Europe & Central Asia,High income,left,left,left,complete,0,1988,0.881455541,,,1,0.166666667,12.876526833
+IRL,1,0,Europe & Central Asia,High income,left,left,left,complete,0,1988,1.270566194,,,1,0,8.273206371
+ITA,1,0,Europe & Central Asia,High income,left,left,complete,complete,0,1986,2.098807157,,,1,0.166666667,11.152835251
+LTU,1,0,Europe & Central Asia,High income,left,left,left,left,0,1994,3.144966767,,,0,,
+LUX,1,0,Europe & Central Asia,High income,absent,absent,absent,absent,0,,,,,0,,
+LVA,1,0,Europe & Central Asia,High income,left,left,left,left,0,1994,4.642163211,,,0,,
+MLT,1,0,Middle East & North Africa,High income,no match,no match,no match,no match,0,,,,,0,,
+NLD,1,0,Europe & Central Asia,High income,left,left,left,left,0,1988,1.589539397,,,1,0.333333333,17.8529187
+POL,1,0,Europe & Central Asia,High income,left,left,left,complete,1,1988,2.108215975,,,1,0.333333333,18.852363144
+PRT,1,0,Europe & Central Asia,High income,left,left,left,complete,0,1988,1.277990822,,,1,0.333333333,18.32909446
+ROU,1,0,Europe & Central Asia,High income,left,left,complete,complete,1,1990,2.287214996,,,1,0.666666667,23.004296313
+SVK,1,0,Europe & Central Asia,High income,left,left,left,left,0,1994,2.43371666,,,0,,
+SVN,1,0,Europe & Central Asia,High income,left,left,left,left,0,1992,1.752484342,,,0,,
+SWE,1,0,Europe & Central Asia,High income,left,left,complete,complete,0,1988,1.432412796,,,1,0.5,19.515886874

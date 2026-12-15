@@ -1,0 +1,576 @@
+batch	rank	disposition	family	first_locator	heading	locator
+H001	1	not advanced	NA	NA	Historical Cross-Country Technology Adoption (HCCTA) Dataset | NBER	www.nber.org/research/data/historical-cross-country-technology-adoption-hccta-dataset
+H001	2	source route	D1	NA	The CHAT Dataset	www.nber.org/papers/w15319
+H001	3	not advanced	NA	NA	# The CHAT Dataset	www.nber.org/system/files/working_papers/w15319/w15319.pdf#page=2
+H001	4	not advanced	NA	NA	Cross-country Historical Adoption of Technology | NBER	www.nber.org/research/data/cross-country-historical-adoption-technology
+H001	5	not advanced	NA	NA	Was the Wealth of Nations Determined in 1000 B.C.?	www.nber.org/papers/w12657
+H001	6	source route	D2	NA	GitHub - datasets/historical-adoption-of-technology: Cross-country Historical Adopti	github.com/datasets/historical-adoption-of-technology
+H001	7	not advanced	NA	NA	adoption.dvi	users.nber.org/~confer/2011/ISOM11/Spolaore_Wacziarg.pdf#page=27
+H001	8	source route	D2	NA	historical-adoption-of-technology/README.md at main · datasets/historical-adoption-o	github.com/datasets/historical-adoption-of-technology/blob/main/README.md
+H001	9	same locator	NA	H001/3	# The CHAT Dataset	www.nber.org/system/files/working_papers/w15319/w15319.pdf#page=4
+H001	10	same locator	NA	H001/3	# NBER WORKING PAPER SERIES	www.nber.org/system/files/working_papers/w15319/w15319.pdf#page=1
+H002	1	source route	D2	NA	Historical Adoption of Technology (CHAT)	datahub.io/technology/historical-adoption-of-technology
+H002	2	not advanced	NA	NA	Historical Adoption of Technology (CHAT)	datahub.io/technology/historical-adoption-of-technology/AGENTS
+H002	3	not advanced	NA	NA	# Appendix 1 - Technologies used in the various datasets	www.nber.org/system/files/working_papers/w17271/w17271.pdf#page=29
+H002	4	not advanced	NA	NA	The CHAT Dataset	www.academia.edu/182639732/The_CHAT_Dataset
+H002	5	not advanced	NA	NA	Historical adoption of technology since 1750	datahub.io/core/historical-adoption-of-technology
+H002	6	not advanced	NA	NA	**6. Electricity:** Gross	www.nber.org/system/files/working_papers/w16379/w16379.pdf#page=37
+H002	7	not advanced	NA	NA	C:\Working Papers\11928.wpd	www.nber.org/system/files/working_papers/w11928/w11928.pdf#page=38
+H002	8	not advanced	NA	NA	C:\Working Papers\11158.wpd	www.nber.org/system/files/working_papers/w11158/w11158.pdf#page=27
+H003	1	same locator	NA	H002/1	Historical Adoption of Technology (CHAT)	datahub.io/technology/historical-adoption-of-technology
+H003	2	source route	D1	NA	Microsoft Word - CHAT documentation.doc	www.hbs.edu/ris/Publication%20Files/10-035.pdf#page=16
+H003	3	not advanced	NA	NA	Long-Term Barriers to the International Diffusion of Innovations	www.journals.uchicago.edu/doi/10.1086/663612
+H003	4	not advanced	NA	NA	Long-Term Barriers to the International Diffusion of Innovations	www.journals.uchicago.edu/doi/full/10.1086/663612
+H003	5	same locator	NA	H001/3	# The CHAT Dataset	www.nber.org/system/files/working_papers/w15319/w15319.pdf#page=5
+H003	6	same locator	NA	H001/2	The CHAT Dataset	www.nber.org/papers/w15319
+H003	7	same locator	NA	H001/3	# The CHAT Dataset	www.nber.org/system/files/working_papers/w15319/w15319.pdf#page=2
+H003	8	not advanced	NA	NA	Table A.1: Variable Description	gupea.ub.gu.se/server/api/core/bitstreams/c3fdd654-6c41-4dfb-863f-d230941dfd58/content#page=42
+H003	9	not advanced	NA	NA	Technology Diﬀusion:	dcomin.host.dartmouth.edu/files/chapter_v8.pdf#page=26
+H003	10	not advanced	NA	NA	American Economic Journal: Macroeconomics 2 (July 2010): 65–97	dcomin.host.dartmouth.edu/Publications_files/1000BC.pdf#page=12
+H004	1	not advanced	NA	NA	RAGE AGAINST THE MACHINES	www.cream-migration.org/uploads/Caprettini_Voth_-_Swing.pdf#page=54
+H004	2	same locator	NA	H004/1	RAGE AGAINST THE MACHINES	www.cream-migration.org/uploads/Caprettini_Voth_-_Swing.pdf#page=53
+H004	3	source route	A1	NA	RAGE AGAINST THE MACHINES:	cep.lse.ac.uk/seminarpapers/19_11_18-VOTH.pdf#page=1
+H004	4	not advanced	NA	NA	Technological unemployment - The impact of technology on society | UBS Center	www.ubscenter.uzh.ch/de/publikationen/policy_briefs/rage-against-the-machines.html
+H004	5	not advanced	NA	NA	Rage against the Machines: Labor-Saving Technology and Unrest in Industrializing Eng	alexandria.unisg.ch/entities/publication/8ba327b8-8030-4676-8ddc-1162b2977588
+H004	6	not advanced	NA	NA	Rage against the Machines: Labor-Saving Technology and Unrest in Industrializing Eng	www.aeaweb.org/articles?from=a&from=j&id=10.1257%2Faeri.20190385&page=654&per-page=21
+H004	7	source route	A2	NA	Copyright & PermissionsCopyright © 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2	brunocaprettini.com/wp-content/uploads/2021/01/swing.pdf#page=10
+H004	8	source route	A2	NA	Online Appendix of:	brunocaprettini.com/wp-content/uploads/2021/01/swing-appendix.pdf#page=1
+H004	9	same locator	NA	H004/3	RAGE AGAINST THE MACHINES:	cep.lse.ac.uk/seminarpapers/19_11_18-VOTH.pdf#page=19
+H004	10	not advanced	NA	NA	Rage against the Machines: Labor-Saving Technology and Unrest in Industrializing Eng	ideas.repec.org/a/aea/aerins/v2y2020i3p305-20.html
+H005	1	not advanced	NA	NA	The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market	pubs.aeaweb.org/doi/10.1257/aer.103.5.1553
+H005	2	source route	A5	NA	The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market	ddorn.net/papers/Autor-Dorn-LowSkillServices-Polarization.pdf#page=4
+H005	3	not advanced	NA	NA	The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market	swlb2.aeaweb.org/articles?id=10.1257%2Faer.103.5.1553
+H005	4	not advanced	NA	NA	Essays on Macroeconomics	escholarship.org/content/qt5f55g1t6/qt5f55g1t6_noSplash_1bd692f139cbd4289111e10ea2bb98ca.pdf#page=59
+H005	5	same locator	NA	H005/2	The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market	ddorn.net/papers/Autor-Dorn-LowSkillServices-Polarization.pdf#page=3
+H005	6	not advanced	NA	NA	Essays on Macroeconomics	escholarship.org/uc/item/5f55g1t6
+H005	7	not advanced	NA	NA	The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market	dspace.mit.edu/entities/publication/0f504f9f-587f-481f-a8bd-04e0b055c77a
+H005	8	not advanced	NA	NA	Polarized labor market leaving more employees in service jobs | MIT News | Massachus	news.mit.edu/2013/polarized-labor-market-leaving-more-employees-in-service-jobs-1209
+H005	9	not advanced	NA	NA	Inequality and Specialization: The Growth of low-skill service jobs in the United St	doku.iab.de/veranstaltungen/2010/ws_tasks_autor_dorn.pdf#page=49
+H005	10	source route	A5	NA	# The Growth of Low Skill Service Jobs and the Polarization of the U.S. Labor Market	www.nber.org/system/files/working_papers/w15150/w15150.pdf#page=2
+H006	1	source route	A8	NA	Service Offshoring, Productivity, and Employment: Evidence from the United States; M	www.imf.org/external/pubs/ft/wp/2005/wp05238.pdf#page=33
+H006	2	not advanced	NA	NA	Service Offshoring, Productivity, and Employment: Evidence from the United States	www.imf.org/en/publications/wp/issues/2016/12/31/service-offshoring-productivity-and-employment-evidence-from-the-united-states-18567
+H006	3	not advanced	NA	NA	# Does Service Offshoring Lead to Job Losses? Evidence from the United States*	users.nber.org/~wei/data/Amiti%26Wei2006/Amiti-Wei-NBER_CRIW_June-9-06.pdf#page=1
+H006	4	not advanced	NA	NA	Service Offshoring and Productivity: Evidence from the US	onlinelibrary.wiley.com/doi/10.1111/j.1467-9701.2008.01149.x
+H006	5	not advanced	NA	NA	OFFSHORING, MULTINATIONALS AND LABOUR MARKET: A REVIEW OF THE EMPIRICAL LITERATURE	onlinelibrary.wiley.com/doi/pdfdirect/10.1111/j.1467-6419.2008.00561.x#page=26
+H006	6	not advanced	NA	NA	Service Offshoring, Productivity and Employment: Evidence from the US	cepr.org/publications/dp5475
+H006	7	not advanced	NA	NA	Service Offshoring, Productivity, and Employment: Evidence from the United States; M	users.nber.org/~confer/2006/criws06/amiti.pdf#page=21
+H006	8	not advanced	NA	NA	Does Service Offshoring Lead to Job Losses? Evidence from the United States	www.nber.org/books-and-chapters/international-trade-services-and-intangibles-era-globalization/does-service-offshoring-lead-job-losses-evidence-united-states
+H006	9	same locator	NA	H006/1	Service Offshoring, Productivity, and Employment: Evidence from the United States; M	www.imf.org/external/pubs/ft/wp/2005/wp05238.pdf#page=6
+H006	10	not advanced	NA	NA	Service Offshoring, Productivity, and Employment: Evidence from the United States	ideas.repec.org/p/imf/imfwpa/2005-238.html
+H007	1	not advanced	NA	NA	Do Labor Market Opportunities Affect Young Women's Work and Family Decisions? Experi	doi.org/10.1093%2Fqje%2Fqjs002
+H007	2	not advanced	NA	NA	14.771 Fall 2021 Lecture 7: Demand for Education	live.ocw.mit.edu/courses/14-771-development-economics-fall-2021/mit14_771f21_lec7.pdf#page=45
+H007	3	not advanced	NA	NA	Do Labor Market Opportunities Affect Young Women's Work and Family Decisions? Experi	academic.oup.com/qje/article-abstract/127/2/753/1823744
+H007	4	not advanced	NA	NA	ECONOMIC OPPORTUNITIES AND GENDER DIFFERENCES IN HUMAN CAPITAL:	economics.ucr.edu/wp-content/uploads/2019/10/Jensen-paper-for-4-20-11-seminar.pdf#page=8
+H007	5	same locator	NA	H007/4	ECONOMIC OPPORTUNITIES AND GENDER DIFFERENCES IN HUMAN CAPITAL:	economics.ucr.edu/wp-content/uploads/2019/10/Jensen-paper-for-4-20-11-seminar.pdf#page=10
+H007	6	same locator	NA	H007/4	ECONOMIC OPPORTUNITIES AND GENDER DIFFERENCES IN HUMAN CAPITAL:	economics.ucr.edu/wp-content/uploads/2019/10/Jensen-paper-for-4-20-11-seminar.pdf#page=17
+H007	7	source route	A11	NA	754 QUARTERLY JOURNAL OF ECONOMICS	www.povertyactionlab.org/sites/default/files/research-paper/517%20labor%20market%20opportunities%20QJE%20April%20%26%23039%3B12.pdf#page=2
+H007	8	not advanced	NA	NA	Do Labor Market Opportunities Affect Young Women's Work and Family Decisions? Experi	academic.oup.com/qje/article-abstract/127/2/753/1823744?login=false
+H007	9	not advanced	NA	NA	Improving Labor Market Opportunities to Increase Women's Employment and Education in	www.povertyactionlab.org/evaluation/improving-labor-market-opportunities-increase-womens-employment-and-education-india?lang=en
+H007	10	checked, not used	NA	NA	Much of any associated change in education is driven by the anticipated future benef	faculty.wharton.upenn.edu/wp-content/uploads/2017/01/Down-on-the-Farm-Jensen-Miller-Final.pdf#page=22
+H008	1	source route	A3	NA	Powering Up Productivity: The E ects of Electri cation on U.S. Manufacturing	www.nber.org/system/files/working_papers/w28076/w28076.pdf#page=2
+H008	2	not advanced	NA	NA	Powering Up Productivity: The Eﬀects of Electriﬁcation on U.S. Manufacturing	www.nber.org/papers/w28076
+H008	3	source route	A4	NA	Diffusion of general-purpose technologies: understanding patterns in the electrifica	academic.oup.com/icc/article-abstract/14/5/745/656206
+H008	4	source route	A3	NA	Powering Up Productivity: The Eﬀects of Electriﬁcation on U.S.	mail.ethang.host.dartmouth.edu/Electricity_and_manufacturing.pdf#page=1
+H008	5	not advanced	NA	NA	Diffusion of general-purpose technologies: understanding patterns in the electrifica	ideas.repec.org/a/oup/indcch/v14y2005i5p745-773.html
+H008	6	same locator	NA	H008/1	NBER WORKING PAPER SERIES	www.nber.org/system/files/working_papers/w28076/w28076.pdf#page=1
+H008	7	checked, not used	NA	NA	Powering Up Productivity: The Effects of Electrification on U.S. Manufacturing	www.nber.org/system/files/working_papers/w28076/revisions/w28076.rev1.pdf#page=2
+H008	8	not advanced	NA	NA	Electricity-and-Manufacturing.pdf	economics.yale.edu/sites/default/files/fiszbein_m_new_technologies_-_ada-ns.pdf#page=1
+H008	9	not advanced	NA	NA	New Technologies, Productivity, and Jobs: The (Heterogeneous) Effects of Electrifica	www.nber.org/system/files/working_papers/w28076/revisions/w28076.rev0.pdf#page=2
+H008	10	not advanced	NA	NA	Adoption of General Purpose Technologies: Understanding Adoption Patterns in the Ele	papers.ssrn.com/sol3/papers.cfm?abstract_id=299395
+H009	1	checked, not used	NA	NA	Experimental Evidence on the Economics of Rural Electrification – Edward Miguel	emiguel.econ.berkeley.edu/research/experimental-evidence-on-the-demand-for-and-costs-of-rural-electrification/
+H009	2	source route	B4	NA	Experimental Evidence on the Economics of Rural Electrification	www.journals.uchicago.edu/doi/full/10.1086%2F705417
+H009	3	source route	B3	NA	The Effects of Rural Electrification on Employment: New Evidence from South Africa	www.aeaweb.org/articles?id=10.1257%2Faer.101.7.3078
+H009	4	not advanced	NA	NA	Experimental Evidence on the Demand for and Costs of Rural Electrification	www.nber.org/system/files/working_papers/w22292/w22292.pdf#page=2
+H009	5	not advanced	NA	NA	Experimental Evidence on the Demand for and Costs of Rural Electrification*	escholarship.org/content/qt1s55t761/qt1s55t761_noSplash_28da237f09c36d8a3d670761bec6876e.pdf#page=2
+H009	6	not advanced	NA	NA	Experimental Evidence on the Demand for and Costs of Rural Electrification	www.nber.org/papers/w22292
+H009	7	source route	B4	NA	Experimental Evidence on the Economics of Rural Electrification*	emiguel.econ.berkeley.edu/assets/miguel_research/74/REPP_2019-04-25-FINAL-All.pdf#page=1
+H009	8	same locator	NA	H009/4	Experimental Evidence on the Demand for and Costs of Rural Electrification	www.nber.org/system/files/working_papers/w22292/w22292.pdf#page=1
+H009	9	source route	B3	NA	The Effects of Rural Electrification on Employment: New Evidence from South Africa	static1.squarespace.com/static/62d86ca32110642794718346/t/62d97b549ef60149cdaec967/1658420052665/Dinkelman-2011-AER_Appendices.pdf#page=1
+H009	10	not advanced	NA	NA	# The Effects of Rural Electrification on Employment: New Evidence from South Africa	www.energia.org/assets/2015/09/dinkelman_electricity_0810.pdf#page=1
+H010	1	not advanced	NA	NA	Agricultural Productivity and Structural Transformation: Evidence from Brazil	www.isid.ac.in/~tridip/Teaching/DevEco/Readings/10StructuralTransformation/Bustos%26Caprettini%26Ponticelli_AER2016.pdf#page=34
+H010	2	same locator	NA	H010/1	Agricultural Productivity and Structural Transformation: Evidence from Brazil	www.isid.ac.in/~tridip/Teaching/DevEco/Readings/10StructuralTransformation/Bustos%26Caprettini%26Ponticelli_AER2016.pdf#page=21
+H010	3	not advanced	NA	NA	CMR17	assets.publishing.service.gov.uk/media/57a08a55ed915d3cfd0006ec/APST_Bustos_Caprettini_Ponticelli_1.pdf#page=1
+H010	4	same locator	NA	H010/1	Agricultural Productivity and Structural Transformation: Evidence from Brazil	www.isid.ac.in/~tridip/Teaching/DevEco/Readings/10StructuralTransformation/Bustos%26Caprettini%26Ponticelli_AER2016.pdf#page=30
+H010	5	checked, not used	NA	NA	Agricultural Productivity and Structural Transformation.	economics.yale.edu/sites/default/files/bustos-021815.pdf#page=1
+H010	6	not advanced	NA	NA	Agricultural Productivity and Structural Transformation. Evidence from Brazil | Barc	bse.eu/research/working-papers/agricultural-productivity-and-structural-transformation-evidence-brazil
+H010	7	same locator	NA	H010/1	Agricultural Productivity and Structural Transformation: Evidence from Brazil	www.isid.ac.in/~tridip/Teaching/DevEco/Readings/10StructuralTransformation/Bustos%26Caprettini%26Ponticelli_AER2016.pdf#page=32
+H010	8	source route	B2	NA	Agricultural Productivity and Structural Transformation: Evidence from Brazil	pubs.aeaweb.org/doi/abs/10.1257/aer.20131061
+H010	9	not advanced	NA	NA	Agricultural Productivity and Structural Transformation: Evidence from Brazil | Grow	grp.cepr.org/publications/209473
+H010	10	source route	B2	NA	Agricultural Productivity and Structural Transformation: Evidence from Brazil	www.kellogg.northwestern.edu/academics-research/research/detail/2016/agricultural-productivity-and-structural-transformation-evidence-from-brazil/
+H011	1	not advanced	NA	NA	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	ideas.repec.org/a/oup/qjecon/v139y2024i3p1879-1939..html
+H011	2	checked, not used	NA	NA	Feigenbaum: Answering the Call of Automation: How the Labor Market Adjusted to the M	jamesfeigenbaum.github.io/research/tele/
+H011	3	not advanced	NA	NA	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	www.nber.org/papers/w28061
+H011	4	source route	B5	NA	ANSWERING THE CALL OF AUTOMATION: HOW THE	www.dpgross.com/papers/answering-call-automation.pdf#page=1
+H011	5	checked, not used	NA	NA	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	doi.org/10.1093%2Fqje%2Fqjae005
+H011	6	not advanced	NA	NA	Scholars@Duke publication: ANSWERING THE CALL OF AUTOMATION: HOW THE LABOR MARKET AD	scholars.duke.edu/publication/1629699
+H011	7	not advanced	NA	NA	Organizational and Economic Obstacles to Automation: A Cautionary Tale from AT&T in	www.nber.org/system/files/working_papers/w29580/w29580.pdf#page=2
+H011	8	not advanced	NA	NA	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	gwern.net/doc/economics/automation/2024-feigenbaum.pdf#page=2
+H011	9	not advanced	NA	NA	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	ideas.repec.org/p/nbr/nberwo/28061.html
+H011	10	not advanced	NA	NA	20 — THE AMERICAN ECONOMIC REVIEW — DECEMBER 2024	www.aeaweb.org/content/file?id=21783#page=21
+H012	1	source route	B6	NA	The Arrival of Fast Internet and Employment in Africa	www.aeaweb.org/articles?id=10.1257%2Faer.20161385
+H012	2	not advanced	NA	NA	The Arrival of Fast Internet and Employment in Africa	pubs.aeaweb.org/doi/pdfplus/10.1257/aer.20161385#page=1
+H012	3	not advanced	NA	NA	Connecting Africa to the digital fastlane	www.aeaweb.org/research/fast-internet-africa-employment
+H012	4	not advanced	NA	NA	The Arrival of Fast Internet and Employment in Africa	www.nber.org/papers/w23582
+H012	5	source route	B7	NA	The Arrival of Fast Internet and Employment in Africa: Comment	arxiv.org/abs/2401.13694
+H012	6	not advanced	NA	NA	The Arrival of Fast Internet and Employment in Africa	fd.xuwubk.eu.org/https/www.aeaweb.org/articles?from=f&id=10.1257%2Faer.20161385
+H012	7	not advanced	NA	NA	The Arrival of Fast Internet and Employment in Africa | Columbia Business School	business.columbia.edu/faculty/research/arrival-fast-internet-and-employment-africa
+H012	8	not advanced	NA	NA	The Arrival of Fast Internet and Employment in Africa	papers.ssrn.com/sol3/papers.cfm?abstract_id=3003720
+H012	9	not advanced	NA	NA	The Arrival of Fast Internet and Employment in Africa	ideas.repec.org/a/aea/aecrev/v109y2019i3p1032-79.html
+H012	10	not advanced	NA	NA	The Arrival of Fast Internet and Employment in Africa - Comment	ideas.repec.org/p/zbw/i4rdps/148.html
+H013	1	source route	A7	NA	Return of the Solow Paradox? IT, Productivity, and Employment in US Manufacturing	www.aeaweb.org/articles?id=10.1257%2Faer.104.5.394
+H013	2	not advanced	NA	NA	Return of the Solow Paradox? IT, Productivity, and Employment in U.S. Manufacturing	gps.ucsd.edu/_files/faculty/hanson/hanson_publication_it_solow2014.pdf#page=2
+H013	3	not advanced	NA	NA	Return of the Solow Paradox? IT, Productivity, and Employment in US Manufacturing	dspace.mit.edu/entities/publication/629766a3-36b0-486b-8bdc-4c8d0e2b6fa1
+H013	4	checked, not used	NA	NA	Return of the Solow Paradox? IT, Productivity, and Employment in US Manufacturing	economics.mit.edu/sites/default/files/publications/Return%20of%20the%20Solow%20Paradox%20-%20IT%2C%20Productivity%2C%20an.pdf#page=1
+H013	5	not advanced	NA	NA	Return of the Solow Paradox? IT, Productivity, and Employment in U.S. Manufacturing	repec.iza.org/dp7906.pdf#page=1
+H013	6	not advanced	NA	NA	Return of the Solow Paradox? IT, Productivity, and Employment in U.S. Manufacturing	www.nber.org/papers/w19837
+H013	7	not advanced	NA	NA	Return of the Solow Paradox? It, Productivity, and Employment in U.S. Manufacturing	papers.ssrn.com/sol3/Delivery.cfm/dp7906.pdf?abstractid=2385183&mirid=1
+H013	8	same locator	NA	H013/5	Return of the Solow Paradox? IT, Productivity, and Employment in U.S. Manufacturing	repec.iza.org/dp7906.pdf#page=2
+H013	9	not advanced	NA	NA	Return of the Solow Paradox? IT, Productivity, and Employment in U.S. Manufacturing	iza.org/en/publications/dp/7906/return-of-the-solow-paradox-it-productivity-and-employment-in-us-manufacturing
+H013	10	not advanced	NA	NA	The Growth of Low Skill Service Jobs and the Polarization of the U.S. Labor Market	docs.iza.org/dp7068.pdf#page=3
+H014	1	source route	A9	NA	Service offshoring and firm employment	www.sciencedirect.com/science/article/pii/S0022199619300091
+H014	2	not advanced	NA	NA	Services offshoring and wages: Evidence from micro data	www.kielinstitut.de/publications/services-offshoring-and-wages-evidence-from-micro-data-9688/
+H014	3	not advanced	NA	NA	Services oﬀshoring and wages: Evidence from micro	www.ifw-kiel.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/5581799e-54a0-420c-ac0f-e94611902848-pre-publication-version.pdf#page=1
+H014	4	not advanced	NA	NA	# Services offshoring and wages: Evidence from micro data	www.kielinstitut.de/fileadmin/Dateiverwaltung/IfW-Publications/fis-import/5581799e-54a0-420c-ac0f-e94611902848-pre-publication-version.pdf#page=1
+H014	5	not advanced	NA	NA	Services offshoring and wages: Evidence from micro data	www.kielinstitut.de/de/publikationen/services-offshoring-and-wages-evidence-from-micro-data-14996/
+H014	6	not advanced	NA	NA	Service offshoring and firm employment - ScienceDirect	www.sciencedirect.com/science/article/abs/pii/S0022199619300091
+H014	7	not advanced	NA	NA	Geishecker, Ingo; Görg, Holger	www.econstor.eu/bitstream/10419/28667/1/574507140.pdf#page=4
+H014	8	source route	A10	NA	Services offshoring and wages: evidence from micro data | Oxford Economic Papers | O	academic.oup.com/oep/article-abstract/65/1/124/2362064
+H014	9	not advanced	NA	NA	Oxford Economic Papers Advance Access published December 1, 2011	citeseerx.ist.psu.edu/document?doi=658e338b0a75a72757077d1878786822275f1e1d&repid=rep1&type=pdf#page=1
+H014	10	source route	A9	NA	Service offshoring and firm employment	ideas.repec.org/a/eee/inecon/v117y2019icp209-228.html
+H015	1	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/world-development-indicators/series/IT.CMP.USER.P2
+H015	2	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/world-development-indicators/series/IT.CMP.USER
+H015	3	checked, not used	NA	NA	INDICATORS for Monitoring the Millennium Development Goals	unstats.un.org/unsd/publication/seriesf/Seriesf_95E.pdf#page=99
+H015	4	not advanced	NA	NA	UNITED NATIONS SECRETARIAT	unstats.un.org/unsd/demographic/meetings/egm/censusegm05/docs/AC104_9.pdf#page=9
+H015	5	not advanced	NA	NA	Statistical Publications	www.itu.int/en/ITU-D/Statistics/Pages/publications/statpub.aspx
+H015	6	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/world-development-indicators/series/page/6
+H015	7	not advanced	NA	NA	World Telecommunication Development Report 2003	www.itu.int/ITU-D/ict/botswana04/doc/doc/14_Chap2_WTDR03_e.pdf#page=15
+H015	8	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/all/series/page/48
+H015	9	not advanced	NA	NA	Metadata QX 2.1. TO USE Rev.	www.undp.org/sites/g/files/zskgke326/files/publications/Indicators_for_Monitoring_the_MDGs.pdf#page=99
+H015	10	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/World-Development-Indicators/series%2Ccountry/page/7
+H016	1	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.AGR.TRAC.NO
+H016	2	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.LND.TRAC.ZS
+H016	3	not advanced	NA	NA	The State of Food and Agriculture 2022	digitallibrary.un.org/nanna/record/3993910/files/cb9479en.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=45
+H016	4	source route	D4	NA	Trends and drivers of motorized mechanization around the world	www.fao.org/4/cb9479en/online/sofa-2022/trends-drivers-motorized-mechanization.html
+H016	5	not advanced	NA	NA	*The Future Markets for Farm Machinery* — 381	epe.lac-bac.gc.ca/100/200/301/pco-bcp/commissions-ef/barber1971-eng/barber1971-part3-eng.pdf?nodisclaimer=1#page=56
+H016	6	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/world-development-indicators/series/page/2
+H016	7	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/World-Development-Indicators/series/page/2
+H016	8	not advanced	NA	NA	2000 World Census of agriculture: Analysis and international Comparison of the resul	www.fao.org/4/i2401e/i2401e.pdf#page=14
+H016	9	not advanced	NA	NA	Machinery (Global, National - Annual - FAOSTAT) - Datasets - "FAO catalog"	data.fao.org/catalog/dataset/0002e0d8-7e3d-4fb2-aa90-01ec2da5537a
+H016	10	not advanced	NA	NA	Machinery investment | Knowledge4Policy (K4P)	knowledge-for-policy.ec.europa.eu/dataset/beofao-fao-agricultureinvestmentmachinery_en
+H017	1	checked, not used	NA	NA	An Exploration of Technology Diffusion	pubs.aeaweb.org/doi/10.1257/aer.100.5.2031
+H017	2	same locator	NA	H002/7	C:\Working Papers\11928.wpd	www.nber.org/system/files/working_papers/w11928/w11928.pdf#page=2
+H017	3	source route	K1	NA	American Economic Review 100 (December 2010): 2031–2059	dcomin.host.dartmouth.edu/files/exploration_technology.pdf#page=3
+H017	4	not advanced	NA	NA	Cross-country technology adoption: making the theories face the facts - ScienceDirec	www.sciencedirect.com/science/article/pii/S0304393203001247
+H017	5	not advanced	NA	NA	Cross-Country Technology Adoption: Making the Theories Face the Facts - FEDERAL RESE	www.newyorkfed.org/research/staff_reports/sr169.html
+H017	6	not advanced	NA	NA	An Intensive Exploration of Technology Diffusion	www.nber.org/papers/w16379
+H017	7	same locator	NA	H002/6	# An Intensive Exploration of Technology Diffusion	www.nber.org/system/files/working_papers/w16379/w16379.pdf#page=2
+H017	8	same locator	NA	H017/3	American Economic Review 100 (December 2010): 2031–2059	dcomin.host.dartmouth.edu/files/exploration_technology.pdf#page=25
+H017	9	not advanced	NA	NA	The Innovation Imperative	openknowledge.worldbank.org/bitstream/handle/10986/35139/9781464816062.pdf#page=105
+H017	10	not advanced	NA	NA	Five Facts You Need to Know About Technology Diffusion	www.nber.org/papers/w11928
+H018	1	source route	K3	NA	COMBINATORICS OF INTERVALS	citeseerx.ist.psu.edu/document?doi=4f2ed6734dc86f75cd6839187c88e5392128ff6b&repid=rep1&type=pdf#page=6
+H018	2	not advanced	NA	NA	Overleaf Example	salil.seas.harvard.edu/sites/g/files/omnuum4266/files/salil/files/cs120-fall2021-lec14.pdf#page=3
+H018	3	not advanced	NA	NA	Microsoft PowerPoint - CS580-Lecture4GraphsAndGreedy.pptx	www.cs.purdue.edu/homes/jblocki/courses/580_Spring19/Lectures/CS580-Lecture4GraphsAndGreedy.pdf#page=3
+H018	4	not advanced	NA	NA	6. SCHEDULING PROBLEMS	cs.uwaterloo.ca/~eblais/assets/pdf/cs341.pdf#page=42
+H018	5	not advanced	NA	NA	Causal Isotonic Regression	academic.oup.com/jrsssb/article/82/3/719/7056122
+H018	6	not advanced	NA	NA	DD2458, Problem Solving and Programming Under Pressure	www.csc.kth.se/utbildning/kth/kurser/DD2458/popup08/anteckningar/lecnotes01/lecnotes01.pdf#page=2
+H018	7	not advanced	NA	NA	Lecture 9: Scheduling, Interval Partitioning	yuhwanlee.github.io/notes/CMSC451/lec9.pdf#page=2
+H018	8	not advanced	NA	NA	An exact dynamic programming approach to segmented isotonic regression - ScienceDire	www.sciencedirect.com/science/article/pii/S0305048321001250
+H018	9	not advanced	NA	NA	Causal Isotonic Regression	pmc.ncbi.nlm.nih.gov/articles/PMC8112616/
+H018	10	not advanced	NA	NA	Isotonic regression by dynamic programming	page.mi.fu-berlin.de/rote/Papers/abstract/Isotonic%2Bregression%2Bby%2Bdynamic%2Bprogramming.html
+H019	1	checked, not used	NA	NA	World Bank Document	documents1.worldbank.org/curated/en/099258110092319807/pdf/IDU0be37875e0bee10474f0907a043151e283794.pdf#page=30
+H019	2	not advanced	NA	NA	Virtual Labor Mobility: Bringing Opportunities Home	documents1.worldbank.org/curated/en/099112026211538804/pdf/P509096-3274730d-a2cb-49a4-ba75-122b9e1c42a6.pdf#page=63
+H019	3	not advanced	NA	NA	World Bank Document	documents1.worldbank.org/curated/en/099052824084561906/pdf/P502878128184b0de192081bc6bd77c5f69.pdf#page=86
+H019	4	same locator	NA	H019/2	**Virtual Labor Mobility: Bringing Opportun	documents1.worldbank.org/curated/en/099112026211538804/pdf/P509096-3274730d-a2cb-49a4-ba75-122b9e1c42a6.pdf#page=22
+H019	5	not advanced	NA	NA	Capturing Value amidst Constant Global Restructuring? Information-Technology-Enabled	link.springer.com/article/10.1057/s41287-020-00256-1
+H019	6	not advanced	NA	NA	World Bank Document	documents1.worldbank.org/curated/en/155731631771398616/pdf/At-Your-Service-The-Promise-of-Services-Led-Development.pdf#page=217
+H019	7	not advanced	NA	NA	Public Disclos	documents.worldbank.org/curated/en/759841468178459585/pdf/100637-Revised-WP-PUBLIC-Box393257B-ASEAN-Report-web.pdf#page=130
+H019	8	not advanced	NA	NA	Reserve Bank of India - Press Releases	systemhealth.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx_prid%3D56542.html
+H019	9	not advanced	NA	NA	Capturing Value amidst Constant Global Restructuring? Information-Technology-Enabled	doi.org/10.1057/s41287-020-00256-1%0A
+H019	10	checked, not used	NA	NA	Press Releases | Official Website of Reserve Bank of India	www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=52258
+H020	1	not advanced	NA	NA	Cross-Regional Farm Machinery Services and Sustainable Smallholder Mechanization in	www.mdpi.com/2071-1050/18/23/11887
+H020	2	not advanced	NA	NA	Mechanization outsourcing clusters and division of labor in Chinese agriculture - Sc	www.sciencedirect.com/science/article/pii/S1043951X17300214
+H020	3	not advanced	NA	NA	Tractors, states, markets and agrarian change in Africa	www.tandfonline.com/doi/full/10.1080/03066150.2021.1918115
+H020	4	not advanced	NA	NA	Agricultural mechanization in Ghana: Alternative supply models for tractor hiring se	cgspace.cgiar.org/items/af43ce14-6837-4f33-9f49-ea51ab98d507
+H020	5	not advanced	NA	NA	The Rapid Rise of Cross-Regional Agricultural Mechanization Services in China	www.researchgate.net/publication/274869687_The_Rapid_Rise_of_Cross-Regional_Agricultural_Mechanization_Services_in_China
+H020	6	not advanced	NA	NA	World Bank Document	documents1.worldbank.org/curated/en/274891468018263655/pdf/Urban-China-toward-efficient-inclusive-and-sustainable-urbanization.pdf#page=385
+H020	7	same locator	NA	H016/4	Trends and drivers of motorized mechanization around the world	www.fao.org/4/cb9479en/online/sofa-2022/trends-drivers-motorized-mechanization.html
+H020	8	source route	B1	NA	CHAPTER 2: MECHANIZATION OUTSOURCING CLUSTERS AND DIVISION OF LABOR IN CHINA — 89	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=122
+H020	9	not advanced	NA	NA	planting density and spacing). However, the sustainability of the program is in doub	www.jica.go.jp/Resource/jica-ri/research/jointresearch/jrft3q0000002t6j-att/African_Transformation_Report_2017.pdf#page=78
+H020	10	not advanced	NA	NA	The neglected governance challenges of agricultural mechanisation in Africa – insigh	link.springer.com/article/10.1007/s12571-017-0716-9
+H021	1	source route	K2	NA	If Technology Has Arrived Everywhere, Why Has Income Diverged?	www.aeaweb.org/articles?id=10.1257%2Fmac.20150175
+H021	2	source route	K2	NA	If Technology Has Arrived Everywhere,	dcomin.host.dartmouth.edu/Publications_files/CM_rev.pdf#page=3
+H021	3	not advanced	NA	NA	If Technology Has Arrived Everywhere,	dcomin.host.dartmouth.edu/Publications_files/CM_rev_71917.pdf#page=1
+H021	4	not advanced	NA	NA	If Technology Has Arrived Everywhere, Why Has Income Diverged?	pubs.aeaweb.org/doi/pdfplus/10.1257/mac.20150175#page=1
+H021	5	same locator	NA	H021/2	If Technology Has Arrived Everywhere,	dcomin.host.dartmouth.edu/Publications_files/CM_rev.pdf#page=26
+H021	6	same locator	NA	H021/3	If Technology Has Arrived Everywhere,	dcomin.host.dartmouth.edu/Publications_files/CM_rev_71917.pdf#page=25
+H021	7	not advanced	NA	NA	If Technology Has Arrived Everywhere,	idei.fr/sites/default/files/medias/doc/by/mestieri/technology.pdf#page=18
+H021	8	not advanced	NA	NA	If Technology Has Arrived Everywhere, Why Has Income Diverged?	ideas.repec.org/a/aea/aejmac/v10y2018i3p137-78.html
+H021	9	not advanced	NA	NA	If Technology Has Arrived Everywhere, Why has Income Diverged?	www.nber.org/papers/w19010
+H021	10	not advanced	NA	NA	If Technology Has Arrived Everywhere, Why Has Income Diverged?	ideas.repec.org/p/tse/wpaper/27237.html
+H022	1	checked, not used	NA	NA	Is Employment Polarization Informative About Wage Inequality and Is Employment Reall	www.nber.org/papers/w26064
+H022	2	not advanced	NA	NA	Is Employment Polarization Informative About Wage Inequality and Is Employment Reall	www.nber.org/system/files/working_papers/w26064/w26064.pdf#page=2
+H022	3	source route	A6	NA	Has U.S. employment really polarized? A critical reappraisal	ideas.repec.org/a/eee/labeco/v75y2022ics0927537122000100.html
+H022	4	not advanced	NA	NA	Has U.S. employment really polarized? A critical reappraisal	www.sciencedirect.com/science/article/pii/S0927537122000100
+H022	5	same locator	NA	H022/2	Is Employment Polarization Informative About Wage Inequality and Is Employment Reall	www.nber.org/system/files/working_papers/w26064/w26064.pdf#page=1
+H022	6	not advanced	NA	NA	Is Employment Polarization Informative About Wage Inequality and Is Employment Reall	ideas.repec.org/p/nbr/nberwo/26064.html
+H022	7	not advanced	NA	NA	Is Employment Polarization Informative about Wage Inequality and Is Employment Reall	iza.org/publications/dp/12472/is-employment-polarization-informative-about-wage-inequality-and-is-employment-really-polarizing
+H022	8	not advanced	NA	NA	Is Employment Polarization Informative About Wage Inequality and Is Employment Reall	cepr.org/publications/dp13851
+H022	9	not advanced	NA	NA	The Economic and Labour Relations Review (2025), 36, 257–270	resolve.cambridge.org/core/services/aop-cambridge-core/content/view/96DC6295D8BE457BEAF12519F51328AE/S1035304625000122a.pdf/job-polarisation-or-and-upgrading-recent-evidence-from-europe.pdf#page=4
+H022	10	not advanced	NA	NA	Is Employment Polarization Informative About Wage Inequality and Is Employment Reall	ideas.repec.org/p/cpr/ceprdp/13851.html
+H023	1	checked, not used	NA	NA	Service Offshoring, Productivity, and Employment: Evidence from the United States	www.elibrary.imf.org/view/journals/001/2005/238/article-A001-en.xml
+H024	1	same locator	NA	H007/7	768 QUARTERLY JOURNAL OF ECONOMICS	www.povertyactionlab.org/sites/default/files/research-paper/517%20labor%20market%20opportunities%20QJE%20April%20%26%23039%3B12.pdf#page=16
+H024	2	source route	A11	NA	## TABLE II	www.masteringmetrics.com/wp-content/uploads/2020/05/qjs002.pdf#page=16
+H024	3	not advanced	NA	NA	QJEC12502_JENSEN_LR	www.povertyactionlab.org/sites/default/files/research-paper/518%20perceived%20returns%20to%20schooling%20QJE2010.pdf#page=12
+H024	4	not advanced	NA	NA	OP-QJEC120014 1755..1812	www.povertyactionlab.org/sites/default/files/research-paper/45_reshaping%20institutions%20QJE.pdf#page=33
+H024	5	not advanced	NA	NA	TABLE II. TEST SCORE SUMMARY STATISTICS FOR BALSAKHI AND CAL PROGRAMS	www.povertyactionlab.org/sites/default/files/research-paper/6%20Computer-Assisted%20Learning%20Project%20with%20Pratham%20in%20India%2007.pdf#page=12
+H024	6	not advanced	NA	NA	TRUTH-TELLING BY THIRD-PARTY AUDITORS	www.povertyactionlab.org/media/file-research-paper/truth-telling-third-party-auditors-and-response-polluting-firms#page=19
+H025	1	same locator	NA	H004/3	RAGE AGAINST THE MACHINES:	cep.lse.ac.uk/seminarpapers/19_11_18-VOTH.pdf#page=38
+H026	1	checked, not used	NA	NA	Computer Use in the United States: October 1997	www.census.gov/content/dam/Census/library/publications/1999/demo/p20-522.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=1
+H026	2	not advanced	NA	NA	Statistical Brief: The Growing Use of Computers	www2.census.gov/library/publications/1991/demographics/sb91-11.pdf#page=1
+H026	3	not advanced	NA	NA	Stat Ab of U.S008.pdf	www2.census.gov/library/publications/1990/compendia/statab/110ed/1990-08.pdf#page=83
+H026	4	not advanced	NA	NA	Occupations in Information Technology	www.alpha.cms.adsd.census.gov/content/census/en/library/publications/2016/acs/acs-35.html
+H026	5	not advanced	NA	NA	Statistical Brief: The Growing Use of Computers	www.census.gov/library/publications/1991/demo/sb91-11.html
+H026	6	not advanced	NA	NA	untitled	www2.census.gov/library/publications/1993/compendia/statab/113ed/1993-07.pdf#page=24
+H026	7	not advanced	NA	NA	Stat Ab of U.S007.pdf	www2.census.gov/library/publications/1990/compendia/statab/110ed/1990-07.pdf#page=29
+H026	8	not advanced	NA	NA	Computer Use in the United States: October 1997	www.census.gov/library/publications/1999/demo/p20-522.html
+H026	9	not advanced	NA	NA	Access Denied: Changes in Computer Ownership & Use: 1984-1997	www.census.gov/content/dam/Census/library/working-papers/1999/demo/confpap99.pdf#page=2
+H026	10	not advanced	NA	NA	Facts for Features: Census Bureau Celebrates 20 Years on the Web	www.census.gov/newsroom/facts-for-features/2014/cb14-ff08.html
+H027	1	source route	D5	H016/1	Glossary | DataBank	databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.AGR.TRAC.NO
+H027	2	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/africa-development-indicators/series/AG.AGR.TRAC.NO
+H027	3	same locator	NA	H016/6	Glossary | DataBank	databank.worldbank.org/metadataglossary/world-development-indicators/series/page/2
+H027	4	same locator	NA	H016/7	Glossary | DataBank	databank.worldbank.org/metadataglossary/World-Development-Indicators/series/page/2
+H027	5	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/africa-development-indicators/series/BX.AG.AGR.TRAC.NO
+H027	6	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/all/series/page/12?search=GC.TAX.TOTL.GD.ZS
+H027	7	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/all/series%2Ccountry/page/14
+H027	8	same locator	NA	H016/2	Glossary | DataBank	databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.LND.TRAC.ZS
+H027	9	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/all/series/page/64?search=energy+use
+H027	10	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/World-Development-Indicators/series%2Ccountry/page/14?search=working+population
+H028	1	not advanced	NA	NA	ifo Beiträge zur Wirtschaftsforschung 106	www.ifo.de/sites/default/files/docbase/docs/WiFo_Beitrag%20106%20Goldbeck.pdf#page=31
+H028	2	not advanced	NA	NA	World Bank Document	documents1.worldbank.org/curated/en/511511592867036615/pdf/The-Future-of-Work-in-Africa-Harnessing-the-Potential-of-Digital-Technologies-for-All.pdf#page=75
+H028	3	not advanced	NA	NA	is essentially unchanged.	www.nber.org/system/files/working_papers/w23582/revisions/w23582.rev0.pdf?sy=582#page=17
+H028	4	not advanced	NA	NA	The Future of Work in Africa	ocivvlhqiwtxvnycqnia.supabase.co/storage/v1/object/public/new-kerko/2129771/L45ANXFI/EQJVRG8X/file.pdf#page=75
+H028	5	not advanced	NA	NA	AFRICA DEVELOPMENT FORUM	docs.opendeved.net/lib/L45ANXFI/download/EQJVRG8X/Choi%20et%20al.%20-%202020%20-%20The%20future%20of%20work%20in%20Africa%20harnessing%20the%20poten.pdf#page=75
+H028	6	same locator	NA	H012/2	The Arrival of Fast Internet and Employment in Africa	pubs.aeaweb.org/doi/pdfplus/10.1257/aer.20161385#page=25
+H028	7	not advanced	NA	NA	Labor Data and Quantity/Quality Tradeoffs	blogs.worldbank.org/en/impactevaluations/labor-data-and-quantityquality-tradeoffs
+H028	8	not advanced	NA	NA	This is how fast internet access could revolutionise Africa | World Economic Forum	www.weforum.org/stories/geographies-in-depth/what-fast-internet-can-do-for-employment-in-africa
+H028	9	not advanced	NA	NA	Could AI leapfrog the web? Evidence from teachers in Sierra Leone	academic.oup.com/pnasnexus/article/5/11/pgag377/9108556?searchresult=1
+H028	10	not advanced	NA	NA	Fast internet and employment in Africa | VoxDev	www.voxdev.org/topic/technology-innovation/fast-internet-and-employment-africa
+H029	1	same locator	NA	H012/10	The Arrival of Fast Internet and Employment in Africa - Comment	ideas.repec.org/p/zbw/i4rdps/148.html
+H029	2	not advanced	NA	NA	The Arrival of Fast Internet and Employment in Africa: Comment	ideas.repec.org/p/arx/papers/2401.13694.html
+H029	3	not advanced	NA	NA	David Malin Roodman | IDEAS/RePEc	ideas.repec.org/e/pro120.html
+H029	4	same locator	NA	H012/9	The Arrival of Fast Internet and Employment in Africa	ideas.repec.org/a/aea/aecrev/v109y2019i3p1032-79.html
+H029	5	not advanced	NA	NA	NEP-ICT: New economic research on Information and Communication Technologies dissemi	ideas.repec.org/n/nep-ict/2024-09-30.html
+H029	6	not advanced	NA	NA	NEP-AFR: New economic research on Africa disseminated on 2024-09-30 | IDEAS/RePEc	ideas.repec.org/n/nep-afr/2024-09-30.html
+H029	7	not advanced	NA	NA	3G Internet and Confidence in Government	ideas.repec.org/r/hal/spmain/halshs-03342773.html
+H029	8	not advanced	NA	NA	NEP-DEV: New economic research on Development disseminated on 2024-09-30 | IDEAS/ReP	ideas.repec.org/n/nep-dev/2024-09-30.html
+H029	9	not advanced	NA	NA	NEP-DEV: New economic research on Development disseminated on 2024-02-26 | IDEAS/ReP	ideas.repec.org/n/nep-dev/2024-02-26.html
+H029	10	not advanced	NA	NA	Night Lights In Economics: Sources And Uses	ideas.repec.org/r/bla/jecsur/v34y2020i5p955-980.html
+H030	1	source route	B9	NA	# 2013 SURVEY OF IT-BPO SERVICES	www.bsp.gov.ph/statistics/external/ITBPO_2013.pdf#page=1
+H030	2	source route	B9	NA	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2012.pdf#page=16
+H030	3	source route	B9	NA	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=13
+H030	4	same locator	NA	H030/3	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=16
+H030	5	same locator	NA	H030/3	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=14
+H030	6	same locator	NA	H030/2	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2012.pdf#page=17
+H030	7	not advanced	NA	NA	NA	www.bsp.gov.ph/statistics/external/itbpo_2.aspx
+H030	8	not advanced	NA	NA	Media And Research - Publications and Reports	www.bsp.gov.ph/Pages/MediaAndResearch/PublicationsAndReports/Survey-of-IT-BPO-Services-Report.aspx
+H030	9	not advanced	NA	NA	External Accounts	www.bsp.gov.ph/PXWeb2007/Database/spei/ext_accts/ext_accts_en.asp
+H030	10	not advanced	NA	NA	NA	www.bsp.gov.ph/statistics/external/itbpo_1.aspx
+H031	1	checked, not used	NA	NA	RBI Bulletin | Official Website of Reserve Bank of India	rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=15452
+H031	2	not advanced	NA	NA	Publications | Official Website of Reserve Bank of India	www.rbi.org.in/scripts/PublicationsView.aspx?id=12304
+H031	3	not advanced	NA	NA	## Table 1: Survey Response and Final Estimates for 2019-20 – A Snapshot	www.rbi.org.in/hindi1/Upload/PressReleases/PDFs/HPR1251F602A58A8D874FA89827CE3D42F0D769.PDF#page=3
+H031	4	same locator	NA	H031/3	### Table 5: Software Services Exports – Major Destination	www.rbi.org.in/hindi1/Upload/PressReleases/PDFs/HPR1251F602A58A8D874FA89827CE3D42F0D769.PDF#page=5
+H031	5	not advanced	NA	NA	NA	www.rbi.org.in/hindi1/Upload/PressReleases/PDFs/HPR1147A16D33D4B7204601915BD6A4605860C3.PDF#page=3
+H031	6	not advanced	NA	NA	प्रेस प्रकाशनी | भारतीय रिज़र्व बैंक की आधिकारिक वेबसाइट	www.rbi.org.in/hindi/Scripts/PressReleases.aspx?Id=53341
+H031	7	not advanced	NA	NA	Press Releases | Official Website of Reserve Bank of India	www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63625
+H031	8	not advanced	NA	NA	प्रेस प्रकाशनी | भारतीय रिज़र्व बैंक की आधिकारिक वेबसाइट	www.rbi.org.in/hindi/Scripts/PressReleases.aspx?Id=46111&Mode=0
+H031	9	not advanced	NA	NA	Press Releases | Official Website of Reserve Bank of India	rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=63625
+H031	10	same locator	NA	H031/5	NA	www.rbi.org.in/hindi1/Upload/PressReleases/PDFs/HPR1147A16D33D4B7204601915BD6A4605860C3.PDF#page=6
+H032	1	same locator	NA	H014/1	Service offshoring and firm employment	www.sciencedirect.com/science/article/pii/S0022199619300091
+H032	2	not advanced	NA	NA	2581-03_Lawrence_rev.qxd	people.umass.edu/econ797f/Projects/out%20readings/brookings.2004.2baily.lawrence.pdf#page=38
+H032	3	not advanced	NA	NA	International Investment Perspectives 2005 (EN)	www.oecd.org/content/dam/oecd/en/publications/reports/2005/09/international-investment-perspectives-2005_g1gh5b85/iip-2005-en.pdf#page=70
+H032	4	not advanced	NA	NA	Microsoft Word - JT00185747.doc	one.oecd.org/document/TD/TC/WP%282004%2937/FINAL/en/pdf#page=24
+H032	5	source route	B8	NA	Outsource to India: The impact of service outsourcing to India on the labor market i	onlinelibrary.wiley.com/doi/10.1111/boer.12417
+H032	6	not advanced	NA	NA	708-030 The Offshoring of America	www.uni-trier.de/fileadmin/fb4/studium/FFA/Downloads/Dozent/Prezdricka/SS_2014/1_Offsh_of_Amer.pdf#page=8
+H032	7	not advanced	NA	NA	NA	www.everycrsreport.com/files/20060127_RL32292_9ae3f1c51adf41e7dbf80083f9d81ff8ebf5ca45.html
+H032	8	same locator	NA	H014/6	Service offshoring and firm employment - ScienceDirect	www.sciencedirect.com/science/article/abs/pii/S0022199619300091
+H032	9	not advanced	NA	NA	Service Provision for the Global Economy: The Evolving Indian Experience	kenney.faculty.ucdavis.edu/wp-content/uploads/sites/332/2018/03/service-provision-for-the-global-economy.pdf#page=5
+H032	10	not advanced	NA	NA	SERVICES: NEW FRONTIER FOR SUSTAINABLE DEVELOPMENT Building Supply and Export Capaci	digitallibrary.un.org/record/782968/files/ditctncd2013d10_en.pdf#page=20
+H034	1	checked, not used	NA	NA	Polynomial Bounds on the Slicing Number	arxiv.org/abs/1004.3381
+H034	2	not advanced	NA	NA	arXiv:2003.05216v5 [math.FA] 25 Feb 2021	arxiv.org/pdf/2003.05216#page=4
+H034	3	not advanced	NA	NA	J. Combin. Theory Ser. A 125 (2014) 194–213	arxiv.org/pdf/1312.4110#page=1
+H034	4	not advanced	NA	NA	On disjoint matchings in cubic graphs 5	arxiv.org/pdf/0803.0134#page=5
+H034	5	not advanced	NA	NA	Disjoint Golomb Rulers Conjecture	mathworld.wolfram.com/DisjointGolombRulersConjecture.html
+H034	6	not advanced	NA	NA	Improvement on line transversals of families of connected sets in the plane	arxiv.org/pdf/2509.00138#page=1
+H034	7	not advanced	NA	NA	One dimensional matching	arxiv.org/pdf/1707.05541#page=4
+H034	8	not advanced	NA	NA	4. An interval \(I\) of \(Id_n\) belongs to \(\mathcal{F}\) iff either it correspond	arxiv.org/pdf/1305.4747#page=5
+H034	9	not advanced	NA	NA	arXiv:math/0606131v1 [math.CO] 6 Jun 2006	arxiv.org/pdf/math/0606131#page=5
+H034	10	not advanced	NA	NA	<visual_element id="e1">	arxiv.org/pdf/0912.2329#page=8
+H035	1	checked, not used	NA	NA	The Effects of Rural Electrification on Employment: New Evidence from South Africa	pubs.aeaweb.org/doi/abs/10.1257/aer.101.7.3078
+H035	2	not advanced	NA	NA	Rural electrification, gender and the labor market: A cross-country study of India a	www.sciencedirect.com/science/article/pii/S0305750X18301645
+H035	3	not advanced	NA	NA	Rural electrification, gender and the labor market: A cross-country study of India a	www.sciencedirect.com/science/article/abs/pii/S0305750X18301645
+H035	4	not advanced	NA	NA	Flexible Instrumental Variable Distributional Regression	academic.oup.com/jrsssa/article/183/4/1553/7056319
+H035	5	not advanced	NA	NA	Watts happening to work? The labour market effects of South Africa’s electricity cri	www.sciencedirect.com/science/article/pii/S0140988324008284
+H035	6	not advanced	NA	NA	Migration, congestion externalities, and the evaluation of spatial investments	www.sciencedirect.com/science/article/abs/pii/S0304387814001618
+H035	7	not advanced	NA	NA	What does urban-rural equality bring to gender equality? A story of electrification	www.sciencedirect.com/science/article/abs/pii/S1364032125006653
+H035	8	not advanced	NA	NA	Assessing the impact of rural electrification on gender inequality in rural India: A	www.sciencedirect.com/science/article/pii/S1040619025000053
+H035	9	not advanced	NA	NA	The long-run returns to rural electrification: Evidence from a randomized experiment	www.sciencedirect.com/science/article/pii/S0304387826002439?dgcid=rss_sd_all
+H035	10	not advanced	NA	NA	The Effects of Rural Electrification on Employment: New Evidence from South Africa	www.aeaweb.org/articles/pdf/doi/10.1257/aer.101.7.3078
+H036	1	source route	B9	H030/8	Media And Research - Publications and Reports	www.bsp.gov.ph/Pages/MediaAndResearch/PublicationsAndReports/Survey-of-IT-BPO-Services-Report.aspx
+H036	2	not advanced	NA	NA	Toward monitoring the progress and impact of government and private initiatives in s	www.bsp.gov.ph/Media_And_Research/Publications/BS2012.pdf#page=7
+H036	3	same locator	NA	H036/2	## Future Directions	www.bsp.gov.ph/Media_And_Research/Publications/BS2012.pdf#page=20
+H036	4	not advanced	NA	NA	BSP AR 2013_as of25March_with approved Foreword	www.bsp.gov.ph/Media_And_Research/Annual%20Report/annrep2013.pdf#page=99
+H036	5	same locator	NA	H030/1	# 2013 SURVEY OF IT-BPO SERVICES	www.bsp.gov.ph/statistics/external/ITBPO_2013.pdf#page=1
+H036	6	not advanced	NA	NA	2010 IT-BPO Report	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2010.pdf#page=12
+H036	7	not advanced	NA	NA	3 | The Implications of the IT-BPM Industry on Labor Market Outcomes	www.bsp.gov.ph/Media_And_Research/Publications/LaborMarketImplicationsoftheCOVID-19PandemicinthePhilippines.pdf#page=63
+H036	8	not advanced	NA	NA	Bangko Sentral ng Pilipinas Media and Research	www.bsp.gov.ph/SitePages/MediaAndResearch/PublicationsAndReports.aspx/%7B%7BGetWebAbsoluteURL%28%29%20%2B%27/Media_And_Research/Annual%20Report/%7B%7BGetWebAbsoluteURL%28%29%20%2B%20%27/Media_And_Research/Financial%20Inclusion%20Dashboard/2023/FIDashboard_4Q2023.pdf%27%7D%7D
+H036	9	not advanced	NA	NA	Bangko Sentral ng Pilipinas Media and Research	www.bsp.gov.ph/SitePages/MediaAndResearch/PublicationsAndReports.aspx/%7B%7BGetWebAbsoluteURL%28%29%20%2B%20%27/PaymentAndSettlement/%7B%7BGetWebAbsoluteURL%28%29%20%2B%20%27/Media_And_Research/FSR/%7B%7BGetWebAbsoluteURL%28%29%20%2B%20%27/Media_And_Research/Publications/ReportonRecentTrends2024-09.pdf%27%7D%7D
+H036	10	not advanced	NA	NA	Bangko Sentral ng Pilipinas Media and Research	www.bsp.gov.ph/SitePages/MediaAndResearch/PublicationsAndReports.aspx/%7B%7BGetWebAbsoluteURL%28%29%20%2B%20%27/Price%20Stability/MonetaryPolicyReport/%7B%7BGetWebAbsoluteURL%28%29%20%2B%20%27/SitePages/MediaAndResearch/%7B%7BGetWebAbsoluteURL%28%29%20%2B%20%27/Pages/InclusiveFinance/2023NSFIAnnualReport.pdf%27%7D%7D
+H037	1	same locator	NA	H030/3	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=20
+H037	2	same locator	NA	H036/6	2010 IT-BPO Report	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2010.pdf#page=13
+H037	3	source route	B9	H030/2	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2012.pdf#page=13
+H037	4	not advanced	NA	NA	**IT-BPO Revenues and Employment’s Contr	www.bsp.gov.ph/Media_And_Research/Publications/BS12_A1.pdf#page=15
+H037	5	not advanced	NA	NA	NA	www.bsp.gov.ph/statistics/external/itbpo_4.aspx
+H037	6	same locator	NA	H030/3	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=5
+H037	7	same locator	NA	H030/3	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=4
+H037	8	same locator	NA	H030/7	NA	www.bsp.gov.ph/statistics/external/itbpo_2.aspx
+H037	9	same locator	NA	H030/10	NA	www.bsp.gov.ph/statistics/external/itbpo_1.aspx
+H037	10	same locator	NA	H030/8	Media And Research - Publications and Reports	www.bsp.gov.ph/Pages/MediaAndResearch/PublicationsAndReports/Survey-of-IT-BPO-Services-Report.aspx
+H038	1	not advanced	NA	NA	Recommendation ITU-T L.1450 (12/2025) - Methodologies for the assessment of the envi	www.itu.int/epublications/publication/itu-t-l-1450-2025-12-methodologies-for-the-assessment-of-the-environmental-impact-of-the-information-and-communication-technology-sector
+H038	2	checked, not used	NA	NA	Core ICT Indicators	www.itu.int/en/ITU-D/Statistics/Documents/coreindicators/Core_ICT_Indicators_E.pdf#page=12
+H038	3	not advanced	NA	NA	003e.PDF	www.itu.int/ITU-D/ict/papers/2001/digital%20divide.pdf#page=6
+H038	4	not advanced	NA	NA	Document WSIS/PC-2/CONTR/63-E	www.itu.int/dms_pub/itu-s/md/03/wsispc2/c/S03-WSISPC2-C-0063%21%21PDF-E.pdf#page=15
+H038	5	not advanced	NA	NA	Core ICT Indicators	www.itu.int/en/ITU-D/Statistics/Documents/partnership/CoreICTIndicators.pdf#page=12
+H038	6	not advanced	NA	NA	World Telecommunication Development Report 2003	www.itu.int/net/wsis/tunis/newsroom/stats/worldtelecomdevelopmentreport-2003_e.pdf#page=89
+H038	7	not advanced	NA	NA	ITU-T Rec. L.1470 (01/2020) Greenhouse gas emissions trajectories for the informatio	www.itu.int/rec/dologin_pub.asp?id=T-REC-L.1470-202001-I%21%21PDF-E&lang=e&type=items#page=46
+H038	8	not advanced	NA	NA	WORLD INDICATORS	www.itu.int/itunews/issue/2002/04/world-indicators.html
+H038	9	not advanced	NA	NA	WORLD INDICATORS – ICTs IN HOUSEHOLDS	www.itu.int/itunews/issue/2002/04/wiict.html
+H038	10	not advanced	NA	NA	Microsoft Word - The-Internet-of-Things-E.doc	www.itu.int/net/wsis/tunis/newsroom/stats/The-Internet-of-Things-2005.pdf#page=179
+H039	1	same locator	NA	H015/4	UNITED NATIONS SECRETARIAT	unstats.un.org/unsd/demographic/meetings/egm/censusegm05/docs/AC104_9.pdf#page=9
+H039	2	source route	D3	NA	Core ICT Indicators	ecosoc.un.org/sites/default/files/documents/2023/bg-ict-E.pdf#page=12
+H039	3	not advanced	NA	NA	INDICATORS for Monitoring the Millennium Development Goals	unstats.un.org/unsd/publication/seriesf/seriesf_95e.pdf#page=99
+H039	4	not advanced	NA	NA	Microsoft Word - UNCTAD_ITE_IPC_2006_5.CBC.01JUN_3.doc	digitallibrary.un.org/nanna/record/575011/files/%5BTD_%5DUNCTAD_ITE_IPC_2006_5-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=57
+H039	5	not advanced	NA	NA	Metadata QX 2.1. TO USE Rev.	digitallibrary.un.org/record/519099/files/Indicators_for_Monitoring_the_MDGs.pdf#page=99
+H039	6	not advanced	NA	NA	UNCTAD/ ITE/IPC/2005/4	digitallibrary.un.org/nanna/record/548595/files/iteipc20054_en.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=52
+H039	7	not advanced	NA	NA	Core ICT Indicators	unstats.un.org/unsd/statcom/doc07/BG-ICT.pdf#page=13
+H039	8	same locator	NA	H039/7	Core ICT Indicators	unstats.un.org/unsd/statcom/doc07/BG-ICT.pdf#page=22
+H039	9	same locator	NA	H039/7	Core ICT Indicators	unstats.un.org/unsd/statcom/doc07/BG-ICT.pdf#page=6
+H039	10	not advanced	NA	NA	Etpu	www.un.org/millenniumgoals/sgreport2007.pdf#page=70
+H040	1	not advanced	NA	NA	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2006.pdf#page=5
+H040	2	same locator	NA	H036/7	3 | The Implications of the IT-BPM Industry on Labor Market Outcomes	www.bsp.gov.ph/Media_And_Research/Publications/LaborMarketImplicationsoftheCOVID-19PandemicinthePhilippines.pdf#page=57
+H040	3	same locator	NA	H036/6	2010 IT-BPO Report	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2010.pdf#page=6
+H040	4	not advanced	NA	NA	2011 IT-BPO Report	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2011.pdf#page=17
+H040	5	same locator	NA	H040/4	2011 IT-BPO Report	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2011.pdf#page=10
+H040	6	same locator	NA	H036/6	2010 IT-BPO Report	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2010.pdf#page=9
+H040	7	not advanced	NA	NA	NA	www.bsp.gov.ph/Statistics/OtherRealSectorAccounts/tab41_lwi.aspx
+H041	1	not advanced	NA	NA	In practical application	arxiv.org/pdf/0709.1166#page=2
+H041	2	source route	K4	H041/1	Quasi-Monotonic Segmentation — 3	arxiv.org/pdf/0709.1166#page=3
+H041	3	not advanced	NA	NA	'- As the i	arxiv.org/pdf/1506.01287#page=5
+H041	4	not advanced	NA	NA	median introduced in Remark 5. We notice, however, that explicitly minimizing the si	arxiv.org/pdf/2010.15530#page=7
+H041	5	not advanced	NA	NA	A Better Alternative to Piecewise Linear Time Series Segmentation	arxiv.org/abs/cs/0605103
+H041	6	same locator	NA	H041/1	*International Journal of Computer Mathematics*	arxiv.org/pdf/0709.1166#page=1
+H041	7	same locator	NA	H041/3	**FIG. 7. Two-pan	arxiv.org/pdf/1506.01287#page=7
+H041	8	not advanced	NA	NA	# FDR-CONTROL IN MULTISCALE CHANGE-POINT SEGMENTATION	arxiv.org/pdf/1412.5844#page=1
+H041	9	not advanced	NA	NA	# The Contextual Fraction as a Measure of Contextuality	arxiv.org/pdf/1705.07918#page=1
+H041	10	not advanced	NA	NA	dant problems (noise, sampling issues, and so on). By quantifying the balance betwee	arxiv.org/pdf/1404.6823#page=10
+H042	1	same locator	NA	H008/2	Powering Up Productivity: The Eﬀects of Electriﬁcation on U.S. Manufacturing	www.nber.org/papers/w28076
+H042	2	same locator	NA	H008/1	Powering Up Productivity: The E ects of Electri cation on U.S. Manufacturing	www.nber.org/system/files/working_papers/w28076/w28076.pdf#page=2
+H042	3	same locator	NA	H008/1	NBER WORKING PAPER SERIES	www.nber.org/system/files/working_papers/w28076/w28076.pdf#page=1
+H042	4	not advanced	NA	NA	Powering the Energy Transition: Progress and Challenges	cepr.org/publications/dp21899
+H042	5	not advanced	NA	NA	Fiszbein, M., Lafortune, J., Lewis, E. G., & Tessada, J. (2024). *Powering up produc	www.aeaweb.org/conference/2026/program/paper/YiDZyrQB#page=56
+H042	6	not advanced	NA	NA	The Mechanics of Recoveries	cepr.org/publications/dp22263
+H042	7	not advanced	NA	NA	Is electricity a weak link in development? | CEPR	cepr.org/index.php/multimedia/electricity-weak-link-development
+H042	8	not advanced	NA	NA	How AI is affecting productivity and jobs in Europe | CEPR	cepr.org/voxeu/columns/how-ai-affecting-productivity-and-jobs-europe?trk=article-ssr-frontend-pulse_little-text-block
+H042	9	not advanced	NA	NA	Martin Fiszbein | CEPR	cepr.org/about/people/martin-fiszbein
+H042	10	not advanced	NA	NA	Higher utilisation explains the recent surge in productivity growth | CEPR	cepr.org/voxeu/columns/higher-utilisation-explains-recent-surge-productivity-growth
+H043	1	not advanced	NA	NA	Measuring the Spatial Misallocation of Labor: The Returns to India-Gulf Guest Work i	papers.ssrn.com/sol3/papers.cfm?abstract_id=3390083
+H043	2	not advanced	NA	NA	Offshoring and occupational wages: Some empirical evidence	ideas.repec.org/a/taf/jitecd/v21y2012i2p253-269.html
+H043	3	not advanced	NA	NA	The Spillover Effect of Services Offshoring on Local Labour Markets	papers.ssrn.com/sol3/Delivery.cfm/1b75829d-847f-46de-9a80-3cd40a8e4752-MECA.pdf?abstractid=5193268&mirid=1
+H043	4	not advanced	NA	NA	Does offshore outsourcing impact home employment? Evidence from service multinationa	ideas.repec.org/a/eee/jbrese/v103y2019icp448-459.html
+H043	5	not advanced	NA	NA	Technological Changes, Offshoring, and the Labor Share	papers.ssrn.com/sol3/papers.cfm?abstract_id=3442863
+H043	6	not advanced	NA	NA	A Model of Wage and Employment Effects of Service Offshoring	ideas.repec.org/p/bdm/wpaper/2015-10.html
+H043	7	not advanced	NA	NA	The effects of offshoring on wages: a meta-analysis	ideas.repec.org/a/spr/weltar/v157y2021i1d10.1007_s10290-020-00385-z.html
+H043	8	not advanced	NA	NA	Offshoring, employment and wages	ideas.repec.org/p/zbw/ipewps/712016.html
+H043	9	not advanced	NA	NA	Offshoring, domestic employment and production: Evidence from the German Internation	ideas.repec.org/p/zbw/iwhdps/142022.html
+H043	10	not advanced	NA	NA	Offshoring, Outsourcing, and Production Relocation—Labor-Market Effects in the OECD	ideas.repec.org/p/iie/wpaper/wp07-2.html
+H045	1	same locator	NA	H005/3	The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market	swlb2.aeaweb.org/articles?id=10.1257%2Faer.103.5.1553
+H045	2	same locator	NA	H005/10	NBER WORKING PAPER SERIES	www.nber.org/system/files/working_papers/w15150/w15150.pdf#page=1
+H045	3	not advanced	NA	NA	Inequality and Specialization: The Growth of Low-Skill Service	users.nber.org/~confer/2008/si2008/LS/autor.pdf#page=1
+H045	4	not advanced	NA	NA	The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market	pubs.aeaweb.org/doi/abs/10.1257/aer.103.5.1553
+H045	5	same locator	NA	H005/10	U.S. Department of Labor, *Occupational Outlook Handbook*, 2000–2001 Edition, Bullet	www.nber.org/system/files/working_papers/w15150/w15150.pdf#page=42
+H045	6	not advanced	NA	NA	Online Appendix	assets.aeaweb.org/asset-server/articles-attachments/aer/data/aug2013/20100951_app.pdf#page=1
+H045	7	same locator	NA	H005/10	# The Growth of Low Skill Service Jobs and the Polarization of the U.S. Labor Market	www.nber.org/system/files/working_papers/w15150/w15150.pdf#page=2
+H045	8	same locator	NA	H005/10	# Supplemental Appendix Tables for “The Growth of Low Skill Service Jobs and the Pol	www.nber.org/system/files/working_papers/w15150/w15150.pdf#page=48
+H045	9	not advanced	NA	NA	American Economic Association	topcat.aeaweb.org/issues/309
+H045	10	not advanced	NA	NA	American Economic Association	topcat.aeaweb.org/conference/2009/meetingpapers.php
+H046	1	same locator	NA	H006/1	Service Offshoring, Productivity, and Employment: Evidence from the United States; M	www.imf.org/external/pubs/ft/wp/2005/wp05238.pdf#page=33
+H046	2	same locator	NA	H023/1	Service Offshoring, Productivity, and Employment: Evidence from the United States	www.elibrary.imf.org/view/journals/001/2005/238/article-A001-en.xml
+H047	1	not advanced	NA	NA	Estimation methodology - ILO Modelled Estimates of International Migrants in the Lab	www.ilo.org/resource/other/ilo-global-estimates-international-migrants-labour-force-estimation
+H047	2	not advanced	NA	NA	Employment in agriculture (% of total employment) (modeled ILO estimate) | Data	data.worldbank.org/indicator/SL.AGR.EMPL.ZS
+H047	3	checked, not used	NA	NA	General methodology used to estimate labour market indicators	webapps.ilo.org/ilostat-files/Documents/TEM.pdf#page=5
+H047	4	not advanced	NA	NA	Glossary | DataBank	databank.worldbank.org/metadataglossary/world-development-indicators/series/SL.AGR.EMPL.ZS
+H047	5	not advanced	NA	NA	ILO Modelled Estimates (ILOEST) - ILOSTAT	ilostat.ilo.org/databases/iloest/
+H047	6	not advanced	NA	NA	World Development Indicators | DataBank	databank.worldbank.org/id/25b2e99e
+H047	7	not advanced	NA	NA	A note on ILO modelled estimates and country rankings or comparisons | International	www.ilo.org/resource/news/note-ilo-modelled-estimates-and-country-rankings-or-comparisons
+H047	8	not advanced	NA	NA	ILO Modelled Estimates (ILOEST database) - ILOSTAT	ilostat.ilo.org/databases/iloest/description/
+H047	9	not advanced	NA	NA	Technical annex of the World Employment and Social Outlook: May 2024 Update | Intern	www.ilo.org/resource/other/technical-annex-world-employment-and-social-outlook-may-2024-update
+H047	10	not advanced	NA	NA	Data collection and production - ILOSTAT	ilostat.ilo.org/about/data-collection-and-production/
+H048	1	same locator	NA	H012/4	The Arrival of Fast Internet and Employment in Africa	www.nber.org/papers/w23582
+H048	2	same locator	NA	H012/2	The Arrival of Fast Internet and Employment in Africa	pubs.aeaweb.org/doi/pdfplus/10.1257/aer.20161385#page=1
+H048	3	not advanced	NA	NA	The Arrival of Fast Internet and Employment in Africa	www.nber.org/system/files/working_papers/w23582/w23582.pdf#page=2
+H048	4	not advanced	NA	NA	NBER WORKING PAPER SERIES	www.nber.org/system/files/working_papers/w23582/revisions/w23582.rev0.pdf#page=1
+H048	5	not advanced	NA	NA	American Economic Association	swlb2.aeaweb.org/issues/539
+H048	6	same locator	NA	H012/2	The Arrival of Fast Internet and Employment in Africa	pubs.aeaweb.org/doi/pdfplus/10.1257/aer.20161385#page=2
+H048	7	same locator	NA	H012/2	The Arrival of Fast Internet and Employment in Africa	pubs.aeaweb.org/doi/pdfplus/10.1257/aer.20161385#page=22
+H048	8	not advanced	NA	NA	The Arrival of Fast Internet and Employment in Africa	www.aeaweb.org/articles?from=j&id=10.1257%2Faer.20161385&journal=1&page=46&per-page=21&q=Stiglitz+J&within%5Bauthor%5D=on
+H048	9	not advanced	NA	NA	# Online Appendix	www.aeaweb.org/content/file?id=9079#page=1
+H048	10	not advanced	NA	NA	Infrastructure Quality and FDI Inflows: Evidence from the Arrival of High-Speed Inte	academic.oup.com/wber/article/38/1/1/7240369
+H049	1	not advanced	NA	NA	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	academic.oup.com/qje/article-abstract/139/3/1879/7614605
+H049	2	not advanced	NA	NA	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	academic.oup.com/qje/article-abstract/139/3/1879/7614605?login=false
+H049	3	not advanced	NA	NA	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	academic.oup.com/qje/article-abstract/139/3/1879/7614605?itid=lk_inline_enhanced-template%29publicado
+H049	4	not advanced	NA	NA	Automation, construction costs, and pioneering economic theories	www.aeaweb.org/journals/jep/recommendations-for-further-reading/fall-2024
+H049	5	not advanced	NA	NA	Volume 139 Issue 3 | The Quarterly Journal of Economics | Oxford Academic	academic.oup.com/qje/issue/139/3
+H049	6	not advanced	NA	NA	Bureau of Labor Statistics. Bulletin of the United States Bureau of Labor Statistics	www.aeaweb.org/conference/2025/program/paper/eT2Ar7Te#page=39
+H049	7	not advanced	NA	NA	Day, Jennifer, and Andrew Hait. 2019. “America Keeps on Truckin.” *U.S. Census Burea	www.aeaweb.org/conference/2026/program/paper/3TFbYshb#page=32
+H049	8	not advanced	NA	NA	Burtch, G., D. Lee, and Z. Chen (2023): “The Consequences of Generative AI for UGC a	www.aeaweb.org/conference/2025/program/paper/T485kaTk#page=21
+H049	9	same locator	NA	H042/5	Damm, A. P. (2009). Ethnic enclaves and immigrant labor market outcomes: Quasi-exper	www.aeaweb.org/conference/2026/program/paper/YiDZyrQB#page=55
+H049	10	not advanced	NA	NA	Closing Gender Gaps Through Workplace Diversity: The Intergenerational Effects of Wo	academic.oup.com/restud/advance-article/doi/10.1093/restud/rdag048/8687801?searchresult=1
+H050	1	not advanced	NA	NA	cross-country income differences | OpenAlex	openalex.org/keywords/cross-country-income-differences
+H050	2	not advanced	NA	NA	economic convergence | OpenAlex	openalex.org/keywords/economic-convergence
+H050	3	not advanced	NA	NA	electricity | OpenAlex	openalex.org/keywords/electricity
+H050	4	not advanced	NA	NA	steel industry | OpenAlex	openalex.org/keywords/steelmaking
+H050	5	not advanced	NA	NA	transportation technology | OpenAlex	openalex.org/keywords/transportation-technology
+H050	6	not advanced	NA	NA	international technology diffusion | OpenAlex	openalex.org/keywords/international-technology-diffusion
+H050	7	not advanced	NA	NA	forms of government | OpenAlex	openalex.org/keywords/form-of-government
+H050	8	not advanced	NA	NA	output ratio | OpenAlex	openalex.org/keywords/output-ratio
+H050	9	not advanced	NA	NA	political economy of technology | OpenAlex	openalex.org/keywords/political-economy-of-technology
+H050	10	not advanced	NA	NA	diffusion curves | OpenAlex	openalex.org/keywords/diffusion-curves
+H051	1	same locator	NA	H011/4	ANSWERING THE CALL OF AUTOMATION: HOW THE	www.dpgross.com/papers/answering-call-automation.pdf#page=51
+H051	2	source route	B5	H011/4	ANSWERING THE CALL OF AUTOMATION: HOW THE	www.dpgross.com/papers/answering-call-automation.pdf#page=35
+H051	3	same locator	NA	H011/4	ANSWERING THE CALL OF AUTOMATION: HOW THE	www.dpgross.com/papers/answering-call-automation.pdf#page=48
+H051	4	same locator	NA	H011/4	ANSWERING THE CALL OF AUTOMATION: HOW THE	www.dpgross.com/papers/answering-call-automation.pdf#page=39
+H052	1	not advanced	NA	NA	The Effect of Wage Inequality on the Gender Pay Gap: International Evidence from 19	ftp.aeaweb.org/conference/2011/retrieve.php?pdfid=354#page=24
+H052	2	not advanced	NA	NA	186 *Journal of Economic Perspectives*	topcat.aeaweb.org/full_issue.php?doi=10.1257%2Fjep.30.4#page=188
+H052	3	not advanced	NA	NA	Migration, Unemployment and Development: A Two-Sector Analysis	www.aeaweb.org/aer/top20/60.1.126-142.pdf#page=5
+H052	4	not advanced	NA	NA	Migration, Unemployment and Development: A Two-Sector Analysis	assets.aeaweb.org/asset-server/files/9445.pdf#page=5
+H052	5	not advanced	NA	NA	# Figure A-6: Effect on Employment over time	swlb1.aeaweb.org/conference/2016/retrieve.php?pdfid=13433&tk=6a699eZR#page=57
+H052	6	not advanced	NA	NA	# Appendix B A System of Labor Supply and Demand	www.aeaweb.org/content/file?id=20416#page=9
+H052	7	not advanced	NA	NA	American Economic Association	www.aeaweb.org/conference/2022/preliminary/2158
+H052	8	not advanced	NA	NA	American Economic Association	www.aeaweb.org/conference/2016/preliminary.php?association=&jel_class=&search=Search&search_string=warin&search_type=last_name
+H052	9	not advanced	NA	NA	Janet Currie and Hannes Schwandt — 39	www.aeaweb.org/articles/pdf/doi/10.1257/jep.30.2.29#page=12
+H052	10	not advanced	NA	NA	Health and Schooling Investments in Africa	www.aeaweb.org/articles/pdf/doi/10.1257/jep.13.3.67#page=16
+H053	1	not advanced	NA	NA	Working Paper – Edward Miguel	emiguel.econ.berkeley.edu/research_types/working-paper/
+H053	2	not advanced	NA	NA	of climate	emiguel.econ.berkeley.edu/wordpress/wp-content/uploads/2026/02/Handbook-chapter.pdf#page=22
+H053	3	not advanced	NA	NA	Press – Edward Miguel	emiguel.econ.berkeley.edu/press-page/?posts_per_page=-1
+H053	4	not advanced	NA	NA	# Warming increases the risk of civil war in Africa	emiguel.econ.berkeley.edu/wordpress/wp-content/uploads/2021/03/Paper__Warming_Increases_the_Risk_of_Civil_Conflict_in_Africa.pdf#page=1
+H053	5	not advanced	NA	NA	Press – Page 2 – Edward Miguel	emiguel.econ.berkeley.edu/press-page/page/2/?posts_per_page=-1
+H053	6	not advanced	NA	NA	Can-War-Foster-Cooperation_2016-04-07-FINAL	emiguel.econ.berkeley.edu/assets/miguel_research/76/Can-War-Foster-Cooperation_for_NBER.pdf#page=40
+H053	7	not advanced	NA	NA	Climate and Social conflict	emiguel.econ.berkeley.edu/assets/assets/miguel_research/58/w20598.pdf#page=48
+H053	8	not advanced	NA	NA	Opinion | Weather and Violence - The Ne	emiguel.econ.berkeley.edu/wordpress/wp-content/uploads/2013/08/Weather-and-Violence-The-New-York-Times.pdf#page=3
+H053	9	not advanced	NA	NA	Elections and Selfishness – Edward Miguel	emiguel.econ.berkeley.edu/research/elections-and-selfishness/
+H053	10	not advanced	NA	NA	Published Paper – Page 2 – Edward Miguel	emiguel.econ.berkeley.edu/research_types/published-paper/page/2/
+H054	1	source route	D6	H047/5	ILO Modelled Estimates (ILOEST) - ILOSTAT	ilostat.ilo.org/databases/iloest/
+H054	2	not advanced	NA	NA	Data tools to find and download labour statistics - ILOSTAT	ilostat.ilo.org/data/
+H054	3	not advanced	NA	NA	Statistics on employment - ILOSTAT	ilostat.ilo.org/topics/employment/
+H054	4	same locator	NA	H047/3	General methodology used to estimate labour market indicators	webapps.ilo.org/ilostat-files/Documents/TEM.pdf#page=5
+H054	5	not advanced	NA	NA	Dataviz: Employment and Social Trends 2026 - ILOSTAT	www.ilo.org/wesodata/
+H054	6	not advanced	NA	NA	Employment-to-population ratio - ILOSTAT	ilostat.ilo.org/data/snapshots/employment-to-population-ratio/
+H054	7	not advanced	NA	NA	# Annex. Methodology for estimating employment exposure to El Niño-related risks	www.ilo.org/sites/default/files/2026-12/Annex_Brief_El_Nino_Impact_Final.pdf#page=2
+H054	8	same locator	NA	H047/8	ILO Modelled Estimates (ILOEST database) - ILOSTAT	ilostat.ilo.org/databases/iloest/description/
+H054	9	same locator	NA	H047/10	Data collection and production - ILOSTAT	ilostat.ilo.org/about/data-collection-and-production/
+H054	10	not advanced	NA	NA	Employment and Social Trends 2026	www.ilo.org/sites/default/files/2026-01/9789220430569_WOW-Trends_2026.pdf#page=76
+H055	1	source route	B1	H020/8	CHAPTER 2: MECHANIZATION OUTSOURCING CLUSTERS AND DIVISION OF LABOR IN CHINA — 85	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=118
+H055	2	same locator	NA	H020/8	CHAPTER 2: MECHANIZATION OUTSOURCING CLUSTERS AND DIVISION OF LABOR IN CHINA — 79	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=112
+H055	3	same locator	NA	H020/8	CHAPTER 2: MECHANIZATION OUTSOURCING CLUSTERS AND DIVISION OF LABOR IN CHINA — 77	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=110
+H055	4	same locator	NA	H020/8	CHAPTER 2: MECHANIZATION OUTSOURCING CLUSTERS AND DIVISION OF LABOR IN CHINA — 73	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=106
+H055	5	same locator	NA	H020/8	CHAPTER 2: MECHANIZATION OUTSOURCING CLUSTERS AND DIVISION OF LABOR IN CHINA — 81	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=114
+H055	6	same locator	NA	H020/8	CHAPTER 2: MECHANIZATION OUTSOURCING CLUSTERS AND DIVISION OF LABOR IN CHINA — 75	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=108
+H056	1	source route	A5	NA	2005 ACS Subject Defintions	www2.census.gov/programs-surveys/acs/tech_docs/subject_definitions/2005_ACSSubjectDefinitions.pdf#page=81
+H056	2	not advanced	NA	NA	Frequently Asked Questions on Equal Employment Opportunity Tabulation	www.census.gov/topics/employment/equal-employment-opportunity-tabulation/about/faq.html
+H056	3	not advanced	NA	NA	History: 2000 Census of Population and Housing, Volume 1	www2.census.gov/library/publications/decennial/2000/phc/phc-r-v1.pdf#page=158
+H056	4	not advanced	NA	NA	American Community Survey Handbook of Questions and Current Federal Uses	www2.census.gov/library/publications/2014/acs/acs-federal-uses.pdf#page=131
+H056	5	not advanced	NA	NA	accounting_revision_4.dvi	www.aeaweb.org/conference/2010/retrieve.php?pdfid=321#page=24
+H056	6	not advanced	NA	NA	2005-2009 ACS 5-Year Summary File Technical Documentation - Version 2	www2.census.gov/acs2009_5yr/summaryfile/ACS_2005-2009_SF_Tech_Doc.pdf#page=69
+H056	7	not advanced	NA	NA	Fact Sheet: Differences Between the American Community Survey (ACS) and the Annual S	www.census.gov/topics/income-poverty/poverty/guidance/data-sources/acs-vs-cps.html
+H056	8	not advanced	NA	NA	Comparing 2014 American Community Survey Data	www.census.gov/programs-surveys/acs/guidance/comparing-acs-data/2014.html
+H056	9	not advanced	NA	NA	during the last 12 months by annual hours worked in the location during the prior 12	www.aeaweb.org/content/file?id=8025#page=3
+H056	10	not advanced	NA	NA	We use data from the US Censu	www.aeaweb.org/conference/2016/retrieve.php?pdfid=12819&tk=zDr7h84a#page=42
+H057	1	same locator	NA	H011/1	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	ideas.repec.org/a/oup/qjecon/v139y2024i3p1879-1939..html
+H057	2	same locator	NA	H011/9	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	ideas.repec.org/p/nbr/nberwo/28061.html
+H057	3	not advanced	NA	NA	The Quarterly Journal of Economics, President and Fellows of Harvard College | IDEAS	ideas.repec.org/s/oup/qjecon.html
+H057	4	not advanced	NA	NA	Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telep	openalex.org/W4392180791
+H057	5	not advanced	NA	NA	JEL Classification | IDEAS/RePEc	ideas.repec.org/j/J24-25.html
+H057	6	not advanced	NA	NA	telephone operators | OpenAlex	openalex.org/keywords/telephone-operators
+H057	7	not advanced	NA	NA	JEL Classification | IDEAS/RePEc	ideas.repec.org/j/M54-3.html
+H057	8	not advanced	NA	NA	James J. Feigenbaum | IDEAS/RePEc	ideas.repec.org/f/pfe480.html
+H057	9	not advanced	NA	NA	NBER Working Papers, National Bureau of Economic Research, Inc | IDEAS/RePEc	ideas.repec.org/s/nbr/nberwo41.html
+H057	10	not advanced	NA	NA	Daniel P. Gross | IDEAS/RePEc	ideas.repec.org/f/pgr529.html
+H058	1	same locator	NA	H030/8	Media And Research - Publications and Reports	www.bsp.gov.ph/Pages/MediaAndResearch/PublicationsAndReports/Survey-of-IT-BPO-Services-Report.aspx
+H058	2	same locator	NA	H030/3	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=6
+H058	3	same locator	NA	H037/5	NA	www.bsp.gov.ph/statistics/external/itbpo_4.aspx
+H058	4	same locator	NA	H030/1	# 2013 SURVEY OF IT-BPO SERVICES	www.bsp.gov.ph/statistics/external/ITBPO_2013.pdf#page=1
+H058	5	same locator	NA	H030/7	NA	www.bsp.gov.ph/statistics/external/itbpo_2.aspx
+H058	6	same locator	NA	H030/10	NA	www.bsp.gov.ph/statistics/external/itbpo_1.aspx
+H058	7	same locator	NA	H030/3	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=1
+H058	8	same locator	NA	H030/3	Ø	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=3
+H058	9	not advanced	NA	NA	2014 BSP Annual Report - Rev_IFAS	www.bsp.gov.ph/Media_And_Research/Annual%20Report/annrep2014.pdf#page=93
+H058	10	not advanced	NA	NA	Survey on Information and Communication Technology	psada.psa.gov.ph/catalog/SICT/about
+H059	1	not advanced	NA	NA	service offshoring | OpenAlex	openalex.org/keywords/service-offshoring
+H059	2	not advanced	NA	NA	Most of the ongoing theoretical and empirical research that looks at firm-level trad	www.aeaweb.org/conference/2009/retrieve.php?pdfid=197#page=17
+H059	3	not advanced	NA	NA	American Economic Association	www.aeaweb.org/conference/2013/preliminary.php
+H059	4	not advanced	NA	NA	American Economic Association	swlb1.aeaweb.org/conference/2016/preliminary.php
+H059	5	same locator	NA	H052/8	American Economic Association	www.aeaweb.org/conference/2016/preliminary.php?association=&jel_class=&search=Search&search_string=warin&search_type=last_name
+H059	6	not advanced	NA	NA	American Economic Association	www.aeaweb.org/conference/2011/preliminary.php
+H059	7	not advanced	NA	NA	American Economic Association	www.aeaweb.org/conference/2011/meetingpapers.php
+H060	1	checked, not used	NA	NA	The Labor Market Effects of Offshoring by U.S. Multinational Firms	www.nber.org/papers/w23947
+H060	2	not advanced	NA	NA	The Wage Effects of Offshoring: Evidence from Danish Matched Worker-Firm Data	www.aeaweb.org/articles?id=10.1257%2Faer.104.6.1597
+H060	3	not advanced	NA	NA	# The Wage Effects of Offshoring: Evidence from Danish Matched Worker-Firm Data	www.nber.org/system/files/working_papers/w17496/w17496.pdf#page=2
+H060	4	not advanced	NA	NA	Domestic Wages and Offshoring by US Firms (Avi, Ann, Maggie)	www.nber.org/system/files/working_papers/w15107/revisions/w15107.rev0.pdf#page=2
+H060	5	not advanced	NA	NA	The Wage Effects of Offshoring: Evidence from Danish Matched Worker-Firm Data	www.nber.org/papers/w17496
+H060	6	not advanced	NA	NA	Estimating the Impact of Trade and Offshoring on American Workers Using the Current	www.nber.org/papers/w15107
+H060	7	not advanced	NA	NA	The Displacement Effects of Domestic Outsourcing	www.nber.org/papers/w35584
+H060	8	not advanced	NA	NA	The Labor Market Effects of Offshoring by U.S. Multinational Firms: Evidence from Ch	www.nber.org/system/files/working_papers/w23947/revisions/w23947.rev0.pdf#page=2
+H060	9	not advanced	NA	NA	Offshoring and Labor Markets	pubs.aeaweb.org/doi/10.1257/jel.20161150
+H060	10	same locator	NA	H006/3	# Does Service Offshoring Lead to Job Losses? Evidence from the United States*	users.nber.org/~wei/data/Amiti%26Wei2006/Amiti-Wei-NBER_CRIW_June-9-06.pdf#page=1
+H061	1	same locator	NA	H005/3	The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market	swlb2.aeaweb.org/articles?id=10.1257%2Faer.103.5.1553
+H061	2	same locator	NA	H045/4	The Growth of Low-Skill Service Jobs and the Polarization of the US Labor Market	pubs.aeaweb.org/doi/abs/10.1257/aer.103.5.1553
+H061	3	same locator	NA	H045/6	Online Appendix	assets.aeaweb.org/asset-server/articles-attachments/aer/data/aug2013/20100951_app.pdf#page=1
+H061	4	not advanced	NA	NA	# References	www.aeaweb.org/content/file?id=22667#page=11
+H061	5	not advanced	NA	NA	American Economic Association	www.aeaweb.org/issues/309
+H061	6	not advanced	NA	NA	American Economic Association	swlb2.aeaweb.org/issues/309
+H061	7	same locator	NA	H045/10	American Economic Association	topcat.aeaweb.org/conference/2009/meetingpapers.php
+H061	8	not advanced	NA	NA	ONLINE APPENDIX, NOT FOR PUBLICATION	assets.aeaweb.org/asset-server/files/15926.pdf#page=22
+H061	9	not advanced	NA	NA	Microsoft Word - AugmentedCPS-2020Dec31b.docx	benny.aeaweb.org/conference/2021/preliminary/paper/s87H34En#page=25
+H061	10	not advanced	NA	NA	# References	www.aeaweb.org/conference/2020/preliminary/paper/7AaFQSRf#page=25
+H062	1	not advanced	NA	NA	International	www.ilo.org/sites/default/files/wcmsp5/groups/public/%40dgreports/%40dcomm/%40publ/documents/publication/wcms_862410.pdf#page=90
+H062	2	not advanced	NA	NA	Labour Force Statistics (LFS and RURBAN databases) - ILOSTAT	ilostat.ilo.org/methods/concepts-and-definitions/description-labour-force-statistics/
+H062	3	same locator	NA	H047/5	ILO Modelled Estimates (ILOEST) - ILOSTAT	ilostat.ilo.org/databases/iloest/
+H062	4	not advanced	NA	NA	International	www.ilo.org/sites/default/files/wcmsp5/groups/public/%40dgreports/%40dcomm/%40publ/documents/publication/wcms_670542.pdf#page=82
+H062	5	not advanced	NA	NA	Labour Force Statistics (LFS and RURBAN databases) - ILOSTAT	ilostat.ilo.org/databases/lfs/description/?trk=public_post_comment-text
+H062	6	same locator	NA	H047/8	ILO Modelled Estimates (ILOEST database) - ILOSTAT	ilostat.ilo.org/databases/iloest/description/
+H062	7	same locator	NA	H054/3	Statistics on employment - ILOSTAT	ilostat.ilo.org/topics/employment/
+H062	8	not advanced	NA	NA	ILO LMIS.Stat Data Explorer • Employment by status in employment (ICSE-93) -- ILO mo	data.socialjustice.ilo.org/vis?bp=true&df%5Bag%5D=ILO&df%5Bds%5D=ds-lmis&df%5Bid%5D=DF_EMP_2EMP_AGE_STE_NB&df%5Bvs%5D=1.0&fc=Social+Justice+Report+Indicators+by+Chapters&fs%5B0%5D=Social+Justice+Report+Indicators+by+Chapters%2C0%7CChapter+2%3A+Equal+access+to+opportunities%23EQUAL%23&pg=0&snb=8
+H062	9	not advanced	NA	NA	Data tools to find and download labour statistics - ILOSTAT	www.ilo.org/kilm
+H062	10	not advanced	NA	NA	World Employment and Social Outlook – Trends 2018	www.ilo.org/wcmsp5/groups/public/---dgreports/---dcomm/---publ/documents/publication/wcms_615594.pdf#page=73
+H064	1	same locator	NA	H004/7	Copyright & PermissionsCopyright © 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2	brunocaprettini.com/wp-content/uploads/2021/01/swing.pdf#page=4
+H064	2	same locator	NA	H004/7	Copyright & PermissionsCopyright © 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2	brunocaprettini.com/wp-content/uploads/2021/01/swing.pdf#page=6
+H064	3	same locator	NA	H004/7	Copyright & PermissionsCopyright © 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2	brunocaprettini.com/wp-content/uploads/2021/01/swing.pdf#page=15
+H065	1	source route	B9	NA	About the Bank	www.bsp.gov.ph/Pages/AboutTheBank/Terms-of-Use.aspx
+H065	2	not advanced	NA	NA	monthly movement of the monetary aggregates and of prices and other statistical seri	www.bsp.gov.ph/Pages/AboutTheBank/SealCharterAndHistory/BSPCharter/BSPCharterBooklet.pdf#page=20
+H065	3	not advanced	NA	NA	## Section 18. PROPERTY RIGHTS	www.bsp.gov.ph/Lists/Procurement09/Attachments/24245/MOA%20for%202025-2027%20CES.pdf#page=12
+H065	4	not advanced	NA	NA	About The Bank	www.bsp.gov.ph/Pages/AboutTheBank/BSPPrivacyPolicy.aspx
+H065	5	not advanced	NA	NA	Maynila, Pilipinas	www.bsp.gov.ph/Lists/Procurement09/Attachments/7097/ZIPBD-2022-0235%20Digital%20Scanning%20of%20Audio%20Visual%20Materials.pdf#page=13
+H065	6	not advanced	NA	NA	REPUBLIC OF THE PHILIPPINES )	www.bsp.gov.ph/Lists/Procurement09/Attachments/8417/1.%206th%20Ed%20PBDs_CAC-refiled%20SGD.pdf#page=72
+H065	7	not advanced	NA	NA	# BANGKO SENTRAL NG PILIPINAS	www.bsp.gov.ph/Lists/Procurement09/Attachments/6950/BB2%20SSD%20Radiocomm%20-%20for%20posting.pdf#page=32
+H065	8	not advanced	NA	NA	TUESDAY	www.bsp.gov.ph/Regulations/Published%20Issuances/Images/Circular_1209.pdf#page=11
+H065	9	not advanced	NA	NA	Data Privacy Notice - Learning Sessions (In-Person and Virtual)	www.bsp.gov.ph/Pages/InclusiveFinance/LearningSessions_DPN.aspx
+H065	10	not advanced	NA	NA	BSP Research Site - ResearchBlog	www.bsp.gov.ph/Sites/researchsite/SitePages/ResearchBlog/ResearchBlog.aspx
+H066	1	same locator	NA	H010/8	Agricultural Productivity and Structural Transformation: Evidence from Brazil	pubs.aeaweb.org/doi/abs/10.1257/aer.20131061
+H066	2	source route	B2	NA	American Economic Review 2016, 106(6): 1320–1365	brunocaprettini.com/wp-content/uploads/2021/01/structural.pdf#page=1
+H066	3	not advanced	NA	NA	Agricultural Productivity and Structural Transformation: Evidence from Brazil	www.aeaweb.org/articles?from=j&id=10.1257%2Faer.20131061&journal=1&page=70&per-page=21&q=%5BSite%3A+Kunghac.com%5D%2Cmon+compte+whatsapp+est+pirat%C3%A9%2Cpeut+on+se+faire+pirater+par+whatsapp%2Chacker+compte+whatsapp%2Cwhatsapp+pirat%C3%A9%2Cpiratage+whatsapp+que+faire%2Cpirater+360+whatsapp%2Cmon+compte+whatsapp+a+%C3%A9t%C3%A9+pirat%C3%A9%2Cpeut+on+se+faire+pirater+whatsapp%2Cse+faire+pirater+whatsapp%2Cavoir+acc%C3%A8s+au+whatsapp+de+quelqu+un%2C&within%5Bauthor%5D=on
+H066	4	not advanced	NA	NA	American Economic Association	www.aeaweb.org/issues/416
+H066	5	not advanced	NA	NA	Agricultural Productivity and Structural Transformation: Evidence from Brazil	swlb2.aeaweb.org/articles/pdf/doi/10.1257/aer.20131061
+H066	6	same locator	NA	H066/2	American Economic Review 2016, 106(6): 1320–1365	brunocaprettini.com/wp-content/uploads/2021/01/structural.pdf#page=34
+H066	7	not advanced	NA	NA	Agricultural Productivity and Structural Transformation: Evidence from Brazil	www.aeaweb.org/articles/pdf/doi/10.1257/aer.20131061
+H066	8	not advanced	NA	NA	American Economic Association	www.aeaweb.org/search/index?jelCode=&page=318
+H066	9	not advanced	NA	NA	American Economic Association	www.aeaweb.org/journals/search-results?journal=1&page=70&per-page=21&q=Stiglitz+J&within%5Bauthor%5D=on
+H066	10	same locator	NA	H066/2	American Economic Review 2016, 106(6): 1320–1365	brunocaprettini.com/wp-content/uploads/2021/01/structural.pdf#page=2

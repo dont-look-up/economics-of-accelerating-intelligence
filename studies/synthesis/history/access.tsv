@@ -1,0 +1,96 @@
+request	batch	rank	lookup	status	rendered_chars	locator
+B4_2	H004	3	13.7 | 649 | winter unemployment	indexed text	14365	cep.lse.ac.uk/seminarpapers/19_11_18-VOTH.pdf#page=1
+B4_6	H004	7	Winter | alternative employment | soil	indexed text	22835	brunocaprettini.com/wp-content/uploads/2021/01/swing.pdf#page=10
+B4_7	H004	8	Winter | 13.7 | 649	indexed text	18306	brunocaprettini.com/wp-content/uploads/2021/01/swing-appendix.pdf#page=1
+B5_1	H005	2	9.9 | service occupations | hours	indexed text	23448	ddorn.net/papers/Autor-Dorn-LowSkillServices-Polarization.pdf#page=4
+B6_0	H006	1	Table 13 | Hansen | 450	indexed text	20018	www.imf.org/external/pubs/ft/wp/2005/wp05238.pdf#page=33
+B7_6	H007	7	0.046 | 1,278 | away from home	indexed text	16774	www.povertyactionlab.org/sites/default/files/research-paper/517%20labor%20market%20opportunities%20QJE%20April%20%26%23039%3B12.pdf#page=2
+B7_9	H007	10	0.046 | 1,278	indexed text	19289	faculty.wharton.upenn.edu/wp-content/uploads/2017/01/Down-on-the-Farm-Jensen-Miller-Final.pdf#page=22
+B8_3	H008	4	70 km | employment | 1890	indexed text	18257	mail.ethang.host.dartmouth.edu/Electricity_and_manufacturing.pdf#page=1
+B8_2	H008	3	open	access failed	216	academic.oup.com/icc/article-abstract/14/5/745/656206
+B9_0	H009	1	subsidy | employment | 18 months	limited or no match	1374	emiguel.econ.berkeley.edu/research/experimental-evidence-on-the-demand-for-and-costs-of-rural-electrification/
+B9_8	H009	9	employment | placebo | migration	indexed text	22757	static1.squarespace.com/static/62d86ca32110642794718346/t/62d97b549ef60149cdaec967/1658420052665/Dinkelman-2011-AER_Appendices.pdf#page=1
+B10_9	H010	10	labor saving | manufacturing | machines	indexed text	11448	www.kellogg.northwestern.edu/academics-research/research/detail/2016/agricultural-productivity-and-structural-transformation-evidence-from-brazil/
+B11_3	H011	4	incumbent | probability | new cohorts	indexed text	19433	www.dpgross.com/papers/answering-call-automation.pdf#page=1
+B12_4	H012	5	open	indexed text	1050	arxiv.org/abs/2401.13694
+B12_0	H012	1	open	indexed text	3810	www.aeaweb.org/articles?id=10.1257%2Faer.20161385
+B13_3	H013	4	productivity | output | employment	indexed text	22525	economics.mit.edu/sites/default/files/publications/Return%20of%20the%20Solow%20Paradox%20-%20IT%2C%20Productivity%2C%20an.pdf#page=1
+B14_0	H014	1	open	access failed	222	www.sciencedirect.com/science/article/pii/S0022199619300091
+B14_7	H014	8	open	indexed text	2689	academic.oup.com/oep/article-abstract/65/1/124/2362064
+B15_2	H015	3	personal computer | estimates are	indexed text	22847	unstats.un.org/unsd/publication/seriesf/Seriesf_95E.pdf#page=99
+B16_3	H016	4	undercount | tractor | FAOSTAT	indexed text	25359	www.fao.org/4/cb9479en/online/sofa-2022/trends-drivers-motorized-mechanization.html
+B17_2	H017	3	lags | personal computers | adoption	indexed text	22907	dcomin.host.dartmouth.edu/files/exploration_technology.pdf#page=3
+B18_0	H018	1	Gallai | packing	indexed text	17627	citeseerx.ist.psu.edu/document?doi=4f2ed6734dc86f75cd6839187c88e5392128ff6b&repid=rep1&type=pdf#page=6
+B19_9	H019	10	open	indexed text	15201	www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=52258
+B20_7	H020	8	harvest | outsourcing | tractors	indexed text	22331	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=122
+B23_0	H023	1	0.1 percentage | 0.31 | definitions	access failed	880	www.elibrary.imf.org/view/journals/001/2005/238/article-A001-en.xml
+B24_1	H024	2	village | paid work | 1,278	indexed text	19508	www.masteringmetrics.com/wp-content/uploads/2020/05/qjs002.pdf#page=16
+B30_0	H030	1	Employment | Export Revenue | compensation	indexed text	12944	www.bsp.gov.ph/statistics/external/ITBPO_2013.pdf#page=1
+B30_2	H030	3	sampling | USA | coverage | response	indexed text	17050	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=13
+B31_0	H031	1	survey | 2012 | United States	indexed text	21008	rbi.org.in/scripts/BS_ViewBulletin.aspx?Id=15452
+B32_4	H032	5	open	indexed text	16886	onlinelibrary.wiley.com/doi/10.1111/boer.12417
+B9_6	H009	7	employment | subsidy | 18 months	indexed text	21136	emiguel.econ.berkeley.edu/assets/miguel_research/74/REPP_2019-04-25-FINAL-All.pdf#page=1
+B35_0	H035	1	open	access failed	209	pubs.aeaweb.org/doi/abs/10.1257/aer.101.7.3078
+B21_1	H021	2	penetration | convergence | extensive	indexed text	20962	dcomin.host.dartmouth.edu/Publications_files/CM_rev.pdf#page=3
+B22_2	H022	3	open	indexed text	20355	ideas.repec.org/a/eee/labeco/v75y2022ics0927537122000100.html
+B26_0	H026	1	open	indexed text	22017	www.census.gov/content/dam/Census/library/publications/1999/demo/p20-522.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=1
+B27_0	H027	1	open	indexed text	6209	databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.AGR.TRAC.NO
+B34_0	H034	1	Gallai	indexed text	1997	arxiv.org/abs/1004.3381
+B10_4	H010	5	soy | labor saving | rural	indexed text	25867	economics.yale.edu/sites/default/files/bustos-021815.pdf#page=1
+B8_0	H008	1	70 km | 2024	indexed text	28271	www.nber.org/system/files/working_papers/w28076/w28076.pdf#page=2
+B11_1	H011	2	open	indexed text	1677	jamesfeigenbaum.github.io/research/tele/
+B19_0	H019	1	employment | Philippines	indexed text	23516	documents1.worldbank.org/curated/en/099258110092319807/pdf/IDU0be37875e0bee10474f0907a043151e283794.pdf#page=30
+B28_5	H028	6	open	indexed text	27157	pubs.aeaweb.org/doi/pdfplus/10.1257/aer.20161385#page=25
+C6a	H006	1	line 1116	indexed text	12049	www.imf.org/external/pubs/ft/wp/2005/wp05238.pdf#page=33
+C6b	H006	1	line 166	indexed text	26142	www.imf.org/external/pubs/ft/wp/2005/wp05238.pdf#page=33
+C6c	H006	1	line 469	indexed text	12972	www.imf.org/external/pubs/ft/wp/2005/wp05238.pdf#page=33
+C7a	H007	7	line 323	indexed text	18720	www.povertyactionlab.org/sites/default/files/research-paper/517%20labor%20market%20opportunities%20QJE%20April%20%26%23039%3B12.pdf#page=2
+C4a	H004	7	line 194	indexed text	19089	brunocaprettini.com/wp-content/uploads/2021/01/swing.pdf#page=10
+C11a	H011	4	line 42	indexed text	24303	www.dpgross.com/papers/answering-call-automation.pdf#page=1
+C8a	H008	4	line 8	indexed text	24987	mail.ethang.host.dartmouth.edu/Electricity_and_manufacturing.pdf#page=1
+C20a	H020	8	line 1879	indexed text	24488	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=122
+C30a	H030	1	line 20	indexed text	11966	www.bsp.gov.ph/statistics/external/ITBPO_2013.pdf#page=1
+C30b	H030	1	line 207	indexed text	12783	www.bsp.gov.ph/statistics/external/ITBPO_2013.pdf#page=1
+C30c	H030	1	line 114	indexed text	12329	www.bsp.gov.ph/statistics/external/ITBPO_2013.pdf#page=1
+C30d	H030	3	line 1157	indexed text	15025	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=13
+C30e	H030	3	line 279	indexed text	17690	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=13
+C30f	H030	3	line 23	indexed text	19855	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2013.pdf#page=13
+C30g	H030	2	line 18	indexed text	18786	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2012.pdf#page=16
+C9a	H009	7	line 42	indexed text	27138	emiguel.econ.berkeley.edu/assets/miguel_research/74/REPP_2019-04-25-FINAL-All.pdf#page=1
+C9b	H009	3	line 53	indexed text	4021	www.aeaweb.org/articles?id=10.1257%2Faer.101.7.3078
+C8b	H008	1	line 34	indexed text	27768	www.nber.org/system/files/working_papers/w28076/w28076.pdf#page=2
+C15a	H015	3	line 5172	indexed text	21756	unstats.un.org/unsd/publication/seriesf/Seriesf_95E.pdf#page=99
+C21a	H021	2	line 20	indexed text	24691	dcomin.host.dartmouth.edu/Publications_files/CM_rev.pdf#page=3
+C6d	H006	1	line 503	indexed text	12245	www.imf.org/external/pubs/ft/wp/2005/wp05238.pdf#page=33
+B39_1	H039	2	installed base | personal computers | shipments	indexed text	28866	ecosoc.un.org/sites/default/files/documents/2023/bg-ict-E.pdf#page=12
+B37_2	H037	3	769,932 | 9,416 | 12,503	indexed text	14896	www.bsp.gov.ph/Media_And_Research/Survey%20of%20IT-BPO%20Services%20Report/ICT_2012.pdf#page=13
+B36_0	H036	1	2013 | coverage	indexed text	3035	www.bsp.gov.ph/Pages/MediaAndResearch/PublicationsAndReports/Survey-of-IT-BPO-Services-Report.aspx
+B41_1	H041	2	quasi-monotonic | error bound	indexed text	19546	arxiv.org/pdf/0709.1166#page=3
+B47_2	H047	3	employment by economic activity | modelled estimates	indexed text	30323	webapps.ilo.org/ilostat-files/Documents/TEM.pdf#page=5
+B14_9	H014	10	open	indexed text	21272	ideas.repec.org/a/eee/inecon/v117y2019icp209-228.html
+B21_0	H021	1	open	indexed text	4098	www.aeaweb.org/articles?id=10.1257%2Fmac.20150175
+B5_9	H005	10	open	indexed text	27416	www.nber.org/system/files/working_papers/w15150/w15150.pdf#page=2
+B8_6	H008	7	open	indexed text	28939	www.nber.org/system/files/working_papers/w28076/revisions/w28076.rev1.pdf#page=2
+B22_0	H022	1	open	access failed	189	www.nber.org/papers/w26064
+B9_1	H009	2	open	indexed text	10005	www.journals.uchicago.edu/doi/full/10.1086%2F705417
+B13_0	H013	1	open	indexed text	3745	www.aeaweb.org/articles?id=10.1257%2Faer.104.5.394
+B10_7	H010	8	open	access failed	207	pubs.aeaweb.org/doi/abs/10.1257/aer.20131061
+B11_4	H011	5	open	access failed	194	doi.org/10.1093%2Fqje%2Fqjae005
+B17_0	H017	1	open	access failed	205	pubs.aeaweb.org/doi/10.1257/aer.100.5.2031
+B38_1	H038	2	shipments | sales	indexed text	28549	www.itu.int/en/ITU-D/Statistics/Documents/coreindicators/Core_ICT_Indicators_E.pdf#page=12
+C4b	H004	7	line 13	indexed text	21360	brunocaprettini.com/wp-content/uploads/2021/01/swing.pdf#page=10
+C4c	H004	3	line 23	indexed text	24472	cep.lse.ac.uk/seminarpapers/19_11_18-VOTH.pdf#page=1
+C5a	H005	2	line 13	indexed text	21042	ddorn.net/papers/Autor-Dorn-LowSkillServices-Polarization.pdf#page=4
+C6e	H006	1	line 35	indexed text	25986	www.imf.org/external/pubs/ft/wp/2005/wp05238.pdf#page=33
+C7b	H007	7	line 20	indexed text	29295	www.povertyactionlab.org/sites/default/files/research-paper/517%20labor%20market%20opportunities%20QJE%20April%20%26%23039%3B12.pdf#page=2
+C17a	H017	3	line 20	indexed text	22158	dcomin.host.dartmouth.edu/files/exploration_technology.pdf#page=3
+C20b	H020	8	line 1520	indexed text	23847	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=122
+C18a	H018	1	line 8	indexed text	20863	citeseerx.ist.psu.edu/document?doi=4f2ed6734dc86f75cd6839187c88e5392128ff6b&repid=rep1&type=pdf#page=6
+B51_1	H051	2	8 percentage points | incumbent operators | lower-paying occupations	indexed text	23239	www.dpgross.com/papers/answering-call-automation.pdf#page=35
+B54_0	H054	1	imputation | sector | historical estimates	limited or no match	974	ilostat.ilo.org/databases/iloest/
+B56_0	H056	1	weeks worked | last 12 months	indexed text	26453	www2.census.gov/programs-surveys/acs/tech_docs/subject_definitions/2005_ACSSubjectDefinitions.pdf#page=81
+B65_0	H065	1	duly credited	indexed text	7145	www.bsp.gov.ph/Pages/AboutTheBank/Terms-of-Use.aspx
+B66_1	H066	2	funding | labor saving | structural transformation	indexed text	26171	brunocaprettini.com/wp-content/uploads/2021/01/structural.pdf#page=1
+B64_1	H064	2	7.6 | 5.5 | winter	indexed text	21120	brunocaprettini.com/wp-content/uploads/2021/01/swing.pdf#page=6
+B55_0	H055	1	Table 2.4 | 2012	indexed text	18039	cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content#page=118
+B60_0	H060	1	offshoring | relocation	access failed	478	www.nber.org/papers/w23947

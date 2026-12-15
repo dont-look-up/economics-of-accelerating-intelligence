@@ -1,0 +1,31 @@
+id	section	role	location	claim	main_limit	files
+D1	2–6	measurement	H003/2 pp. 2–4 and variable descriptions	Country labels and units underlying available years	Backcasting and changing source definitions	inputs.csv data/countries.csv data/coverage.csv
+D2	2–13	historical panel	H001/6 H001/8 H002/1 pinned CSV README metadata	Observed stock growth at common endpoints need not reveal first passage	Finite file and nonrandom recording	data/pc.csv data/tractor.csv data/net.csv data/power.csv data/line.csv tables/episodes.csv tables/windows.csv tables/website.csv
+D3	9	context	H039/2 pp. 12–13	Shipment and lifetime assumptions can enter PC estimates	No field-specific identification for CHAT	NA
+D4	9	context	H016/4 machinery-data discussion	Administrative coverage limits tractor comparisons	National sources and years differ	NA
+D5	3 9 12–13	measurement	H027/1 WDI metadata and WP01-G frame	Tractor definition and modern comparison weights	Modern reach does not restore historical borders	data/frame.csv tables/coverage_by_group.csv
+D6	7–13	modelled denominator	H054/1 and employment source hash	Some guaranteed leads disappear using workers instead of residents	Farm and nonfarm labour are proxies for users	employment-input.csv data/labour.csv data/reconciliation.csv tables/thresholds.csv
+K1	2	structural benchmark	H017/3 abstract and introduction	Estimated adoption lags decline for more recent inventions	Latent adoption date depends on model	NA
+K2	2	structural benchmark	H021/1 H021/2 abstract and draft	Entry and subsequent use can diverge	Model-dependent distinction	NA
+K3	10	proof	H018/1 section 2.1 theorem 2.1	Interval hitting and disjoint packing coincide	Point on an edge set and common-lag restriction	bounds.py tables/joint.csv
+K4	10	related algorithm	H041/2 abstract and problem statement	Related segmentation targets changes of direction	Different objective and constraints	NA
+A1	14	draft table	H004/3 Table 1 p. 38	Unpaired minus paired seasonal gap is 0.6 points	Parish weights and intersections	data/parishes.csv tables/seasonal.csv
+A2	14	article and appendix	H004/7 p. 307 and Table 1 H004/8 appendix Table 4	Revised result and conditional discrepancy of subgroup levels	Unverified common support and soil exclusion	data/parishes.csv tables/seasonal.csv tables/group_check.csv
+A3	16	industry comparison	H008/1 April 2024 revision Figure 3 and discussion	Location and industry interactions change estimated timing	Hydropower siting and threshold choice	NA
+A4	16	sector histories	H008/3 abstract	Technical feasibility can postdate a broad invention	Application timing chosen retrospectively	NA
+A5	17	printed benchmarks	H005/2 H005/10 Table 1 panel A H056/1 pp. 78 80	Service occupation hours shares increase at changing rates	Measured occupation and reference periods differ	data/occupations.csv tables/occupation_rates.csv
+A6	17	challenge	H022/3 2022 abstract	Wage-based categories and occupation coding matter	Different estimand and version	NA
+A7	17	industry challenge	H013/1 abstract	Productivity can rise as total output and employment shrink	Relative IT intensity and other shocks	NA
+A8	18	reported coefficient test	H006/1 Tables 1 and 13 pp. 17–18	Published one-restriction F pins down the displayed service sum test	Cluster level exposure and specification sensitivity	data/employment_test.csv tables/covariance.csv tables/implied.csv
+A9	18	German buyer	H014/10 abstract	Importer employment can increase	Exporter-side shocks can alter buyer demand	NA
+A10	18	UK workers	H014/8 abstract	Exposed employees show different wage changes by skill	Selected workers remaining in jobs	NA
+A11	19	randomised access	H007/7 H024/2 pp. 767–768 Table II A columns 1 4	Estimated effects on two employment margins differ	Unreported covariance and unobserved individual transitions	data/india.csv tables/covariance.csv tables/flows.csv
+B1	15	China survey	H020/8 H055/1 chapter 2 Table 2.4 p. 85	Hiring among machinery users is common in rice	Conditional denominator and sampling inconsistency	NA
+B2	15	Brazil exposure	H066/2 introduction and results summary	Manufacturing shares can rise with net outmigration	Agronomic potential and unobserved local opportunities	NA
+B3	16	South Africa rollout	H009/3 abstract H009/9 appendix	Female employment can respond to electrification	Migration and local trends	NA
+B4	16	Kenya experiment	H009/2 abstract H009/7 draft	Connection prices and demand constrain use	Medium-run household outcomes only	NA
+B5	17	US linked workers	H011/4 H051/2 Tables IV and V panel A	Incumbent losses coexist with entry into other work	Name linkage and switching timing	NA
+B6	23	African access	H012/1 abstract	Estimated employment gains after fast internet arrives	Measurement of cable access	NA
+B7	23	reanalysis	H012/5 abstract	Geocoding and coverage choices challenged	No adjudication here	NA
+B8	18	India to US exposure	H032/5 abstract	Estimates differ by time window and education	Common foreign demand shocks	NA
+B9	20–22	destination sales	H030/1 Tables 1 2 2.1.a–b 4 H030/3 annex	The assumptions needed to sign US-assigned labour differ by aggregation	Imputed totals and no person-client panel	data/philippines.csv tables/bsp_check.csv tables/bsp_allocation.csv tables/bsp_thresholds.csv tables/bsp_witness.csv tables/bsp_ledger.csv

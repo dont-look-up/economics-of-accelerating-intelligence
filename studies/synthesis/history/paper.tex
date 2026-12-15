@@ -1,0 +1,1545 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={When adoption looks fast},
+pdfsubject={Growth in equipment stocks, displacement and recovery in four historical transitions}}
+\captionsetup{hypcap=false}
+\paperhead{Synthesis \enspace / \enspace History}{Adoption, displacement and the incidence of recovery}
+\input{tables/drawing.tex}
+\input{tables/geo.tex}
+\newcommand{\ev}[1]{{\sffamily\color{sea}\small[#1]}}
+\newcommand{\hint}[1]{\par\smallskip\noindent{\sffamily\small\color{slate}#1}\par}
+\newcommand{\curve}[2]{\edef\toadd{\noexpand\addplot[#1] coordinates {#2};}\toadd}
+\newcommand{\refitem}[3]{\par\noindent\hangindent=2.8em\hangafter=1\makebox[2.8em][l]{\textbf{\color{sea}#1}}\href{#2}{#3}\par}
+\newcommand{\codefile}[1]{{\small\texttt{\detokenize{#1}}}}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\pdfcompresslevel=9
+\linespread{1.135}
+\renewcommand{\arraystretch}{1.215}
+\begin{document}
+\opening{Synthesis \enspace / \enspace Historical evidence}
+{When adoption looks fast}
+{Four transitions and a test of what faster growth in equipment stocks tells us about workers}
+{Research draft 0.2 \enspace / \enspace 15 December 2026}
+
+\noindent In each of 100 economies, personal computer stocks grew faster than
+farm tractor stocks over the first common five-year interval. In \emph{none}
+of the 100 can we compare how long both devices took to go from one to
+four units per thousand people. An archive can give an apparently
+unanimous answer to one question and leave a closely related one open.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=\linewidth,height=6.7cm,xmin=0,xmax=102,
+ ymin=-2.25,ymax=10.25,xtick={1,20,40,60,80,100},ytick={-2,0,2,4,6,8,10},
+ xlabel={Rank within each distribution},ylabel={Extra doublings of PCs},
+ legend style={at={(.035,.96)},anchor=north west,draw=none,fill=none,font=\small\sffamily},
+ legend cell align=left]
+\draw[slate,thin] (axis cs:0,0)--(axis cs:102,0);
+\curve{sea,solid,only marks,mark=*,mark size=1.1pt}{\earliest}
+\addlegendentry{First common five years}
+\curve{coral,only marks,mark=triangle*,mark size=1.25pt}{\latest}
+\addlegendentry{Last common five years}
+\node[anchor=east,font=\sffamily\footnotesize,color=sea] at (axis cs:98,9.05){Senegal};
+\node[anchor=west,font=\sffamily\footnotesize,color=coral] at (axis cs:3,-1.72){Peru};
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Five-year PC growth minus tractor growth in log base two.
+Each series sorts the same 100 economies separately. Years differ across economies.
+The lowest final comparison starts at a suspect trough in Peru. Calculated
+from the CHAT historical panel \ev{D1--D2}.}
+\end{center}
+
+The pattern survives narrower tests of the starting level and calendar.
+Its strength depends on how much error we allow in the stocks, whether
+we use the population or the likely workforce, and how many years elapse
+between observations. These choices also confront attempts to compare the
+adoption of AI with earlier technologies.
+
+A second distinction matters for policy. Cheaper machines can free time,
+expand sales, eliminate an occupation or divert work to a different country.
+In the United States, new jobs for young women coexisted with lasting
+losses among former telephone operators. In the Philippines, rising service
+exports to the United States are consistent with a fall in labour assigned to
+that market under some allocations. Tracking workers and the clients they
+serve changes what counts as recovery.
+
+\hint{\statusline\quad Specifications, reproduced data, checks and revisions
+accompany this chapter. Numerical bounds are conditional on explicit restrictions.}
+
+\clearpage
+\section{Can adoption outrun adjustment?}\label{question}
+
+When a business can buy a new device, three clocks can start at different
+times. The first measures when the equipment becomes technically useful.
+The second records how intensively it is used. The third follows people after
+a task is moved, redesigned or eliminated. A plant can wait years for a
+workable motor and install it within months. A worker can spend much
+longer finding a job with comparable pay.
+
+This chapter asks whether a shorter interval of diffusion explains who
+bears adjustment costs. We test two necessary links separately. Does a
+newer device spread faster in comparable settings? When a local economy
+appears to absorb a shock, is recovery visible among the workers who
+first bore it? No single historical setting below supplies both the common
+exposure schedule and the worker-level counterfactual needed to estimate
+the causal effect of speed.
+
+\subsection{A benchmark that can fail}
+
+Consider the same $D$ displaced people under two monthly schedules
+$D_t$, with the same mean date $\mu=D^{-1}\sum tD_t$. By the last month $T$,
+the total potential time since displacement is fixed,
+\[
+\sum_{t=1}^T\sum_{j\le t}D_j=D(T+1-\mu).
+\]
+If each person has one spell and $S(k)$ is the probability of remaining
+out of work $k$ months after displacement, expected time out through $T$ is
+$\sum_t D_t\sum_{k=0}^{T-t}S(k)$. With a common stationary survival curve
+of finite mean, the full-follow-up total is $D\sum_{k\ge0}S(k)$ under either
+schedule. Compression can still raise the peak number out of work. A
+larger lifetime burden requires another mechanism, such as congestion in
+hiring, a demand response or a change in which workers lose jobs.
+
+\subsection{What the rival accounts predict}
+
+If apparent acceleration comes entirely from later record keeping, changing
+the calendar or restricting the starting level should erode it. If a shift out
+of farming suffices, denominators closer to the likely users should do so.
+If a single saturation process governs different equipment, a device already
+closer to its ceiling should grow more slowly. We derive the restrictions
+and look for counterexamples.
+
+For workers, recovery through replacement predicts a gap between incumbents
+and entrants. Reallocation across clients predicts a gap between firms'
+headcounts and the labour used for any one destination. The historical tests
+use different units precisely because a country total cannot resolve those
+distinctions. Conditioning on realised displacement after adoption could
+itself introduce selection.
+
+The relevant comparison for AI would hold task quality, the quantity of
+work displaced and the date of its midpoint fixed while varying temporal
+concentration. A short observed adoption interval need not compress labour
+demand in that sense. It can simply move the entire sequence to an earlier
+date, change its total, or displace work abroad.
+
+\clearpage
+\section{What the historical archive observes}\label{panel}
+
+Comin and Hobijn estimate invention-to-adoption lags using a model of
+vintage capital and production. Across 15 technologies, newer inventions
+show shorter estimated lags. Comin and Mestieri distinguish convergence
+in these lags from divergence in subsequent intensity of use. Our exercise
+keeps dates of invention out of the calculation. It compares observable
+changes within economies and asks how much the observation process
+alone can obscure. It cannot reproduce either structural parameter.
+\ev{K1--K2}
+
+\subsection{A uniform screen with unequal dates}
+
+The public CHAT file contains 41,699 rows, one per year from 1750 to
+2008 for each of 161 historical labels. The grid is largely empty. We use
+the documented 2003 cutoff. The population series ends in 2002 and the
+only populated cell in any technology after 2003 concerns railways.
+Extending the cutoff to 2008 changes no comparison. Thirty-two electricity
+entries assigned to South Yemen in 1750--1781 appear misplaced. That
+territory had already been excluded and the entries lack population data.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrl@{}}
+\toprule
+Series & Raw cells & Usable pairs & First to last paired year\\
+\midrule
+Farm tractors & 5,527 & 5,320 & 1961--2001\\
+Personal computers & 1,414 & 1,372 & 1980--2002\\
+Telephone lines & 7,316 & 6,657 & 1876--2002\\
+Electricity production & 8,132 & 7,322 & 1895--2001\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Nonmissing numerator cells across all labels, then valid
+numerator--population pairs in the 154 matched economies. Individual
+series can be much shorter than the displayed ranges. \ev{D1--D2}}
+\end{center}
+
+The crosswalk was fixed by name before examining device values. We
+exclude five overlapping historical territories and two labels without
+separate World Development Indicators records. The authors combine
+Germany with West Germany, and Russia with the USSR. Deleting both
+series checks these two discontinuities. Other changes in territory,
+coverage and statistical definitions can survive. Matching a modern code
+does not reconstruct a constant historical geography.
+
+\subsection{A unit check and a reason for caution}
+
+The US population entry of 249,984 in 1990 is in thousands. Treating
+the device figures as counts yields 4.8 million tractors and 54.4 million
+PCs. Power output is 2.84 trillion kWh. Telephone lines are missing in 1990.
+Only for the unit check we use the nearest observation, 153 million in
+1994. CHAT sometimes reconciles changed definitions by extrapolating
+backwards. Annual entries can therefore reflect reconstruction. We add no
+interpolations or pre-use zeroes.
+
+\clearpage
+\section{How long did two doublings take?}\label{passage}
+
+For PCs, agricultural tractors and main telephone lines we divide recorded
+units by residents and multiply by 1,000. The respective annual stocks
+are single-user computers, wheel and crawler tractors in agriculture, and
+main lines connected to the public network. A main line can serve many
+people. For power we use annual gross kWh per resident, including use
+inside power stations. This is a flow. Neither service quality nor reliability
+is held fixed. \ev{D1,D5}
+
+We chose low marks so that agricultural equipment need not become a
+household good. The principal passage runs from one to four units per
+thousand. Earlier equipment taking five or more extra years counts as a
+material PC advantage. Five years is a reference adjustment window in
+this series. We have no estimate of the time a given society needs to absorb
+the technology. The power comparison runs from 100 to 400 kWh.
+Each contrast fixes the log distance, leaving the services supplied unequal.
+
+\subsection{First recorded and first possible dates}
+
+Start at the first valid observation, which must lie strictly below the low
+mark. Require a recorded high mark. Within this window let $L,U$ be the
+true first crossing years and $l,u$ their first recorded counterparts. Zero
+duration means the two marks can fall within one year. It says nothing
+about instantaneous deployment.
+
+If any unobserved year may take any value, write $m$ for the first missing
+year before $u$, using $u$ if none is missing. The exact bounds are
+\[
+       \max(0,m-l)\ \le U-L\le\ u-\min(m,l).
+\]
+For the upper endpoint set the earliest possible low crossing alone, then
+delay the high crossing until $u$. For the lower endpoint use year $m$
+for both crossings when $m\le l$. Otherwise keep $L=l$ and set $U=m$.
+An unrecorded crossing may be followed by a decline.
+
+A stronger assumption rules out falling below each mark from its first
+crossing until its first recorded confirmation. Write $e_l,e_u$ for one year
+after the last observation below each mark before confirmation. Then
+the corresponding bounds are $[\max(0,e_u-l),u-e_l]$. With distinct
+confirmation years, the observation at $l$ is below the high mark, forcing
+$e_u>l$. With equal years the crossings can coincide. These constructions
+prove sharpness in either case. Subsequent declines remain admissible.
+
+\hint{For two series we subtract the opposite endpoints of their ranges.
+The archive supplies no joint restrictions on missing paths. A particular
+completion for one threshold need not work for another.}
+
+\clearpage
+\section{The primary comparison has no common cases}\label{empty}
+
+Seventeen economies record both PC milestones after a documented low
+start. Five meet the corresponding rule for tractors. The two sets do not
+intersect. All five tractor histories start observing PCs too late. Of the
+seventeen with a complete PC history, fourteen have yet to record the high
+tractor mark after a low start. Two miss the beginning and the end of
+the tractor passage. One starts late but records its end.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.0cm},
+journal,width=.476\linewidth,height=6.35cm,
+xmin=1959,xmax=2004,ymin=-4.6,ymax=6.8,
+xtick={1961,1975,1988,2001},xticklabel style={/pgf/number format/1000 sep={}},
+ytick={-4,-2,0,2,4,6},yticklabels={1/16,1/4,1,4,16,64},ymajorgrids=false,
+legend style={font=\sffamily\footnotesize,draw=none,fill=none,at={(.03,.98)},anchor=north west}]
+\nextgroupplot[title={India}]
+\fill[fog] (axis cs:1959,0) rectangle (axis cs:2004,2);
+\curve{sea,solid,mark=*,mark size=1pt}{\INDpc}\addlegendentry{PCs}
+\curve{coral,dashed,mark=square*,mark size=.8pt}{\INDtractor}\addlegendentry{Tractors}
+\nextgroupplot[title={Brazil}]
+\fill[fog] (axis cs:1959,0) rectangle (axis cs:2004,2);
+\curve{sea,solid,mark=*,mark size=1pt}{\BRApc}
+\curve{coral,dashed,mark=square*,mark size=.8pt}{\BRAtractor}
+\end{groupplot}
+\end{tikzpicture}
+\captionof{figure}{Units per 1,000 residents on a logarithmic scale.
+The shaded band spans the two marks. Both panels start PC observations
+in 1988. In India only the PC passage is complete. In Brazil only the
+tractor passage is complete. Annual observations from \ev{D1--D2}.}
+\end{center}
+
+In India, PCs first reach the two marks in 1995 and 2000. Tractors
+reach the low mark in 1984 and end the series at 1.53 per thousand
+in 2001. In Brazil tractors pass the marks in 1962 and 1979. The first
+PC entry is already 1.75 per thousand. Backdating the Brazilian PC
+start or predicting an Indian end date would insert the very event whose
+timing we want to measure.
+
+The declared rule required at least six matched economies in three regions,
+and a lower bound strictly above half for a majority. The principal
+duration question therefore has no estimate. Retaining only one year in
+five in every possible phase leaves all five comparisons empty. Deleting
+dates cannot supply an earlier low observation or a previously unobserved
+high one.
+
+Lowering the initial mark to 0.25 yields two matches. PCs save eight
+years in India and fourteen in Vietnam. At 0.5 only Vietnam remains.
+At two the intersection is again empty. These are informative country
+histories. The repeated appearance of Vietnam cannot supply independent
+observations of a cross-country pattern.
+
+\statement{A different question}{How much growth occurs over a fixed
+five-year window? Observing this requires only two endpoints per device.
+The following sections keep that question separate from the failed
+first-passage comparison.}
+
+\clearpage
+\section{What can be recovered from partial dates?}
+
+\subsection{If both high marks are observed}
+
+A less restrictive screen finds 55 economies with recorded high marks for
+both devices. Allow any dates back to 1750, even when technologically
+implausible. The data then permit anything from zero to all 55 achieving
+a five-year PC advantage. Requiring persistence up to recorded marks and
+forbidding a PC onset before 1970 still certifies just one. Even placing every
+PC low crossing as late as its first recorded mark certifies only 14 of 55.
+These are separate, deliberately favourable restrictions. None supplies the
+missing early observations. The upper bound stays at 55.
+
+\subsection{Two alternative historical comparisons}
+
+Telephone lines and generation yield more complete histories. The central
+line comparison has a majority under equal country weights. The lower
+bound falls to $3/6$ after excluding the US and China and to 44.4\% if
+represented regions receive equal weight. In the latter calculation, each
+country receives an equal fraction of its region's weight.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Earlier series & Pairs & Recorded & Free gaps & Persistence & Regions\\
+\midrule
+Telephone lines & 7 & 7 & 4--7 & 7--7 & 3\\
+Power generation & 8 & 7 & 3--7 & 7--7 & 6\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Number of paired economies in which the PC interval is
+at least five years shorter. The stricter test of a five-year saving and the
+test of any positive saving happen to give identical ranges in these rows.
+Source \ev{D1--D2}, \codefile{tables/shares.csv}.}
+\end{center}
+
+India illustrates the cost of persistence. The recorded telephone passage
+lasts 22 years and the PC passage five. With arbitrary declines in the gaps,
+the difference can range from $-5$ to $+56$ years. Under persistence it is
+16--17. In Mozambique the one-year power passage beats PCs by four years
+under either rule. Later declines are real possibilities. Among 64 complete
+power histories, twelve fall below the high mark after reaching it.
+
+\subsection{A public comparison that nearly reproduces}
+
+The data publisher contrasts almost seventy US telephone years with ten
+internet years between 1 and 50 per 100 residents \ev{D2}. First recorded
+dates give 1899--1966 and 1991--2001. All relevant intervening years are
+present. The telephone interval of 67 misses our declared two-year tolerance
+by one year. The informal description is reasonable. Lines and people
+with access count different things, even in a perfect calendar.
+
+\clearpage
+\section{Growth over five observed years}\label{growth}
+
+The start of a series can be much later than initial use. We therefore
+added two endpoint comparisons after the field checks, before calculating
+any durations or growth results. For series $j$ of intensity $x_j$ define
+\[
+ g_j(t)=\log_2\!\left(\frac{x_j(t+5)}{x_j(t)}\right),\qquad
+ G=g_{\rm PC}(t)-g_{\rm old}(s).
+\]
+A unit of $G$ is one extra doubling over the window. Growth can be
+negative. In a common calendar, $s=t$, population cancels exactly.
+A common aggregate time shock that multiplies both series equally also
+cancels. Relative prices, demand shifts and equipment age still matter.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Earlier series & Comparable band & Common date & Both restrictions\\
+\midrule
+Farm tractors & 21/21 \enspace (1.76) & 100/100 \enspace (1.75) & 12/12 \enspace (1.84)\\
+Telephone lines & 34/34 \enspace (1.49) & 60/62 \enspace (1.25) & 1/2 \enspace (0.03)\\
+Power generation & 36/36 \enspace (1.56) & 78/78 \enspace (1.63) & 7/7 \enspace (1.64)\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Economies with $G>0$ divided by eligible economies.
+Parentheses give the median $G$. The first column takes the earliest
+eligible start separately for each technology in its low-to-high band.
+The next columns use the first joint start meeting the given requirements.
+\ev{D1--D2} \codefile{tables/window_stats.csv}}
+\end{center}
+
+None of the 21 separate PC and tractor starts occurs in the same year
+within its pair. Eleven PC stocks per person at least quadruple over their
+five years. No tractor stock per person does. Keeping starts within a factor
+of 1.25 of one another leaves seven pairs, all positive. Holding the first
+common date fixed, seven economies begin with both devices in the band.
+Allowing a later qualifying date adds five, giving the twelve in the table.
+All twelve report both devices in all six years.
+
+The smallest PC base matters especially for magnitudes. In Senegal in
+1981 the reported PC stock was under two units per million people.
+The exceptionally large first value in Figure 1 is a growth comparison
+from that low base. The median first-window advantage of 1.75 doublings
+means a PC growth factor about 3.37 times the corresponding tractor
+factor. In 61 of those 100 windows tractor intensity falls. A relative lead
+can reflect declining use of the comparator.
+
+Requiring the same years for all four series leaves 43 economies. At the
+first such start in each, PC growth exceeds all three alternatives. At
+the opposite extreme, the narrow line comparison has just two economies
+and splits evenly.
+
+\statement{The surviving inference}{Calendar differences or a small
+starting numerator alone are insufficient to explain every PC advantage.
+Neither equal numerical levels nor aligned dates ensure comparable
+fractions of potential demand, quality or use.}
+
+\clearpage
+\section{Whose denominator?}\label{labour}
+
+Farm machinery serves a changing share of the workforce. A shrinking
+farm workforce can make tractors per farm worker rise even if tractors
+per resident fall. Let $C,T$ denote the two stocks and $N,F$ nonfarm and
+agricultural employment. With both devices observed on common dates,
+\[
+ G_{\rm people}=\Delta_5\log_2(C/T),\qquad
+ G_{\rm work}=G_{\rm people}-\Delta_5\log_2(N/F).
+\]
+This deliberately treats every nonfarm worker as a possible PC user and
+every farm worker as a possible tractor user. Students, households, the
+jobless, farm offices and equipment contractors violate these categories.
+The point is to stress the denominator, without estimating actual users.
+
+We use the November 2026 vintage of ILO modelled employment estimates
+for 1991--2001 \ev{D6}. Of 1,694 candidate country-years, 33 lack a full
+sector breakdown. The remaining 1,661 sum to within one person of the
+reported total. This is an accounting check on estimates that can include
+imputation. It supplies no validation of farm employment in a particular
+year. We use total employment less agriculture for $N$.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Comparison & $n$ & $G_{\rm people}>0$ & $G_{\rm work}>0$ & Median $G_{\rm people}$ & Median $G_{\rm work}$\\
+\midrule
+First with both sources &100&100&99&1.61&1.47\\
+1991--96, same 55 &55&55&54&1.43&1.14\\
+1996--01, same 55 &55&55&54&1.07&0.85\\
+1996--01, all &99&98&96&1.16&0.98\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Common-date comparisons in extra PC doublings.
+The first row can start later than Figure 1. The 55-economy sample
+requires both worker denominators and the two stocks in 1991, 1996 and
+2001. \codefile{tables/workforce_counts.csv}}
+\end{center}
+
+Thailand shows why the denominator matters. Between 1991 and 1996 its
+PC-to-tractor stock ratio gains 0.23 doublings. The change in nonfarm
+relative to farm employment exceeds this by 0.29. As a result the worker
+comparison favours tractors. In Belgium the 1996--2001 comparison
+changes from $+0.32$ by residents to $-0.69$ by workers. Labour moving
+between sectors can itself be an outcome of adoption. This is why the
+adjustment cannot be read as a causal control.
+
+The PC lead narrows in 44 of the 55 repeated cases by resident measures,
+and in 42 using workers. A strong relative growth advantage can coexist
+with a decline in that advantage. Reading a positive difference as continuing
+acceleration would get the direction of change wrong in most of these cases.
+
+The fixed endpoints span a decade. We next require complete annual data
+to compare shorter horizons. One more economy drops out. All statements
+about that balanced panel refer to 54 members.
+
+\clearpage
+\section{Can saturation alone explain the pattern?}\label{saturation}
+
+Suppose growth depends only on the initial fraction of a capacity already
+in use. Let $\kappa$ be PC capacity relative to tractor capacity in the
+chosen units. Conditional on economy and date, suppose the same weakly
+decreasing function maps that initial fraction to subsequent five-year
+growth for either device. This permits arbitrary common disturbances, and
+a different schedule in every country and year. If $q$ is initial PC intensity
+divided by tractor intensity, monotonicity implies
+\[
+              G>0\ \Longrightarrow\ q<\kappa,\qquad
+              G<0\ \Longrightarrow\ q>\kappa.
+\]
+At equality the two fitted growth rates must agree. With only two devices
+at each start, any pair satisfying the restrictions can be fitted by a weakly
+decreasing schedule. The largest $q$ with $G>0$ and smallest $q$ with
+$G<0$ therefore give sharp open limits for a common $\kappa$.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Units and screen & Windows & Reject $\kappa=1$ & Lower limit & Upper limit\\
+\midrule
+Residents, all & 626 & 516 & 14,613.79 & 5.79\\
+Residents, both in band & 33 & 18 & 3.52 & $\infty$\\
+Workers, all & 458 & 202 & 301.93 & 0.45\\
+Workers, both in band & 11 & 8 & 3.53 & $\infty$\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Every common five-year window, with repeated observations
+within economies. A lower limit above the upper limit rules out one
+global ratio. The bands use each row's units per thousand.
+\codefile{tables/saturation.csv}}
+\end{center}
+
+Singapore in 1996 and Thailand in 1992 give incompatible resident limits.
+The
+resident restriction still fails without Singapore. Kuwait alone would
+impose a lower limit above 1,644. By workforce the decisive global pair
+is Togo and Belgium, at the opposite ends of the implied interval. A universal ratio is
+economically demanding. When each economy can have its own constant
+ratio, every economy admits at least one, even after the data screen in
+Section~\ref{error}. In Thailand the resident interval is only $(5.7676,5.7888)$.
+Small recording changes could upset this fit.
+
+Restricting attention to the same low starting band also restores feasibility
+of a common ratio. An explanation based on different addressable markets
+survives the strongest calendar and low-level match. Distinguishing it from
+a technology-specific advantage requires independent evidence on capacity,
+such as holdings capable of using a tractor at local farm sizes and prices.
+
+\clearpage
+\section{A single bad observation can affect two comparisons}\label{error}
+
+Annual stocks pose a specific measurement problem. International guidance
+on PCs describes estimates constructed from shipments and assumed
+replacement lives. For farm machinery, FAO documents missing counts,
+infrequent censuses and administrative updates of uneven quality.
+These are warnings about source families. We have no flag identifying
+which procedure generated each CHAT cell. \ev{D3--D5}
+
+Consider Peru's tractor numerator in 1996. It is about 10.5\% of both its
+1995 and 1997 values. The last five-year comparison begins at that low
+point. Keeping it produces the sole negative final PC advantage. We retain
+the original data. A rule flagging deviations by a factor greater than two
+from the geometric mean of two neighbours within 25\% of each other selects
+that one observation. Excluding whole five-year windows that include
+it removes Peru. Two negative windows in Thailand survive among the 624
+left. Across all 626, the first window in each economy concealed three
+negative comparisons in later years.
+
+\subsection{A model for bounded errors in reported stocks}
+
+Write $q_t$ for the recorded PC-to-tractor intensity ratio. PC growth
+exceeds tractor growth from $s$ to $t$ exactly when $q_t>q_s$. Suppose
+each true positive device count lies between $1-r$ and $1+r$ times its
+report. Hold workforce estimates fixed. The feasible true ratios at a date are
+\[
+  [l_t,u_t]=[q_t/k,kq_t], \qquad k=\frac{1+r}{1-r}, \qquad 0\le r<1.
+\]
+All values in this interval can be realised by changing the two counts.
+For a single pair, $q_t/q_s>k^2$ suffices and is necessary for a guaranteed
+strict increase. The critical error radius for a reported rise of factor $R$
+is $(\sqrt R-1)/(\sqrt R+1)$. In the first common five-year windows, 83
+of 100 advantages survive $r=0.20$. At $0.30$ the count falls to 48.
+
+For a series of comparisons we cannot use two different versions of a
+shared date. Suppose the feasible ratios at three dates are $[1,2]$, $[2,4]$
+and $[3,6]$. Neither individual increase is compulsory. Erasing the first
+requires using 2 in the middle. Erasing the second requires at least 3. At least
+one increase is unavoidable.
+
+\hint{A time-invariant multiplicative error for each device in an economy
+cancels exactly. The exercise admits changing errors with unrestricted
+dependence inside the boxes. No empirical error rate is assumed.}
+
+\clearpage
+\section{Counting the increases that must survive}\label{proof}
+
+Fix a country, a denominator and a lag $h$. Link each observed ratio to
+the one $h$ years later when both exist. This creates separate chains.
+At lag five, for instance, 1991, 1996 and 2001 form one chain. A missing
+1996 endpoint would break it. For the next result indices denote positions
+on one chain.
+
+\begin{prop}
+Let every $x_j$ be chosen in a closed interval $[l_j,u_j]$. For each
+$i<j$ with $u_i<l_j$, mark the consecutive edges from $i$ to $j$.
+The minimum possible number of strictly rising edges equals the maximum
+number of pairwise edge-disjoint marked intervals.
+\end{prop}
+
+\begin{proof}
+A marked interval must contain a rise. Any disjoint collection therefore
+gives a lower bound. To attain it, start a block at the first observation
+and scan until the first $j$ whose lower bound exceeds the smallest upper
+bound seen earlier in that block. Cut the edge immediately preceding $j$.
+The observation attaining the earlier minimum and $j$ define a marked
+interval. Start a new block at $j$ and continue. The selected intervals
+have disjoint edges.
+
+Within any completed block ending at $b$, choose
+$x_i=\max_{i\le m\le b}l_m$. These suffix maxima are weakly decreasing
+and meet every lower bound. No upper bound is breached, since such a
+breach would have forced an earlier cut. Consequently only the cut
+edges can rise. There are exactly as many cuts as disjoint witnesses to
+necessary rises. The lower bound is attained.
+\end{proof}
+
+This is the interval covering argument of Gallai applied to a repeated
+measurement problem \ev{K3}. Related monotone segmentation methods
+also study bounded deviations \ev{K4}. Here the restrictions apply to
+specific dates in a growth comparison. There is no assumption that the
+underlying process itself grows monotonically.
+
+\subsection{Where the lower bound changes}
+
+For fixed reports, a marked interval disappears when $k^2$ reaches a
+later-to-earlier ratio $q_j/q_i$. Checking all such ratios, including
+non-adjacent pairs, gives the complete lower envelope. Ordering exact
+fractions handles equality. An independent implementation uses a
+different construction, minimising the largest required ratio across every
+partition of every prefix into a fixed number of decreasing blocks. It agrees
+at all 2,619 reported breakpoints, including the initial values.
+
+\clearpage
+\section{The horizon changes the apparent strength of the result}\label{robust}
+
+The 54 economies with complete observations from 1991 through 2001 give
+540 one-year, 486 two-year and 324 five-year comparisons. At five years,
+PCs grow faster in 322 of 324 resident comparisons and 318 of 324 worker
+comparisons. A common 20\% error allowance lowers the sharp guarantees
+to 193 and 139, respectively. Only the former exceeds half.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.1cm},
+journal,width=.472\linewidth,height=6.45cm,
+xmin=0,xmax=40,ymin=0,ymax=101,xtick={0,10,20,30,40},ytick={0,25,50,75,100},
+xlabel={Error radius (\%)},legend style={font=\sffamily\footnotesize,draw=none,fill=white,at={(.97,.95)},anchor=north east,cells={anchor=west}}]
+\nextgroupplot[title={Per resident}]
+\draw[slate,thin] (axis cs:0,50)--(axis cs:40,50);
+\curve{a,const plot}{\residentC}\addlegendentry{5 years}
+\curve{b,const plot}{\residentB}\addlegendentry{2 years}
+\curve{c,const plot}{\residentA}\addlegendentry{1 year}
+\nextgroupplot[title={Per sector worker}]
+\draw[slate,thin] (axis cs:0,50)--(axis cs:40,50);
+\curve{a,const plot}{\workerC}
+\curve{b,const plot}{\workerB}
+\curve{c,const plot}{\workerA}
+\end{groupplot}
+\end{tikzpicture}
+\captionof{figure}{Guaranteed percentage of strict PC growth advantages.
+Each step allows the least favourable feasible use of every report, keeping
+shared dates consistent within a curve. Paths attaining separate curves can
+differ. Calculations from \ev{D1--D2,D6}, \codefile{tables/frontier.csv}.}
+\end{center}
+
+The difference between checking dates jointly and checking each window
+separately is largest for short intervals in several scenarios. At a 10\%
+radius, just 32 one-year resident comparisons individually force an
+advantage. Jointly 176 must survive. At five years and 20\%, treating the
+windows separately would count 179 in the resident case and 119 in the
+worker case. Reusing a measurement consistently adds 14 and 20.
+
+For a second test take only 1991, 1996 and 2001 in the 55 economies
+with those dates. Shared endpoints alone raise the lower worker count
+from 41 to 61 of 110 at 20\%. The sign of a majority claim now depends
+on using a single version of 1996.
+
+The first allowance to remove the resident majority rises from 5.74\% at
+one year to 11.22\% at two years and 21.82\% at five years. For sector
+workers the corresponding values are 4.57, 9.13 and 18.37\%. Longer
+intervals accumulate signal against a fixed endpoint error allowance.
+That pattern could arise even with a constant annual pace.
+
+\hint{These exercises expose sensitivity to the frequency and reliability
+of measurement. The annual archive cannot resolve a six-month shock.
+A one-year comparison measures a different event from a five-year one.}
+
+\clearpage
+\section{Which economies carry the comparison?}\label{coverage}
+
+All seven regions in the modern World Bank frame enter the 54-economy
+balanced panel. No economy classified as low income enters. The panel
+covers only 14.8\% of the population with available weights in sub-Saharan
+Africa. India is the only member in South Asia. Overall, the 54 account
+for 70.2\% of the world population, 73.4\% of employment and 90.8\% of
+nominal GDP when compared with the source world aggregates for 2024.
+Modern weights indicate present reach. They do not represent the world
+of 1991. \ev{D6}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{Guaranteed at 20\%} &\multicolumn{2}{c}{First radius at half}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Weight & Residents & Workers & Residents & Workers\\
+\midrule
+Economies & 59.6 & 42.9 & 21.82 & 18.37\\
+Regions & 62.9 & 52.4 & 25.22 & 20.98\\
+Population & 76.3 & 69.0 & 29.68 & 27.74\\
+Employment & 76.3 & 69.0 & 29.68 & 27.74\\
+Nominal GDP & 53.0 & 43.2 & 21.23 & 17.25\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Five-year comparisons. The first two columns are lower
+shares in percent. The next two give the first percentage error allowance
+where that share falls to or below half. Every economy has six comparisons.
+The calculations are exploratory. \codefile{tables/thresholds.csv}}
+\end{center}
+
+Giving each region equal weight changes the worker verdict at 20\%.
+Removing India leaves six regions and lowers this figure from 52.4\% to
+44.5\%. By contrast, the population-weighted worker bound remains
+58.5\% after removing India. Omitting both the US and China leaves
+62.5\%. Dropping the US alone raises the GDP-weighted worker bound to
+54.0\%. The choice of weights can determine which large country matters.
+
+Only the first common five-year window, our broadest comparison, reaches
+100 economies. They account for 85.5\% of the world population, 86.2\%
+of employment and 95.4\% of GDP on the same contemporary basis.
+Eight of 25 low-income economies enter this comparison. Restricting the
+starts to the same band and calendar leaves 12 economies with 25.3\% of
+world population but just 5.1\% of world GDP. A tighter comparison can
+have radically different external validity.
+
+The totals answer two distinct questions. Dividing by the published
+world aggregate measures the reach of observed countries. Computing
+a weighted share renormalises within that observed group, excluding
+missing weights. In the 100-economy comparison, employment weights
+exist for 96 and GDP weights for 98. No missing country is assigned
+zero growth or an estimated exposure.
+
+\clearpage
+\section{Where a national comparison is possible}
+
+The following economies were chosen in the design to expose different
+industrial structures, export positions, ages of technology stocks and
+data constraints. All eligible economies enter the calculations, including
+those outside this list. The table juxtaposes three questions whose
+denominators differ. A country can have a complete passage for one
+technology, a large relative increase over one window and little assurance
+about other windows.
+
+\begin{center}\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccrrrr@{}}
+\toprule
+&\multicolumn{4}{c}{Passage status}&\multicolumn{2}{c}{First window}&\multicolumn{2}{c}{Sector workers}\\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Economy & PC & Farm & Line & Power & Start & $G$ & At 20\% & Radius\\
+\midrule
+\georows
+\bottomrule
+\end{tabular*}
+\captionof{table}{C is a complete central passage. L misses the start, R
+misses the end and B misses both. The first common PC and tractor window
+uses residents. The last columns give the compulsory increases among six
+five-year windows with sector denominators, then the percentage radius
+where three or fewer are compulsory. A dash denotes missing annual
+support. \codefile{tables/geography.csv}}
+\end{center}
+
+Germany and the United States each have just one compulsory worker
+comparison at 20\%. China and India have six. Zero in the UK or South
+Korea means a feasible alteration of reports can remove all strict
+advantages. It does not describe the observed direction. Egypt enters
+the tightly matched common-band comparison despite missing the annual
+panel. Nigeria first joins the common calendar in 1993.
+
+Sixteen of today's EU27 have complete annual panels. These represent
+91.7\% of 2024 population among EU members with observations. Giving
+each of the sixteen equal weight, 53.1\% of resident and 25.0\% of worker
+comparisons survive the 20\% allowance. Germany is included once. There
+is no separate EU observation in any world total.
+
+\clearpage
+\section{Mechanisation and the season that disappears}\label{season}
+
+Mechanised threshing could replace work at the time of year when
+alternative farm jobs were particularly scarce. Caprettini and Voth study
+threshing machines in England before the Swing riots of 1830. Their
+instrument exploits differences in soil that predict adoption. For the
+instrument to isolate adoption, those soils must have no other effect on
+unrest after controls. A link through crop demand or seasonal earnings
+would break the restriction. Evidence that alternative work dampens unrest
+is suggestive, as the authors acknowledge. The records cannot establish
+whether displaced labourers joined a particular disturbance. \ev{A1--A2}
+
+\subsection{A comparison within parishes}
+
+The older series supplement used a 2018 draft. In the journal edition the
+samples and means change. A simple subtraction still gives the wrong
+seasonal gap for parishes observed in both seasons.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Version & Winter & Summer & Difference & Paired gap\\
+\midrule
+2018 draft & 13.7 (673) & 7.1 (695) & 6.6 & 6.0 (649)\\
+2020 article & 12.8 (595) & 6.7 (613) & 6.1 & 5.5 (574)\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Agricultural unemployment in percent and gaps in
+percentage points. Counts in parentheses. Each edition's Table 1.
+This is a comparison of published descriptive margins.}
+\end{center}
+
+Rounding the three means to one decimal place leaves a discrepancy of
+0.45--0.75 points in both editions. If the paired sample is the intersection
+and means are simple parish averages, the sum of winter-only proportions
+minus the sum of summer-only proportions is
+$595(.128)-613(.067)-574(.055)=3.519$ in the article.
+Even with favourable rounding and zero summer-only unemployment,
+the 21 winter-only parishes must then average at least 12.51\%.
+
+One detail remains unresolved. The article's prose gives 7.6 and 5.5\%
+as winter rates in two adoption groups. If those exhaust the same 574
+parishes, allowing every remaining parish a 100\% rate still limits the
+overall average to 10.91\%. The reported mean is at least 12.75\%.
+Different weighting or support could matter. The appendix also mentions
+both 1832 and 1834. We rely on the labelled paired outcome, without
+substituting a conjectured correction. It occurs after the riots, precluding
+a direct test of a pre-riot seasonal mechanism with these data.
+
+\clearpage
+\section{A machine can work for many farms}\label{contract}
+
+The England case suggests looking at alternative jobs in the right season.
+It leaves open how many workers a given stock can reach. Two
+agricultural episodes separate ownership from use, and a rising employment
+share from recovery by incumbents.
+
+\subsection{Contract harvesting in China}
+
+Zhang, Yang and Reardon describe providers that travel from one harvest
+to another. By serving customers with staggered seasons they can spread
+the fixed cost of a combine over more days. A specialist can therefore
+replace manual effort on farms too small to own the machine. \ev{B1}
+
+In the authors' survey supplement, 74\% of rice producers used machinery
+for harvesting in 2012. Among users, 99\% hired the service. The same table
+reports 86\% use for ploughing, with 82\% hiring among users. The
+denominators matter. The text and its sampling footnote refer to different
+province counts. We treat the entries as sample descriptions, without
+making a national estimate or assigning a unique worker to each machine.
+
+This mechanism cuts in both directions for the PC comparison. Rapid
+growth in the number of PCs can include a device for each desk. Slower
+growth in farm equipment can coincide with intense use across farms.
+A cloud service can also serve many clients, but software can replicate
+without moving a combine between harvests. Service capacity, concurrent
+users and paid hours per task are needed to transfer the comparison.
+
+\subsection{Local employment and migration in Brazil}
+
+Bustos, Caprettini and Ponticelli study agricultural technical change
+using variation in potential yields across Brazilian municipalities.
+In the areas more exposed to labour-saving change in soy, they estimate
+a fall in agriculture's employment share and an increase in manufacturing's.
+They also report net outmigration from more affected areas between 2000
+and 2010. The causal interpretation requires that differences in agronomic
+exposure do not proxy for other local growth opportunities. \ev{B2}
+
+The local results are consistent with workers switching sectors, some
+workers leaving and others taking new jobs, or both mechanisms.
+Employment shares alone cannot choose among them. This episode tests
+what happens when labour requirements fall. The underlying innovation
+concerned crops and production practices. It supplies no estimate of the
+effect of adding a tractor or of speeding up an otherwise identical change.
+
+\statement{Evidence needed for AI}{Link the employers, contractors and
+task users to the people who previously supplied the work. A count of
+licences held by clients would miss labour saved by suppliers.}
+
+\clearpage
+\section{When does electrification begin?}\label{power}
+
+Motor performance, connection to a network and use at economic scale
+are distinct milestones. Goldfarb studies urban transit, printing and
+papermaking during 1880--1930. Technical difficulties before an electric
+application became workable account for part of the long aggregate lag.
+Diffusion was often fast after those difficulties were resolved. Retrospective
+dating risks choosing solutions because they later succeeded. A fair test
+also needs failed applications and advance cost and quality criteria.
+\ev{A4}
+
+\subsection{Inside industrial markets in the United States}
+
+Fiszbein, Lafortune, Lewis and Tessada compare manufacturing industries
+with different initial energy intensity across urban counties with different
+access to early hydropower. Using industry variation alone they also see
+long lags. Adding the geographic interaction produces evidence of earlier
+and persistent productivity gains. In markets with smaller initial firms
+output and employment expand. In markets with larger initial firms the
+productivity gains come without comparable employment expansion.
+\ev{A3}
+
+The geographical comparison exploits a 1912 map, using a 70 km radius
+in the main specification. The authors explain how the distance gradient
+in the data informed this choice. Industrial sorting, the location of plants
+in response to growth, and a later infrastructure map applied to earlier
+outcomes could all affect the result. A change between census observations
+cannot locate a response in the first six or twelve months. Market structure
+may be part of the mechanism. It was never randomly assigned.
+
+\subsection{Across households in South Africa and Kenya}
+
+Dinkelman uses instrumental variables and fixed effects to study the South
+African rollout to rural households. Female employment increases within
+five years. Hours and wages respond differently, and migration can alter
+the local sample. Releasing time from home production can expand paid
+work even without any direct automation at the employer. \ev{B3}
+
+In Kenya, Lee, Miguel and Wolfram randomise connection offers.
+Demand falls sharply with price. Consumption among newly connected
+households is low and the authors find little medium-run economic change.
+The experiment changes the cost and availability of a connection in a
+particular setting. It offers no direct estimate of industrial motor adoption.
+Taken together, the studies weaken an inference from available supply to
+automatic productive use. \ev{B4}
+
+For AI the comparable observation would combine reliability, total cost,
+worker training and production use after connection. Gross national
+generation, installed accelerator capacity or access to an application can
+each grow while one of those complementary inputs remains scarce.
+
+\clearpage
+\section{The people absent from a recovery statistic}\label{incumbent}
+
+A job can disappear while the next cohort finds a different route into
+work. Feigenbaum and Gross exploit the staggered replacement of manual
+telephone switching across US cities between 1920 and 1940. New cohorts
+of young women entered clerical and service work. Overall employment
+for future cohorts held up, even as operating jobs disappeared. \ev{B5}
+
+Linking people across censuses gives a different answer. The authors
+report an estimated reduction of about eight percentage points in the
+probability that incumbent operators were still operators a decade later.
+For incumbents over 25 at baseline the estimated employment shortfall
+was about seven points. These effects concern different samples and
+outcomes. Subtracting them would be invalid. The linkage uses genealogical
+records to deal with changes of name. Selection into linkage and the timing
+of city upgrades both matter for causal interpretation.
+
+\subsection{What grew during computerisation?}
+
+Autor and Dorn connect routine specialisation to computer adoption,
+migration and local service work. Their national series measures the share
+of hours worked in service occupations among people aged 18--64 who
+worked in the reference period. The share rises at an increasing rate
+between the printed benchmarks. \ev{A5}
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Survey years & Initial share & Final share & Points/year & Rounding range\\
+\midrule
+1980--1990 & 9.9 & 10.5 & 0.06 & 0.05--0.07\\
+1990--2000 & 10.5 & 11.6 & 0.11 & 0.10--0.12\\
+2000--2005 & 11.6 & 12.9 & 0.26 & 0.24--0.28\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Shares in percent. Confirmed against the published
+Table 1, panel A. The last observation uses the American Community
+Survey, which asks about the preceding 12 months. Rates divide by
+survey-year spacing. They do not recover annual changes.}
+\end{center}
+
+If each of three adjacent benchmark shares could change by up to $e$
+points, the last acceleration can change by
+$2(1/5+1/10)e$. A radius of 0.25 points suffices to erase it. The earlier
+acceleration needs only 0.125 points. Hunt and Nunn identify occupation
+coding effects and a different pattern using workers' wage categories.
+Their result supplies no such correction to this series. \ev{A6} In
+IT-intensive US manufacturing, output can contract while employment
+contracts still faster. Productivity per remaining worker can then rise.
+\ev{A7} None of these aggregates follows the original people.
+
+\clearpage
+\section{Which side of a service contract?}\label{buyers}
+
+In German firms importing services, Eppinger finds employment gains
+using supply variation by partner and service type. Foreign supply shocks
+might also shift demand for the firm's exports. Geishecker and G\"org find
+less favourable real wage outcomes among less-skilled and middle-skilled
+UK employees in exposed industries. Workers who stop earning wages can
+drop out of such a comparison. A gain at the buyer and a loss for a worker
+can both be real. \ev{A9--A10}
+
+Park links the United States to India directly, using Indian exports to
+Europe to instrument for US service imports. Reported adverse US
+employment effects in 2000--06 disappear overall in 2006--16, with a later
+gain for college graduates. Common changes in international demand for
+the same services would threaten the instrument. Exposure to one origin
+over one period cannot settle the global incidence question. \ev{B8}
+
+\subsection{An omitted test in the earlier supplement}
+
+Amiti and Wei study US manufacturing in 1992--2000. At the finer
+resolution 450 industries enter the design, but 96 broader input--output
+categories supply the offshoring measures and clustering. An economy-wide
+import ratio helps construct exposure. At the broader level the authors find
+little employment effect. Some overidentification checks in the instrumented
+analysis fail. Selection and common shocks could affect the estimates. \ev{A8}
+
+The earlier supplement added the contemporaneous and lag coefficients
+from Table 13, column 3. It correctly obtained $-0.325$ and varied their
+unknown correlation. It missed a decisive piece of information. The table
+reports a test of precisely that sum. For the one-restriction Wald statistic,
+\[
+ \widehat{\rm se}(b+c)=\frac{|b+c|}{\sqrt{F}}
+       =\frac{0.325}{\sqrt{2.82}}\simeq0.1935.
+\]
+Using marginal standard errors 0.111 and 0.106 gives an implied
+correlation near 0.591, or 0.564--0.618 allowing for rounding. The
+computed $F(1,93)$ tail is 0.09645. The printed 0.10 is consistent with
+rounding. A two-sided 95\% $t_{93}$ interval is approximately
+$[-0.709,0.059]$ in regression units. Only column 4 of six crosses 5\%,
+and it uses two-period differences with output controls.
+
+Table 1 puts the output-weighted service share at 0.18\% in 1992 and
+0.29\% in 2000. Applying column 3 to the paper's rounded change of
+0.10 percentage points gives $-0.0325$ log points, about $-3.2\%$.
+This arithmetic does not reproduce the paper's employment-weighted
+loss of 0.4\%. That step needs industry-level weights and changes.
+
+\hint{Column 1's $F=2.37$ implies 0.12669--0.12748 allowing for rounding
+of $F$. This misses the printed 0.12 at nearest hundredth. The cause is
+unresolved. The six columns are related specifications.}
+
+\clearpage
+\section{Which women entered paid work in India?}\label{india}
+
+Jensen randomly assigned rural villages access to recruitment for business
+process outsourcing (BPO) over three years. Among women aged 18--24
+at follow-up, employment in BPO increased by 4.6 percentage points
+and work for pay away from home by 2.4. These are effects of access
+to recruitment. Employers could have filled positions elsewhere in the
+absence of the programme. The experiment cannot identify what would
+happen if international contracts disappeared. \ev{A11}
+
+\subsection{Margins and movements}
+
+Suppose BPO work is a subset of paid work away from home, with the
+same population for both indicators. This is a restriction, since the paper
+discusses ambiguity in sector classification. Combine reported control
+means and treatment differences as illustrative potential-outcome
+margins. Per 1,000 women, the counts in no such paid work, other such
+work and BPO are $(790,206,4)$ without recruitment and $(766,184,50)$
+with recruitment. Actual sample counts need not be integers at these rates.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Additional restriction & Minimum & Maximum\\
+\midrule
+None beyond nesting & 0 & 50\\
+No exits from paid work away from home & 22 & 50\\
+Also no exits from BPO & 22 & 46\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Potential movement from other paid work into BPO per
+1,000 women. Bounds use point margins from Table II, panel A, columns
+1 and 4. \codefile{tables/flows.csv} attains all endpoints.}
+\end{center}
+
+Without the no-exit assumption, 46 women could enter BPO from outside
+paid work and 22 others could exit paid work. No switch from another
+paid job is then necessary. With no paid exits, at most 24 BPO positions
+can come from new paid workers. At least 22 must come from other paid
+work, or at least 21 allowing for the last reported digits. If incumbents
+can also leave BPO, as many as 50 can be switchers.
+
+Both regressions use 1,278 observations and village-clustered errors.
+The two standard errors are 0.8 and 1.1 points. Without their covariance
+the standard error of the 2.2-point difference can range from 0.3 to 1.9.
+At the upper end a normal-reference interval is $[-1.52,5.92]$ points.
+The conditional transition bounds cannot overcome this uncertainty or
+reconstruct actual pre- and post-intervention jobs.
+
+\clearpage
+\section{A receiving economy with observed clients}\label{bsp}
+
+The Philippine central bank reports total and exported sales, US-destination
+sales and industry employment for five IT-BPO categories \ev{B9}. The
+United States bought more in 2013 than in 2012. Its share of export
+receipts fell from 75.3\% to 72.6\%, because other destinations grew faster.
+Could the amount of labour serving the US have fallen?
+
+\begin{center}\small
+\setlength{\tabcolsep}{3.7pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{All sales} &\multicolumn{2}{c}{US sales}&\multicolumn{2}{c}{Employment}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Category & 2012 & 2013 & 2012 & 2013 & 2012 & 2013\\
+\midrule
+Contact centres & 7,587 & 8,394 & 6,722 & 6,675 &487,757&530,882\\
+Transcription & 198&423&59&90&16,997&20,172\\
+Animation &80&88&---&11&4,164&4,206\\
+Software &2,848&3,429&1,402&2,008&64,922&82,583\\
+Other BPO &2,736&2,971&1,234&1,503&196,092&213,939\\
+\midrule
+Industry &13,450&15,305&9,416&10,287&769,932&851,782\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Bangko Sentral ng Pilipinas (BSP), 2013 Survey of
+IT-BPO Services, Tables 1, 2.1.a--b and 4. Values in millions of current
+US dollars and persons. This is an abbreviated rearrangement of freely
+available BSP statistics. Derived allocations are our own.}
+\end{center}
+
+The survey covers association members and firms registered with
+specified agencies. In its estimation annex BSP supplements responses
+with administrative data and estimates revenue for missing firms. It
+scales employment using observed employment per unit of revenue within
+a category. Export totals also rely partly on revenue relationships. Any
+regression using the totals to infer a stable jobs-per-dollar relationship
+would risk rediscovering a feature of their construction.
+
+\subsection{A conditional allocation}
+
+Assign each category's $N$ persons fractionally across clients, including
+overhead and domestic work. Let $X$ be US sales, $R$ all sales, and $r$
+the ratio of US sales per assigned person to other sales per assigned
+person. If both sides have positive sales, the US assignment is
+\[
+        H(N,X,R;r)=\frac{NX}{X+r(R-X)} .
+\]
+At $r=1$, applying this formula to the five categories gives a rise of
+25,957 person-equivalents. Applying it to industry totals gives 33,501.
+Neither calculation observes hours, exposure to an interruption of contracts
+or net jobs created in either country.
+
+\clearpage
+\section{How much stability does the sign require?}\label{allocation}
+
+Let $1/K\le r\le K$. If the ratio changes freely across the two years, the
+smallest change uses $1/K$ in 2012 and $K$ in 2013. With a stable ratio
+we must use the same $r$ twice. Writing $a_t=(R_t-X_t)/X_t$, the
+difference $N_1/(1+a_1r)-N_0/(1+a_0r)$ has at most one isolated
+interior stationary point, obtained by equating
+$\sqrt{N_1a_1}/(1+a_1r)$ and $\sqrt{N_0a_0}/(1+a_0r)$.
+Evaluate it and both endpoints. Category restrictions allow the extrema
+to be summed because the ratios can differ across categories.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=\linewidth,height=6.3cm,xmin=1,xmax=3,
+ ymin=-35,ymax=73,xtick={1,1.5,2,2.5,3},ytick={-30,-15,0,15,30,45,60},
+ xlabel={Maximum relative sales per assigned person, $K$},
+ ylabel={Change, thousands},legend style={at={(.015,.02)},anchor=south west,
+ font=\sffamily\footnotesize,draw=none,fill=white,cells={anchor=west}}]
+\draw[slate,thin] (axis cs:1,0)--(axis cs:3,0);
+\curve{a}{\loaggregate}\addlegendentry{One stable national ratio}
+\curve{a,forget plot}{\hiaggregate}
+\curve{b}{\locategories}\addlegendentry{Five stable category ratios}
+\curve{b,forget plot}{\hicategories}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Bounds on the 2012--13 change in US-assigned labour.
+Each pair of lines encloses the conditional range. Scenarios are calculated
+from freely available BSP data \ev{B9}. The 2012 animation dash is
+treated as zero in the central calculation.}
+\end{center}
+
+At $K=2$, the national restriction gives an increase of 16,504--50,666.
+The category restrictions permit changes from $-9,701$ to $+52,415$.
+Contact centres alone permit a reduction of 37,516. Stability at one
+level need not imply stability at the other. Shifting work across categories
+can change the aggregate ratio even with every category ratio fixed.
+
+The category lower bound first reaches zero at $K=1.668$. Allowing independent
+adverse rounding of dollar values and up to \$1.5 million behind the
+dash lowers this to 1.654. Letting the ratio change between years pushes
+the central threshold down to 1.096. No defensible empirical value of $K$
+follows from these tables alone. The amount of labour that would actually
+lose work depends additionally on substitution and new orders.
+
+\clearpage
+\section{A reversal with accounts that add up}\label{witness}
+
+Could independent rounding be doing all the work? The printed category
+figures miss some corresponding totals by \$1 million. Rounding every
+observation in the adverse direction need not leave the totals feasible.
+We can impose exact adding-up and a stronger economic restriction.
+Set the same sales ratio $r$ within each category in both years, wherever
+both destinations have sales. Assign zero US labour to zero US sales.
+
+Consider one possible set of underlying values that round to the published
+entries. In 2012, reduce each strictly positive US entry by \$0.25 million.
+Add \$0.25 million to total sales in each category except transcription.
+In 2013 reduce exports in every category by \$0.2 million. Preserve all
+other entries. Then US sales never exceed exports, exports never exceed
+sales, the selected columns sum exactly to industry totals and the US
+export shares round correctly. These are constructed amounts.
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Change in assignment}
+& \multicolumn{2}{c}{Implied national ratio}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Common $r$ & Within categories & On totals & 2012 & 2013\\
+\midrule
+0.5 & $+52{,}338$ & $+50{,}666$ & 0.515 & 0.506\\
+1 & $+26{,}043$ & $+33{,}501$ & 0.889 & 0.942\\
+1.677 & $-31$ & $+20{,}480$ & 1.313 & 1.494\\
+2 & $-9{,}383$ & $+16{,}504$ & 1.497 & 1.748\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{The first change sums across the five categories.
+The second imposes the ratio directly on national totals. The last columns
+recover the aggregate ratios consistent with the first calculation.
+Derived from the same BSP inputs \ev{B9}. See \codefile{tables/bsp_witness.csv}.}
+\end{center}
+
+If $h$ is the combined US allocation from the five categories, the implied
+national ratio is $X(N-h)/[(R-X)h]$ using the national totals.
+The two client groups can buy different sets of services, even when
+their spending per assigned person within a given service is identical.
+A change in the mix alters the national ratio.
+
+The stress test on independent rounding gives a lower bound on the
+least $K$ permitting a nonpositive change under stable category ratios.
+The constructed example supplies an upper bound. Together they place
+it between 1.653 and 1.677, conditional on the totals and rounding
+restrictions examined here. This bracket need not be sharp. More
+fundamentally, the ratio of sales per assigned person remains unknown.
+
+\clearpage
+\section{What survives the four comparisons?}\label{transfer}
+
+The growth result rules out simple denominator and calendar explanations
+as complete accounts of the PC lead. A large addressable market, faster
+replacement or changes in source construction remain possible. The
+mechanism evidence further narrows what one can infer about adjustment.
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}L{2.85cm}YY@{}}
+\toprule
+Episode & Restriction put under pressure & What would discriminate for AI\\
+\midrule
+Mechanisation &
+An owned machine corresponds to a fixed local workload. Seasonal
+contractors can move work across farms. &
+Record the user, the equipment or service provider, paid hours in peak
+and slack months, and local alternatives.\\[4pt]
+Electrification &
+A technically feasible connection implies productive use.
+Industrial structure and household demand alter the response. &
+Track price, downtime, workflow changes and output at fixed quality
+after access, including eligible firms that never use the service.\\[4pt]
+Computerisation and switching &
+A local recovery identifies who recovered. New entrants can find
+different jobs as incumbents leave paid work. &
+Link pre-existing workers, hiring cohorts, jobs and hours across employers.
+Count exits, wage changes, repeat spells and migration.\\[4pt]
+Service relocation &
+Export growth identifies the employment effect abroad.
+A changing mix of services can reverse even an allocation comparison. &
+Link buyer, supplier, task, place of performance and destination.
+Trace cancellations, reassignment, new orders and margins on both sides.\\
+\bottomrule
+\end{tabularx}
+\captionof{table}{The historical evidence motivates tests of these restrictions.
+None calibrates the pace of future AI adoption.}
+\end{center}
+
+\subsection{A dispute about access and employment}
+
+Hjort and Poulsen estimate higher employment following the arrival of
+fast internet in Africa using the timing of submarine cables and proximity
+to terrestrial networks. Roodman's reanalysis questions robustness to
+survey geocoding and definitions of exposure. A satellite changeover also
+matters for the night-lights outcome. We do not adjudicate this dispute
+or treat the arrival of a cable as an observed service export. \ev{B6--B7}
+
+For AI the corresponding design would have to vary verification of
+exposure, including the address of the employing firm, the site where the
+work was performed and the eventual customer. A shift between those
+units can produce a new apparent treatment group with no change in the
+underlying production task.
+
+\clearpage
+\section*{Can a stock series identify the pace of automation?}
+
+For region $r$, fix baseline task-hour weights $w_{rj0}\geq 0$ summing to
+one. Let $a_{rjt}$ be the fraction of task $j$ performed autonomously
+at the required quality. The series defines the task share and its speed
+in percentage points per year as
+\[
+ A_{rt}=\sum_j w_{rj0}a_{rjt},\qquad
+ v_{rt;h}=100(A_{rt}-A_{r,t-h})/h .
+\]
+Here $h$ is in years. Section~\ref{growth} instead compares proportional
+growth of equipment. No change of units converts doublings into $v$.
+
+To see what information is missing, suppose each recorded device can
+supply at most $b_t$ hours of comparable baseline work during period $t$.
+Let $M_t$ be the stock and $H$ the hours in the fixed basket. If the
+devices are the sole source of automation, $A_t$ cannot exceed
+$u_t=\min(1,M_tb_t/H)$. With divisible work, unrestricted allocation and
+idle capacity, every value from zero to $u_t$ can occur. If decisions
+can change freely across dates, the attainable speeds lie in
+$[-100u_{t-h}/h,100u_t/h]$. Even rapid growth of $M$ gives no positive
+lower bound. The historical panel supplies neither $b_t$ nor $H$.
+
+\begin{center}
+\begin{tikzpicture}[
+  box/.style={draw=sea,rounded corners=1pt,fill=fog,text=ink,align=center,
+    minimum width=3.17cm,minimum height=1.04cm,font=\sffamily\small,inner sep=3pt},
+  obs/.style={box,fill=white,draw=slate},
+  arr/.style={-{Stealth[length=1.8mm]},line width=.65pt,draw=ink}]
+\node[box] (d) at (0,0) {Expected orders\\and costs};
+\node[box] (m) at (4.02,0) {Deployment\\at $t$};
+\node[box] (a) at (8.04,0) {Reassigned\\tasks};
+\node[box] (w) at (12.06,0) {Incumbents'\\hours at $t+1$};
+\node[obs] (s) at (0,-1.9) {Reporting\\capacity};
+\node[obs] (o) at (4.02,-1.9) {Recorded\\stock};
+\node[box] (p) at (8.04,-1.9) {Supplier hours\\at $t+1$};
+\node[box] (f) at (12.06,-1.9) {Later demand\\and adoption};
+\draw[arr] (d)--(m);
+\draw[arr] (m)--(a);
+\draw[arr] (a)--(w);
+\draw[arr] (d.north)--++(0,.42)-|(w.north);
+\draw[arr] (d)--(s);
+\draw[arr] (s)--(o);
+\draw[arr] (m)--(o);
+\draw[arr] (a)--(p);
+\draw[arr] (p)--(f);
+\draw[arr] (w)--(f);
+\end{tikzpicture}
+\captionof{figure}{A possible causal ordering. The direct upper path allows
+expected demand to affect jobs independently of deployment. White boxes
+concern how the archive is created. Supplier hours allow a spillover beyond
+the adopting firm. Feedback acts on later decisions.}
+\end{center}
+
+Selection on a complete report can therefore select on both rollout and
+economic conditions. Conditioning on reassigned tasks would block part
+of the total effect of deployment. Anticipatory hiring can begin before an
+installation is recorded. A common stock series could coexist with a
+transfer to outside suppliers, internal automation or no material change
+in paid hours.
+
+\clearpage
+\section{A test that would change the conclusion}\label{next}
+
+The most informative next observation would connect a known change
+in deployment timing to a fixed cohort of workers across trading partners.
+Take a buyer considering the same set of service tasks at multiple suppliers.
+Before adoption, document quality standards, tail losses from errors,
+eligible output, review hours, hours purchased, contracts, alternative
+vacancies, expected renewals and the people initially doing the work.
+
+Where feasible, randomise rollout intensity across sufficiently separate
+supplier markets while preserving intended cumulative assignment and
+its midpoint. A concentrated schedule and a more dispersed one provide
+the comparison in Section~\ref{question}. Separately vary the launch date.
+Estimate effects of assignment even when firms do not adopt. Actual
+hours displaced are an outcome. Equality of realised displacement is an
+extra restriction that randomisation of access does not ensure.
+
+\subsection{Follow the people and the orders}
+
+Observe monthly outcomes through 6, 12, 24 and 60 months, allowing
+longer follow-up for careers. Include entrants, unsuccessful applicants
+and contractors alongside the initial workforce. Separate nonemployment,
+paid hours, real earnings, repeat displacement and the location of new
+orders. Account for firms that exit and tasks that customers bring in-house.
+If suppliers bid for the same contracts, spillovers can contaminate both
+arms. Randomising the share of eligible providers in each connected
+market would help measure them.
+
+If compression raises only the peak but leaves completed spells and
+earnings unchanged, a stationary-spell explanation survives. If the
+same quantity of work moves and cumulative losses rise mainly where
+vacancies are scarce, a congestion mechanism gains support. A fall in
+suppliers' hours alongside rising buyer output can instead reflect a change
+in the location or intensity of work. Check final prices, profits, error
+rates and replacement orders before interpreting a gain in output per
+remaining worker as a social gain.
+
+\subsection{Limits of the historical answer}
+
+The archive supports a strong finite-sample finding about the growth of
+reported stocks. It leaves the primary duration contrast unresolved. A
+comparison of workers requires the people present before the transition.
+A claim about cross-border losses also needs the orders that would have
+been placed elsewhere. Without these links, the historical cases cannot
+assign a future year to displacement, estimate a global job total or choose
+between long-run growth paths.
+
+\hint{Research design and validation are separate. This chapter uses no
+post-2002 extrapolation of the historical technology series. The later
+labour studies and 2012--13 service aggregates answer different questions.}
+
+
+\clearpage
+\section*{What the independent calculation changes}
+
+A separate AI analyst received the dated first design and amendment, the
+input records and the observations. Before seeing the first analysis, the
+analyst committed a digest of an alternative calculation based on all
+feasible sequences of threshold states. This reproduced the absence of a
+common completed passage, the 21 earlier comparisons with similar starts
+and the 100 comparisons using common dates. A second implementation
+can uncover programming mistakes. It cannot uncover errors common
+to the source or validate the choice of questions.
+
+After that stage, the analyst checked the original file bytes, the workforce
+series, 385 cases with incomplete early histories and the tests on the
+service coefficients. An independent dynamic programme found the
+fewest blocks within which the ratios can be made weakly decreasing,
+using a maximum over future lower limits. It agreed with the interval
+argument in Section~\ref{proof} in 6,768 economy rows, 84 totals and
+468 comparisons of critical reporting errors.
+
+\subsection*{Which date should be set aside?}
+
+The instruction to exclude flagged dates was ambiguous. A sharp jump
+connects two reports. The window screen in Section~\ref{error} drops whole
+windows. The open annual panel instead removed the isolated trough.
+The review therefore added two date rules and rebuilt the links between
+remaining observations. The last rule removes fourteen economy-years,
+twelve with joint observations. Peru loses all its five-year comparisons.
+
+\begin{center}\small
+\setlength{\tabcolsep}{3.8pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Reports removed & Pairs & Observed & Separate & Shared \\
+\midrule
+None & 626 & 623 & 412 & 452 \\
+Isolated trough & 625 & 623 & 412 & 452\\
+Also the later date of each jump & 621 & 619 & 408 & 448\\
+Also both dates of each jump & 617 & 615 & 404 & 444\\
+\bottomrule
+\end{tabular*}
+\captionof{table}{Five-year comparisons per resident. The last three
+columns count strict PC leads in the reports, guaranteed separately and
+guaranteed jointly at a 20\% radius. Each pair carries the same weight.
+Both added rules include the trough. See \codefile{review/screens.csv}.}
+\end{center}
+
+None of these deletions resolves the missing exposure years. The primary
+answer remains open. The alternative screens are reported because
+they change the support and the minimum count. None estimates
+how often a historical observation is wrong.
+
+\hint{The checks are internal. The review, response and input hashes are
+public with the chapter. External and human review remain outstanding.}
+
+\clearpage
+\section*{Data, methods and early industrial evidence}
+\begingroup\small\RaggedRight\setlength{\parskip}{5pt}
+\refitem{D1}{https://doi.org/10.3386/w15319}{Comin, D. and B. Hobijn (2009).
+The CHAT Dataset. NBER 15319. See also HBS 10-035, pp.~2--4 and Table~1,
+on the series, interpolation and country definitions.}
+\refitem{D2}{https://github.com/datasets/historical-adoption-of-technology/tree/46df523bc8f4279bf063cd89645a6f15657e43b9}{DataHub,
+datasets. Historical Adoption of Technology. Public transformation of CHAT.
+CSV, README and metadata, commit 46df523. New indices and calculations here.}
+\refitem{D3}{https://ecosoc.un.org/sites/default/files/documents/2023/bg-ict-E.pdf}{Partnership
+on Measuring ICT for Development (2005). Core ICT Indicators, pp.~12--13.
+Guidance for counting computers, including indirect measures.}
+\refitem{D4}{https://www.fao.org/4/cb9479en/online/sofa-2022/trends-drivers-motorized-mechanization.html}{FAO
+(2022). The State of Food and Agriculture. Trends and drivers of motorized
+mechanization around the world. Discussion of national machinery data.}
+\refitem{D5}{https://databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.AGR.TRAC.NO}{World
+Bank. World Development Indicators. Agricultural machinery, tractors,
+AG.AGR.TRAC.NO. For the modern country frame see WP01-G.}
+\refitem{D6}{https://ilostat.ilo.org/databases/iloest/}{International Labour
+Organization. ILOSTAT, November 2026 modelled employment
+by sex and economic activity. Adapted country and year ratios.}
+\refitem{K1}{https://doi.org/10.1257/aer.100.5.2031}{Comin, D. and B. Hobijn
+(2010). An Exploration of Technology Diffusion. AER 100, 2031--2059.}
+\refitem{K2}{https://doi.org/10.1257/mac.20150175}{Comin, D. and M. Mestieri
+(2018). If Technology Has Arrived Everywhere, Why Has Income Diverged?
+AEJ Macroeconomics 10. See also the October 2016 draft.}
+\refitem{K3}{https://citeseerx.ist.psu.edu/document?doi=4f2ed6734dc86f75cd6839187c88e5392128ff6b&repid=rep1&type=pdf}{Gy\'arf\'as,
+A. Combinatorics of Intervals. Preliminary version, Theorem 2.1 on
+Gallai's packing and transversal equality.}
+\refitem{K4}{https://arxiv.org/abs/0709.1166}{Lemire, D., M. Brooks and Y. Yan
+(2007). An Optimal Linear Time Algorithm for Quasi-Monotonic Segmentation.
+Related change-of-direction problem.}
+\refitem{A1}{https://cep.lse.ac.uk/seminarpapers/19_11_18-VOTH.pdf}{Caprettini,
+B. and H.-J. Voth (October 2018). Rage against the Machines.
+Seminar draft, Table 1, p.~38.}
+\refitem{A2}{https://doi.org/10.1257/aeri.20190385}{Caprettini, B. and H.-J. Voth
+(2020). Rage against the Machines. AER Insights 2, 305--320. See p.~307,
+Table~1 and online Appendix Table~4. Same underlying study as A1.}
+\refitem{A3}{https://doi.org/10.3386/w28076}{Fiszbein, M., J. Lafortune,
+E. Lewis and J. Tessada (April 2024 revision). Powering Up Productivity.
+NBER 28076, Figure 3 and discussion.}
+\refitem{A4}{https://doi.org/10.1093/icc/dth068}{Goldfarb, B. (2005). Diffusion
+of general-purpose technologies. Industrial and Corporate Change 14, 745--773.}
+\endgroup
+
+\subsection*{How to find the evidence}
+
+The codes above and on the next page link each claim to its source in
+\codefile{evidence.md}. The file distinguishes articles read in tables or
+in the text from those known here only through their abstracts.
+\codefile{search.tsv} gives the 66 new search batches.
+\codefile{screen.tsv} records the returned pages and screening choices.
+This is a targeted study of mechanisms and measurement. It cannot
+estimate how common any one outcome is in the literature.
+
+The chapter's offline calculation uses derived indices, short numerical
+transcriptions and the common country frame. The input manifests
+support a separate check against the archived bytes. The original historical
+supplement remains in \codefile{archive/} for comparison. Section~\ref{buyers}
+supersedes that supplement's interpretation of A8.
+
+\clearpage
+\section*{Labour, services and evidence outside the US}
+\begingroup\small\RaggedRight\setlength{\parskip}{4.5pt}
+\refitem{A5}{https://doi.org/10.1257/aer.103.5.1553}{Autor, D. and D. Dorn
+(2013). The Growth of Low-Skill Service Jobs and the Polarization of the
+US Labor Market. AER 103, Table 1. See also NBER 15150, May 2012, and
+US Census Bureau, 2005 ACS Subject Definitions, pp.~78, 80.}
+\refitem{A6}{https://doi.org/10.1016/j.labeco.2022.102117}{Hunt, J. and R. Nunn
+(2022). Has U.S. employment really polarized? A critical reappraisal.
+Labour Economics 75.}
+\refitem{A7}{https://doi.org/10.1257/aer.104.5.394}{Acemoglu, D., D. Autor,
+D. Dorn, G. Hanson and B. Price (2014). Return of the Solow Paradox?
+IT, Productivity, and Employment in US Manufacturing. AER 104.}
+\refitem{A8}{https://www.imf.org/external/pubs/ft/wp/2005/wp05238.pdf}{Amiti,
+M. and S.-J. Wei (2005). Service Offshoring, Productivity, and Employment.
+IMF Working Paper 05/238, pp.~17--18, Tables 1 and 13.}
+\refitem{A9}{https://doi.org/10.1016/j.jinteco.2019.01.007}{Eppinger, P. (2019).
+Service offshoring and firm employment. Journal of International Economics 117.}
+\refitem{A10}{https://doi.org/10.1093/oep/gpr055}{Geishecker, I. and H. G\"org
+(2013). Services offshoring and wages. Oxford Economic Papers 65.}
+\refitem{A11}{https://doi.org/10.1093/qje/qjs002}{Jensen, R. (2012).
+Do Labor Market Opportunities Affect Young Women's Work and Family
+Decisions? QJE 127, pp.~767--768, Table II.}
+\refitem{B1}{https://cgspace.cgiar.org/server/api/core/bitstreams/afaf6b9d-7f3b-4667-ab6e-6add869be987/content}{Zhang,
+X., J. Yang and T. Reardon. Mechanization Outsourcing Clusters and
+Division of Labor in Chinese Agriculture. IFPRI, ch.~2, Table 2.4, p.~85.}
+\refitem{B2}{https://doi.org/10.1257/aer.20131061}{Bustos, P., B. Caprettini and
+J. Ponticelli (2016). Agricultural Productivity and Structural Transformation.
+Evidence from Brazil. AER 106.}
+\refitem{B3}{https://doi.org/10.1257/aer.101.7.3078}{Dinkelman, T. (2011).
+The Effects of Rural Electrification on Employment. New Evidence from
+South Africa. AER 101 and online appendix.}
+\refitem{B4}{https://doi.org/10.1086/705417}{Lee, K., E. Miguel and C. Wolfram
+(2020). Experimental Evidence on the Economics of Rural Electrification.
+JPE 128. See also the April 2019 draft.}
+\refitem{B5}{https://doi.org/10.1093/qje/qjae005}{Feigenbaum, J. and D. Gross
+(2024). Answering the Call of Automation. QJE 139, Tables IV and V.}
+\refitem{B6}{https://doi.org/10.1257/aer.20161385}{Hjort, J. and J. Poulsen
+(2019). The Arrival of Fast Internet and Employment in Africa. AER 109.}
+\refitem{B7}{https://arxiv.org/abs/2401.13694}{Roodman, D. (2024).
+The Arrival of Fast Internet and Employment in Africa. Comment, arXiv 2401.13694.}
+\refitem{B8}{https://doi.org/10.1111/boer.12417}{Park, J. (2024).
+Outsource to India. Bulletin of Economic Research.}
+\par\noindent\hangindent=2.8em\hangafter=1\makebox[2.8em][l]{\textbf{\color{sea}B9}}Bangko
+Sentral ng Pilipinas. 2013 Survey of IT-BPO Services, Tables 1, 2, 2.1.a--b
+and 4, survey report and annex. Data freely available from BSP. Dollar amounts,
+employment and calculated scenarios adapted for this comparison.\par
+\endgroup
+\end{document}

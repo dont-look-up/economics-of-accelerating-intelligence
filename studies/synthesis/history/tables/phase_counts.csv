@@ -1,0 +1,11 @@
+phase,risk,full_n,retained,lost,n,annual_five,coarse_five,sign_flip,strict_switch,five_switch,units
+0,survivor,0,0,0,0,0,0,0,0,0,
+0,common,0,0,0,0,0,0,0,0,0,
+1,survivor,0,0,0,0,0,0,0,0,0,
+1,common,0,0,0,0,0,0,0,0,0,
+2,survivor,0,0,0,0,0,0,0,0,0,
+2,common,0,0,0,0,0,0,0,0,0,
+3,survivor,0,0,0,0,0,0,0,0,0,
+3,common,0,0,0,0,0,0,0,0,0,
+4,survivor,0,0,0,0,0,0,0,0,0,
+4,common,0,0,0,0,0,0,0,0,0,

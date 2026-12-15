@@ -1,0 +1,17 @@
+unit,sample,windows,economies,rejects_equal,pc_ahead,pc_behind,strict_lo,lo_case,strict_hi,hi_case,feasible
+resident,all,626,100,516,623,3,14613.792307692,SGP 1996,5.788834726,THA 1992,0
+resident,clean,624,99,515,622,2,14613.792307692,SGP 1996,5.788834726,THA 1992,0
+resident,band,33,12,18,33,0,3.524274749,ECU 1992,infinity,,1
+resident,band_clean,33,12,18,33,0,3.524274749,ECU 1992,infinity,,1
+resident,no_jump,618,99,515,616,2,14613.792307692,SGP 1996,5.788834726,THA 1992,0
+resident,band_no_jump,33,12,18,33,0,3.524274749,ECU 1992,infinity,,1
+resident,both,618,99,515,616,2,14613.792307692,SGP 1996,5.788834726,THA 1992,0
+resident,band_both,33,12,18,33,0,3.524274749,ECU 1992,infinity,,1
+worker,all,458,100,202,450,8,301.926846132,TGO 1996,0.45123713,BEL 1995,0
+worker,clean,456,99,201,449,7,301.926846132,TGO 1996,0.45123713,BEL 1995,0
+worker,band,11,7,8,11,0,3.527446791,UGA 1995,infinity,,1
+worker,band_clean,11,7,8,11,0,3.527446791,UGA 1995,infinity,,1
+worker,no_jump,454,99,201,447,7,301.926846132,TGO 1996,0.45123713,BEL 1995,0
+worker,band_no_jump,11,7,8,11,0,3.527446791,UGA 1995,infinity,,1
+worker,both,454,99,201,447,7,301.926846132,TGO 1996,0.45123713,BEL 1995,0
+worker,band_both,11,7,8,11,0,3.527446791,UGA 1995,infinity,,1

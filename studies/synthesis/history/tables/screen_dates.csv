@@ -1,0 +1,13 @@
+screen,which,n,economies,pc_faster,ever_not_faster,median_gap
+all,windows,626,100,623,2,1.403444564
+all,first,100,100,100,2,1.751403964
+all,last,100,100,99,2,1.151521105
+no_isolated,windows,624,99,622,1,1.403444564
+no_isolated,first,99,99,99,1,1.752484342
+no_isolated,last,99,99,99,1,1.15856519
+no_jump,windows,618,99,616,1,1.395338979
+no_jump,first,99,99,99,1,1.750323586
+no_jump,last,99,99,99,1,1.15856519
+both,windows,618,99,616,1,1.395338979
+both,first,99,99,99,1,1.750323586
+both,last,99,99,99,1,1.15856519

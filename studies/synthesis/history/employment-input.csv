@@ -1,0 +1,2 @@
+file,bytes,sha256,git_blob,source,checked_utc
+employment.csv,8339563,b631ba9f4cd6206b08a8384d276098e1980e3360a4fa918ef15c25ee94cfb707,58f83fa9142e1e3bf05befe7c52d0f921c38871f,https://raw.githubusercontent.com/datasets/employment-by-sector/0004614bae366cb7b9a92d032048c1764f09405c/data/employment-by-sector.csv,2026-12-15

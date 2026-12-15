@@ -1,0 +1,7 @@
+restriction,endpoint,other_to_BPO,UU,UO,UB,OU,OO,OB,BU,BO,BB
+free,min,0,744,0,46,22,184,0,0,0,4
+free,max,50,766,24,0,0,156,50,0,4,0
+paid,min,22,766,0,24,0,184,22,0,0,4
+paid,max,50,766,24,0,0,156,50,0,4,0
+paid_and_BPO,min,22,766,0,24,0,184,22,0,0,4
+paid_and_BPO,max,46,766,24,0,0,160,46,0,0,4

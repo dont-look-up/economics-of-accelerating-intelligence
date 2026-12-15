@@ -1,0 +1,69 @@
+file	origin	row_unit	records	description	ordered_fields
+data/countries.csv	geography	historical name	161	Link decision and selected territorial cautions	name code method remark
+data/coverage.csv	extract	economy measure	617	All 259 years by population and numerator availability	code measure neither only_people only_series paired zero start end
+data/employment_test.csv	A8	column	6	One or two period differences in labour demand. Printed coefficients marginal errors and Wald test of their sum	source column period b tau_b c tau_c F df p n
+data/frame.csv	geography	economy	218	Selected WP01-G fields with World Bank labels and modern weights	code wdi region wdi_income_group population employment gdp
+data/india.csv	A11	outcome	2	Round two treatment estimate standard error and control mean as proportions	source column outcome estimate se control n
+data/labour.csv	extract	economy year	1661	Exact workforce ratios and stock densities per thousand sector workers	code year nonfarm_over_farm farm_index nonfarm_index pc_per_1000_nonfarm tractor_per_1000_farm
+data/line.csv	extract	economy year	6657	Main lines per thousand people	code year intensity activity_index people_index
+data/net.csv	extract	economy year	13	US internet users per thousand people	code year intensity activity_index people_index
+data/occupations.csv	A5	survey year	4	Service occupation hours as percent of US sample hours	source year percent_hours
+data/parishes.csv	A1 A2	edition	2	Seasonal means as proportions and sample sizes	source winter winter_n summer summer_n gap paired_n
+data/pc.csv	extract	economy year	1372	Personal computers per thousand people	code year intensity activity_index people_index
+data/philippines.csv	B9	year category	12	Nominal sales in million US dollars and persons employed	year category revenue_m exports_m usa_m persons us_export_pct
+data/power.csv	extract	economy year	7322	Annual gross electricity production in kWh per person	code year intensity activity_index people_index
+data/reconciliation.csv	extract	economy	154	Annual employment accounting flags and maximum discrepancy in people	code worst_people incomplete nonpositive mismatch valid
+data/source_counts.csv	extract	source field	6	Nonmissing raw observations before code or population screens	field n start end zeros nonmember year2003 year2004plus
+data/tractor.csv	extract	economy year	5320	Farm tractors per thousand people	code year intensity activity_index people_index
+tables/all_dates.csv	sensitivity	economy start	626	All five-year PC versus tractor windows by denominator and unusual dates	code year isolated jump in_band pc_higher resident_start resident_diff resident_lead resident_radius worker_start worker_diff worker_lead worker_radius shift
+tables/bsp_allocation.csv	services	basis K	10	US-assigned labour in persons by year and changes by ratio stability	basis K y2012_min y2012_max y2013_min y2013_max varying_min varying_max stable_min stable_max varying_round_lo varying_round_hi stable_round_lo stable_round_hi
+tables/bsp_bracket.csv	accounting	ledger	1	Bounds and one rational upper witness on the sign reversal radius	outer_box ledger_categories ledger_common outward_low outward_high feasible_change
+tables/bsp_ledger.csv	accounting	r year category	48	Exactly reconciled example including exact assigned persons by category and at national r	r year category persons usa_m exports_m revenue_m assigned_exact assigned
+tables/bsp_witness.csv	accounting	r	4	Assignment changes and induced national ratios in the example	r category_start category_end category_change national_change national_r_2012 national_r_2013 national_r_change
+tables/bsp_check.csv	services	year field	8	Industry total versus sum of categories at printed precision	year field total parts error tolerance
+tables/bsp_detail.csv	services	category K	25	Category extremes of levels and change with stable or varying ratio	category K stable_min stable_max r_min r_max y2012_min y2012_max y2013_min y2013_max varying_min varying_max
+tables/bsp_graph.csv	graphics	group K	402	Figure 4 change in thousands under stable ratios	group K lo_thousands hi_thousands
+tables/bsp_shares.csv	services	year	2	Shares in percent and persons at uniform attribution across total sales	year usa_exports_pct usa_sales_pct exports_sales_pct persons headcount_at_equal_per_dollar
+tables/bsp_thresholds.csv	services	basis measure rule	8	First K permitting a nonpositive assigned change under each restriction	basis measure rule break_even
+tables/by_economy.csv	sensitivity	unit screen economy	870	Within-economy test of a fixed ratio of capacities	unit sample code windows economies rejects_equal pc_ahead pc_behind strict_lo lo_case strict_hi hi_case feasible
+tables/calendar_change.csv	sensitivity	economy	55	Change in the log growth difference between two adjacent windows	code resident_change worker_change resident_narrow worker_narrow
+tables/censored.csv	sensitivity	economy model floor	385	Conditional durations and years saved for two upper reaches	code model pc_floor tractor_lo tractor_hi pc_lo pc_hi min_saved max_saved
+tables/censored_counts.csv	sensitivity	model floor criterion	14	Membership and conditional count limits	model pc_floor at_least n regions population_n population_world employment_n employment_world gdp_n gdp_world certain possible
+tables/chain_members.csv	bounds	panel unit lag	14	Members with at least one edge	sample unit lag n regions population_n population_world employment_n employment_world gdp_n gdp_world members
+tables/chains.csv	bounds	panel unit lag rate economy	6768	Observed leads and lower bounds on compulsory leads for each economy	sample unit lag rate code chains edges observed separate joint gain
+tables/common_four.csv	sensitivity	economy comparator	129	First five-year endpoints present in all four series	code year older difference pc_ahead
+tables/covariance.csv	arithmetic	source	2	Unrestricted covariance diagnostics including last-digit sensitivities	source estimate se_min se_max low high rho_boundary round_low round_high rho_min rho_max
+tables/coverage_by_group.csv	coverage_report	level label stage	117	Modern population employment and current-dollar output coverage	level label stage total n regions population_n population_world employment_n employment_world gdp_n gdp_world population_in_group employment_in_group gdp_in_group
+tables/differences.csv	durations	threshold comparator economy	55	Difference in years among jointly completed passages	start older code older_L older_U pc_L pc_U older_years pc_years milestone_gap upper_gap free_min free_max local_min local_max recorded_min recorded_max
+tables/drop_largest.csv	durations	threshold comparator deletion weight model criterion	220	Leave-largest-out comparison and ties	start older excluded tied weight model at_least n regions certain_n possible_n lower upper verdict largest largest_share
+tables/episodes.csv	durations	threshold measure economy	2464	Annual support and feasible passage durations by missingness rule	start measure code state observations begin end left right L U prior_L lower_dip upper_dip gaps free_L free_U local_L local_U free_min free_max local_min local_max recorded_min recorded_max
+tables/fixed.csv	durations	threshold comparator economy	55	Change when population held at first recorded lower reach	start older code raw fixed_old fixed_pc fixed dates_changed strict_switch five_switch
+tables/fixed_counts.csv	durations	threshold comparator	12	Retention and classification changes at fixed population	start older original retained dates_changed strict_switch five_switch
+tables/flows.csv	arithmetic	restriction endpoint	6	Constructive potential-outcome assignment per thousand women	restriction endpoint other_to_BPO UU UO UB OU OO OB BU BO BB
+tables/frontier.csv	thresholds	unit lag critical ratio	2619	Each jump in the equal-economy lower bound	unit lag ratio error_pct forced edges pct
+tables/geography.csv	coverage_report	economy	42	Country probe status and central results for all matched codes	code EU27 probe region income pc tractor line power separate_bands year gap band_year band_gap in_balanced worker_lower20 worker_radius
+tables/group_check.csv	arithmetic	source	1	Feasibility of a conditional interpretation of published group levels	source subset all_winter greatest_subset_pct max_winter_pct min_reported_pct gap_pp
+tables/implied.csv	arithmetic	column	6	Sum Wald standard error implied correlation t interval and F-tail rounding	column sum se se_lo se_hi rho rho_lo rho_hi computed_p p_lo p_hi printed_p fits_rounding t_low t_high
+tables/joint.csv	bounds	panel unit lag rate	84	Cross-economy totals using identical reports at shared dates	sample unit lag rate economies chains edges observed separate joint gain joint_share economies_gain economies_forced
+tables/occupation_rates.csv	arithmetic	interval	3	US service share change in percentage points per survey year	start end rate_pp low high acceleration break_even_pp additional_pp
+tables/phase_counts.csv	durations	phase risk	10	Calendar thinning summary	phase risk full_n retained lost n annual_five coarse_five sign_flip strict_switch five_switch units
+tables/phases.csv	durations	phase economy	770	Joint passage status at each observation phase	phase code tractors pc common annual coarse sign_flip strict_switch five_switch
+tables/probe_radius.csv	thresholds	unit lag probe	252	Single-economy threshold and lower share at 20 percent	unit lag code member EU27 probe lower_at_20 pct
+tables/probes.csv	durations	economy	42	Primary event status confirmation dates and feasible durations	code EU27 probe pc pc_L pc_U pc_free_min pc_free_max tractor tractor_L tractor_U tractor_free_min tractor_free_max line line_L line_U line_free_min line_free_max power power_L power_U power_free_min power_free_max
+tables/reach.csv	durations	threshold comparator sample	54	Country membership by eligibility or omission	start older sample n regions population_n population_world employment_n employment_world gdp_n gdp_world members
+tables/reporting.csv	sensitivity	sample unit error	108	Guaranteed individual leads and critical relative errors	sample unit error_pct n robust raw min_radius median_radius
+tables/saturation.csv	sensitivity	unit screen	16	Common-capacity-ratio feasibility and binding observations	unit sample windows economies rejects_equal pc_ahead pc_behind strict_lo lo_case strict_hi hi_case feasible
+tables/screen_dates.csv	sensitivity	screen window	12	Direction after excluding windows containing unusual values	screen which n economies pc_faster ever_not_faster median_gap
+tables/seasonal.csv	arithmetic	edition	2	Paired and unmatched parish diagnostics	source naive_pp paired_pp discrepancy_pp min_pp max_pp winter_only summer_only net_sum min_sum max_sum min_winter_only_pct
+tables/shares.csv	durations	threshold comparator sample weight model criterion	1620	Sharp share limits and support rule	start older sample weight model at_least n regions certain_n possible_n lower upper verdict largest largest_share
+tables/states.csv	sensitivity	PC state tractor state	25	All combinations including empty cells	tractor pc n codes
+tables/support.csv	durations	threshold measure	16	Status counts and observation years	start measure absent left right both complete gaps lower_dip upper_dip previous_low first_year last_year
+tables/thresholds.csv	thresholds	unit lag weight deletion	468	First error at which at most half the weighted changes must be positive	unit lag kind sample n regions windows q_ratio pct left at binding lower_at_20 above_half_at_20
+tables/unusual.csv	sensitivity	economy measure year flag	9	Unusual adjacent observations with numerator ratios	code measure year flag ratio_lag ratio_lead
+tables/website.csv	durations	measure	2	US reproduction of informal telephone and internet duration claims	measure first_per100 target delta within_two state observations begin end left right L U prior_L lower_dip upper_dip gaps free_L free_U local_L local_U free_min free_max local_min local_max recorded_min recorded_max
+tables/window_coverage.csv	windows	economy comparator	462	Number of possible starts without outcome matching	code older pc_starts old_starts pc_band_starts old_band_starts joint_starts
+tables/window_members.csv	windows	comparator sample	60	Names of matched codes	older sample n members
+tables/window_stats.csv	windows	comparator sample	60	Direction counts and empirical quantiles of log differences	older sample n regions population_n population_world employment_n employment_world gdp_n gdp_world pc_ahead pc_four old_four pc_fell old_fell pc_higher same_year both_band six_both near_25 minimum q25 median q75 maximum
+tables/window_weights.csv	windows	comparator sample scheme weight	696	Rematched or restricted sample with weighted share of leads	older sample scheme weight n regions count share maximum_weight
+tables/windows.csv	windows	comparator sample economy	1423	Five-year comparisons and conditional calendar and band tests	older sample code common_windows pc_year old_year pc_start old_start within_25 six_both pc_log2 old_log2 difference pc_ahead pc_four old_four pc_fell old_fell pc_higher same_year both_band
+tables/workforce_counts.csv	sensitivity	sample	5	Within-calendar denominator comparison counts and medians	sample n regions population_n population_world employment_n employment_world gdp_n gdp_world pc_faster wf_faster changed median wf_median median_shift

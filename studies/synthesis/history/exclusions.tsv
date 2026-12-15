@@ -1,0 +1,21 @@
+batch	rank	family	reason
+H007	10	NA	Different study on rural families and schooling. No recruitment-table cross-check
+H008	7	A3	Alternate NBER revision. Keep the April 2024 numbering throughout
+H009	1	B4	Author page returned limited matches. Use the draft and publisher routes
+H010	5	B2	Earlier manuscript. Use the published article
+H011	2	B5	Author overview of the same study. Use the printed tables
+H011	5	B5	Direct DOI lookup unavailable. Author-hosted journal text used
+H013	4	A7	Additional route to the same paper. Only the abstract-level claim enters the comparison
+H015	3	D3	General indicator manual. Prefer the indicator-specific Partnership discussion
+H017	1	K1	Direct journal lookup unavailable. Author-hosted article used
+H019	1	NA	Global services overview. No matched destination and provider workforce panel used
+H019	10	NA	Indian 2020–21 services export release. No common Philippine survey frame and two-year industry accounts
+H022	1	A6	NBER lookup unavailable. Published 2022 abstract used
+H023	1	A8	IMF eLibrary lookup unavailable. Original working paper table indexed separately
+H026	1	NA	US computer use for individuals and households does not reproduce the international equipment numerator
+H031	1	NA	Indian 2013–14 services export release. The selected exercise uses one Philippine survey and its employment annex
+H034	1	NA	Different combinatorial problem. Consult Gallai's interval result for the packing equality
+H035	1	B3	Direct publisher lookup unavailable. Use the journal abstract and accessible appendix
+H038	2	D3	Alternate host for the same core ICT guidance. Use the UN copy
+H047	3	D6	Context on labour modelling. No change to the versioned input and field-level filters
+H060	1	NA	Follow-up failed. No result used for buyer-side displacement

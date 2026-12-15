@@ -1,0 +1,10 @@
+code,measure,year,flag,ratio_lag,ratio_lead
+BGD,pc,1998,jump,4.010348633,
+GAB,tractor,1962,jump,5,
+GHA,pc,1985,jump,5.860996236,
+LTU,pc,1996,jump,4.140924287,
+PER,tractor,1996,jump,0.105450686,
+PER,tractor,1996,isolated,0.105450686,0.105450686
+PER,tractor,1997,jump,9.483105679,
+SEN,pc,1982,jump,4.99947099,
+SEN,pc,1983,jump,7.998345393,

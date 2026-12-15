@@ -1,0 +1,3 @@
+measure,first_year,first_value,mark10,mark500,elapsed,within_tolerance,left_censored
+line,1876,0.06481301445330222,1899,1966,67,False,0
+net,1990,8.029885912698413,1991,2001,10,True,0

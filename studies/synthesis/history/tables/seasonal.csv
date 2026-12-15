@@ -1,0 +1,3 @@
+source,naive_pp,paired_pp,discrepancy_pp,min_pp,max_pp,winter_only,summer_only,net_sum,min_sum,max_sum,min_winter_only_pct
+A1,6.6,6,0.6,0.45,0.75,24,46,3.916,2.9075,4.9245,12.114583333
+A2,6.1,5.5,0.6,0.45,0.75,21,39,3.519,2.628,4.41,12.514285714

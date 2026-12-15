@@ -1,0 +1,5 @@
+file,bytes,sha256,git_blob,source,checked_utc
+historical-adoption-of-technology.csv,6365505,139844aaee82ce67dc54bb3038d7523a8a454909cf8eed7ecc783691348b0d75,ce4ef9503c6be80c22739164a9ec8922976cabed,https://raw.githubusercontent.com/datasets/historical-adoption-of-technology/46df523bc8f4279bf063cd89645a6f15657e43b9/data/historical-adoption-of-technology.csv,2026-12-15
+README.md,1097,9f374095400010c876264399beba3f3c3913e1b831fc031fb16bdcd1d65ba3d3,b4f22adb26806a05a7836bce1e3cc517c0fcc16d,https://raw.githubusercontent.com/datasets/historical-adoption-of-technology/46df523bc8f4279bf063cd89645a6f15657e43b9/README.md,2026-12-15
+datapackage.json,14488,ae3b13934a533f863f924deada9a758f7eb0bf91672d0327d658aba00722e6a7,1ecebf7a6c3c62255387c53c5da52792dc127354,https://raw.githubusercontent.com/datasets/historical-adoption-of-technology/46df523bc8f4279bf063cd89645a6f15657e43b9/datapackage.json,2026-12-15
+frame.csv,31103,e60cccc0eb94eb3474beb565523802fea29b8558dd0bba16b99bda82918d4ad3,,../../../studies/wp01-measurement/global/data/frame.csv,2026-12-15

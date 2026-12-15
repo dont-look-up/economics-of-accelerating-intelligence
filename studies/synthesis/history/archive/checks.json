@@ -1,0 +1,33 @@
+{
+  "A1_naive_pp": 6.6,
+  "A1_paired_pp": 6.0,
+  "A5_annual_pp": [
+    0.06,
+    0.11,
+    0.26
+  ],
+  "A8_lag_sum": {
+    "contrast": -0.325,
+    "se_range": [
+      0.005,
+      0.217
+    ],
+    "outer95": [
+      -0.75032,
+      0.10032
+    ],
+    "critical_rho": 0.16734889
+  },
+  "A11_difference_pp": {
+    "contrast": 2.2,
+    "se_range": [
+      0.3,
+      1.9
+    ],
+    "outer95": [
+      -1.524,
+      5.924
+    ],
+    "critical_rho": 0.3352888
+  }
+}

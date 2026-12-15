@@ -1,0 +1,8 @@
+Source checksums passed, including four object IDs and 218 modern rows
+exact matched observations pc 1372
+exact matched observations tractor 5320
+exact matched observations line 6657
+exact matched observations power 7322
+exact matched observations net 13
+Calendar and source keys 41699 latest valid pair 2002
+Workforce ratios and device conversions 1661

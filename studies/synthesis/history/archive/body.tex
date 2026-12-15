@@ -1,0 +1,88 @@
+\section*{Four transitions and a missing counterfactual}
+\textit{Historical evidence for WP03, WP05 and WP07. Research draft, 14 December 2026.}
+
+Historical adoption dates are tempting proxies for adjustment speed. They can time different events: an invention, a technically viable application, local deployment or the first recorded change in a worker's job. The distinction matters. A long wait for a workable application can coexist with rapid adoption once it becomes usable. A firm can expand while former employees of its suppliers suffer. This note asks which of those margins can be distinguished in four historical episodes.
+
+\subsection*{The comparison we would need}
+
+Let $a_t$ denote deployment in a fixed basket and $D_t$ gross displacement within a cohort at risk. For a common total $D>0$, define $\pi_t=D_t/D$, the displacement midpoint in expectation $\mu=\sum t\pi_t$ and temporal spread $s^2=\sum(t-\mu)^2\pi_t$. In a finite window, define $L_T$ as person-months without work, counting repeat spells. A speed experiment compares $L_T$ under a compressed and a dispersed sequence, holding both $D$ and $\mu$ fixed. Fixing $\mu$ also fixes the integral of accumulated displacement through $T$, since
+\[
+  \sum_{t=1}^T \sum_{j=1}^t D_j = D(T+1-\mu).
+\]
+Spread alone does not order arbitrary sequences. Choose a specified mean-preserving spread or report the full paths. Compare separately a common start and different end dates. A technology intervention shifts $a_t$ and may change $D$ itself. Conditioning on realized $D$ after adoption can then introduce selection.
+
+For one spell per displaced person and a stationary survival curve $S(k)$, expected burden through $T$ equals $\sum_t D_t\sum_{k=0}^{T-t}S(k)$. If the mean spell is finite, complete follow-up yields $D\sum_{k\ge0}S(k)$ regardless of compression. Endogenous queues, changing demand, heterogeneous sorting or recurrent displacement break the argument. Measured changes can also reflect an incomplete observation window. None of the four episodes below independently identifies this fixed-total speed contrast.
+
+\subsection*{Mechanization in England: outside options and seasonality}
+
+Caprettini and Voth [A2] relate threshing machinery to parish unrest in the 1830s. Heavy soils predict adoption in their instrumental-variable strategy. The exclusion restriction would fail if soil composition altered seasonal income risk or crop profitability through other channels. Their evidence of weaker unrest where alternative work existed motivates a test for absorption in neighboring markets. Parish counts cannot tell us whether displaced operators themselves participated. The outcome is unrest, not a duration measure.
+
+A small but consequential accounting check comes from their October 2018 draft [A1, Table 1]. Reported winter unemployment averages 13.7\% in 673 observations and summer unemployment 7.1\% in 695. The apparent gap of 6.6 points differs from the reported winter-minus-summer mean of 6.0 points for 649 observations. Even the combined half-unit rounding allowance of 0.15 points cannot close this gap. Different observation sets are a plausible explanation. Preserve paired observations, occupation and season when comparing AI-related shocks. The table comes from the earlier draft and is not an estimate of the causal effect of machines.
+
+\subsection*{Electrification: the clock starts at technical feasibility}
+
+Goldfarb [A4] dates workable motor applications separately for urban transit, printing and paper making over 1880--1930. Technical obstacles before a solution and relatively rapid diffusion afterward can explain apparently slow aggregate adoption. Dating a solution retrospectively risks selecting successful applications. Include failed applications and predefine acceptable cost and quality before coding the first viable date.
+
+Fiszbein, Lafortune, Lewis and Tessada [A3] interact initial industry power intensity with county proximity to early hydroelectric generation. Figure 3 uses 1890 as baseline and a 70 km rule based on 1912 geography. The authors report relatively early productivity gains. Employment expands in cells with smaller initial firms, whereas larger-firm cells record productivity gains without comparable employment expansion. These are industry-by-county results. River access, industrial sorting and growth-driven siting could generate differential trends. Dating exposure using later infrastructure requires particular caution for earlier outcomes. A decennial contrast does not resolve a six-month adjustment window.
+
+For WP07, capture research milestones, first economically viable use and deployment independently. Rapid gains among eligible users do not by themselves establish that research accelerates its own production. A direct test needs research input, output and adoption histories, with unsuccessful projects counted.
+
+\subsection*{Computerization: the denominator changes the verdict}
+
+Autor and Dorn [A5] connect initial routine specialization in US labor markets to computer adoption, growth in services and migration. These associations fit task reallocation, but changes in a commuting zone need not trace the original residents. Industry trade exposure and mobility can both alter the local composition.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\toprule
+Window & Start share & End share & Points per year\\
+\midrule
+1980--1990 & 9.9\% & 10.5\% & 0.06\\
+1990--2000 & 10.5\% & 11.6\% & 0.11\\
+2000--2005 & 11.6\% & 12.9\% & 0.26\\
+\bottomrule
+\end{tabular}
+\end{center}
+\textit{A5, May 2012 working paper, Table 1, service occupations. Arithmetic differences of rounded national shares divided by years between observations.}
+
+Replacing the path with its endpoints gives 0.12 points per year. The highest apparent rate occurs in the shortest interval. Hunt and Nunn [A6] contest the timing of low-wage occupational growth, identifying a role for occupation-code changes. Their fixed real wage bins show a rising upper share without a parallel rise in the lower share. Their outcome differs from the specific service category above. They do not supply a correction factor for this table. Acemoglu and coauthors [A7] additionally find relative output contraction in IT-intensive manufacturing, where employment can fall even faster. Productivity per worker is then an incomplete indicator of expansion. WP03 should re-estimate with stable codes, earnings bins, linked worker histories and independent output measures.
+
+\subsection*{Tradable services: firm expansion and worker incidence}
+
+Amiti and Wei [A8] report limited evidence of lower US manufacturing employment at the 96-industry level and negative estimates at finer resolution over 1992--2000. The 450-industry analysis still assigns exposure at the broader classification. It does not create 450 independent shocks. Some overidentification tests in their robustness work fail. Eppinger [A9] instead finds higher employment in German importing firms using service-type and partner supply shifts in 2001--2013. These shocks could also shift export demand. Geishecker and G\"org [A10] find less favorable wage outcomes for lower- and middle-skilled UK workers. Sectoral exposure, selection into continued employment and wage trends can matter despite fixed effects. Differences in population, outcome, period and estimator preclude interpreting the sign contrast as a structural contradiction.
+
+On the receiving side, Jensen [A11] randomized access to recruitment for business process outsourcing in rural India. Among women aged 18--24 at follow-up, employment in that sector rose by 4.6 percentage points, compared with a 2.4-point rise in paid work away from home. These are village-assignment effects. They do not identify the effect of withdrawing foreign contracts or the effect on women outside sampled villages. Interference through competition for jobs is possible. The coefficients alone cannot establish how many workers moved from other jobs.
+
+\subsection*{Two checks on claims of net gains or losses}
+
+For two estimates with standard errors $s_1,s_2$, the variance of their sum or difference is $s_1^2+s_2^2\pm 2\rho s_1s_2$. With covariance unreported in the screened tables, vary $\rho$ over $[-1,1]$. The standard error lies between $|s_1-s_2|$ and $s_1+s_2$. The following envelopes apply a normal reference of 1.96 to the largest feasible standard error. These are conservative diagnostics with printed inputs, not author-reported intervals.
+
+\begin{itemize}
+\item \textbf{A8, Table 13, column 3.} The current and lagged service coefficients are $-0.278$ (0.111) and $-0.047$ (0.106). Their sum is $-0.325$ in regression units. The outer envelope is $[-0.7503,0.1003]$. A two-sided rejection at the stated reference requires $\rho<0.167$ approximately. The sum of two distributed-lag terms does not identify a lifetime employment effect.
+\item \textbf{A11, Table II, panel A, columns 1 and 4.} Both estimates use 1,278 observations and village-clustered standard errors of 0.8 and 1.1 points. Their difference of 2.2 points has outer envelope $[-1.524,5.924]$. A two-sided rejection requires $\rho>0.335$ approximately. Joint estimation with the same village clusters is needed before interpreting the gap.
+\end{itemize}
+
+WP05 should join buyer, supplier and worker outcomes by contract or sector and partner, then estimate the joint covariance before aggregating. Record separately tasks moved abroad, tasks automated at the buyer, and demand lost at the supplier. Counting all three as independent job losses would double-count the same transaction. Cross-border displacement can also reach people who never held a formal job through forgone entry.
+
+\subsection*{Deutsche Kurzfassung}
+
+Keine der vier Untersuchungsgruppen vergleicht unmittelbar zwei gleich große Verdrängungsschocks mit unterschiedlicher Geschwindigkeit. Die historischen Befunde zeigen, welche Beobachtungen für diesen Vergleich fehlen. Bei der Elektrifizierung entscheidet schon die Wahl des Startzeitpunkts darüber, wie lang die Einführung erscheint. Bei der Mechanisierung in England verändert die Auswahl der beobachteten Orte den Saisonvergleich. Bei der Computerisierung lassen sich Berufsanteile und individuelle Einkommen unterschiedlich deuten.
+
+Besonders deutlich wird das Problem in Indien. In Dörfern mit Vermittlung stieg bei jungen Frauen die Beschäftigung in ausgelagerten Dienstleistungen um 4,6 Prozentpunkte und die bezahlte Arbeit außer Haus um 2,4 Punkte. Ob der Abstand statistisch belastbar ist, hängt von der gemeinsamen Unsicherheit beider Schätzungen ab. Für die KI-Studie sollten wir daher den Verlauf derselben Personen, Betriebe und Handelspartner beobachten und die Unsicherheit ihrer Ergebnisse gemeinsam auswerten.
+
+\subsection*{Source register and access limits}
+\begingroup\small
+\noindent Links below point to the screened edition or its persistent identifier. The accompanying evidence register gives locators, access depth and funding checks. Numbers in this note are transcribed from the indicated versions.
+\begin{description}
+\item[A1--A2] Caprettini and Voth. \href{https://cep.lse.ac.uk/seminarpapers/19_11_18-VOTH.pdf}{Rage Against the Machines, October 2018 draft}, Table 1, p.~38. \href{https://doi.org/10.1257/aeri.20190385}{AER: Insights, 2020}, abstract.
+\item[A3] Fiszbein et al. \href{https://doi.org/10.3386/w28076}{Powering Up Productivity}, revised April 2024, abstract and Figure 3.
+\item[A4] Goldfarb. \href{https://doi.org/10.1093/icc/dth068}{Diffusion of general-purpose technologies}, 2005, abstract.
+\item[A5] Autor and Dorn. \href{https://doi.org/10.3386/w15150}{The Growth of Low Skill Service Jobs}, revised May 2012, abstract and Table 1.
+\item[A6] Hunt and Nunn. \href{https://doi.org/10.3386/w26064}{Is Employment Polarization Informative About Wage Inequality and Is Employment Really Polarizing?} December 2019 revision, abstract.
+\item[A7] Acemoglu et al. \href{https://doi.org/10.1257/aer.104.5.394}{Return of the Solow Paradox?} 2014, abstract.
+\item[A8] Amiti and Wei. \href{https://doi.org/10.5089/9781451862577.001}{Service Offshoring, Productivity, and Employment}, IMF WP 05/238, pp.~17--18 and 31.
+\item[A9] Eppinger. \href{https://doi.org/10.1016/j.jinteco.2019.01.007}{Service offshoring and firm employment}, 2019, abstract.
+\item[A10] Geishecker and G\"org. \href{https://doi.org/10.1093/oep/gpr055}{Services offshoring and wages}, 2013, abstract.
+\item[A11] Jensen. \href{https://doi.org/10.1093/qje/qjs002}{Do Labor Market Opportunities Affect Young Women's Work and Family Decisions?} 2012, pp.~753 and 767--768.
+\end{description}
+This purposive English-language screen is weighted toward industrial economies. Direct downloads failed for several working papers. Indexed author or publisher excerpts permit limited table checks. No independent review of all full texts, corrections or linked microdata was completed. An inference about deployment speed requires a separate design.
+\endgroup

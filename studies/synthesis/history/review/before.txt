@@ -1,0 +1,39 @@
+source label matches 154 short-calendar checks 2186
+tractor 0 regional n 0
+minimum years 1 counts marked, unrestricted lo hi, local lo hi [0, 0, 0, 0, 0]
+minimum years 5 counts marked, unrestricted lo hi, local lo hi [0, 0, 0, 0, 0]
+centre complete members 
+line 7 regional n 3
+minimum years 1 counts marked, unrestricted lo hi, local lo hi [7, 4, 7, 7, 7]
+minimum years 5 counts marked, unrestricted lo hi, local lo hi [7, 4, 7, 7, 7]
+power 8 regional n 6
+minimum years 1 counts marked, unrestricted lo hi, local lo hi [7, 3, 7, 7, 7]
+minimum years 5 counts marked, unrestricted lo hi, local lo hi [7, 3, 7, 7, 7]
+US website ('line', 1876, 0.06481301445330222, 1899, 1966, 67, False, 0)
+US website ('net', 1990, 8.029885912698413, 1991, 2001, 10, True, 0)
+tractor band 21 21 1.21775
+tractor near 7 7 1.297264
+tractor band_full 20 20 1.196563
+tractor first 100 100 1.213981
+tractor last 100 99 0.798174
+tractor median 100 99 1.007465
+tractor shared_band 12 12 1.278279
+tractor shared_full 100 100 1.220468
+line band 34 34 1.035042
+line near 15 15 1.157342
+line band_full 24 24 0.976648
+line first 62 60 0.864618
+line last 62 56 0.574922
+line median 62 60 0.670728
+line shared_band 2 1 0.019454
+line shared_full 58 56 0.902347
+power band 36 36 1.078136
+power near 13 13 1.081886
+power band_full 33 33 1.075095
+power first 78 78 1.129527
+power last 78 78 0.655493
+power median 78 78 0.884016
+power shared_band 7 7 1.138818
+power shared_full 78 78 1.129527
+thinning, phase support [(0, 0, 0), (1, 0, 0), (2, 0, 0), (3, 0, 0), (4, 0, 0)]
+all phase intersection []

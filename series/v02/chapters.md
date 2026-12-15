@@ -28,6 +28,12 @@ Experiment and survey audit. Experiments and Danish workers. Status as of 2026-1
 
 [Design](../../studies/wp01-measurement/field/design.md) · [Review](../../studies/wp01-measurement/field/review.md) · [Evidence](../../studies/wp01-measurement/field/claims.csv) · [LaTeX](../../studies/wp01-measurement/field/paper.tex) · [PDF](../../studies/wp01-measurement/field/paper.pdf) · [Deutsch](../../studies/wp01-measurement/field/DE.md) · [Frozen record 228846a80](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/228846a803c3cbbb1d7b3236754840f4c2d25cee/studies/wp01-measurement/field)
 
+### WP01-S · Can forecasts guide AI access?
+
+Trial reimplementation and assignment bounds. 246 completed developer issues, early 2025. Status as of 2026-12-15 · internal research draft.
+
+[Design](../../studies/wp01-measurement/selective/design.md) · [Review](../../studies/wp01-measurement/selective/review.md) · [Evidence](../../studies/wp01-measurement/selective/claims.csv) · [LaTeX](../../studies/wp01-measurement/selective/paper.tex) · [PDF](../../studies/wp01-measurement/selective/paper.pdf) · [Deutsch](../../studies/wp01-measurement/selective/DE.md) · [Frozen record ce346afc2](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/ce346afc2ffb6c60bb451c1487ea397391fb7275/studies/wp01-measurement/selective)
+
 ### WP01-R · Do robots follow the same pattern as AI?
 
 Survey comparison. US manufacturing. Status as of 2026-12-15 · internal research draft.
@@ -52,15 +58,21 @@ Published employee cohorts. Canadian employees. Status as of 2026-12-15 · inter
 
 ### WP03-C · When does compressed job loss raise waiting?
 
-Historical scenarios and proof. US flows and displaced-worker surveys. Status as of 2026-12-15 · technical results, manuscript in preparation.
+Historical scenarios and proof. US flows and displaced-worker surveys. Status as of 2026-12-15 · internal research draft.
 
-[Design](../../studies/wp03-speed/calendar/design.md) · [Review](../../studies/wp03-speed/calendar/adverse/review/review.md) · [Evidence](../../studies/wp03-speed/calendar/persistence/methods.md) · [Deutsch](../../studies/wp03-speed/calendar/DE.md) · [Frozen record ff865525d](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/ff865525d9acbb690427dfd31f622038b9f602c0/studies/wp03-speed/calendar)
+[Design](../../studies/wp03-speed/calendar/design.md) · [Review](../../studies/wp03-speed/calendar/response.md) · [Evidence](../../studies/wp03-speed/calendar/claims.csv) · [LaTeX](../../studies/wp03-speed/calendar/paper.tex) · [PDF](../../studies/wp03-speed/calendar/paper.pdf) · [Deutsch](../../studies/wp03-speed/calendar/DE.md) · [Frozen record 4ceb23b1e](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/4ceb23b1e173a9835f1e4dc0d8951eec72dfc122/studies/wp03-speed/calendar)
 
 ### WP03-C-H1 · How stable are job-finding rates?
 
 Forecast supplement. US, 2008–25 evaluation. Status as of 2026-12-15 · internal research draft.
 
-[Design](../../studies/wp03-speed/holdout/protocol.md) · [Review](../../studies/wp03-speed/holdout/audit.md) · [Evidence](../../studies/wp03-speed/holdout/claims.csv) · [LaTeX](../../studies/wp03-speed/holdout/paper.tex) · [PDF](../../studies/wp03-speed/holdout/paper.pdf) · [Deutsch](../../studies/wp03-speed/holdout/summary_de.md) · [Frozen record 1a00fd56c](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/1a00fd56c57d2492ef1a8a65eec98039e2ff53c2/studies/wp03-speed/holdout)
+[Design](../../studies/wp03-speed/holdout/protocol.md) · [Review](../../studies/wp03-speed/holdout/audit.md) · [Evidence](../../studies/wp03-speed/holdout/claims.csv) · [LaTeX](../../studies/wp03-speed/holdout/paper.tex) · [PDF](../../studies/wp03-speed/holdout/paper.pdf) · [Deutsch](../../studies/wp03-speed/holdout/summary_de.md) · [Frozen record e56f6e1c7](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/e56f6e1c7d97e14529c4f2af36cd49fe91dbacbc/studies/wp03-speed/holdout)
+
+### WP03-Q · Which timing results survive quarterly observation?
+
+Quarterly evidence and bounds. South Africa, EU, France, Buenos Aires and US. Status as of 2026-12-15 · internal research draft.
+
+[Design](../../studies/wp03-speed/quarterly/protocol.md) · [Review](../../studies/wp03-speed/quarterly/response.md) · [Evidence](../../studies/wp03-speed/quarterly/claims.tsv) · [LaTeX](../../studies/wp03-speed/quarterly/paper.tex) · [PDF](../../studies/wp03-speed/quarterly/paper.pdf) · [Deutsch](../../studies/wp03-speed/quarterly/DE.md) · [Frozen record 4707e29f6](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/4707e29f6f7a4bdf4d1d824d643b19422cf234ac/studies/wp03-speed/quarterly)
 
 ### WP03-R · What is a head start worth?
 
@@ -95,6 +107,12 @@ Trade margin bounds. India, US, UK and affiliates. Status as of 2026-12-15 · in
 Remittance bounds. Philippines and two Gulf destinations. Status as of 2026-12-15 · internal research draft.
 
 [Design](../../studies/wp05-trade/migration/protocol.md) · [Review](../../studies/wp05-trade/migration/review.md) · [Evidence](../../studies/wp05-trade/migration/claims.csv) · [LaTeX](../../studies/wp05-trade/migration/paper.tex) · [PDF](../../studies/wp05-trade/migration/paper.pdf) · [Deutsch](../../studies/wp05-trade/migration/SUMMARY.de.md) · [Frozen record 923fb46ef](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/923fb46eff04899ec6d1ecace739c57643af3398/studies/wp05-trade/migration)
+
+### WP05-T5 · What does a stake in a supplier buy?
+
+Corporate account reconciliation. ASML, ZEISS and TSMC, 2023–25. Status as of 2026-12-15 · internal research draft.
+
+[Design](../../studies/wp05-trade/supply/design.md) · [Review](../../studies/wp05-trade/supply/response.md) · [Evidence](../../studies/wp05-trade/supply/claims.csv) · [LaTeX](../../studies/wp05-trade/supply/paper.tex) · [PDF](../../studies/wp05-trade/supply/paper.pdf) · [Deutsch](../../studies/wp05-trade/supply/summary_de.md) · [Frozen record 483f6e6e8](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/483f6e6e8c79a2b5cb8320457b69407b1e4aa7dd/studies/wp05-trade/supply)
 
 ## WP06 · Fiscal capacity and financial stability
 
@@ -149,5 +167,13 @@ Institutional comparison and proof. 18 policy instruments and a transfer agreeme
 Social evidence and selection bounds. Finland and Bangladesh. Status as of 2026-12-15 · internal research draft.
 
 [Design](../../studies/wp08-policy/social/original/design.md) · [Review](../../studies/wp08-policy/social/review/response.md) · [Evidence](../../studies/wp08-policy/social/claims.csv) · [LaTeX](../../studies/wp08-policy/social/paper.tex) · [PDF](../../studies/wp08-policy/social/paper.pdf) · [Deutsch](../../studies/wp08-policy/social/summary_de.md) · [Frozen record bc6b950da](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/bc6b950daafd240a3118a25687c4c226e40a3ef7/studies/wp08-policy/social)
+
+## SYN · Cross-study synthesis
+
+### SYN-H · When does adoption look fast?
+
+Historical synthesis and timing checks. Four historical transitions, a 154-economy frame and service exports. Status as of 2026-12-15 · internal research draft.
+
+[Design](../../studies/synthesis/history/design.md) · [Review](../../studies/synthesis/history/response.md) · [Evidence](../../studies/synthesis/history/claims.tsv) · [LaTeX](../../studies/synthesis/history/paper.tex) · [PDF](../../studies/synthesis/history/paper.pdf) · [Deutsch](../../studies/synthesis/history/DE.md) · [Frozen record cf52c9dfa](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/cf52c9dfab9cd9cf7c905632831b4456678b9b52/studies/synthesis/history)
 
 [Initial collection 0.1](https://github.com/dont-look-up/economics-of-accelerating-intelligence/tree/a2d4e177938db6bc924cb80f75a5b001b498e5e6) · [Restore from this checkout](../../archive/0.1/README.md)

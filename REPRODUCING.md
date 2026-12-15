@@ -35,8 +35,10 @@ There is no pooled world microdata file. Preparation corresponds to a source-spe
 | Boundary | Record and additional material |
 |---|---|
 | Country use, weights and imputation | [Source manifest and terms](shared/data/README.md). The [country study](studies/wp01-measurement/global/README.md) documents optional extraction, separate live weights and reconciliation. |
+| Time on assigned work | [Developer experiment](studies/wp01-measurement/selective/README.md). Offline commands check aggregates and witnesses. Re-estimation of the 17 tables requires the external 8,819-byte issue file. |
 | Recruitment, delayed starts and worker composition | [Posting data and transformation](studies/wp02-hiring/postings/README.md). The offline replay uses stored aggregates. Platform extracts and actual starts are distinct inputs. [Canadian definitions](studies/wp02-hiring/entry/sources.md). |
 | Flows, interrupted observation and selection | [Monthly manifest](studies/wp03-speed/calendar/data/manifest.csv), [survey ledger](studies/wp03-speed/calendar/historical/ledger.md) and [earlier survey](studies/wp03-speed/calendar/earlier/README.md). Do not fill missing months in the main experiment. |
+| Historical growth and survey frequency | [Historical verification](studies/synthesis/history/README.md) builds from eleven prepared tables. Five original files allow an extra extraction check. Manual transcriptions have their own source locations. The [quarterly comparison](studies/wp03-speed/quarterly/README.md) checks the monthly US flow, manifest and primary result hashes. |
 | Capability and robot inputs | The [horizon chapter](studies/wp07-innovation/horizon/README.md) gives the additional original-record command. [Robot input checks](studies/wp01-measurement/robots/README.md) distinguish the published tables from archive-dependent tests. |
 | National accounts and social data | Follow each chapter's dated financial statements, program rules, table coordinates and survey denominators. Recalculating a table does not refit source regressions or verify measurement on individual records. |
 

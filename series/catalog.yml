@@ -90,6 +90,33 @@
       "external_human_review": false
     },
     {
+      "id": "WP01-S",
+      "folder": "studies/wp01-measurement/selective",
+      "question": "Can forecasts guide AI access?",
+      "scope": "246 completed developer issues, early 2025",
+      "finding": "A fitted 18.84% increase in time is reproducible. The data do not establish that selective access beats both blanket policies.",
+      "method": "Trial reimplementation and assignment bounds",
+      "related": [
+        "WP01-F"
+      ],
+      "evidence": "claims.csv",
+      "review": "review.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "ce346afc2ffb6c60bb451c1487ea397391fb7275",
+      "design_sha256": "ab851621296a8796afb8e2eaa09b2e53344084de54217d264e1a676eac09ccb3",
+      "pdf_sha256": "37f13d0dc9415e95fc9e0fa5f4ca4c5261acdf32bafdb16cf7679b0add1d5f05",
+      "replay": "python3 -B series/v02/run.py WP01-S",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
       "id": "WP01-R",
       "folder": "studies/wp01-measurement/robots",
       "question": "Do robots follow the same pattern as AI?",
@@ -175,23 +202,28 @@
       "folder": "studies/wp03-speed/calendar",
       "question": "When does compressed job loss raise waiting?",
       "scope": "US flows and displaced-worker surveys",
-      "finding": "The peak rises in all 251 first-order windows. Equal-age waits rise in 106. The simple entry rule misses all 13 survey targets. A separate history test locates reversals.",
+      "finding": "At a shared midpoint the peak rises in all 251 first-order windows. Equal-age waits fall in 145. Immediate unemployment entry misses all 13 survey targets. A common history rule reverses 86 waiting signs.",
       "method": "Historical scenarios and proof",
       "related": [
         "research-design"
       ],
-      "evidence": "persistence/methods.md",
-      "review": "adverse/review/review.md",
+      "evidence": "claims.csv",
+      "review": "response.md",
       "design": "design.md",
       "entry": "README.md",
       "german": "DE.md",
-      "publication": null,
-      "tex": null,
-      "status": "technical results, manuscript in preparation",
-      "file_commit": "ff865525d9acbb690427dfd31f622038b9f602c0",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "4ceb23b1e173a9835f1e4dc0d8951eec72dfc122",
       "design_sha256": "181309e78603bfffd11eba02f4b899718bcc0f3dc2b1bc329c6636d0a4b8dd43",
+      "pdf_sha256": "6fc0069bf2c0c4f5a10ff0c8ac593f01c3063f961ed5ffc5665e1030b0c7bbad",
       "replay": "python3 -B series/v02/run.py WP03-C",
-      "code_dependencies": [],
+      "code_dependencies": [
+        "publications/v02/preamble.tex",
+        "studies/wp03-speed/holdout",
+        "studies/wp03-speed/quarterly/claims.tsv"
+      ],
       "external_human_review": false
     },
     {
@@ -212,13 +244,42 @@
       "publication": "paper.pdf",
       "tex": "paper.tex",
       "status": "internal research draft",
-      "file_commit": "1a00fd56c57d2492ef1a8a65eec98039e2ff53c2",
+      "file_commit": "e56f6e1c7d97e14529c4f2af36cd49fe91dbacbc",
       "design_sha256": "e3a80f0579ab6e599817511dca1fd43e7a524d0657afdbee754249864777e28a",
       "pdf_sha256": "475b8cd10c42dbb51035d4df108da65705967124f05c7c76d022ece93ca2ec65",
       "replay": "python3 -B series/v02/run.py WP03-C-H1",
       "code_dependencies": [
         "publications/v02/preamble.tex",
         "studies/wp03-speed/calendar/data"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP03-Q",
+      "folder": "studies/wp03-speed/quarterly",
+      "question": "Which timing results survive quarterly observation?",
+      "scope": "South Africa, EU, France, Buenos Aires and US",
+      "finding": "Five of 84 US signs change with the time bridge. For one 2016 comparison a South African lower bound and US endpoint gap have opposite signs under common rows.",
+      "method": "Quarterly evidence and bounds",
+      "related": [
+        "WP03-C"
+      ],
+      "evidence": "claims.tsv",
+      "review": "response.md",
+      "design": "protocol.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "4707e29f6f7a4bdf4d1d824d643b19422cf234ac",
+      "design_sha256": "3860bb0ae63e6812d0ac0af51d1dd65401646255b45709b9de563d1d3cf7287f",
+      "pdf_sha256": "196f1c82e42ced5ff019621e4763fc45242ef6004f317d8f80a461f7bae83c2b",
+      "replay": "python3 -B series/v02/run.py WP03-Q",
+      "code_dependencies": [
+        "publications/v02/preamble.tex",
+        "studies/wp03-speed/calendar/data",
+        "studies/wp03-speed/calendar/results/primary.csv"
       ],
       "external_human_review": false
     },
@@ -353,6 +414,34 @@
       "design_sha256": "b0f8c96b16372dc7aea7d1be464d3ac22b1eb3706c06b24841818d3538cf2702",
       "pdf_sha256": "2061982e34d0fdbdbd4e62201b8059923bf4985d9bc5bf1fcdaaddfa60b2d15c",
       "replay": "python3 -B series/v02/run.py WP05-T4",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "WP05-T5",
+      "folder": "studies/wp05-trade/supply",
+      "question": "What does a stake in a supplier buy?",
+      "scope": "ASML, ZEISS and TSMC, 2023–25",
+      "finding": "Pro rata profit, recognized income and cash changes differ. A conditional margin test limits how much a selected product group could explain.",
+      "method": "Corporate account reconciliation",
+      "related": [
+        "WP05-T2",
+        "WP04-F2"
+      ],
+      "evidence": "claims.csv",
+      "review": "response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "summary_de.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "483f6e6e8c79a2b5cb8320457b69407b1e4aa7dd",
+      "design_sha256": "e57eac4117b7f6fbef111d2d4d8403c8335e04884f6263cb6729e170fcbc8de3",
+      "pdf_sha256": "8ce79c631615d0a5b6474c699ed6be8daa3a16439b6d899e51bd1d10002a3667",
+      "replay": "python3 -B series/v02/run.py WP05-T5",
       "code_dependencies": [
         "publications/v02/preamble.tex"
       ],
@@ -569,6 +658,34 @@
       "design_sha256": "b705f71fbd7c260906c1cbcdbf0af6449e6d9a527def6b0d12e7d1938f7f0436",
       "pdf_sha256": "9428bf614a4b418dca0066c15e077d399c42763b83b4eccdecab51a8e7a36f6a",
       "replay": "python3 -B series/v02/run.py WP08-C",
+      "code_dependencies": [
+        "publications/v02/preamble.tex"
+      ],
+      "external_human_review": false
+    },
+    {
+      "id": "SYN-H",
+      "folder": "studies/synthesis/history",
+      "question": "When does adoption look fast?",
+      "scope": "Four historical transitions, a 154-economy frame and service exports",
+      "finding": "PC stocks grow faster in all 100 comparable initial windows. No economy gives complete direct evidence on both passages through the chosen density band.",
+      "method": "Historical synthesis and timing checks",
+      "related": [
+        "WP01-G",
+        "WP05-T4"
+      ],
+      "evidence": "claims.tsv",
+      "review": "response.md",
+      "design": "design.md",
+      "entry": "README.md",
+      "german": "DE.md",
+      "publication": "paper.pdf",
+      "tex": "paper.tex",
+      "status": "internal research draft",
+      "file_commit": "cf52c9dfab9cd9cf7c905632831b4456678b9b52",
+      "design_sha256": "c69259c4d3908ce5fcf484d40918b42167f6fd010fc02ce95f4fb0f77b8dc7e5",
+      "pdf_sha256": "821405931c734ebaec178395d56ab0a4f9068a7623518e937a1da55b8d9b7b91",
+      "replay": "python3 -B series/v02/run.py SYN-H",
       "code_dependencies": [
         "publications/v02/preamble.tex"
       ],

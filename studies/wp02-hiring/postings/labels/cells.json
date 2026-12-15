@@ -1,0 +1,79 @@
+{
+  "source": "https://docs.iza.org/dp18723.pdf",
+  "edition": "IZA DP 18723 (June 2026)",
+  "retrieved": "2026-12-15",
+  "table_1": {
+    "locator": "PDF page 24 (printed 23), interaction PostChatGPT x Junior, outcome log postings",
+    "units": "log count in cell by experience, job title, area and month, threshold at 5 postings in title-month-CSA cells",
+    "observations": 54456,
+    "postings": 575397,
+    "beta": [
+      -0.151,
+      -0.167,
+      -0.151,
+      -0.152,
+      -0.154
+    ],
+    "se": [
+      0.027,
+      0.029,
+      0.028,
+      0.028,
+      0.028
+    ]
+  },
+  "table_C1": {
+    "locator": "PDF page 52 (printed 51), check precision/recall/F1 in hundredths, support exact",
+    "junior": [
+      73,
+      76,
+      74,
+      69477
+    ],
+    "senior": [
+      75,
+      71,
+      73,
+      69921
+    ],
+    "accuracy": [
+      74,
+      139398
+    ],
+    "macro": [
+      74,
+      74,
+      74,
+      139398
+    ],
+    "weighted": [
+      74,
+      74,
+      74,
+      139398
+    ]
+  },
+  "appendix_C": {
+    "printed_50": "35.7 percent unstated for software engineers, 54.7 percent for all postings in sample",
+    "printed_51_predicted_senior_per_mille": [
+      377,
+      493
+    ],
+    "printed_52_predicted_senior_per_mille": [
+      303,
+      406
+    ],
+    "printed_51_nominal_interval_per_mille": [
+      419,
+      421
+    ],
+    "monthly_N": [
+      12514,
+      41005
+    ],
+    "reported_halfwidth_pp": [
+      0.48,
+      0.87
+    ]
+  }
+}

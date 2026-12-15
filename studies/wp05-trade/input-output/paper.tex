@@ -1,0 +1,904 @@
+\documentclass[11pt]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\hypersetup{pdftitle={Who works on the cheaper order?},
+  pdfsubject={WP05-I. Employment, imported inputs and the geography of electronics investment}}
+\captionsetup{hypcap=false}
+\paperhead{WP05 \enspace / \enspace I}{Who works on the cheaper order?}
+\newcommand{\mt}[2]{\par\medskip\noindent\begin{minipage}{\linewidth}\small
+  \setlength{\tabcolsep}{3pt}\captionof{table}{#1}\input{tables/#2.tex}\end{minipage}\par\medskip}
+\newcommand{\heading}[1]{\par\smallskip\noindent\textbf{\color{sea}#1}\enspace}
+\newcommand{\file}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\va}{\mathrm{VA}}
+\newcommand{\us}{\mathrm{US}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\credit}{\par\smallskip{\footnotesize\sffamily\color{slate}
+  Production accounts based on OECD ICIO, TiM and TiVA, 2025 editions.
+  See the data note and source register.}\par}
+\linespread{1.039}
+\begin{document}
+\opening{WP05 \quad I}{Who works on the cheaper order?}
+{Labor saving and the international supply chain for US electronics investment}
+{Exploratory draft 0.2 \enspace / \enspace 15 December 2026}
+
+\noindent Suppose an electronics producer cuts direct labor per unit by one fifth.
+A buyer sees a lower price and places a larger order. The producer still needs
+fewer people. Its domestic suppliers need more. Their increase can exceed the
+producer's reduction even as workers elsewhere in the supply chain see a much
+larger fall in demand. Which place the buyer switches away from matters as
+much as the identity of the innovator.
+
+This paper follows a representative initial USD~1 million of computers,
+electronic and optical products entering US fixed investment through two
+international production tables. In a fixed-spending experiment with US
+labor saving, the 2022 employment requirement rises in the United States
+at substitution elasticities above 3.0782. It falls across the 68 observed
+economies above 1.0375. The corresponding US employee compensation
+threshold is 4.0897. Covered compensation falls throughout the tested
+range from zero to twelve. Evidence on neighboring product categories
+gives good reason to examine cases on both sides of the US thresholds.
+
+\statement{A second, harder identification problem.}{At identical producer
+prices and final orders, retaining unit savings can reduce the total
+employment requirement. Spending them on additional current
+inputs in the producer's observed foreign purchasing proportions can instead
+raise the worldwide requirement while reducing it at home. The second
+statement survives arbitrary allocations of labor inside measured groups
+on both detailed industry tables. It depends on the purchasing mix and
+available supply.}
+
+The study separates the records from these conditional results. The OECD
+tables identify transactions, output and labor totals under their statistical
+conventions. They contain no treatment flag for artificial intelligence
+(AI). The assumed productivity gain, pass-through, procurement decisions
+and ownership shares are scenarios. Their thresholds are possibilities a
+model can exclude or permit. They are not estimates of realized displacement.
+
+\minor{Reading guide}
+The main design and continuous sign checks cover the price response.
+Sections~\ref{sec:paired}--\ref{sec:proof} develop the additional-input
+argument after inspecting those results. Section~\ref{sec:limits} specifies
+what observations could distinguish the explanations.
+
+\credit
+\noindent{\footnotesize\sffamily\color{slate}\statusline}
+
+\section{What a national count leaves out}
+
+An investment order can support an assembler, suppliers of parts,
+upstream industries and the business services they buy in several
+economies. The payroll associated with that order measures spending on
+labor in a currency. The associated employment measures people under
+each source's accounting definitions. They need not change together.
+A switch between producers with different output per person can reverse
+the employment sign even if their cost shares are similar.
+
+\heading{Three competing explanations.}
+First, a direct productivity gain displaces labor for unchanged physical
+orders. Second, customers expand quantity and switch toward the cheaper
+origin. Third, a production process using less labor may require new
+purchases. Those purchases create supplier demand even without any change
+in what the final buyer sees. The distinction between the second and
+third mechanisms is particularly important when a technically capable
+system has to be operated, maintained or purchased as a service.
+Capital acquisition and current inputs have different accounting treatment.
+
+Autor and Salomons (2018) separate direct automation exposure from output,
+interindustry and final-demand responses in an international panel.
+Their proxy uses common industry productivity movements. Artuc,
+Christiaensen and Winkler (2019) relate Mexican local labor markets to US
+robot exposure through pre-existing export patterns. Their evidence of
+export pressure with heterogeneous employment responses warns against
+reading job losses from bilateral sales alone.
+
+Another mechanism points the other way. Artuc, Bastos and Rijkers
+(2018, 2023) connect robot adoption with increased imports as well as exports
+in North--South trade. Cilekoglu, Moreno and Ramos (2024) report higher
+foreign purchases of intermediates among Spanish manufacturers adopting
+robots. The direction of intermediate demand is an empirical question.
+Neither design supplies an AI cost share for a US investment basket.
+
+\heading{The narrower contribution.}
+For one named use this paper computes sign boundaries at distinct production
+scopes, tests their dependence on merging sectors and obtains an
+observational equivalence result. At fixed final prices the share of unit
+savings used for new inputs can determine the sign of the employment
+response. We bound that share over adverse allocations of the labor totals
+to detailed activities. The purpose of retaining the full bilateral table
+is to constrain which inputs a change in orders can actually require.
+A comparison of direct labor intensities alone cannot do this.
+
+The experiment concerns an order in a small, open production system.
+There is no claim that an unemployed worker takes another job immediately,
+or that this is an estimate of a change in the total number of employed
+people in a country. A fixed labor force could instead reallocate across
+orders or adjust hours. The sign of the requirement attached to one order
+would not settle that question.
+
+\section{One use, 81 accounting areas and two vintages}
+
+The regular 2025 OECD inter-country input-output (ICIO) tables distinguish
+80 economies and a residual rest of the world (ROW). The years 2022 and
+2019 supply separate calibrations with their own prices, purchases and
+coefficients. The latter is a pre-pandemic comparison. Neither is an
+out-of-sample validation. The edition aligns with the available OECD
+Trade in Employment (TiM) and Trade in Value Added (TiVA) extracts.
+A later ICIO edition uses a different geography.
+
+For each area group the 50 industries into electronics (E, ISIC Rev.~4
+division 26), other manufacturing (M) and the remainder (R). Sum flows
+before division. The result has 243 nodes. R includes mining, utilities,
+agriculture and services. We also solve the original 4,050-node systems.
+Zero-output activities have no sales or inputs and stay inactive. The
+focal product includes computers and components as well as unrelated optical
+and electronic equipment. A flow of components into a manufacturer's
+intermediate account and a flow into fixed investment are different uses.
+
+\heading{The buyer.}
+The 2022 US gross fixed capital formation column contains USD~321.369
+billion in E purchases at basic prices. Of that amount USD~183.408 billion
+has a US supplying origin. Other leading origins include China (15.44\%),
+Mexico (7.11\%), Viet Nam (4.15\%), Chinese Taipei (2.66\%) and Korea
+(2.61\%). Eighty origins have positive weight. Use every one, retaining
+the zero in the accounts. The corresponding 2019 total is USD~297.251
+billion, with a US share of 57.55\%. An origin of final supply can itself
+buy extensively abroad. A US buyer can also be foreign-owned.
+
+\heading{Labor coverage.}
+Use annual TiM employee compensation (LABR) in current USD millions
+for 80 economies and employment (EMPN) in thousands of persons for 68.
+For each measure subtract E from manufacturing and manufacturing from
+the total. Missing rows retain all of their input links. Only their
+coefficients drop out of the corresponding measured subtotal. Persons
+and paid employees need not coincide. Annual average ratios can reflect
+informality, job counting, self-employment and differences in hours.
+We cannot turn the ratio of these series into an individual wage.
+Dividing people by gross output in USD millions yields person requirements
+per million of benchmark production. Fractional changes are scalable
+requirements at that intensity.
+
+\heading{Audit before interpretation.}
+A tempting release check fails. ICIO value added (VA) alone disagrees with
+TiVA VALU beyond printing precision in 396 of 400 checks in each year.
+Adding taxes less subsidies on intermediate purchases, as specified in
+the TiVA guide, brings all 800 checks within tolerance. They cover each
+named area for E, vehicles, textiles and clothing, all manufacturing and
+all production. This is consistency across related OECD products.
+We keep the separate ICIO tax line outside VA.
+
+At detailed resolution 123 sales and 26 cost equations in 2022 exceed even
+an allowance of half a last printed digit for every term. In 2019 the
+counts are 96 and 34. The largest 2022 absolute gaps are USD~238.61
+million and USD~82.03 million. A small sector can have a large percentage
+gap. The cost discrepancy in C\^ote d'Ivoire E is USD~1,200 on output of
+USD~9,200. Keep the gap as an explicit cost wedge. A check in
+Section~\ref{sec:alternatives} adjusts the inputs instead. Inventory changes
+can be negative. No negative intermediate or E investment flow enters.
+
+\section{Following prices and physical orders}
+
+Let $Z_{ij}$ be sales by supplier $i$ to user $j$, $X_j$ gross annual
+output, $A_{ij}=Z_{ij}/X_j$ and $L=(I-A)^{-1}$. At inactive columns set
+$A_{\cdot j}=0$. For active nodes the primary unit coefficients $v,t,r$
+give VA, net taxes on intermediates and the cost discrepancy. They satisfy
+\[
+ A^\top\ind+v+t+r=\ind .
+\]
+All prices are initially one. Columns of $A$ sum to at most 0.981 after
+aggregation. Nonnegativity therefore gives a convergent inverse with
+$L=I+A+A^2+\cdots$. Section~\ref{sec:proof} checks the condition separately
+at detailed resolution. For benchmark E investment weights $b$ summing
+to one and zero demand on the other nodes, total physical production is
+$x^0=Lb$. Prices refer to one unit worth USD~1 million at benchmark prices.
+All money figures use that year's exchange-rate basis.
+
+Let $c$ denote employee compensation per unit and $n$ the corresponding
+employment loading, each on its own coverage. The focal node $D$ is US E
+and $e$ its unit vector. The shock removes fraction $a=0.20$ of both
+requirements at $D$, at fixed within-industry composition and wages. It
+cuts direct unit compensation by $h=a c_D$. A fraction $\tau$ of the
+saving passes through. The rest goes to the producer's gross nonlabor
+income. With physical inputs unchanged,
+\begin{align}
+ p&=A^\top p+v+t+r-\tau h e=\ind-\tau h L^\top e, \label{eq:p}\\
+ c^1&=c-he,\qquad n^1=n-a n_D e,\qquad v^1=v-\tau he .
+\end{align}
+The assumption of a fixed amount of nonlabor income per unit at full
+pass-through does not enforce an optimal pricing rule. In 2022 $c_D=0.38428$
+and $n_D=2.24082$. Under $\tau=1$, $p_D=0.91904$, a little below
+$1-h$ because US electronics also enters its own inputs. Other producers
+benefit according to their requirements for $D$.
+
+\heading{The final decision.}
+For constant-elasticity sourcing among E origins with elasticity $\sigma$,
+write
+\[
+ P=\left(\sum_j b_jp_j^{1-\sigma}\right)^{1/(1-\sigma)},\qquad
+ q_j=b_jp_j^{-\sigma} P^{\sigma-\eta},\qquad x=Lq .
+\]
+At $\sigma=1$ use $\log P=\sum_j b_j\log p_j$. At $\sigma=0$ the physical
+origin proportions are fixed. Demand for the composite is $P^{-\eta}$.
+Final receipts are $p^\top q=P^{1-\eta}$, exactly one when $\eta=1$.
+This means spending is fixed, although neither physical quantity nor
+domestic expenditure need be fixed. At other $\eta$ an outside sector
+finances or receives the difference. No other order responds. There
+is no adjustment of wages, exchange rates, interest rates or external
+balances.
+
+For a scope $G$ write $\Delta N_G$ for the change in associated persons,
+$\Delta W_G$ for the change in compensation and $\Delta V_G$ for the change in VA.
+For example $\Delta N_G=\sum_{i\in G}(n_i^1 x_i-n_i x_i^0)$.
+Subscripts $U$ and $D$ distinguish the US as a whole from its E producer.
+Numbers on the subscripts denote the covered areas. An undecorated
+production account includes ROW. The identity
+\[
+ p^\top q=(v^1+t+r)^\top x
+\]
+prevents a common error. Gross intermediate sales support activity but
+their full value cannot be added again to final receipts. The code verifies
+this identity and both equilibrium equations at tolerance $10^{-10}$.
+
+\section{The sign depends on where one stops}
+
+\mt{Changes per initial USD 1 million, 2022. Money in thousands of USD,
+people in person equivalents. US \% is the new share of spending.}{orders}
+
+The initial order supports 2.0575 US person equivalents including 1.3636
+at the E producer, and 16.5441 in the covered chain. The associated
+compensation is USD~290,544 and USD~492,549 respectively.
+At $\sigma=4$ the US expenditure share moves from 57.07\% to 63.04\%.
+The buyer switches enough volume toward the US to raise its overall
+labor requirement. Yet the producer has a lower requirement and US
+compensation still falls slightly. At $\sigma=8$ both US measures rise
+while both covered measures fall.
+
+\mt{All crossings on $[0,12]$ at full pass-through and fixed spending.
+Arrows give the direction as $\sigma$ increases. A standalone sign
+holds throughout. VA includes all areas but excludes the net product tax.}{signs}
+
+The scale effect can also dominate. At fixed
+physical shares ($\sigma=0$), lower prices expand orders at \emph{all}
+origins, including labor-intensive ones. Covered employment requirements
+rise while the US requirement falls. At $\sigma=1$ every producer keeps
+its initial spending share. The measured employment sign then differs
+between the two years, $+0.01889$ in 2022 against $-0.01414$ in 2019.
+Small terms matter here.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.05cm},journal,
+ width=.485\linewidth,height=5.65cm,xmin=0,xmax=12,xtick={0,2,4,6,8,10,12},
+ ymin=-32,ymax=26,ytick={-30,-20,-10,0,10,20},xlabel={Origin substitution $\sigma$}]
+\nextgroupplot[title={Employee compensation (\%)}]
+\addplot[slate!60,thin] coordinates {(0,0) (12,0)};
+\addplot[c] table[x=sigma,y=producer,col sep=comma]{tables/switch.csv};
+\addplot[a] table[x=sigma,y=uspay,col sep=comma]{tables/switch.csv};
+\addplot[b] table[x=sigma,y=pay,col sep=comma]{tables/switch.csv};
+\nextgroupplot[title={Person requirements (\%)}]
+\addplot[slate!60,thin] coordinates {(0,0) (12,0)};
+\addplot[c] table[x=sigma,y=producer,col sep=comma]{tables/switch.csv};
+\addplot[a] table[x=sigma,y=usemp,col sep=comma]{tables/switch.csv};
+\addplot[b] table[x=sigma,y=emp,col sep=comma]{tables/switch.csv};
+\end{groupplot}
+\end{tikzpicture}
+\par\smallskip
+{\small\sffamily\textcolor{blue}{Dotted \enspace US E producer}\qquad
+\textcolor{sea}{Solid \enspace United States}\qquad
+\textcolor{coral}{Dashed \enspace Covered chain}}
+\caption{The same change measured at three scopes, 2022. Percentages
+use each series' own pre-shock level. Compensation covers 80 economies
+and persons 68. The producer curves coincide by the assumed common cut.}
+\end{figure}
+
+\heading{Why there are no hidden crossings.}
+For any one subtotal let $u_j$ be its post-shock labor content per
+physical unit from origin $j$, obtained from the relevant rows of $L$,
+and $g_0$ its initial total. With $\eta=1$ the change has the sign of
+\begin{equation}
+ F(s)=\sum_j b_j(u_j-g_0p_j)p_j^{-s}. \label{eq:sign}
+\end{equation}
+The omitted denominator is $\sum_j b_jp_j^{1-s}>0$. On the entire interval
+$1\le p_j^{-s}\le p_j^{-12}$ and
+$1-p_j\le-\log p_j\le(1-p_j)/p_j$.
+Use these bounds term by term in $F'$ with their own coefficient signs.
+For each row of the crossing table the derivative interval excludes
+zero. This numerical property of these accounts need not hold for other
+technologies. It certifies monotonicity of the \emph{numerator}, not of
+the reported change.
+
+The calculation encloses the content coefficients before checking signs.
+For $M=\operatorname{diag}(X)-Z^\top$ and an integer cost or labor
+numerator $f$, write $My=f$. Since $M^{-1}\ge0$ and $M\ind>0$,
+a proposed solution $\widehat y$ has componentwise error at most
+$\max_i |(M\widehat y-f)_i|/(M\ind)_i$. All residuals are evaluated
+with integer arithmetic. Directed square roots bound the dyadic powers
+of inverse prices. Each root bracket has width $2^{-23}$ or less.
+These bounds concern the supplied cells as printed. They do not describe
+sample uncertainty or the probability that a chosen $\sigma$ is relevant.
+
+\heading{Separating the channels.}
+Hold physical orders fixed, then increase their common scale to exhaust
+the original budget, then permit switching. For a scalar subtotal with
+initial and new coefficients $l^0,l^1$ the exact sequence gives
+\[
+ \Delta g =
+ (l^1-l^0)^\top x^0
+ +\big[(p^\top b)^{-1}-1\big](l^1)^\top x^0
+ +(l^1)^\top L\left(q-\frac{b}{p^\top b}\right).
+\]
+The allocation between scale and switching is conditional on this order
+of comparisons. A different path need not assign interactions the same way.
+
+\mt{The employment change at $\sigma=4$ in 2022. The last column
+reports the corresponding total compensation change in USD thousands.}{channels}
+
+Most of the positive US offset is outside manufacturing. The USD value of
+the E producer's compensation loss is large relative to the supplier gains,
+so the employment and payroll signs differ. Direct deliveries to the final
+buyer alone account for $-0.0491$ US E person equivalents. The remaining
+$-0.0077$ at that same producer reflects its role in intermediate supply.
+On the foreign side, the loss in the broad R group exceeds the loss at
+the E producers themselves.
+
+The detailed accounting can locate the output change more precisely than
+the employment change. US professional and technical activities gain
+roughly USD~4,523 of output valued at old prices, transport gains USD~2,416,
+and electricity and gas gain USD~685. Abroad those groups lose about
+USD~2,507, USD~4,932 and USD~2,770. The corresponding job figures would
+require extra assumptions within R. Section~\ref{sec:aggregation}
+asks how much they matter.
+
+\section{How much can the omitted industries change?}\label{sec:aggregation}
+
+\heading{First hold the 243-node technology fixed.}
+All 39 employment coefficients in the 13 uncovered areas are unknown.
+For a missing coefficient $n_i\ge0$, its contribution is $n_i\Delta x_i$.
+When all missing output changes have the same sign as the measured
+change, that sign carries over for any such intensities. For compensation
+we restrict the three unknown ROW amounts to lie between zero and
+the corresponding VA. Coefficients remain fixed across states. All eight
+vertices give a negative total compensation change throughout
+$[0,12]$ in both years. Affinity extends this result to the whole box.
+It would not cover a firm loss that allowed compensation to exceed VA.
+
+In 2022 the omitted production changes each cross downward between
+1.0033 and 2.2495. Thus the positive measured person change at
+$\sigma=1$ and the negative change at four survive any nonnegative
+omitted intensities within the grouped model. At two, one omitted
+output still rises. If each intensity lies in $[0,H]$, the sharp upper
+contribution is $H\sum_{i\ {\rm missing}}\max(0,\Delta x_i)$.
+It takes about 1.79 million persons per USD~1 million of gross output
+at the favorable omitted node to reach parity. This is a scale
+calculation, not an externally justified cap.
+
+\heading{A suspect cell that does matter.}
+TiM reports 2.8407 million people in Moroccan E in 2022. Matched to
+USD~463.85 million in gross output, this implies 6,124 persons per million,
+over thirty times the next largest grouped intensity. The extract also
+reports 20.0766 million employed across all Moroccan industries. Morocco's
+Haut-Commissariat au Plan counts 10.760 million employed in its annual
+survey and puts industry including crafts at roughly 12\%. A separate
+industrial survey reports 870,759 workers in a frame with stated coverage
+of 80\%. Concepts differ, but a single C26 entry above either industrial
+comparison is a serious warning. Other fields in the same extract agree
+arithmetically with this result. That rules out one transcription mistake,
+without establishing what the correct level should be.
+
+Keeping the input network intact, a post-review test varies each Moroccan
+labor count independently between zero and its supplied level. Checking
+all eight vertices places every possible 2022 covered crossing within
+$[1.03065,1.03750]$, versus $[0.97010,0.97407]$ in 2019. The year
+disagreement at one survives. Dropping just China's person loading instead
+changes the 2022 result there from $+0.01889$ to $-0.03293$. At four it
+reduces the measured loss from 1.459 to 0.739. At eight dropping China's
+compensation weight changes the covered payroll result from
+$-\$19{,}043$ to $+\$3{,}084$. A stable Moroccan sensitivity would be a
+poor basis for claiming stability to the measured country set.
+
+\heading{Next restore the 50 industries per area.}
+A pooled coefficient can suppress the very differences that determine
+a sign. First use the 4,050-node flows with the original three labor
+rates per area. Then use 17 manufacturing groups in TiM. Apportion small
+differences in printed subtotals proportionally within M, keeping E
+unchanged. Two manufacturing groups still each span two industries.
+For all nonmanufacturing activities combined we have one residual.
+Allocation in proportion to gross output is the center of each comparison.
+It holds the average intensity of the relevant reporting group fixed.
+
+\mt{Reallocating labor within measured groups in 2022. Amounts for pay
+are in USD thousands. Pooled and finer both use all 50 industries.
+The ranges use finer totals.}{allocation}
+
+Let $T_g$ be a reported labor total and $w_i$ its allocation weights
+inside group $g$. A group outside $D$ contributes
+$T_g\sum_{i\in g}w_i\Delta x_i/X_i$, with all output amounts in common
+units. For arbitrary nonnegative weights summing to one, the sharp
+endpoints put the mass on the smallest or largest rate. In the narrower
+check each weight lies between half and twice the industry's gross output
+share. Start at all lower limits, then fill remaining mass in order of
+increasing or decreasing rates. Exchanging a unit between any two
+unsaturated positions proves optimality. Groups can move independently.
+At $D$ the own productivity cut is known. This exercise concerns
+allocations at a fixed industry technology. The broad payroll range
+allows negative nonlabor income in individual activities.
+
+At four the US employment sign survives the factor-of-two restriction
+but can fail under arbitrary allocations. Covered employment stays
+negative even under arbitrary allocations in 2022, while the analogous
+2019 upper endpoint is $+0.127$. At eight the opposite employment signs
+survive even the wider allocation test in both years. The covered payroll
+result still depends on its restrictions. The difference between a point
+comparison and an adverse allocation test matters more than the small
+change in the central estimates suggests.
+
+The guarantee for missing countries must also be redone. At four in
+2022, \emph{fifteen} detailed missing outputs rise even though all 39
+grouped missing outputs fall. The increases sum to only
+$1.043\times10^{-6}$ in baseline million-dollar units. Combining the
+most favorable allocation for the covered subtotal with the most
+favorable missing intensities yields a break-even cap near 360,000
+persons per million, or 274,462 when Moroccan counts also become
+unknown. The quantity is large, but finite. A proof using only the
+aggregated coefficients would have missed this distinction.
+
+\section{The same final order can require different labor}\label{sec:paired}
+
+Suppose operating the new technology requires additional current inputs.
+Can two economies agree on all producer prices and final quantities, yet
+disagree on the sign of the employment change? We developed this
+comparison after observing the price results.
+
+\heading{An exact comparison.}
+Let $m\ge0$ be the sourcing vector for one million dollars of additional
+intermediates at old prices, $\ind^\top m=1$. Write
+$\mu=e^\top Lm$ for how much US E that bundle itself requires. For
+the US E producer let $0\le\gamma\le1$ be the share of the saving
+left after price concessions that pays for extra inputs. The remaining
+share accrues as additional nonlabor income. Define
+\begin{equation}
+ \rho=\frac{\gamma(1-\tau)}{1-\tau h\mu},\qquad
+ \widetilde A=A+\rho h m e^\top . \label{eq:bundle}
+\end{equation}
+Assume $h\mu<1$ and positive prices in \eqref{eq:p}. The new bundle
+costs $m^\top p=1-\tau h\mu$. Its unit bill is therefore
+$\rho h m^\top p=\gamma(1-\tau)h$. Reducing unit VA at $D$ by
+$\tau h+\gamma(1-\tau)h$ exactly pays that bill and the price reduction.
+Consequently the \emph{entire} original price vector solves the new
+system and final demand is unchanged. The denominator $1-\rho h\mu$
+is positive. Solving for the additional demand that feeds back to $D$
+gives
+\begin{equation}
+ \widetilde x=x+\frac{\rho h x_D}{1-\rho h\mu}\,Lm . \label{eq:LM}
+\end{equation}
+Applying this argument to each unit order gives a nonnegative inverse.
+At
+$\tau=.25$ and $\sigma=4$, the 2022 covered change is $-0.573$ persons
+with retention but $+0.540$ with the full extra foreign bill. The two
+buyer schedules coincide.
+
+\begin{prop}[The break-even content of a replacement bundle]
+Suppose $\tau=0$ and take a scope including $D$. Denote its pre-shock
+person coefficients, zero elsewhere, by $n_G$. At any $a>0$ for which
+the system is productive,
+\begin{equation}
+ \Delta N_G =
+ \frac{a c_D x_D^0}{1-\gamma a c_D\mu}
+ \left(\gamma n_G^\top Lm-\frac{n_D}{c_D}\right). \label{eq:cutoff}
+\end{equation}
+For employee compensation replace
+$n_G$ by $c_G$ and $n_D/c_D$ by one.
+\end{prop}
+
+\begin{proof}
+Prices are one and the order is $b$, so $\rho=\gamma$ and
+$x=x^0$ in \eqref{eq:LM}. The scope gains
+$n_G^\top(\widetilde x-x^0)$ from extra output and loses
+$a n_D\widetilde x_D$ from the new direct requirement.
+Substitution gives \eqref{eq:cutoff}. The compensation argument is
+identical.
+\end{proof}
+
+A scope needs more people exactly when the extra bundle's employment
+content, scaled by the share spent, exceeds the direct requirement per
+million of US E compensation. This condition is independent of both
+demand elasticities and
+the size of the proportional cut. This is specific to no change in
+prices, constant coefficients, the fixed purchasing mix and an
+unconstrained supplier response. The threshold compares requirements
+per unit of spending. It neither posits that all saved payroll is
+available as profit nor makes an assumption about the hiring of
+displaced workers.
+
+\mt{Same prices and final orders, grouped accounts. Bundle requirements
+$n^\top Lm$ are persons per USD million. $\gamma^*$ is the covered break-even
+share. Changes in parentheses refer to spending fractions, with pay in
+USD thousands.}{pair}
+
+Use three observed input-column proportions for US E separately.
+The foreign bundle includes all non-US current inputs, the domestic
+bundle all US inputs, and foreign E only imported electronics. The
+proportions are observed. Using them for a \emph{new} production process
+is hypothetical. Current operating inputs are distinct from investment
+in installed equipment. A purchase of capital would require a service
+flow, useful life, investment date and counterpart funding.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.12cm},journal,
+ width=.48\linewidth,height=5.5cm,xmin=0,xmax=1,xtick={0,.25,.5,.75,1},
+ xlabel={Share spent $\gamma$}]
+\nextgroupplot[title={Grouped accounts},ymin=-.35,ymax=1.25,ytick={-.25,0,.25,.5,.75,1}]
+\addplot[slate!60,thin] coordinates {(0,0) (1,0)};
+\addplot[a] table[x=gamma,y=US,col sep=comma]{tables/bundles.csv};
+\addplot[b] table[x=gamma,y=covered,col sep=comma]{tables/bundles.csv};
+\addplot[c] table[x=gamma,y=without,col sep=comma]{tables/bundles.csv};
+\nextgroupplot[title={Adverse allocations at 50 industries},ymin=-.3,ymax=.27,ytick={-.2,-.1,0,.1,.2}]
+\addplot[slate!60,thin] coordinates {(0,0) (1,0)};
+\addplot[a] table[x=gamma,y=us_upper,col sep=comma]{tables/bundles.csv};
+\addplot[c] table[x=gamma,y=floor,col sep=comma]{tables/bundles.csv};
+\end{groupplot}
+\end{tikzpicture}
+\par\smallskip
+{\small\sffamily\textcolor{sea}{Solid \enspace US}\qquad
+\textcolor{coral}{Dashed \enspace 68 areas}\qquad
+\textcolor{blue}{Dotted \enspace 67 areas excluding Morocco}}
+\caption{Person changes with the 2022 foreign bundle. The left panel uses
+the grouped point coefficients. The right panel uses the maximum US and
+minimum 67-area changes with fixed finer labor totals, before allowing
+print error. The axes have different scales.}
+\end{figure}
+
+With the foreign bundle in 2022, the US E direct rate is 5.831 persons
+per million dollars of compensation, while the chain supports 30.320
+persons per million of this order. Their ratio is 19.23\%. Excluding
+Morocco lowers the latter to 29.248 and raises the share to 19.94\%.
+A quarter spent abroad therefore suffices at the grouped point. The
+same share need not suffice if the new inputs come from domestic
+producers. Even on the foreign bundle, unknown detailed labor allocation
+makes a quarter a fragile claim.
+
+\section{A check against the detailed transactions}\label{sec:proof}
+
+The full table has two negative-VA industries in 2022 and three in 2019.
+Some intermediate columns sum to more than output. Simply assuming the
+pooled contraction bound would be wrong. On these tables
+$\|A\|_1$ is 1.20533 and 1.07405 respectively, but $\|A^2\|_1$ is
+0.74366 and 0.73790. These induced matrix norms give a productive system
+and a bound on the effect of any error in a proposed solution $\widehat z$
+for $Lm$,
+\begin{equation}
+ \|Lm-\widehat z\|_1\ \le\
+ \frac{1+\|A\|_1}{1-\|A^2\|_1}\,
+ \|m-(I-A)\widehat z\|_1 . \label{eq:radius}
+\end{equation}
+This follows by pairing successive powers in the inverse. The raw
+verifier computes upper bounds in integers from the original printed
+flows. For both annual foreign orders the resulting norm error is
+below $7.2\times10^{-14}$.
+
+We turn this into a one-sided test. Within each reporting group put
+every person at the least exposed industry for a lower bound on the
+chain, and at the most exposed for an upper bound on the US contribution.
+Use active sectors only. Set Morocco and all unavailable employment
+contributions to zero at the lower bound. Every missing requirement is
+nonnegative on the extra order. The bounds need not occur at one common
+allocation. If each inequality holds at its adverse endpoint, both hold
+at every feasible allocation.
+
+Allow 50 persons of rounding on each published employment number and
+100 on differences of two numbers. Allow USD~50,000 on US E
+compensation. For the finer test use each printed manufacturing total
+for its own category without scaling it to the group sum. Relaxing the
+adding-up restrictions among rounded numbers is conservative. The
+test keeps the printed transaction matrix fixed. It offers no protection
+against revisions or errors larger than printing precision.
+
+\mt{Adverse bounds for the equal-price comparison, rounded outward.
+$U^+$ and $C^-$ bound US and 67-area requirements per additional
+USD million. $d^\pm$ enclose $n_D/c_D$. The last column is an upper
+bound on the sufficient break-even share.}{proof}
+
+For each foreign-bundle row, $U^+<d^-$ rules out a positive US response
+even at $\gamma=1$. For the broader chain, $\gamma C^->d^+$ ensures an
+increase. Shares strictly above 95.43\% suffice in both years on the
+pooled totals, and above 61.33\% with finer manufacturing information.
+The narrower imported E bundle can also yield opposite signs.
+The domestic bundle fails both sufficient inequalities. These are
+bounds on a model, not a recommendation about where to purchase.
+
+\heading{How much depends on China?}
+In a further stress test remove one reporting economy's employment
+weight at a time while leaving its production in place. With the finer
+totals, only dropping China breaks the all-spent guarantee for the
+foreign bundle. The measured lower bound then falls to 5.741 in 2022 and
+4.966 in 2019. Retaining just over 1.88\% and 28.35\%, respectively, of
+China's own lower contribution suffices to restore it, all other
+contributions at their tested minima. With only the three group totals,
+either China's or Mexico's removal breaks the guarantee. Failure of
+a sufficient bound does not establish the opposite sign.
+
+\heading{How large is the required purchase?}
+The observed annual foreign inputs of US E were worth USD~33.997 billion
+in 2022 and USD~18.666 billion in 2019. Expressed per unit, directing
+all of a 20\% payroll saving to that bundle multiplies foreign intermediate
+use by 2.11 and 2.75 respectively. A hypothetical limit of twice the old
+use would cap $\gamma$ at 0.904 and 0.572. That would block the finer
+sufficient condition in 2019. At a 10\% cut, all-spent ratios are
+1.55 and 1.87, within that same limit. Equation~\eqref{eq:cutoff}
+still applies. The table supplies no evidence that the historical
+bundle can be scaled in this way, or that a new process needs it.
+
+Covered compensation falls in the grouped foreign case even when
+the whole saving is spent. Its sign survives the finer factor-of-two
+restriction and a ROW cap of compensation at VA. With unrestricted
+within-group allocation the maximum measured compensation per million
+of new inputs can exceed one, permitting a reversal. Thus the employment
+result in the preceding table has a stronger guarantee than the analogous
+compensation claim.
+
+\section{Alternatives that change the main interpretation}\label{sec:alternatives}
+
+Return to the original fixed input quantities per unit. The counterfactual
+is particularly sensitive to the price reduction, buyer response and
+which producers adopt. A single elasticity cannot stand in for all three.
+
+\mt{Sensitivity in the 2022 accounts. Changes at $\sigma=4$ and 8 in
+USD thousands of US compensation and in person equivalents. Each row
+uses its own benchmark.}{variants}
+
+The 10\% and 40\% rows change the direct labor reduction. Half passed
+sets $\tau=.5$. Fixed index holds composite quantity fixed ($\eta=0$)
+and elastic index sets $\eta=2$ with outside finance. In the latter
+case even covered compensation rises, by about USD~2,903 at four and
+USD~7,449 at eight. Holding fixed the budget spent on the product family
+is consequential.
+
+The 80-producer case cuts direct E requirements everywhere compensation
+is available and leaves ROW unchanged. Local only places all final
+purchases with US E before and after, leaving intermediate trade open.
+Foreign pooled merges foreign locations before constructing coefficients.
+Local rounds holds imported intermediate supply at an external price of
+one and drops all further foreign production for those inputs. Direct
+final imports are still allowed. This last closure reverses the small
+negative US compensation result at four. Proportionally rescaling each
+intermediate column instead to eliminate its cost discrepancy changes
+that dollar result by under USD~1.
+
+\heading{Place matters independently of openness.}
+Separate shocks at each of the ten matched origins above 1\% of US
+purchases cover 94.03\% of the 2022 budget. At four, a shock in China
+reduces the US requirement by 0.031 and raises the covered one by 0.079.
+A shock in Mexico reduces both, by 0.006 and 0.057 respectively.
+The other seven non-US sources are Germany, Korea, Malaysia, Singapore,
+Thailand, Chinese Taipei and Viet Nam. The release keeps every comparison,
+including the separate 2019 selection. None is a country ranking of
+returns to AI. An exporter can grow and still use fewer people, or
+benefit from intermediate demand while losing final market share.
+
+\heading{Contracts and tight capacity.}
+If share $f$ of the budget retains the old origin proportions and the rest
+can switch freely, the change is $f\Delta(0)+(1-f)\Delta(\sigma)$.
+The fixed portion buys more physical units if the basket gets cheaper.
+At four, 22.47\% locked into the original mix erases the US employment
+gain. It takes 73.52\% to erase the covered decline. Contractual
+fragmentation can put both on the negative side between those values.
+
+Alternatively cap the production of $D$ serving this basket at
+$K x_D^0$, $K\ge1$. Allow a scarcity payment per unit $\lambda\ge0$
+only at a binding constraint, replacing $h$ in the price cut by
+$z=h-\lambda$. Write $l_j=L_{Dj}$ and
+$d_j=b_jp_j^{1-\sigma}/\sum_k b_kp_k^{1-\sigma}$. With $\eta=1$,
+$x_D=\sum_j d_j l_j/p_j$. Differentiating in $z$ gives
+\[
+ \frac{d x_D}{dz}=x_D^2+\sigma\operatorname{Var}_{d}(l_j/p_j)>0.
+\]
+Thus if $z=h$ is infeasible, the unique clearing cut is in $[0,h)$.
+The scarcity payment accrues to the producer. With $K=1.10$ at four,
+only 52.89\% of the saving reaches the price equation. The US change
+becomes $-0.108$ persons. At $\sigma=8$, $K=1.25$ binds and offsets
+the 20\% cut at the producer. Supplier activity can still rise. The
+cap describes this order alone. Clearing it does not estimate economy-wide
+capacity or implement forced rationing.
+
+\section{Which substitutions would buyers actually make?}
+
+The previous examples do not identify $\sigma$. The US market can move
+between domestic and imported equipment differently from the way it moves
+among foreign suppliers. In a nested demand system let $\kappa$ govern
+the latter and $s$ the former. Form an import price $P_F$ with the same
+CES formula using foreign weights normalized to one. For initial US
+share $\omega$, post-shock US spending share $d$ satisfies
+\[
+ \operatorname{logit}(d)=\operatorname{logit}(\omega)
+       +(s-1)\log(P_F/p_D).
+\]
+Holding $\kappa$ fixed, a scope with content $y_D$ per domestic dollar
+and $y_F$ per foreign dollar breaks even at
+$d^*=(g_0-y_F)/(y_D-y_F)$ whenever this is an interior share and
+the denominator is nonzero. A solution outside $[0,1]$ cannot be
+reached by changing the domestic share alone. The one-level system
+sets $\kappa=s$.
+
+\heading{External checks on scale.}
+Ahmad and Riker (2020, Table 3) use a monopolistic competition markup
+relationship for four-digit US manufacturing. Carrying all twelve
+2012 and 2017 estimates in NAICS 3341--3346 into the upper tier gives
+values from 1.71 to 2.44. Pair each with its own value or 8.8 for
+$\kappa$. All 24 combinations in 2022 give negative changes in both
+locations for both measures. The US employment changes span
+$-0.0813$ to $-0.0374$ persons and covered changes $-0.702$ to
+$-0.337$. The signs agree in the 2019 calibration.
+
+By contrast the older GTAP electronics settings $(4.4,8.8)$ used by
+Goldar and Bhalla (2012, Annex A) give $+0.0768$ and $-1.6513$ persons
+in 2022. The break-even US upper-tier elasticity is 3.074 at this
+$\kappa$. Neither the markup model nor an inherited trade-model setting
+estimates the elasticity of this particular investment use. Phillips
+(2024) also shows why estimates can depend on aggregation and stage of
+production. The lower reference values challenge any claim that a US
+employment gain is the likely outcome.
+
+\heading{Allow selective foreign switching.}
+Hold $d$ fixed and allow a new distribution of the remaining budget among
+initially positive import sources. A subtotal is affine in these shares.
+To find the least mass needed to reach parity, move money from the
+highest to lowest requirement per dollar, reversing the order if
+a gain is needed. A dollar moved between less extreme endpoints cannot
+have more effect. Repeating until the target is met or sources are
+exhausted gives the minimum total variation distance.
+
+At $(4.4,8.8)$ the model can erase the covered decline by redirecting
+only 0.0741\% of the foreign budget into the exceptionally high measured
+Moroccan requirement. Omitting Moroccan employment from the outcome
+raises the minimum to 1.94\%, now concentrating purchases in Myanmar.
+These extreme assignments allow enormous growth at initially tiny
+origins. Constraining each foreign expenditure share to half through
+twice its model value still allows the covered change excluding Morocco
+to span $[-3.969,0.238]$ persons. The corresponding US range stays
+positive at $[0.057,0.109]$. A domestic result can therefore be secure
+against switching assumptions that break a broader one.
+
+\section{The location of income and the location of a claim}
+
+Gross VA is produced at establishments. The recipient of a financial
+claim may live elsewhere. Even a detailed production table does not
+identify the final owner, claim seniority or the amount distributed.
+To isolate the consequences, let $\Delta B$ denote the change in VA
+remaining after employee compensation. At the three-group resolution
+the initial residual is nonnegative wherever observed. Keep the earlier
+ROW restriction. Let fraction $\theta$ of each residual be transferable,
+$\phi$ of this US amount claimed abroad, and $\psi$ of its foreign
+counterpart claimed by US recipients. Hold the fractions fixed across
+the two states. With all other claims assigned locally, the US
+attribution changes by
+\[
+ \Delta Y_U=\Delta V_U-\theta\phi\,\Delta B_U+\theta\psi\,\Delta B_F .
+\]
+The complementary allocation is total VA change less $\Delta Y_U$.
+Intermediate taxes and the statistical wedge are separate. For each
+fixed $\theta$ the range follows by evaluating the extreme ownership shares
+and the three extreme ROW loadings in all combinations.
+
+\mt{Illustrative US claims in the 2022 fixed-spending experiment, USD
+thousands. With no mobile share, the change equals $\Delta V_U$.}{claims}
+
+At four, US VA rises by USD~46,862 while employee compensation falls
+by USD~737. If all residual income can move, both a positive and a
+negative attribution are compatible with the same production record.
+If at most half moves, the change stays positive across the assumed
+shares. The bound assumes no jointly binding portfolio or asset-pricing
+constraint. Even gross residual income can include depreciation, mixed
+income and taxes on production. Treating it all as transferable is an
+extreme restriction on legal and financial structure. No identified
+change in national income or household welfare follows.
+
+\section{What could distinguish the mechanisms?}\label{sec:limits}
+
+\heading{A falsifiable comparison.}
+Measure comparable equipment orders at the level of origin, destination
+and use, including quantities or quality-adjusted prices. Distinguish
+supplier selection, component purchases and new capital installation
+from operating services. Link the producer's unit payroll and hours
+to its supplier invoices and the age of the production line. The
+equal-price comparison predicts different intermediate bills per physical
+unit even where sales and final orders agree. If incremental purchases
+are negligible relative to the saving, that mechanism cannot generate
+the increase in \eqref{eq:cutoff}. If the measured foreign bundle has
+low labor content, spending the entire saving can still fall short.
+
+\heading{How different would purchasing have to look?}
+A final post-result test allows a mix of foreign and domestic inputs
+in each block's original proportions. Let $f$ and $g$ be the shares
+of the unit payroll saving spent on each, with $f+g\le1$, at zero
+pass-through. In equation~\eqref{eq:cutoff} replace $\gamma m$ by
+$f m_F+g m_U$. Suppose incremental purchases cannot raise either
+block's direct use per unit above $K$ times its old level. For old
+annual purchases $B_F,B_U$ and the upper annual saving $H$ given
+print error, require $f H\le(K-1)B_F$ and $g H\le(K-1)B_U$.
+This cap concerns inputs per unit, distinct from the output limit.
+
+Combine the two bundles before taking adverse industry allocations.
+Every assignment gives two linear sign restrictions on $f,g$.
+The supplement solves their intersection in rational arithmetic.
+For the 20\% shock, the smallest feasible caps in the limit are 1.994
+in 2022 and 2.665 in 2019 using the broad totals. With finer totals
+they fall to 1.583 and 2.036. A ceiling of two separates the dates.
+In 2022, spending 90\% abroad, 5\% at home and keeping 5\% passes
+even the broad test. Spending only abroad would narrowly miss it
+at that cap. These are limits for the sufficient inequalities.
+
+At least 75.95\% of extra spending in 2022 and 74.55\% in 2019 would
+have to go abroad to pass the finer test. Foreign producers actually
+supplied 24.87\% and 15.38\% of the corresponding historical input
+bills. The result concerns a major shift in the mix of new purchases.
+If the producer merely expands the existing bill proportionally, the
+guarantee is lost.
+
+\heading{Identification.}
+An empirical study would also need a source of implementation timing
+unrelated to expected orders. A staggered eligibility rule with no
+simultaneous sales subsidy would be a candidate, conditional on checking
+pre-trends, anticipation, selection into eligibility, changes in product
+quality and spillovers to comparison suppliers. Estimating the substitution
+elasticities would additionally require price variation separated from
+quality and demand shocks. None of that variation is identified here.
+The historical inputs cannot distinguish AI from ordinary retooling.
+
+\heading{Scope of the result.}
+The sharpest conclusion is about the information content of trade data.
+Even observing all final producer prices and purchases leaves the use
+of unit savings unidentified. An intermediate ledger can narrow that
+uncertainty. In this application, identifying even broad supplier
+labor totals can establish a sign for a specified bundle despite
+unknown within-industry allocations. That proof depends on the mix,
+the availability of inputs, the reliability of a few national sources,
+and an unchanged rest of the economy.
+
+A firm could instead increase operating margins, install a capital good,
+change supplier quality, cut domestic wages or face power constraints.
+Workers and fiscal authorities could respond to the resulting income
+changes. The thresholds here do not rank those possibilities. They specify
+which missing measurement or violated assumption would change a particular
+conclusion. No national baseline forecast uses these order effects.
+
+\clearpage
+\section*{Data note, replication and references}
+
+\heading{Data and verification.}
+OECD (2025), \href{https://oe.cd/icio}{OECD Inter-Country Input-Output
+Tables}, regular edition, 2019 and 2022.
+OECD (2025), \href{https://www.oecd.org/en/data/datasets/trade-in-employment.html}{Trade in Employment}
+and \href{https://stats.oecd.org/wbos/fileview2.aspx?IDFile=2143f34e-6feb-41a9-abaf-cb52132608c4}{Trade in Value Added},
+OECD Data Explorer, 2025 editions. All accessed 15 December 2026 via
+pinned public copies. The OECD source acknowledgments must accompany
+reuse and further sublicensing. The analysis does not represent OECD
+or member views. The official binary archive was unavailable in the
+research interface. Public snapshot checksums, the labels, companion
+workbook and TiVA comparison support the release match without proving
+publisher-file identity. The source register documents licensing,
+selection, national checks, related editions and precise locators.
+
+The \href{\gitroot/tree/main/studies/wp05-trade/input-output}{study folder}
+contains the designs, data, code, reviewer output, figures and full
+uncertainty tables. Run \file{python3 -B verify.py} for the distributed
+replay. The optional external route checks 180.3 MB of input files and
+rebuilds the original production solves. An independent AI implementation
+using the shared grouped files agreed on 20 continuous sign checks and
+14 finite crossings. A later source audit matched the pooled flows.
+The additional-input proof was developed after that first comparison.
+It has internal tests and a raw residual check, with separate independent
+review still open. There was no public preregistration, probability
+sample, external peer review or human publication clearance.
+
+\minor{References used in the text}
+\record{Ahmad, S. and D. Riker (2020).}{\href{https://www.usitc.gov/publications/332/working_papers/ahmad_and_riker_eos_2020.pdf}{Updated Estimates of the Trade Elasticity of Substitution}. USITC Economics Working Paper 2020-05-A, §§2--4.}
+\record{Artuc, E., P. Bastos and B. Rijkers (2018, 2023).}{\href{https://doi.org/10.1016/j.jinteco.2023.103828}{Robots, Tasks, and Trade}. World Bank WPS 8674 and Journal of International Economics 145.}
+\record{Artuc, E., L. Christiaensen and H. Winkler (2019).}{\href{https://documents1.worldbank.org/curated/en/221101550152344701/pdf/Does-Automation-in-Rich-Countries-Hurt-Developing-Ones-Evidence-from-the-U-S-and-Mexico.pdf}{Does Automation in Rich Countries Hurt Developing Ones? Evidence from the U.S. and Mexico}. World Bank WPS 8741.}
+\record{Autor, D. and A. Salomons (2018).}{\href{https://www.brookings.edu/wp-content/uploads/2018/03/AutorSalomons_Text.pdf}{Is Automation Labor Share--Displacing?} Brookings Papers on Economic Activity, Spring.}
+\record{Cilekoglu, A., R. Moreno and R. Ramos (2024).}{\href{https://doi.org/10.1016/j.respol.2024.104953}{The impact of robot adoption on global sourcing}. Research Policy 53.}
+\record{Goldar, B. and M. Bhalla (2012).}{\href{https://wtocentre.iift.ac.in/Papers/Likely_impact_of_Carbon.pdf}{Assessing the Likely Impact of Carbon Taxes on India's Exports, Domestic Production and Employment}. Revised report, Annex A.}
+\record{Morocco, HCP and Ministry of Industry and Commerce.}{\href{https://www.hcp.ma/file/237307/}{Activit\'e, emploi et ch\^omage}, annual 2022 results, Table 1. Industrial survey for 2022, §VII, p. 43.}
+\record{Phillips, P. (2024).}{\href{https://www.usitc.gov/publications/332/working_papers/phillips_2024_04_a_elasticities.pdf}{Upstream, Downstream}. USITC Economics Working Paper 2024-04-A.}
+\end{document}

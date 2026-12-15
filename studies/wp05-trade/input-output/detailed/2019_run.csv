@@ -1,0 +1,2 @@
+year,first_column_norm,power,power_column_norm,price_steps,price_gap_below_1e_15,quantity_steps,quantity_gap_below_1e_14,P_0,P_1,P_2,P_4,P_8,P_12
+2019,1.074047573657,2,0.737902625063,53,1,62,1,0.954839136145,0.954105599017,0.953378452185,0.951947385963,0.949203283588,0.946654315238

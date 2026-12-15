@@ -1,0 +1,20 @@
+claim_id,status,paper_locator,evidence,implementation,reproduction,condition
+I.01,method,Sections 1 and 11,AS ACW ABR CMR,sources.md,screen.csv,Direct labor losses and indirect purchases can differ across studies of automation with different designs
+I.02,source check,Section 2,ICIO TiM TiVA,extract.py review/physical.py,data/2022/audit.csv data/2022/concordance.csv review/audit.txt,The upstream products share OECD accounting and cannot establish independent measurement accuracy
+I.03,observation,Section 2,ICIO TiM,extract.py experiment.py,data/2022/investment.csv results/origins.csv,Annual basic prices for C26 investment and 80 compensation or 68 employment economies in each extract
+I.04,identity,Section 3 equations 1 and 2,Design and cost definitions,ledger.py,results/checks.csv,Price propagation and receipts identities condition on fixed input coefficients and explicit tax and discrepancy wedges
+I.05,counterfactual,Section 4 Tables 1 and 2,ICIO TiM,experiment.py certify.py review/independent.py,results/scenarios.csv results/certificate.csv review/first.txt,Opposite domestic and covered signs depend on elasticity full pass-through and fixed spending
+I.06,decomposition,Section 4 Table 3,ICIO TiM,experiment.py,results/channels.csv results/industries.csv,Scale before switching and output-weighted detailed labor when finer assignments are unavailable
+I.07,bound,Section 5,ICIO TiM,certify.py experiment.py,results/omissions.csv results/certificate.csv,A nonnegative uncovered ratio or ROW pay from zero through VA is imposed on each grouped activity
+I.08,source challenge,Section 5,TiM HCP MIN,review/physical.py review/retention.py experiment.py,review/audit.txt review/retention.txt results/delete.csv,Different Moroccan statistics challenge the level without identifying a replacement
+I.09,bound,Section 5 Table 4,ICIO TiM,detailed.py allocation.py,results/allocation.csv results/composition.csv results/detail.csv results/joint.csv,Unknown labor allocations conditional on measured totals at a fixed 4050-node technology
+I.10,construction,Section 6 equations 4 to 6,Input design and observed US C26 purchases,rivals.py retained.py,results/inputs.csv results/retained.csv,Current inputs can hide a different aggregate response at the same final prices and orders
+I.11,bound,Section 7 Table 6,ICIO TiM,witness.py,detailed/raw_errors.csv results/bundle_bounds.csv,The full-chain employment sign test uses the supplied flows plus stated print tolerances and nonnegative omitted employment
+I.12,sensitivity,Section 7,ICIO TiM,witness.py retained.py,results/concentration.csv results/bill.csv,Reported guarantee can depend on China or Mexico and requires expansion of foreign purchases
+I.13,counterfactual,Section 8 Table 7,ICIO TiM,experiment.py ledger.py,results/scenarios.csv results/origins.csv,Technology location pass-through demand response and foreign aggregation change the results
+I.14,conditional equilibrium,Section 8,ICIO TiM,experiment.py,results/contracts.csv results/capacity.csv,Inflexible physical shares or a sales cap with scarcity payments affect the US sign
+I.15,calibration contrast,Section 9,AR GB IRL PH,rivals.py,elasticities.csv results/nested.csv,All adjacent USITC values give losses in both scopes while the older GTAP pair gives opposite employment signs
+I.16,bound,Section 9,ICIO TiM AR GB,rivals.py allocation.py,results/nested.csv,Reassign foreign expenditure at fixed domestic share without creating a new supplier link
+I.17,attribution,Section 10 Table 8,ICIO TiM,experiment.py,results/claims.csv,Conditional claims on gross residual VA do not identify owner residence distributions or household income
+I.18,post-result bound,Section 11,ICIO TiM and mix-design.md,mix.py tests.py,results/mix.csv,At a 20 percent cut and constant producer prices a doubling cap separates the years for the sufficient inequalities
+I.19,limitation,Section 11,Design and underlying coverage,sources.md,response.md,No identified AI treatment employment forecast labor-market clearing or inference on adoption

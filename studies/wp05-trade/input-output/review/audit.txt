@@ -1,0 +1,16 @@
+2019 failed value comparisons 396 after adding input product taxes 0
+MAR C26, raw TiM EMPN thousands 2834.3 LABR USD millions 59.9 VALUE/person USD 48.8
+independent TiVA VALU/person USD 48.82
+2022 failed value comparisons 396 after adding input product taxes 0
+MAR C26, raw TiM EMPN thousands 2840.7 LABR USD millions 49 VALUE/person USD 63.5
+independent TiVA VALU/person USD 63.54
+agreement 1600
+concordance 4000
+hash 5
+interindustry 118098
+investment 13122
+labour 888
+missing 84
+primary_columns 1458
+row_totals 3402
+post-comparison input check complete

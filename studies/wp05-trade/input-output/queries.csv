@@ -1,0 +1,55 @@
+query,date_utc,query_as_sent,hits_seen,token_budget
+i1,2026-12-15,R package decompr world input output table WIOD aggregated real 4 countries three sectors example mexico data,10,3400
+i2,2026-12-15,"site:github.com WIOD data ""input-output"" OECD icio csv aggregate intermediate rows R package sample 2014",10,3400
+i3,2026-12-15,site:github.com economic input output aggregated WIOD example China USA Germany intercountry table sample sector input output WIOD input data,10,3400
+i4,2026-12-15,site:github.com Asian Development Bank MRIO table csv R package example ADB country IO,10,3400
+i5,2026-12-15,site:github.com pymrio WIOD sample MRIO real world country example ICIO 2018 international input output tables,10,3400
+i6,2026-12-15,site:github.com exvatools data icio example OECD 3 industries countries test wiod sample,10,3400
+i7,2026-12-15,site:oecd.org Inter Country Input Output tables 2025 release small standard tables 81 countries 50 industries 2022 2023 version December changes,10,3400
+i8,2026-12-15,site:oecd.org inter-country input-output 2025 data Readme OECD small 2022 revision 2025 edition 80 economies 50 sectors tax subsidy wages,10,3400
+i9,2026-12-15,site:oecd.org data terms conditions OECD free access statistical databases data derivatives commercial licence source attribution 2026,10,3400
+i10,2026-12-15,site:oecd.org ICIO 2025 readme small 2022 SML value added at basic prices TOTAL customs bilateral 2022 USD millions revision,10,3400
+i11,2026-12-15,site:oecd.org bilateral employment labour compensation employees value added by industry OECD ICIO 2022 decomposition 2025 ICT labor split,10,3400
+i12,2026-12-15,site:oecd.org TiM labour income compensation employees ICIO satellite 2022 services country sector trade employment labour income OECD TiM 2025,10,3400
+i13,2026-12-15,"site:github.com 2022 STAN OECD ""labour compensation"" GVA J62 data csv compensation WIOD EU KLEMS country sample",10,3400
+i14,2026-12-15,"site:github.com ""ICIO"" labour compensation value added labour income FIGARO Intercountry labour income employee total wage data OECD",10,3400
+i15,2026-12-15,site:github.com labour compensation value added 2022 India KLEMS ICT dataset services India 2022 support business activities,10,3400
+i16,2026-12-15,site:github.com India KLEMS 2022 wage share ICT labour compensation input output MRIO wages or labour compensation data BPO,10,3400
+i17,2026-12-15,"site:oecd.org guide TiVA 2025 VALU value added ""taxes less subsidies"" intermediate products basic prices VALU ICIO",10,3400
+i18,2026-12-15,"site:oecd.org ""VALU"" ""net taxes"" intermediate products value added Trade in value added 2025 TiVA indicator measure taxes basic price",1,3400
+i19,2026-12-15,site:oecd.org ICIO discrepancies output intermediate residuals 2025 regular price SML taxes VA balancing country activity errors rounding,10,3400
+i20,2026-12-15,"site:oecd.org ""Trade in Employment"" 2025 edition TiM methodology EMPN LABR 2022 compensation of employees payroll coverage industries estimates estimated",10,3400
+i21,2026-12-15,"site:oecd.org TiM ""persons engaged"" employment 2025 ICIO labour compensation Morocco country estimates EMPN OECD",10,3400
+i22,2026-12-15,"site:oecd.org STAN methodology ""LABR"" ""EMPN"" persons engaged employee compensation guide",6,3400
+i23,2026-12-15,"site:oecd.org ""Trade in Employment"" 2025 TiM user guide employment indicators documentation 2022 release",10,3400
+i24,2026-12-15,site: hcp.ma employment Morocco 2022 manufacturing number persons industry sectors 2022 jobs survey industrial,10,3400
+i25,2026-12-15,site:mcinet.gov.ma Morocco electronic industry number jobs 2022 Morocco industry workforce sectors,10,3400
+i26,2026-12-15,"site:hcp.ma ""2022"" ""situation du marché du travail"" personnes emploi 10.758 actifs industrie 2022",10,3400
+i27,2026-12-15,site:hcp.ma 2022 industrie y compris artisanat 2022 12 15 10.758.000 emploi en 2022 industrie Maroc personnes,10,3400
+i28,2026-12-15,site:ocde.org 2025 Trade in employment TiM Morocco corrections flag EMPN 2026,0,3400
+i29,2026-12-15,"site:oecd.org ""Morocco"" ""Trade in employment"" 2025 jobs employment indicator limitations tim Morocco",10,3400
+i30,2026-12-15,"site:usitc.gov ""computers"" domestic imports Armington elasticity computer electronics 334 elasticity substitution estimates trade United States",10,3400
+i31,2026-12-15,"sector specific Armington elasticities ""computer"" US domestic foreign origin electronics elasticity empirical 334 USITC estimates 2019 trade",10,3400
+i32,2026-12-15,site:gtap.agecon.purdue.edu electronic equipment Armington ESUBD ESUBM estimates elasticities electronic equipment 4.4 Hertel,10,3400
+i33,2026-12-15,site:nber.org trade elasticity electronics sector elasticities domestic import input output CES aggregate shocks automation foreign employment robotics international De Backer,10,3400
+i34,2026-12-15,"site:nber.org automation ""world input-output"" employment foreign supply chains robots reshoring exposure GVC robot import demand productivity",10,3400
+i35,2026-12-15,"site:worldbank.org ""industrial robots"" jobs exports reshoring employment sectors tariffs developed countries  developing countries robots demand",10,3400
+i36,2026-12-15,"site:gtap.agecon.purdue.edu ""Electronic equipment"" ""ESUBM"" ""ESUBD"" 4.4 Chapter behavioral parameters",0,3400
+i37,2026-12-15,"""electronic equipment"" ""8.8"" Armington GTAP elasticity ESUBD Esubm 4.4 table pdf Hertel model",10,3400
+i38,2026-12-15,"site:gtap.agecon.purdue.edu ""ele"" ""4.4"" elasticities electronic equipment GTAP v10 elasticities parameter ESUBD",1,3400
+i39,2026-12-15,"site:usitc.gov elasticity U.S. electronic equipment ""Armington"" GTAP 4.4 table 8.8 domestic and imported electronics",10,3400
+i40,2026-12-15,"site:worldbank.org ""robot"" ""reshoring"" industrial robots North South trade imports production evidence robots manufacturing exports global value chains policy research working paper",10,3400
+i41,2026-12-15,robots employment global supply chains robot adoption developing advanced countries conflicting effects international production robot employment input output Reijnders Krenz,10,3400
+i42,2026-12-15,"""Does Automation in Rich Countries Hurt Developing Ones?"" evidence US Mexico final journal published corrigen­dum 2024",10,3400
+i43,2026-12-15,industrial robots imports developing countries exports automation increases demand for foreign inputs empirical North-South trade Artuc Bastos Couraud world bank robots rich countries important change 2024,10,3400
+i44,2026-12-15,industrial robots international trade domestic demand reshoring effects increase employment foreign developing robot adoption imports developed countries evidence working paper World bank imports manufacturers exports labor,10,3400
+i45,2026-12-15,automation robot adoption employment spillovers global production networks input-output evidence effects across countries negative industrial robots Krenz Vivarelli,10,3400
+i46,2026-12-15,"site:usitc.gov ""Updated Estimates of the Trade Elasticity"" Ahmad Riker corrections 2022 2024 updated estimates elasticity NAICS 3341",9,3400
+i47,2026-12-15,site:nber.org Acemoglu Restrepo automation direct indirect interindustry employment output effects productivity labor share input networks Bessen Salomons employment cross sectors,10,3400
+i48,2026-12-15,site:brookings.edu autor salomons productivity growth indirect effects employment industries international spillovers final demand 2018 automation labor share,10,3400
+i49,2026-12-15,site:oecd.org employment embodied labour demand exports global value chains methodology trade in employment services indicators 2023 underlying sources division employees compensation payroll wage employment,10,3400
+i50,2026-12-15,"site:arxiv.org OR site:sciencedirect.com ""employment"" ""automation"" Leontief domestic global value chains reshoring trade model demand substitution labour intensity employment international production GVC 2025",10,3400
+i51,2026-12-15,site:usitc.gov elasticities gravity domestic trade 2024 estimates trade elasticity electronics trade 334 2017 census import substitution,10,3400
+i52,2026-12-15,Artuc Christiaensen Winkler robots Mexico local markets exports US labor robots 2022 2023 journal publication evidence robots Mexico,10,3400
+i53,2026-12-15,2024 2025 errata correction employment Morocco TiM OECD trade employment data employment manufacturing 2025 OECD 2026 errors compensation,10,3400
+i54,2026-12-15,"2024 2025 Corrigendum correction ""Robots, Tasks, and Trade"" ""robot adoption"" Artuc Bastos Rijkers correction corrigendum global sourcing robot trade",10,3400

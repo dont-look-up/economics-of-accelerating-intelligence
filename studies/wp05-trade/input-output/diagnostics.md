@@ -1,0 +1,2 @@
+
+Follow-on diagnostic after initial results (15 December). Report the no-Morocco person-loading case and adverse omitted contributions. I also inspected the unrestricted foreign-budget reassignments in external-design.md. Those permit large shares even at initially tiny origins. Add a bounded reallocation allowing each foreign expenditure weight to vary between half and twice its post-shock share, with unit sum. This is a stress assumption. Preserve the unrestricted results.

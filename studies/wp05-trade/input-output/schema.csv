@@ -1,0 +1,2216 @@
+file,column,unit,rows,empty
+claims.csv,claim_id,text,19,0
+claims.csv,status,text,19,0
+claims.csv,paper_locator,text,19,0
+claims.csv,evidence,text,19,0
+claims.csv,implementation,text,19,0
+claims.csv,reproduction,text,19,0
+claims.csv,condition,text,19,0
+data/2019/accounts.csv,node,label,243,0
+data/2019/accounts.csv,out,USD 100,243,0
+data/2019/accounts.csv,va,USD 100,243,0
+data/2019/accounts.csv,tls,USD 100,243,0
+data/2019/accounts.csv,sales_gap,USD 100,243,0
+data/2019/accounts.csv,cost_gap,USD 100,243,0
+data/2019/accounts.csv,pay_usd100k,USD 100000,243,3
+data/2019/accounts.csv,emp_100,100 persons,243,39
+data/2019/accounts.csv,HFCE,USD 100,243,0
+data/2019/accounts.csv,NPISH,USD 100,243,0
+data/2019/accounts.csv,GGFC,USD 100,243,0
+data/2019/accounts.csv,GFCF,USD 100,243,0
+data/2019/accounts.csv,INVNT,USD 100,243,0
+data/2019/accounts.csv,DPABR,USD 100,243,0
+data/2019/audit.csv,statistic,label,38,0
+data/2019/audit.csv,value,see statistic,38,0
+data/2019/concordance.csv,area,label,400,0
+data/2019/concordance.csv,industry,label,400,0
+data/2019/concordance.csv,icio_usd100,USD 100,400,0
+data/2019/concordance.csv,tiva_usd100,USD 100,400,0
+data/2019/concordance.csv,difference_usd100,USD 100,400,0
+data/2019/concordance.csv,allowance_usd100,USD 100,400,0
+data/2019/concordance.csv,compatible,indicator,400,0
+data/2019/concordance.csv,tax_usd100,USD 100,400,0
+data/2019/concordance.csv,tax_adjusted_gap_usd100,USD 100,400,0
+data/2019/concordance.csv,tax_allowance_usd100,USD 100,400,0
+data/2019/concordance.csv,tax_compatible,indicator,400,0
+data/2019/investment.csv,supplier,label,81,0
+data/2019/investment.csv,AGO,USD 100,81,0
+data/2019/investment.csv,ARE,USD 100,81,0
+data/2019/investment.csv,ARG,USD 100,81,0
+data/2019/investment.csv,AUS,USD 100,81,0
+data/2019/investment.csv,AUT,USD 100,81,0
+data/2019/investment.csv,BEL,USD 100,81,0
+data/2019/investment.csv,BGD,USD 100,81,0
+data/2019/investment.csv,BGR,USD 100,81,0
+data/2019/investment.csv,BLR,USD 100,81,0
+data/2019/investment.csv,BRA,USD 100,81,0
+data/2019/investment.csv,BRN,USD 100,81,0
+data/2019/investment.csv,CAN,USD 100,81,0
+data/2019/investment.csv,CHE,USD 100,81,0
+data/2019/investment.csv,CHL,USD 100,81,0
+data/2019/investment.csv,CHN,USD 100,81,0
+data/2019/investment.csv,CIV,USD 100,81,0
+data/2019/investment.csv,CMR,USD 100,81,0
+data/2019/investment.csv,COD,USD 100,81,0
+data/2019/investment.csv,COL,USD 100,81,0
+data/2019/investment.csv,CRI,USD 100,81,0
+data/2019/investment.csv,CYP,USD 100,81,0
+data/2019/investment.csv,CZE,USD 100,81,0
+data/2019/investment.csv,DEU,USD 100,81,0
+data/2019/investment.csv,DNK,USD 100,81,0
+data/2019/investment.csv,EGY,USD 100,81,0
+data/2019/investment.csv,ESP,USD 100,81,0
+data/2019/investment.csv,EST,USD 100,81,0
+data/2019/investment.csv,FIN,USD 100,81,0
+data/2019/investment.csv,FRA,USD 100,81,0
+data/2019/investment.csv,GBR,USD 100,81,0
+data/2019/investment.csv,GRC,USD 100,81,0
+data/2019/investment.csv,HKG,USD 100,81,0
+data/2019/investment.csv,HRV,USD 100,81,0
+data/2019/investment.csv,HUN,USD 100,81,0
+data/2019/investment.csv,IDN,USD 100,81,0
+data/2019/investment.csv,IND,USD 100,81,0
+data/2019/investment.csv,IRL,USD 100,81,0
+data/2019/investment.csv,ISL,USD 100,81,0
+data/2019/investment.csv,ISR,USD 100,81,0
+data/2019/investment.csv,ITA,USD 100,81,0
+data/2019/investment.csv,JOR,USD 100,81,0
+data/2019/investment.csv,JPN,USD 100,81,0
+data/2019/investment.csv,KAZ,USD 100,81,0
+data/2019/investment.csv,KHM,USD 100,81,0
+data/2019/investment.csv,KOR,USD 100,81,0
+data/2019/investment.csv,LAO,USD 100,81,0
+data/2019/investment.csv,LTU,USD 100,81,0
+data/2019/investment.csv,LUX,USD 100,81,0
+data/2019/investment.csv,LVA,USD 100,81,0
+data/2019/investment.csv,MAR,USD 100,81,0
+data/2019/investment.csv,MEX,USD 100,81,0
+data/2019/investment.csv,MLT,USD 100,81,0
+data/2019/investment.csv,MMR,USD 100,81,0
+data/2019/investment.csv,MYS,USD 100,81,0
+data/2019/investment.csv,NGA,USD 100,81,0
+data/2019/investment.csv,NLD,USD 100,81,0
+data/2019/investment.csv,NOR,USD 100,81,0
+data/2019/investment.csv,NZL,USD 100,81,0
+data/2019/investment.csv,PAK,USD 100,81,0
+data/2019/investment.csv,PER,USD 100,81,0
+data/2019/investment.csv,PHL,USD 100,81,0
+data/2019/investment.csv,POL,USD 100,81,0
+data/2019/investment.csv,PRT,USD 100,81,0
+data/2019/investment.csv,ROU,USD 100,81,0
+data/2019/investment.csv,RUS,USD 100,81,0
+data/2019/investment.csv,SAU,USD 100,81,0
+data/2019/investment.csv,SEN,USD 100,81,0
+data/2019/investment.csv,SGP,USD 100,81,0
+data/2019/investment.csv,STP,USD 100,81,0
+data/2019/investment.csv,SVK,USD 100,81,0
+data/2019/investment.csv,SVN,USD 100,81,0
+data/2019/investment.csv,SWE,USD 100,81,0
+data/2019/investment.csv,THA,USD 100,81,0
+data/2019/investment.csv,TUN,USD 100,81,0
+data/2019/investment.csv,TUR,USD 100,81,0
+data/2019/investment.csv,TWN,USD 100,81,0
+data/2019/investment.csv,UKR,USD 100,81,0
+data/2019/investment.csv,USA,USD 100,81,0
+data/2019/investment.csv,VNM,USD 100,81,0
+data/2019/investment.csv,ZAF,USD 100,81,0
+data/2019/investment.csv,ROW,USD 100,81,0
+data/2019/z_E.csv,supplier,label,81,0
+data/2019/z_E.csv,AGO_E,USD 100,81,0
+data/2019/z_E.csv,AGO_M,USD 100,81,0
+data/2019/z_E.csv,AGO_R,USD 100,81,0
+data/2019/z_E.csv,ARE_E,USD 100,81,0
+data/2019/z_E.csv,ARE_M,USD 100,81,0
+data/2019/z_E.csv,ARE_R,USD 100,81,0
+data/2019/z_E.csv,ARG_E,USD 100,81,0
+data/2019/z_E.csv,ARG_M,USD 100,81,0
+data/2019/z_E.csv,ARG_R,USD 100,81,0
+data/2019/z_E.csv,AUS_E,USD 100,81,0
+data/2019/z_E.csv,AUS_M,USD 100,81,0
+data/2019/z_E.csv,AUS_R,USD 100,81,0
+data/2019/z_E.csv,AUT_E,USD 100,81,0
+data/2019/z_E.csv,AUT_M,USD 100,81,0
+data/2019/z_E.csv,AUT_R,USD 100,81,0
+data/2019/z_E.csv,BEL_E,USD 100,81,0
+data/2019/z_E.csv,BEL_M,USD 100,81,0
+data/2019/z_E.csv,BEL_R,USD 100,81,0
+data/2019/z_E.csv,BGD_E,USD 100,81,0
+data/2019/z_E.csv,BGD_M,USD 100,81,0
+data/2019/z_E.csv,BGD_R,USD 100,81,0
+data/2019/z_E.csv,BGR_E,USD 100,81,0
+data/2019/z_E.csv,BGR_M,USD 100,81,0
+data/2019/z_E.csv,BGR_R,USD 100,81,0
+data/2019/z_E.csv,BLR_E,USD 100,81,0
+data/2019/z_E.csv,BLR_M,USD 100,81,0
+data/2019/z_E.csv,BLR_R,USD 100,81,0
+data/2019/z_E.csv,BRA_E,USD 100,81,0
+data/2019/z_E.csv,BRA_M,USD 100,81,0
+data/2019/z_E.csv,BRA_R,USD 100,81,0
+data/2019/z_E.csv,BRN_E,USD 100,81,0
+data/2019/z_E.csv,BRN_M,USD 100,81,0
+data/2019/z_E.csv,BRN_R,USD 100,81,0
+data/2019/z_E.csv,CAN_E,USD 100,81,0
+data/2019/z_E.csv,CAN_M,USD 100,81,0
+data/2019/z_E.csv,CAN_R,USD 100,81,0
+data/2019/z_E.csv,CHE_E,USD 100,81,0
+data/2019/z_E.csv,CHE_M,USD 100,81,0
+data/2019/z_E.csv,CHE_R,USD 100,81,0
+data/2019/z_E.csv,CHL_E,USD 100,81,0
+data/2019/z_E.csv,CHL_M,USD 100,81,0
+data/2019/z_E.csv,CHL_R,USD 100,81,0
+data/2019/z_E.csv,CHN_E,USD 100,81,0
+data/2019/z_E.csv,CHN_M,USD 100,81,0
+data/2019/z_E.csv,CHN_R,USD 100,81,0
+data/2019/z_E.csv,CIV_E,USD 100,81,0
+data/2019/z_E.csv,CIV_M,USD 100,81,0
+data/2019/z_E.csv,CIV_R,USD 100,81,0
+data/2019/z_E.csv,CMR_E,USD 100,81,0
+data/2019/z_E.csv,CMR_M,USD 100,81,0
+data/2019/z_E.csv,CMR_R,USD 100,81,0
+data/2019/z_E.csv,COD_E,USD 100,81,0
+data/2019/z_E.csv,COD_M,USD 100,81,0
+data/2019/z_E.csv,COD_R,USD 100,81,0
+data/2019/z_E.csv,COL_E,USD 100,81,0
+data/2019/z_E.csv,COL_M,USD 100,81,0
+data/2019/z_E.csv,COL_R,USD 100,81,0
+data/2019/z_E.csv,CRI_E,USD 100,81,0
+data/2019/z_E.csv,CRI_M,USD 100,81,0
+data/2019/z_E.csv,CRI_R,USD 100,81,0
+data/2019/z_E.csv,CYP_E,USD 100,81,0
+data/2019/z_E.csv,CYP_M,USD 100,81,0
+data/2019/z_E.csv,CYP_R,USD 100,81,0
+data/2019/z_E.csv,CZE_E,USD 100,81,0
+data/2019/z_E.csv,CZE_M,USD 100,81,0
+data/2019/z_E.csv,CZE_R,USD 100,81,0
+data/2019/z_E.csv,DEU_E,USD 100,81,0
+data/2019/z_E.csv,DEU_M,USD 100,81,0
+data/2019/z_E.csv,DEU_R,USD 100,81,0
+data/2019/z_E.csv,DNK_E,USD 100,81,0
+data/2019/z_E.csv,DNK_M,USD 100,81,0
+data/2019/z_E.csv,DNK_R,USD 100,81,0
+data/2019/z_E.csv,EGY_E,USD 100,81,0
+data/2019/z_E.csv,EGY_M,USD 100,81,0
+data/2019/z_E.csv,EGY_R,USD 100,81,0
+data/2019/z_E.csv,ESP_E,USD 100,81,0
+data/2019/z_E.csv,ESP_M,USD 100,81,0
+data/2019/z_E.csv,ESP_R,USD 100,81,0
+data/2019/z_E.csv,EST_E,USD 100,81,0
+data/2019/z_E.csv,EST_M,USD 100,81,0
+data/2019/z_E.csv,EST_R,USD 100,81,0
+data/2019/z_E.csv,FIN_E,USD 100,81,0
+data/2019/z_E.csv,FIN_M,USD 100,81,0
+data/2019/z_E.csv,FIN_R,USD 100,81,0
+data/2019/z_E.csv,FRA_E,USD 100,81,0
+data/2019/z_E.csv,FRA_M,USD 100,81,0
+data/2019/z_E.csv,FRA_R,USD 100,81,0
+data/2019/z_E.csv,GBR_E,USD 100,81,0
+data/2019/z_E.csv,GBR_M,USD 100,81,0
+data/2019/z_E.csv,GBR_R,USD 100,81,0
+data/2019/z_E.csv,GRC_E,USD 100,81,0
+data/2019/z_E.csv,GRC_M,USD 100,81,0
+data/2019/z_E.csv,GRC_R,USD 100,81,0
+data/2019/z_E.csv,HKG_E,USD 100,81,0
+data/2019/z_E.csv,HKG_M,USD 100,81,0
+data/2019/z_E.csv,HKG_R,USD 100,81,0
+data/2019/z_E.csv,HRV_E,USD 100,81,0
+data/2019/z_E.csv,HRV_M,USD 100,81,0
+data/2019/z_E.csv,HRV_R,USD 100,81,0
+data/2019/z_E.csv,HUN_E,USD 100,81,0
+data/2019/z_E.csv,HUN_M,USD 100,81,0
+data/2019/z_E.csv,HUN_R,USD 100,81,0
+data/2019/z_E.csv,IDN_E,USD 100,81,0
+data/2019/z_E.csv,IDN_M,USD 100,81,0
+data/2019/z_E.csv,IDN_R,USD 100,81,0
+data/2019/z_E.csv,IND_E,USD 100,81,0
+data/2019/z_E.csv,IND_M,USD 100,81,0
+data/2019/z_E.csv,IND_R,USD 100,81,0
+data/2019/z_E.csv,IRL_E,USD 100,81,0
+data/2019/z_E.csv,IRL_M,USD 100,81,0
+data/2019/z_E.csv,IRL_R,USD 100,81,0
+data/2019/z_E.csv,ISL_E,USD 100,81,0
+data/2019/z_E.csv,ISL_M,USD 100,81,0
+data/2019/z_E.csv,ISL_R,USD 100,81,0
+data/2019/z_E.csv,ISR_E,USD 100,81,0
+data/2019/z_E.csv,ISR_M,USD 100,81,0
+data/2019/z_E.csv,ISR_R,USD 100,81,0
+data/2019/z_E.csv,ITA_E,USD 100,81,0
+data/2019/z_E.csv,ITA_M,USD 100,81,0
+data/2019/z_E.csv,ITA_R,USD 100,81,0
+data/2019/z_E.csv,JOR_E,USD 100,81,0
+data/2019/z_E.csv,JOR_M,USD 100,81,0
+data/2019/z_E.csv,JOR_R,USD 100,81,0
+data/2019/z_E.csv,JPN_E,USD 100,81,0
+data/2019/z_E.csv,JPN_M,USD 100,81,0
+data/2019/z_E.csv,JPN_R,USD 100,81,0
+data/2019/z_E.csv,KAZ_E,USD 100,81,0
+data/2019/z_E.csv,KAZ_M,USD 100,81,0
+data/2019/z_E.csv,KAZ_R,USD 100,81,0
+data/2019/z_E.csv,KHM_E,USD 100,81,0
+data/2019/z_E.csv,KHM_M,USD 100,81,0
+data/2019/z_E.csv,KHM_R,USD 100,81,0
+data/2019/z_E.csv,KOR_E,USD 100,81,0
+data/2019/z_E.csv,KOR_M,USD 100,81,0
+data/2019/z_E.csv,KOR_R,USD 100,81,0
+data/2019/z_E.csv,LAO_E,USD 100,81,0
+data/2019/z_E.csv,LAO_M,USD 100,81,0
+data/2019/z_E.csv,LAO_R,USD 100,81,0
+data/2019/z_E.csv,LTU_E,USD 100,81,0
+data/2019/z_E.csv,LTU_M,USD 100,81,0
+data/2019/z_E.csv,LTU_R,USD 100,81,0
+data/2019/z_E.csv,LUX_E,USD 100,81,0
+data/2019/z_E.csv,LUX_M,USD 100,81,0
+data/2019/z_E.csv,LUX_R,USD 100,81,0
+data/2019/z_E.csv,LVA_E,USD 100,81,0
+data/2019/z_E.csv,LVA_M,USD 100,81,0
+data/2019/z_E.csv,LVA_R,USD 100,81,0
+data/2019/z_E.csv,MAR_E,USD 100,81,0
+data/2019/z_E.csv,MAR_M,USD 100,81,0
+data/2019/z_E.csv,MAR_R,USD 100,81,0
+data/2019/z_E.csv,MEX_E,USD 100,81,0
+data/2019/z_E.csv,MEX_M,USD 100,81,0
+data/2019/z_E.csv,MEX_R,USD 100,81,0
+data/2019/z_E.csv,MLT_E,USD 100,81,0
+data/2019/z_E.csv,MLT_M,USD 100,81,0
+data/2019/z_E.csv,MLT_R,USD 100,81,0
+data/2019/z_E.csv,MMR_E,USD 100,81,0
+data/2019/z_E.csv,MMR_M,USD 100,81,0
+data/2019/z_E.csv,MMR_R,USD 100,81,0
+data/2019/z_E.csv,MYS_E,USD 100,81,0
+data/2019/z_E.csv,MYS_M,USD 100,81,0
+data/2019/z_E.csv,MYS_R,USD 100,81,0
+data/2019/z_E.csv,NGA_E,USD 100,81,0
+data/2019/z_E.csv,NGA_M,USD 100,81,0
+data/2019/z_E.csv,NGA_R,USD 100,81,0
+data/2019/z_E.csv,NLD_E,USD 100,81,0
+data/2019/z_E.csv,NLD_M,USD 100,81,0
+data/2019/z_E.csv,NLD_R,USD 100,81,0
+data/2019/z_E.csv,NOR_E,USD 100,81,0
+data/2019/z_E.csv,NOR_M,USD 100,81,0
+data/2019/z_E.csv,NOR_R,USD 100,81,0
+data/2019/z_E.csv,NZL_E,USD 100,81,0
+data/2019/z_E.csv,NZL_M,USD 100,81,0
+data/2019/z_E.csv,NZL_R,USD 100,81,0
+data/2019/z_E.csv,PAK_E,USD 100,81,0
+data/2019/z_E.csv,PAK_M,USD 100,81,0
+data/2019/z_E.csv,PAK_R,USD 100,81,0
+data/2019/z_E.csv,PER_E,USD 100,81,0
+data/2019/z_E.csv,PER_M,USD 100,81,0
+data/2019/z_E.csv,PER_R,USD 100,81,0
+data/2019/z_E.csv,PHL_E,USD 100,81,0
+data/2019/z_E.csv,PHL_M,USD 100,81,0
+data/2019/z_E.csv,PHL_R,USD 100,81,0
+data/2019/z_E.csv,POL_E,USD 100,81,0
+data/2019/z_E.csv,POL_M,USD 100,81,0
+data/2019/z_E.csv,POL_R,USD 100,81,0
+data/2019/z_E.csv,PRT_E,USD 100,81,0
+data/2019/z_E.csv,PRT_M,USD 100,81,0
+data/2019/z_E.csv,PRT_R,USD 100,81,0
+data/2019/z_E.csv,ROU_E,USD 100,81,0
+data/2019/z_E.csv,ROU_M,USD 100,81,0
+data/2019/z_E.csv,ROU_R,USD 100,81,0
+data/2019/z_E.csv,RUS_E,USD 100,81,0
+data/2019/z_E.csv,RUS_M,USD 100,81,0
+data/2019/z_E.csv,RUS_R,USD 100,81,0
+data/2019/z_E.csv,SAU_E,USD 100,81,0
+data/2019/z_E.csv,SAU_M,USD 100,81,0
+data/2019/z_E.csv,SAU_R,USD 100,81,0
+data/2019/z_E.csv,SEN_E,USD 100,81,0
+data/2019/z_E.csv,SEN_M,USD 100,81,0
+data/2019/z_E.csv,SEN_R,USD 100,81,0
+data/2019/z_E.csv,SGP_E,USD 100,81,0
+data/2019/z_E.csv,SGP_M,USD 100,81,0
+data/2019/z_E.csv,SGP_R,USD 100,81,0
+data/2019/z_E.csv,STP_E,USD 100,81,0
+data/2019/z_E.csv,STP_M,USD 100,81,0
+data/2019/z_E.csv,STP_R,USD 100,81,0
+data/2019/z_E.csv,SVK_E,USD 100,81,0
+data/2019/z_E.csv,SVK_M,USD 100,81,0
+data/2019/z_E.csv,SVK_R,USD 100,81,0
+data/2019/z_E.csv,SVN_E,USD 100,81,0
+data/2019/z_E.csv,SVN_M,USD 100,81,0
+data/2019/z_E.csv,SVN_R,USD 100,81,0
+data/2019/z_E.csv,SWE_E,USD 100,81,0
+data/2019/z_E.csv,SWE_M,USD 100,81,0
+data/2019/z_E.csv,SWE_R,USD 100,81,0
+data/2019/z_E.csv,THA_E,USD 100,81,0
+data/2019/z_E.csv,THA_M,USD 100,81,0
+data/2019/z_E.csv,THA_R,USD 100,81,0
+data/2019/z_E.csv,TUN_E,USD 100,81,0
+data/2019/z_E.csv,TUN_M,USD 100,81,0
+data/2019/z_E.csv,TUN_R,USD 100,81,0
+data/2019/z_E.csv,TUR_E,USD 100,81,0
+data/2019/z_E.csv,TUR_M,USD 100,81,0
+data/2019/z_E.csv,TUR_R,USD 100,81,0
+data/2019/z_E.csv,TWN_E,USD 100,81,0
+data/2019/z_E.csv,TWN_M,USD 100,81,0
+data/2019/z_E.csv,TWN_R,USD 100,81,0
+data/2019/z_E.csv,UKR_E,USD 100,81,0
+data/2019/z_E.csv,UKR_M,USD 100,81,0
+data/2019/z_E.csv,UKR_R,USD 100,81,0
+data/2019/z_E.csv,USA_E,USD 100,81,0
+data/2019/z_E.csv,USA_M,USD 100,81,0
+data/2019/z_E.csv,USA_R,USD 100,81,0
+data/2019/z_E.csv,VNM_E,USD 100,81,0
+data/2019/z_E.csv,VNM_M,USD 100,81,0
+data/2019/z_E.csv,VNM_R,USD 100,81,0
+data/2019/z_E.csv,ZAF_E,USD 100,81,0
+data/2019/z_E.csv,ZAF_M,USD 100,81,0
+data/2019/z_E.csv,ZAF_R,USD 100,81,0
+data/2019/z_E.csv,ROW_E,USD 100,81,0
+data/2019/z_E.csv,ROW_M,USD 100,81,0
+data/2019/z_E.csv,ROW_R,USD 100,81,0
+data/2019/z_M.csv,supplier,label,81,0
+data/2019/z_M.csv,AGO_E,USD 100,81,0
+data/2019/z_M.csv,AGO_M,USD 100,81,0
+data/2019/z_M.csv,AGO_R,USD 100,81,0
+data/2019/z_M.csv,ARE_E,USD 100,81,0
+data/2019/z_M.csv,ARE_M,USD 100,81,0
+data/2019/z_M.csv,ARE_R,USD 100,81,0
+data/2019/z_M.csv,ARG_E,USD 100,81,0
+data/2019/z_M.csv,ARG_M,USD 100,81,0
+data/2019/z_M.csv,ARG_R,USD 100,81,0
+data/2019/z_M.csv,AUS_E,USD 100,81,0
+data/2019/z_M.csv,AUS_M,USD 100,81,0
+data/2019/z_M.csv,AUS_R,USD 100,81,0
+data/2019/z_M.csv,AUT_E,USD 100,81,0
+data/2019/z_M.csv,AUT_M,USD 100,81,0
+data/2019/z_M.csv,AUT_R,USD 100,81,0
+data/2019/z_M.csv,BEL_E,USD 100,81,0
+data/2019/z_M.csv,BEL_M,USD 100,81,0
+data/2019/z_M.csv,BEL_R,USD 100,81,0
+data/2019/z_M.csv,BGD_E,USD 100,81,0
+data/2019/z_M.csv,BGD_M,USD 100,81,0
+data/2019/z_M.csv,BGD_R,USD 100,81,0
+data/2019/z_M.csv,BGR_E,USD 100,81,0
+data/2019/z_M.csv,BGR_M,USD 100,81,0
+data/2019/z_M.csv,BGR_R,USD 100,81,0
+data/2019/z_M.csv,BLR_E,USD 100,81,0
+data/2019/z_M.csv,BLR_M,USD 100,81,0
+data/2019/z_M.csv,BLR_R,USD 100,81,0
+data/2019/z_M.csv,BRA_E,USD 100,81,0
+data/2019/z_M.csv,BRA_M,USD 100,81,0
+data/2019/z_M.csv,BRA_R,USD 100,81,0
+data/2019/z_M.csv,BRN_E,USD 100,81,0
+data/2019/z_M.csv,BRN_M,USD 100,81,0
+data/2019/z_M.csv,BRN_R,USD 100,81,0
+data/2019/z_M.csv,CAN_E,USD 100,81,0
+data/2019/z_M.csv,CAN_M,USD 100,81,0
+data/2019/z_M.csv,CAN_R,USD 100,81,0
+data/2019/z_M.csv,CHE_E,USD 100,81,0
+data/2019/z_M.csv,CHE_M,USD 100,81,0
+data/2019/z_M.csv,CHE_R,USD 100,81,0
+data/2019/z_M.csv,CHL_E,USD 100,81,0
+data/2019/z_M.csv,CHL_M,USD 100,81,0
+data/2019/z_M.csv,CHL_R,USD 100,81,0
+data/2019/z_M.csv,CHN_E,USD 100,81,0
+data/2019/z_M.csv,CHN_M,USD 100,81,0
+data/2019/z_M.csv,CHN_R,USD 100,81,0
+data/2019/z_M.csv,CIV_E,USD 100,81,0
+data/2019/z_M.csv,CIV_M,USD 100,81,0
+data/2019/z_M.csv,CIV_R,USD 100,81,0
+data/2019/z_M.csv,CMR_E,USD 100,81,0
+data/2019/z_M.csv,CMR_M,USD 100,81,0
+data/2019/z_M.csv,CMR_R,USD 100,81,0
+data/2019/z_M.csv,COD_E,USD 100,81,0
+data/2019/z_M.csv,COD_M,USD 100,81,0
+data/2019/z_M.csv,COD_R,USD 100,81,0
+data/2019/z_M.csv,COL_E,USD 100,81,0
+data/2019/z_M.csv,COL_M,USD 100,81,0
+data/2019/z_M.csv,COL_R,USD 100,81,0
+data/2019/z_M.csv,CRI_E,USD 100,81,0
+data/2019/z_M.csv,CRI_M,USD 100,81,0
+data/2019/z_M.csv,CRI_R,USD 100,81,0
+data/2019/z_M.csv,CYP_E,USD 100,81,0
+data/2019/z_M.csv,CYP_M,USD 100,81,0
+data/2019/z_M.csv,CYP_R,USD 100,81,0
+data/2019/z_M.csv,CZE_E,USD 100,81,0
+data/2019/z_M.csv,CZE_M,USD 100,81,0
+data/2019/z_M.csv,CZE_R,USD 100,81,0
+data/2019/z_M.csv,DEU_E,USD 100,81,0
+data/2019/z_M.csv,DEU_M,USD 100,81,0
+data/2019/z_M.csv,DEU_R,USD 100,81,0
+data/2019/z_M.csv,DNK_E,USD 100,81,0
+data/2019/z_M.csv,DNK_M,USD 100,81,0
+data/2019/z_M.csv,DNK_R,USD 100,81,0
+data/2019/z_M.csv,EGY_E,USD 100,81,0
+data/2019/z_M.csv,EGY_M,USD 100,81,0
+data/2019/z_M.csv,EGY_R,USD 100,81,0
+data/2019/z_M.csv,ESP_E,USD 100,81,0
+data/2019/z_M.csv,ESP_M,USD 100,81,0
+data/2019/z_M.csv,ESP_R,USD 100,81,0
+data/2019/z_M.csv,EST_E,USD 100,81,0
+data/2019/z_M.csv,EST_M,USD 100,81,0
+data/2019/z_M.csv,EST_R,USD 100,81,0
+data/2019/z_M.csv,FIN_E,USD 100,81,0
+data/2019/z_M.csv,FIN_M,USD 100,81,0
+data/2019/z_M.csv,FIN_R,USD 100,81,0
+data/2019/z_M.csv,FRA_E,USD 100,81,0
+data/2019/z_M.csv,FRA_M,USD 100,81,0
+data/2019/z_M.csv,FRA_R,USD 100,81,0
+data/2019/z_M.csv,GBR_E,USD 100,81,0
+data/2019/z_M.csv,GBR_M,USD 100,81,0
+data/2019/z_M.csv,GBR_R,USD 100,81,0
+data/2019/z_M.csv,GRC_E,USD 100,81,0
+data/2019/z_M.csv,GRC_M,USD 100,81,0
+data/2019/z_M.csv,GRC_R,USD 100,81,0
+data/2019/z_M.csv,HKG_E,USD 100,81,0
+data/2019/z_M.csv,HKG_M,USD 100,81,0
+data/2019/z_M.csv,HKG_R,USD 100,81,0
+data/2019/z_M.csv,HRV_E,USD 100,81,0
+data/2019/z_M.csv,HRV_M,USD 100,81,0
+data/2019/z_M.csv,HRV_R,USD 100,81,0
+data/2019/z_M.csv,HUN_E,USD 100,81,0
+data/2019/z_M.csv,HUN_M,USD 100,81,0
+data/2019/z_M.csv,HUN_R,USD 100,81,0
+data/2019/z_M.csv,IDN_E,USD 100,81,0
+data/2019/z_M.csv,IDN_M,USD 100,81,0
+data/2019/z_M.csv,IDN_R,USD 100,81,0
+data/2019/z_M.csv,IND_E,USD 100,81,0
+data/2019/z_M.csv,IND_M,USD 100,81,0
+data/2019/z_M.csv,IND_R,USD 100,81,0
+data/2019/z_M.csv,IRL_E,USD 100,81,0
+data/2019/z_M.csv,IRL_M,USD 100,81,0
+data/2019/z_M.csv,IRL_R,USD 100,81,0
+data/2019/z_M.csv,ISL_E,USD 100,81,0
+data/2019/z_M.csv,ISL_M,USD 100,81,0
+data/2019/z_M.csv,ISL_R,USD 100,81,0
+data/2019/z_M.csv,ISR_E,USD 100,81,0
+data/2019/z_M.csv,ISR_M,USD 100,81,0
+data/2019/z_M.csv,ISR_R,USD 100,81,0
+data/2019/z_M.csv,ITA_E,USD 100,81,0
+data/2019/z_M.csv,ITA_M,USD 100,81,0
+data/2019/z_M.csv,ITA_R,USD 100,81,0
+data/2019/z_M.csv,JOR_E,USD 100,81,0
+data/2019/z_M.csv,JOR_M,USD 100,81,0
+data/2019/z_M.csv,JOR_R,USD 100,81,0
+data/2019/z_M.csv,JPN_E,USD 100,81,0
+data/2019/z_M.csv,JPN_M,USD 100,81,0
+data/2019/z_M.csv,JPN_R,USD 100,81,0
+data/2019/z_M.csv,KAZ_E,USD 100,81,0
+data/2019/z_M.csv,KAZ_M,USD 100,81,0
+data/2019/z_M.csv,KAZ_R,USD 100,81,0
+data/2019/z_M.csv,KHM_E,USD 100,81,0
+data/2019/z_M.csv,KHM_M,USD 100,81,0
+data/2019/z_M.csv,KHM_R,USD 100,81,0
+data/2019/z_M.csv,KOR_E,USD 100,81,0
+data/2019/z_M.csv,KOR_M,USD 100,81,0
+data/2019/z_M.csv,KOR_R,USD 100,81,0
+data/2019/z_M.csv,LAO_E,USD 100,81,0
+data/2019/z_M.csv,LAO_M,USD 100,81,0
+data/2019/z_M.csv,LAO_R,USD 100,81,0
+data/2019/z_M.csv,LTU_E,USD 100,81,0
+data/2019/z_M.csv,LTU_M,USD 100,81,0
+data/2019/z_M.csv,LTU_R,USD 100,81,0
+data/2019/z_M.csv,LUX_E,USD 100,81,0
+data/2019/z_M.csv,LUX_M,USD 100,81,0
+data/2019/z_M.csv,LUX_R,USD 100,81,0
+data/2019/z_M.csv,LVA_E,USD 100,81,0
+data/2019/z_M.csv,LVA_M,USD 100,81,0
+data/2019/z_M.csv,LVA_R,USD 100,81,0
+data/2019/z_M.csv,MAR_E,USD 100,81,0
+data/2019/z_M.csv,MAR_M,USD 100,81,0
+data/2019/z_M.csv,MAR_R,USD 100,81,0
+data/2019/z_M.csv,MEX_E,USD 100,81,0
+data/2019/z_M.csv,MEX_M,USD 100,81,0
+data/2019/z_M.csv,MEX_R,USD 100,81,0
+data/2019/z_M.csv,MLT_E,USD 100,81,0
+data/2019/z_M.csv,MLT_M,USD 100,81,0
+data/2019/z_M.csv,MLT_R,USD 100,81,0
+data/2019/z_M.csv,MMR_E,USD 100,81,0
+data/2019/z_M.csv,MMR_M,USD 100,81,0
+data/2019/z_M.csv,MMR_R,USD 100,81,0
+data/2019/z_M.csv,MYS_E,USD 100,81,0
+data/2019/z_M.csv,MYS_M,USD 100,81,0
+data/2019/z_M.csv,MYS_R,USD 100,81,0
+data/2019/z_M.csv,NGA_E,USD 100,81,0
+data/2019/z_M.csv,NGA_M,USD 100,81,0
+data/2019/z_M.csv,NGA_R,USD 100,81,0
+data/2019/z_M.csv,NLD_E,USD 100,81,0
+data/2019/z_M.csv,NLD_M,USD 100,81,0
+data/2019/z_M.csv,NLD_R,USD 100,81,0
+data/2019/z_M.csv,NOR_E,USD 100,81,0
+data/2019/z_M.csv,NOR_M,USD 100,81,0
+data/2019/z_M.csv,NOR_R,USD 100,81,0
+data/2019/z_M.csv,NZL_E,USD 100,81,0
+data/2019/z_M.csv,NZL_M,USD 100,81,0
+data/2019/z_M.csv,NZL_R,USD 100,81,0
+data/2019/z_M.csv,PAK_E,USD 100,81,0
+data/2019/z_M.csv,PAK_M,USD 100,81,0
+data/2019/z_M.csv,PAK_R,USD 100,81,0
+data/2019/z_M.csv,PER_E,USD 100,81,0
+data/2019/z_M.csv,PER_M,USD 100,81,0
+data/2019/z_M.csv,PER_R,USD 100,81,0
+data/2019/z_M.csv,PHL_E,USD 100,81,0
+data/2019/z_M.csv,PHL_M,USD 100,81,0
+data/2019/z_M.csv,PHL_R,USD 100,81,0
+data/2019/z_M.csv,POL_E,USD 100,81,0
+data/2019/z_M.csv,POL_M,USD 100,81,0
+data/2019/z_M.csv,POL_R,USD 100,81,0
+data/2019/z_M.csv,PRT_E,USD 100,81,0
+data/2019/z_M.csv,PRT_M,USD 100,81,0
+data/2019/z_M.csv,PRT_R,USD 100,81,0
+data/2019/z_M.csv,ROU_E,USD 100,81,0
+data/2019/z_M.csv,ROU_M,USD 100,81,0
+data/2019/z_M.csv,ROU_R,USD 100,81,0
+data/2019/z_M.csv,RUS_E,USD 100,81,0
+data/2019/z_M.csv,RUS_M,USD 100,81,0
+data/2019/z_M.csv,RUS_R,USD 100,81,0
+data/2019/z_M.csv,SAU_E,USD 100,81,0
+data/2019/z_M.csv,SAU_M,USD 100,81,0
+data/2019/z_M.csv,SAU_R,USD 100,81,0
+data/2019/z_M.csv,SEN_E,USD 100,81,0
+data/2019/z_M.csv,SEN_M,USD 100,81,0
+data/2019/z_M.csv,SEN_R,USD 100,81,0
+data/2019/z_M.csv,SGP_E,USD 100,81,0
+data/2019/z_M.csv,SGP_M,USD 100,81,0
+data/2019/z_M.csv,SGP_R,USD 100,81,0
+data/2019/z_M.csv,STP_E,USD 100,81,0
+data/2019/z_M.csv,STP_M,USD 100,81,0
+data/2019/z_M.csv,STP_R,USD 100,81,0
+data/2019/z_M.csv,SVK_E,USD 100,81,0
+data/2019/z_M.csv,SVK_M,USD 100,81,0
+data/2019/z_M.csv,SVK_R,USD 100,81,0
+data/2019/z_M.csv,SVN_E,USD 100,81,0
+data/2019/z_M.csv,SVN_M,USD 100,81,0
+data/2019/z_M.csv,SVN_R,USD 100,81,0
+data/2019/z_M.csv,SWE_E,USD 100,81,0
+data/2019/z_M.csv,SWE_M,USD 100,81,0
+data/2019/z_M.csv,SWE_R,USD 100,81,0
+data/2019/z_M.csv,THA_E,USD 100,81,0
+data/2019/z_M.csv,THA_M,USD 100,81,0
+data/2019/z_M.csv,THA_R,USD 100,81,0
+data/2019/z_M.csv,TUN_E,USD 100,81,0
+data/2019/z_M.csv,TUN_M,USD 100,81,0
+data/2019/z_M.csv,TUN_R,USD 100,81,0
+data/2019/z_M.csv,TUR_E,USD 100,81,0
+data/2019/z_M.csv,TUR_M,USD 100,81,0
+data/2019/z_M.csv,TUR_R,USD 100,81,0
+data/2019/z_M.csv,TWN_E,USD 100,81,0
+data/2019/z_M.csv,TWN_M,USD 100,81,0
+data/2019/z_M.csv,TWN_R,USD 100,81,0
+data/2019/z_M.csv,UKR_E,USD 100,81,0
+data/2019/z_M.csv,UKR_M,USD 100,81,0
+data/2019/z_M.csv,UKR_R,USD 100,81,0
+data/2019/z_M.csv,USA_E,USD 100,81,0
+data/2019/z_M.csv,USA_M,USD 100,81,0
+data/2019/z_M.csv,USA_R,USD 100,81,0
+data/2019/z_M.csv,VNM_E,USD 100,81,0
+data/2019/z_M.csv,VNM_M,USD 100,81,0
+data/2019/z_M.csv,VNM_R,USD 100,81,0
+data/2019/z_M.csv,ZAF_E,USD 100,81,0
+data/2019/z_M.csv,ZAF_M,USD 100,81,0
+data/2019/z_M.csv,ZAF_R,USD 100,81,0
+data/2019/z_M.csv,ROW_E,USD 100,81,0
+data/2019/z_M.csv,ROW_M,USD 100,81,0
+data/2019/z_M.csv,ROW_R,USD 100,81,0
+data/2019/z_R.csv,supplier,label,81,0
+data/2019/z_R.csv,AGO_E,USD 100,81,0
+data/2019/z_R.csv,AGO_M,USD 100,81,0
+data/2019/z_R.csv,AGO_R,USD 100,81,0
+data/2019/z_R.csv,ARE_E,USD 100,81,0
+data/2019/z_R.csv,ARE_M,USD 100,81,0
+data/2019/z_R.csv,ARE_R,USD 100,81,0
+data/2019/z_R.csv,ARG_E,USD 100,81,0
+data/2019/z_R.csv,ARG_M,USD 100,81,0
+data/2019/z_R.csv,ARG_R,USD 100,81,0
+data/2019/z_R.csv,AUS_E,USD 100,81,0
+data/2019/z_R.csv,AUS_M,USD 100,81,0
+data/2019/z_R.csv,AUS_R,USD 100,81,0
+data/2019/z_R.csv,AUT_E,USD 100,81,0
+data/2019/z_R.csv,AUT_M,USD 100,81,0
+data/2019/z_R.csv,AUT_R,USD 100,81,0
+data/2019/z_R.csv,BEL_E,USD 100,81,0
+data/2019/z_R.csv,BEL_M,USD 100,81,0
+data/2019/z_R.csv,BEL_R,USD 100,81,0
+data/2019/z_R.csv,BGD_E,USD 100,81,0
+data/2019/z_R.csv,BGD_M,USD 100,81,0
+data/2019/z_R.csv,BGD_R,USD 100,81,0
+data/2019/z_R.csv,BGR_E,USD 100,81,0
+data/2019/z_R.csv,BGR_M,USD 100,81,0
+data/2019/z_R.csv,BGR_R,USD 100,81,0
+data/2019/z_R.csv,BLR_E,USD 100,81,0
+data/2019/z_R.csv,BLR_M,USD 100,81,0
+data/2019/z_R.csv,BLR_R,USD 100,81,0
+data/2019/z_R.csv,BRA_E,USD 100,81,0
+data/2019/z_R.csv,BRA_M,USD 100,81,0
+data/2019/z_R.csv,BRA_R,USD 100,81,0
+data/2019/z_R.csv,BRN_E,USD 100,81,0
+data/2019/z_R.csv,BRN_M,USD 100,81,0
+data/2019/z_R.csv,BRN_R,USD 100,81,0
+data/2019/z_R.csv,CAN_E,USD 100,81,0
+data/2019/z_R.csv,CAN_M,USD 100,81,0
+data/2019/z_R.csv,CAN_R,USD 100,81,0
+data/2019/z_R.csv,CHE_E,USD 100,81,0
+data/2019/z_R.csv,CHE_M,USD 100,81,0
+data/2019/z_R.csv,CHE_R,USD 100,81,0
+data/2019/z_R.csv,CHL_E,USD 100,81,0
+data/2019/z_R.csv,CHL_M,USD 100,81,0
+data/2019/z_R.csv,CHL_R,USD 100,81,0
+data/2019/z_R.csv,CHN_E,USD 100,81,0
+data/2019/z_R.csv,CHN_M,USD 100,81,0
+data/2019/z_R.csv,CHN_R,USD 100,81,0
+data/2019/z_R.csv,CIV_E,USD 100,81,0
+data/2019/z_R.csv,CIV_M,USD 100,81,0
+data/2019/z_R.csv,CIV_R,USD 100,81,0
+data/2019/z_R.csv,CMR_E,USD 100,81,0
+data/2019/z_R.csv,CMR_M,USD 100,81,0
+data/2019/z_R.csv,CMR_R,USD 100,81,0
+data/2019/z_R.csv,COD_E,USD 100,81,0
+data/2019/z_R.csv,COD_M,USD 100,81,0
+data/2019/z_R.csv,COD_R,USD 100,81,0
+data/2019/z_R.csv,COL_E,USD 100,81,0
+data/2019/z_R.csv,COL_M,USD 100,81,0
+data/2019/z_R.csv,COL_R,USD 100,81,0
+data/2019/z_R.csv,CRI_E,USD 100,81,0
+data/2019/z_R.csv,CRI_M,USD 100,81,0
+data/2019/z_R.csv,CRI_R,USD 100,81,0
+data/2019/z_R.csv,CYP_E,USD 100,81,0
+data/2019/z_R.csv,CYP_M,USD 100,81,0
+data/2019/z_R.csv,CYP_R,USD 100,81,0
+data/2019/z_R.csv,CZE_E,USD 100,81,0
+data/2019/z_R.csv,CZE_M,USD 100,81,0
+data/2019/z_R.csv,CZE_R,USD 100,81,0
+data/2019/z_R.csv,DEU_E,USD 100,81,0
+data/2019/z_R.csv,DEU_M,USD 100,81,0
+data/2019/z_R.csv,DEU_R,USD 100,81,0
+data/2019/z_R.csv,DNK_E,USD 100,81,0
+data/2019/z_R.csv,DNK_M,USD 100,81,0
+data/2019/z_R.csv,DNK_R,USD 100,81,0
+data/2019/z_R.csv,EGY_E,USD 100,81,0
+data/2019/z_R.csv,EGY_M,USD 100,81,0
+data/2019/z_R.csv,EGY_R,USD 100,81,0
+data/2019/z_R.csv,ESP_E,USD 100,81,0
+data/2019/z_R.csv,ESP_M,USD 100,81,0
+data/2019/z_R.csv,ESP_R,USD 100,81,0
+data/2019/z_R.csv,EST_E,USD 100,81,0
+data/2019/z_R.csv,EST_M,USD 100,81,0
+data/2019/z_R.csv,EST_R,USD 100,81,0
+data/2019/z_R.csv,FIN_E,USD 100,81,0
+data/2019/z_R.csv,FIN_M,USD 100,81,0
+data/2019/z_R.csv,FIN_R,USD 100,81,0
+data/2019/z_R.csv,FRA_E,USD 100,81,0
+data/2019/z_R.csv,FRA_M,USD 100,81,0
+data/2019/z_R.csv,FRA_R,USD 100,81,0
+data/2019/z_R.csv,GBR_E,USD 100,81,0
+data/2019/z_R.csv,GBR_M,USD 100,81,0
+data/2019/z_R.csv,GBR_R,USD 100,81,0
+data/2019/z_R.csv,GRC_E,USD 100,81,0
+data/2019/z_R.csv,GRC_M,USD 100,81,0
+data/2019/z_R.csv,GRC_R,USD 100,81,0
+data/2019/z_R.csv,HKG_E,USD 100,81,0
+data/2019/z_R.csv,HKG_M,USD 100,81,0
+data/2019/z_R.csv,HKG_R,USD 100,81,0
+data/2019/z_R.csv,HRV_E,USD 100,81,0
+data/2019/z_R.csv,HRV_M,USD 100,81,0
+data/2019/z_R.csv,HRV_R,USD 100,81,0
+data/2019/z_R.csv,HUN_E,USD 100,81,0
+data/2019/z_R.csv,HUN_M,USD 100,81,0
+data/2019/z_R.csv,HUN_R,USD 100,81,0
+data/2019/z_R.csv,IDN_E,USD 100,81,0
+data/2019/z_R.csv,IDN_M,USD 100,81,0
+data/2019/z_R.csv,IDN_R,USD 100,81,0
+data/2019/z_R.csv,IND_E,USD 100,81,0
+data/2019/z_R.csv,IND_M,USD 100,81,0
+data/2019/z_R.csv,IND_R,USD 100,81,0
+data/2019/z_R.csv,IRL_E,USD 100,81,0
+data/2019/z_R.csv,IRL_M,USD 100,81,0
+data/2019/z_R.csv,IRL_R,USD 100,81,0
+data/2019/z_R.csv,ISL_E,USD 100,81,0
+data/2019/z_R.csv,ISL_M,USD 100,81,0
+data/2019/z_R.csv,ISL_R,USD 100,81,0
+data/2019/z_R.csv,ISR_E,USD 100,81,0
+data/2019/z_R.csv,ISR_M,USD 100,81,0
+data/2019/z_R.csv,ISR_R,USD 100,81,0
+data/2019/z_R.csv,ITA_E,USD 100,81,0
+data/2019/z_R.csv,ITA_M,USD 100,81,0
+data/2019/z_R.csv,ITA_R,USD 100,81,0
+data/2019/z_R.csv,JOR_E,USD 100,81,0
+data/2019/z_R.csv,JOR_M,USD 100,81,0
+data/2019/z_R.csv,JOR_R,USD 100,81,0
+data/2019/z_R.csv,JPN_E,USD 100,81,0
+data/2019/z_R.csv,JPN_M,USD 100,81,0
+data/2019/z_R.csv,JPN_R,USD 100,81,0
+data/2019/z_R.csv,KAZ_E,USD 100,81,0
+data/2019/z_R.csv,KAZ_M,USD 100,81,0
+data/2019/z_R.csv,KAZ_R,USD 100,81,0
+data/2019/z_R.csv,KHM_E,USD 100,81,0
+data/2019/z_R.csv,KHM_M,USD 100,81,0
+data/2019/z_R.csv,KHM_R,USD 100,81,0
+data/2019/z_R.csv,KOR_E,USD 100,81,0
+data/2019/z_R.csv,KOR_M,USD 100,81,0
+data/2019/z_R.csv,KOR_R,USD 100,81,0
+data/2019/z_R.csv,LAO_E,USD 100,81,0
+data/2019/z_R.csv,LAO_M,USD 100,81,0
+data/2019/z_R.csv,LAO_R,USD 100,81,0
+data/2019/z_R.csv,LTU_E,USD 100,81,0
+data/2019/z_R.csv,LTU_M,USD 100,81,0
+data/2019/z_R.csv,LTU_R,USD 100,81,0
+data/2019/z_R.csv,LUX_E,USD 100,81,0
+data/2019/z_R.csv,LUX_M,USD 100,81,0
+data/2019/z_R.csv,LUX_R,USD 100,81,0
+data/2019/z_R.csv,LVA_E,USD 100,81,0
+data/2019/z_R.csv,LVA_M,USD 100,81,0
+data/2019/z_R.csv,LVA_R,USD 100,81,0
+data/2019/z_R.csv,MAR_E,USD 100,81,0
+data/2019/z_R.csv,MAR_M,USD 100,81,0
+data/2019/z_R.csv,MAR_R,USD 100,81,0
+data/2019/z_R.csv,MEX_E,USD 100,81,0
+data/2019/z_R.csv,MEX_M,USD 100,81,0
+data/2019/z_R.csv,MEX_R,USD 100,81,0
+data/2019/z_R.csv,MLT_E,USD 100,81,0
+data/2019/z_R.csv,MLT_M,USD 100,81,0
+data/2019/z_R.csv,MLT_R,USD 100,81,0
+data/2019/z_R.csv,MMR_E,USD 100,81,0
+data/2019/z_R.csv,MMR_M,USD 100,81,0
+data/2019/z_R.csv,MMR_R,USD 100,81,0
+data/2019/z_R.csv,MYS_E,USD 100,81,0
+data/2019/z_R.csv,MYS_M,USD 100,81,0
+data/2019/z_R.csv,MYS_R,USD 100,81,0
+data/2019/z_R.csv,NGA_E,USD 100,81,0
+data/2019/z_R.csv,NGA_M,USD 100,81,0
+data/2019/z_R.csv,NGA_R,USD 100,81,0
+data/2019/z_R.csv,NLD_E,USD 100,81,0
+data/2019/z_R.csv,NLD_M,USD 100,81,0
+data/2019/z_R.csv,NLD_R,USD 100,81,0
+data/2019/z_R.csv,NOR_E,USD 100,81,0
+data/2019/z_R.csv,NOR_M,USD 100,81,0
+data/2019/z_R.csv,NOR_R,USD 100,81,0
+data/2019/z_R.csv,NZL_E,USD 100,81,0
+data/2019/z_R.csv,NZL_M,USD 100,81,0
+data/2019/z_R.csv,NZL_R,USD 100,81,0
+data/2019/z_R.csv,PAK_E,USD 100,81,0
+data/2019/z_R.csv,PAK_M,USD 100,81,0
+data/2019/z_R.csv,PAK_R,USD 100,81,0
+data/2019/z_R.csv,PER_E,USD 100,81,0
+data/2019/z_R.csv,PER_M,USD 100,81,0
+data/2019/z_R.csv,PER_R,USD 100,81,0
+data/2019/z_R.csv,PHL_E,USD 100,81,0
+data/2019/z_R.csv,PHL_M,USD 100,81,0
+data/2019/z_R.csv,PHL_R,USD 100,81,0
+data/2019/z_R.csv,POL_E,USD 100,81,0
+data/2019/z_R.csv,POL_M,USD 100,81,0
+data/2019/z_R.csv,POL_R,USD 100,81,0
+data/2019/z_R.csv,PRT_E,USD 100,81,0
+data/2019/z_R.csv,PRT_M,USD 100,81,0
+data/2019/z_R.csv,PRT_R,USD 100,81,0
+data/2019/z_R.csv,ROU_E,USD 100,81,0
+data/2019/z_R.csv,ROU_M,USD 100,81,0
+data/2019/z_R.csv,ROU_R,USD 100,81,0
+data/2019/z_R.csv,RUS_E,USD 100,81,0
+data/2019/z_R.csv,RUS_M,USD 100,81,0
+data/2019/z_R.csv,RUS_R,USD 100,81,0
+data/2019/z_R.csv,SAU_E,USD 100,81,0
+data/2019/z_R.csv,SAU_M,USD 100,81,0
+data/2019/z_R.csv,SAU_R,USD 100,81,0
+data/2019/z_R.csv,SEN_E,USD 100,81,0
+data/2019/z_R.csv,SEN_M,USD 100,81,0
+data/2019/z_R.csv,SEN_R,USD 100,81,0
+data/2019/z_R.csv,SGP_E,USD 100,81,0
+data/2019/z_R.csv,SGP_M,USD 100,81,0
+data/2019/z_R.csv,SGP_R,USD 100,81,0
+data/2019/z_R.csv,STP_E,USD 100,81,0
+data/2019/z_R.csv,STP_M,USD 100,81,0
+data/2019/z_R.csv,STP_R,USD 100,81,0
+data/2019/z_R.csv,SVK_E,USD 100,81,0
+data/2019/z_R.csv,SVK_M,USD 100,81,0
+data/2019/z_R.csv,SVK_R,USD 100,81,0
+data/2019/z_R.csv,SVN_E,USD 100,81,0
+data/2019/z_R.csv,SVN_M,USD 100,81,0
+data/2019/z_R.csv,SVN_R,USD 100,81,0
+data/2019/z_R.csv,SWE_E,USD 100,81,0
+data/2019/z_R.csv,SWE_M,USD 100,81,0
+data/2019/z_R.csv,SWE_R,USD 100,81,0
+data/2019/z_R.csv,THA_E,USD 100,81,0
+data/2019/z_R.csv,THA_M,USD 100,81,0
+data/2019/z_R.csv,THA_R,USD 100,81,0
+data/2019/z_R.csv,TUN_E,USD 100,81,0
+data/2019/z_R.csv,TUN_M,USD 100,81,0
+data/2019/z_R.csv,TUN_R,USD 100,81,0
+data/2019/z_R.csv,TUR_E,USD 100,81,0
+data/2019/z_R.csv,TUR_M,USD 100,81,0
+data/2019/z_R.csv,TUR_R,USD 100,81,0
+data/2019/z_R.csv,TWN_E,USD 100,81,0
+data/2019/z_R.csv,TWN_M,USD 100,81,0
+data/2019/z_R.csv,TWN_R,USD 100,81,0
+data/2019/z_R.csv,UKR_E,USD 100,81,0
+data/2019/z_R.csv,UKR_M,USD 100,81,0
+data/2019/z_R.csv,UKR_R,USD 100,81,0
+data/2019/z_R.csv,USA_E,USD 100,81,0
+data/2019/z_R.csv,USA_M,USD 100,81,0
+data/2019/z_R.csv,USA_R,USD 100,81,0
+data/2019/z_R.csv,VNM_E,USD 100,81,0
+data/2019/z_R.csv,VNM_M,USD 100,81,0
+data/2019/z_R.csv,VNM_R,USD 100,81,0
+data/2019/z_R.csv,ZAF_E,USD 100,81,0
+data/2019/z_R.csv,ZAF_M,USD 100,81,0
+data/2019/z_R.csv,ZAF_R,USD 100,81,0
+data/2019/z_R.csv,ROW_E,USD 100,81,0
+data/2019/z_R.csv,ROW_M,USD 100,81,0
+data/2019/z_R.csv,ROW_R,USD 100,81,0
+data/2022/accounts.csv,node,label,243,0
+data/2022/accounts.csv,out,USD 100,243,0
+data/2022/accounts.csv,va,USD 100,243,0
+data/2022/accounts.csv,tls,USD 100,243,0
+data/2022/accounts.csv,sales_gap,USD 100,243,0
+data/2022/accounts.csv,cost_gap,USD 100,243,0
+data/2022/accounts.csv,pay_usd100k,USD 100000,243,3
+data/2022/accounts.csv,emp_100,100 persons,243,39
+data/2022/accounts.csv,HFCE,USD 100,243,0
+data/2022/accounts.csv,NPISH,USD 100,243,0
+data/2022/accounts.csv,GGFC,USD 100,243,0
+data/2022/accounts.csv,GFCF,USD 100,243,0
+data/2022/accounts.csv,INVNT,USD 100,243,0
+data/2022/accounts.csv,DPABR,USD 100,243,0
+data/2022/audit.csv,statistic,label,38,0
+data/2022/audit.csv,value,see statistic,38,0
+data/2022/concordance.csv,area,label,400,0
+data/2022/concordance.csv,industry,label,400,0
+data/2022/concordance.csv,icio_usd100,USD 100,400,0
+data/2022/concordance.csv,tiva_usd100,USD 100,400,0
+data/2022/concordance.csv,difference_usd100,USD 100,400,0
+data/2022/concordance.csv,allowance_usd100,USD 100,400,0
+data/2022/concordance.csv,compatible,indicator,400,0
+data/2022/concordance.csv,tax_usd100,USD 100,400,0
+data/2022/concordance.csv,tax_adjusted_gap_usd100,USD 100,400,0
+data/2022/concordance.csv,tax_allowance_usd100,USD 100,400,0
+data/2022/concordance.csv,tax_compatible,indicator,400,0
+data/2022/investment.csv,supplier,label,81,0
+data/2022/investment.csv,AGO,USD 100,81,0
+data/2022/investment.csv,ARE,USD 100,81,0
+data/2022/investment.csv,ARG,USD 100,81,0
+data/2022/investment.csv,AUS,USD 100,81,0
+data/2022/investment.csv,AUT,USD 100,81,0
+data/2022/investment.csv,BEL,USD 100,81,0
+data/2022/investment.csv,BGD,USD 100,81,0
+data/2022/investment.csv,BGR,USD 100,81,0
+data/2022/investment.csv,BLR,USD 100,81,0
+data/2022/investment.csv,BRA,USD 100,81,0
+data/2022/investment.csv,BRN,USD 100,81,0
+data/2022/investment.csv,CAN,USD 100,81,0
+data/2022/investment.csv,CHE,USD 100,81,0
+data/2022/investment.csv,CHL,USD 100,81,0
+data/2022/investment.csv,CHN,USD 100,81,0
+data/2022/investment.csv,CIV,USD 100,81,0
+data/2022/investment.csv,CMR,USD 100,81,0
+data/2022/investment.csv,COD,USD 100,81,0
+data/2022/investment.csv,COL,USD 100,81,0
+data/2022/investment.csv,CRI,USD 100,81,0
+data/2022/investment.csv,CYP,USD 100,81,0
+data/2022/investment.csv,CZE,USD 100,81,0
+data/2022/investment.csv,DEU,USD 100,81,0
+data/2022/investment.csv,DNK,USD 100,81,0
+data/2022/investment.csv,EGY,USD 100,81,0
+data/2022/investment.csv,ESP,USD 100,81,0
+data/2022/investment.csv,EST,USD 100,81,0
+data/2022/investment.csv,FIN,USD 100,81,0
+data/2022/investment.csv,FRA,USD 100,81,0
+data/2022/investment.csv,GBR,USD 100,81,0
+data/2022/investment.csv,GRC,USD 100,81,0
+data/2022/investment.csv,HKG,USD 100,81,0
+data/2022/investment.csv,HRV,USD 100,81,0
+data/2022/investment.csv,HUN,USD 100,81,0
+data/2022/investment.csv,IDN,USD 100,81,0
+data/2022/investment.csv,IND,USD 100,81,0
+data/2022/investment.csv,IRL,USD 100,81,0
+data/2022/investment.csv,ISL,USD 100,81,0
+data/2022/investment.csv,ISR,USD 100,81,0
+data/2022/investment.csv,ITA,USD 100,81,0
+data/2022/investment.csv,JOR,USD 100,81,0
+data/2022/investment.csv,JPN,USD 100,81,0
+data/2022/investment.csv,KAZ,USD 100,81,0
+data/2022/investment.csv,KHM,USD 100,81,0
+data/2022/investment.csv,KOR,USD 100,81,0
+data/2022/investment.csv,LAO,USD 100,81,0
+data/2022/investment.csv,LTU,USD 100,81,0
+data/2022/investment.csv,LUX,USD 100,81,0
+data/2022/investment.csv,LVA,USD 100,81,0
+data/2022/investment.csv,MAR,USD 100,81,0
+data/2022/investment.csv,MEX,USD 100,81,0
+data/2022/investment.csv,MLT,USD 100,81,0
+data/2022/investment.csv,MMR,USD 100,81,0
+data/2022/investment.csv,MYS,USD 100,81,0
+data/2022/investment.csv,NGA,USD 100,81,0
+data/2022/investment.csv,NLD,USD 100,81,0
+data/2022/investment.csv,NOR,USD 100,81,0
+data/2022/investment.csv,NZL,USD 100,81,0
+data/2022/investment.csv,PAK,USD 100,81,0
+data/2022/investment.csv,PER,USD 100,81,0
+data/2022/investment.csv,PHL,USD 100,81,0
+data/2022/investment.csv,POL,USD 100,81,0
+data/2022/investment.csv,PRT,USD 100,81,0
+data/2022/investment.csv,ROU,USD 100,81,0
+data/2022/investment.csv,RUS,USD 100,81,0
+data/2022/investment.csv,SAU,USD 100,81,0
+data/2022/investment.csv,SEN,USD 100,81,0
+data/2022/investment.csv,SGP,USD 100,81,0
+data/2022/investment.csv,STP,USD 100,81,0
+data/2022/investment.csv,SVK,USD 100,81,0
+data/2022/investment.csv,SVN,USD 100,81,0
+data/2022/investment.csv,SWE,USD 100,81,0
+data/2022/investment.csv,THA,USD 100,81,0
+data/2022/investment.csv,TUN,USD 100,81,0
+data/2022/investment.csv,TUR,USD 100,81,0
+data/2022/investment.csv,TWN,USD 100,81,0
+data/2022/investment.csv,UKR,USD 100,81,0
+data/2022/investment.csv,USA,USD 100,81,0
+data/2022/investment.csv,VNM,USD 100,81,0
+data/2022/investment.csv,ZAF,USD 100,81,0
+data/2022/investment.csv,ROW,USD 100,81,0
+data/2022/z_E.csv,supplier,label,81,0
+data/2022/z_E.csv,AGO_E,USD 100,81,0
+data/2022/z_E.csv,AGO_M,USD 100,81,0
+data/2022/z_E.csv,AGO_R,USD 100,81,0
+data/2022/z_E.csv,ARE_E,USD 100,81,0
+data/2022/z_E.csv,ARE_M,USD 100,81,0
+data/2022/z_E.csv,ARE_R,USD 100,81,0
+data/2022/z_E.csv,ARG_E,USD 100,81,0
+data/2022/z_E.csv,ARG_M,USD 100,81,0
+data/2022/z_E.csv,ARG_R,USD 100,81,0
+data/2022/z_E.csv,AUS_E,USD 100,81,0
+data/2022/z_E.csv,AUS_M,USD 100,81,0
+data/2022/z_E.csv,AUS_R,USD 100,81,0
+data/2022/z_E.csv,AUT_E,USD 100,81,0
+data/2022/z_E.csv,AUT_M,USD 100,81,0
+data/2022/z_E.csv,AUT_R,USD 100,81,0
+data/2022/z_E.csv,BEL_E,USD 100,81,0
+data/2022/z_E.csv,BEL_M,USD 100,81,0
+data/2022/z_E.csv,BEL_R,USD 100,81,0
+data/2022/z_E.csv,BGD_E,USD 100,81,0
+data/2022/z_E.csv,BGD_M,USD 100,81,0
+data/2022/z_E.csv,BGD_R,USD 100,81,0
+data/2022/z_E.csv,BGR_E,USD 100,81,0
+data/2022/z_E.csv,BGR_M,USD 100,81,0
+data/2022/z_E.csv,BGR_R,USD 100,81,0
+data/2022/z_E.csv,BLR_E,USD 100,81,0
+data/2022/z_E.csv,BLR_M,USD 100,81,0
+data/2022/z_E.csv,BLR_R,USD 100,81,0
+data/2022/z_E.csv,BRA_E,USD 100,81,0
+data/2022/z_E.csv,BRA_M,USD 100,81,0
+data/2022/z_E.csv,BRA_R,USD 100,81,0
+data/2022/z_E.csv,BRN_E,USD 100,81,0
+data/2022/z_E.csv,BRN_M,USD 100,81,0
+data/2022/z_E.csv,BRN_R,USD 100,81,0
+data/2022/z_E.csv,CAN_E,USD 100,81,0
+data/2022/z_E.csv,CAN_M,USD 100,81,0
+data/2022/z_E.csv,CAN_R,USD 100,81,0
+data/2022/z_E.csv,CHE_E,USD 100,81,0
+data/2022/z_E.csv,CHE_M,USD 100,81,0
+data/2022/z_E.csv,CHE_R,USD 100,81,0
+data/2022/z_E.csv,CHL_E,USD 100,81,0
+data/2022/z_E.csv,CHL_M,USD 100,81,0
+data/2022/z_E.csv,CHL_R,USD 100,81,0
+data/2022/z_E.csv,CHN_E,USD 100,81,0
+data/2022/z_E.csv,CHN_M,USD 100,81,0
+data/2022/z_E.csv,CHN_R,USD 100,81,0
+data/2022/z_E.csv,CIV_E,USD 100,81,0
+data/2022/z_E.csv,CIV_M,USD 100,81,0
+data/2022/z_E.csv,CIV_R,USD 100,81,0
+data/2022/z_E.csv,CMR_E,USD 100,81,0
+data/2022/z_E.csv,CMR_M,USD 100,81,0
+data/2022/z_E.csv,CMR_R,USD 100,81,0
+data/2022/z_E.csv,COD_E,USD 100,81,0
+data/2022/z_E.csv,COD_M,USD 100,81,0
+data/2022/z_E.csv,COD_R,USD 100,81,0
+data/2022/z_E.csv,COL_E,USD 100,81,0
+data/2022/z_E.csv,COL_M,USD 100,81,0
+data/2022/z_E.csv,COL_R,USD 100,81,0
+data/2022/z_E.csv,CRI_E,USD 100,81,0
+data/2022/z_E.csv,CRI_M,USD 100,81,0
+data/2022/z_E.csv,CRI_R,USD 100,81,0
+data/2022/z_E.csv,CYP_E,USD 100,81,0
+data/2022/z_E.csv,CYP_M,USD 100,81,0
+data/2022/z_E.csv,CYP_R,USD 100,81,0
+data/2022/z_E.csv,CZE_E,USD 100,81,0
+data/2022/z_E.csv,CZE_M,USD 100,81,0
+data/2022/z_E.csv,CZE_R,USD 100,81,0
+data/2022/z_E.csv,DEU_E,USD 100,81,0
+data/2022/z_E.csv,DEU_M,USD 100,81,0
+data/2022/z_E.csv,DEU_R,USD 100,81,0
+data/2022/z_E.csv,DNK_E,USD 100,81,0
+data/2022/z_E.csv,DNK_M,USD 100,81,0
+data/2022/z_E.csv,DNK_R,USD 100,81,0
+data/2022/z_E.csv,EGY_E,USD 100,81,0
+data/2022/z_E.csv,EGY_M,USD 100,81,0
+data/2022/z_E.csv,EGY_R,USD 100,81,0
+data/2022/z_E.csv,ESP_E,USD 100,81,0
+data/2022/z_E.csv,ESP_M,USD 100,81,0
+data/2022/z_E.csv,ESP_R,USD 100,81,0
+data/2022/z_E.csv,EST_E,USD 100,81,0
+data/2022/z_E.csv,EST_M,USD 100,81,0
+data/2022/z_E.csv,EST_R,USD 100,81,0
+data/2022/z_E.csv,FIN_E,USD 100,81,0
+data/2022/z_E.csv,FIN_M,USD 100,81,0
+data/2022/z_E.csv,FIN_R,USD 100,81,0
+data/2022/z_E.csv,FRA_E,USD 100,81,0
+data/2022/z_E.csv,FRA_M,USD 100,81,0
+data/2022/z_E.csv,FRA_R,USD 100,81,0
+data/2022/z_E.csv,GBR_E,USD 100,81,0
+data/2022/z_E.csv,GBR_M,USD 100,81,0
+data/2022/z_E.csv,GBR_R,USD 100,81,0
+data/2022/z_E.csv,GRC_E,USD 100,81,0
+data/2022/z_E.csv,GRC_M,USD 100,81,0
+data/2022/z_E.csv,GRC_R,USD 100,81,0
+data/2022/z_E.csv,HKG_E,USD 100,81,0
+data/2022/z_E.csv,HKG_M,USD 100,81,0
+data/2022/z_E.csv,HKG_R,USD 100,81,0
+data/2022/z_E.csv,HRV_E,USD 100,81,0
+data/2022/z_E.csv,HRV_M,USD 100,81,0
+data/2022/z_E.csv,HRV_R,USD 100,81,0
+data/2022/z_E.csv,HUN_E,USD 100,81,0
+data/2022/z_E.csv,HUN_M,USD 100,81,0
+data/2022/z_E.csv,HUN_R,USD 100,81,0
+data/2022/z_E.csv,IDN_E,USD 100,81,0
+data/2022/z_E.csv,IDN_M,USD 100,81,0
+data/2022/z_E.csv,IDN_R,USD 100,81,0
+data/2022/z_E.csv,IND_E,USD 100,81,0
+data/2022/z_E.csv,IND_M,USD 100,81,0
+data/2022/z_E.csv,IND_R,USD 100,81,0
+data/2022/z_E.csv,IRL_E,USD 100,81,0
+data/2022/z_E.csv,IRL_M,USD 100,81,0
+data/2022/z_E.csv,IRL_R,USD 100,81,0
+data/2022/z_E.csv,ISL_E,USD 100,81,0
+data/2022/z_E.csv,ISL_M,USD 100,81,0
+data/2022/z_E.csv,ISL_R,USD 100,81,0
+data/2022/z_E.csv,ISR_E,USD 100,81,0
+data/2022/z_E.csv,ISR_M,USD 100,81,0
+data/2022/z_E.csv,ISR_R,USD 100,81,0
+data/2022/z_E.csv,ITA_E,USD 100,81,0
+data/2022/z_E.csv,ITA_M,USD 100,81,0
+data/2022/z_E.csv,ITA_R,USD 100,81,0
+data/2022/z_E.csv,JOR_E,USD 100,81,0
+data/2022/z_E.csv,JOR_M,USD 100,81,0
+data/2022/z_E.csv,JOR_R,USD 100,81,0
+data/2022/z_E.csv,JPN_E,USD 100,81,0
+data/2022/z_E.csv,JPN_M,USD 100,81,0
+data/2022/z_E.csv,JPN_R,USD 100,81,0
+data/2022/z_E.csv,KAZ_E,USD 100,81,0
+data/2022/z_E.csv,KAZ_M,USD 100,81,0
+data/2022/z_E.csv,KAZ_R,USD 100,81,0
+data/2022/z_E.csv,KHM_E,USD 100,81,0
+data/2022/z_E.csv,KHM_M,USD 100,81,0
+data/2022/z_E.csv,KHM_R,USD 100,81,0
+data/2022/z_E.csv,KOR_E,USD 100,81,0
+data/2022/z_E.csv,KOR_M,USD 100,81,0
+data/2022/z_E.csv,KOR_R,USD 100,81,0
+data/2022/z_E.csv,LAO_E,USD 100,81,0
+data/2022/z_E.csv,LAO_M,USD 100,81,0
+data/2022/z_E.csv,LAO_R,USD 100,81,0
+data/2022/z_E.csv,LTU_E,USD 100,81,0
+data/2022/z_E.csv,LTU_M,USD 100,81,0
+data/2022/z_E.csv,LTU_R,USD 100,81,0
+data/2022/z_E.csv,LUX_E,USD 100,81,0
+data/2022/z_E.csv,LUX_M,USD 100,81,0
+data/2022/z_E.csv,LUX_R,USD 100,81,0
+data/2022/z_E.csv,LVA_E,USD 100,81,0
+data/2022/z_E.csv,LVA_M,USD 100,81,0
+data/2022/z_E.csv,LVA_R,USD 100,81,0
+data/2022/z_E.csv,MAR_E,USD 100,81,0
+data/2022/z_E.csv,MAR_M,USD 100,81,0
+data/2022/z_E.csv,MAR_R,USD 100,81,0
+data/2022/z_E.csv,MEX_E,USD 100,81,0
+data/2022/z_E.csv,MEX_M,USD 100,81,0
+data/2022/z_E.csv,MEX_R,USD 100,81,0
+data/2022/z_E.csv,MLT_E,USD 100,81,0
+data/2022/z_E.csv,MLT_M,USD 100,81,0
+data/2022/z_E.csv,MLT_R,USD 100,81,0
+data/2022/z_E.csv,MMR_E,USD 100,81,0
+data/2022/z_E.csv,MMR_M,USD 100,81,0
+data/2022/z_E.csv,MMR_R,USD 100,81,0
+data/2022/z_E.csv,MYS_E,USD 100,81,0
+data/2022/z_E.csv,MYS_M,USD 100,81,0
+data/2022/z_E.csv,MYS_R,USD 100,81,0
+data/2022/z_E.csv,NGA_E,USD 100,81,0
+data/2022/z_E.csv,NGA_M,USD 100,81,0
+data/2022/z_E.csv,NGA_R,USD 100,81,0
+data/2022/z_E.csv,NLD_E,USD 100,81,0
+data/2022/z_E.csv,NLD_M,USD 100,81,0
+data/2022/z_E.csv,NLD_R,USD 100,81,0
+data/2022/z_E.csv,NOR_E,USD 100,81,0
+data/2022/z_E.csv,NOR_M,USD 100,81,0
+data/2022/z_E.csv,NOR_R,USD 100,81,0
+data/2022/z_E.csv,NZL_E,USD 100,81,0
+data/2022/z_E.csv,NZL_M,USD 100,81,0
+data/2022/z_E.csv,NZL_R,USD 100,81,0
+data/2022/z_E.csv,PAK_E,USD 100,81,0
+data/2022/z_E.csv,PAK_M,USD 100,81,0
+data/2022/z_E.csv,PAK_R,USD 100,81,0
+data/2022/z_E.csv,PER_E,USD 100,81,0
+data/2022/z_E.csv,PER_M,USD 100,81,0
+data/2022/z_E.csv,PER_R,USD 100,81,0
+data/2022/z_E.csv,PHL_E,USD 100,81,0
+data/2022/z_E.csv,PHL_M,USD 100,81,0
+data/2022/z_E.csv,PHL_R,USD 100,81,0
+data/2022/z_E.csv,POL_E,USD 100,81,0
+data/2022/z_E.csv,POL_M,USD 100,81,0
+data/2022/z_E.csv,POL_R,USD 100,81,0
+data/2022/z_E.csv,PRT_E,USD 100,81,0
+data/2022/z_E.csv,PRT_M,USD 100,81,0
+data/2022/z_E.csv,PRT_R,USD 100,81,0
+data/2022/z_E.csv,ROU_E,USD 100,81,0
+data/2022/z_E.csv,ROU_M,USD 100,81,0
+data/2022/z_E.csv,ROU_R,USD 100,81,0
+data/2022/z_E.csv,RUS_E,USD 100,81,0
+data/2022/z_E.csv,RUS_M,USD 100,81,0
+data/2022/z_E.csv,RUS_R,USD 100,81,0
+data/2022/z_E.csv,SAU_E,USD 100,81,0
+data/2022/z_E.csv,SAU_M,USD 100,81,0
+data/2022/z_E.csv,SAU_R,USD 100,81,0
+data/2022/z_E.csv,SEN_E,USD 100,81,0
+data/2022/z_E.csv,SEN_M,USD 100,81,0
+data/2022/z_E.csv,SEN_R,USD 100,81,0
+data/2022/z_E.csv,SGP_E,USD 100,81,0
+data/2022/z_E.csv,SGP_M,USD 100,81,0
+data/2022/z_E.csv,SGP_R,USD 100,81,0
+data/2022/z_E.csv,STP_E,USD 100,81,0
+data/2022/z_E.csv,STP_M,USD 100,81,0
+data/2022/z_E.csv,STP_R,USD 100,81,0
+data/2022/z_E.csv,SVK_E,USD 100,81,0
+data/2022/z_E.csv,SVK_M,USD 100,81,0
+data/2022/z_E.csv,SVK_R,USD 100,81,0
+data/2022/z_E.csv,SVN_E,USD 100,81,0
+data/2022/z_E.csv,SVN_M,USD 100,81,0
+data/2022/z_E.csv,SVN_R,USD 100,81,0
+data/2022/z_E.csv,SWE_E,USD 100,81,0
+data/2022/z_E.csv,SWE_M,USD 100,81,0
+data/2022/z_E.csv,SWE_R,USD 100,81,0
+data/2022/z_E.csv,THA_E,USD 100,81,0
+data/2022/z_E.csv,THA_M,USD 100,81,0
+data/2022/z_E.csv,THA_R,USD 100,81,0
+data/2022/z_E.csv,TUN_E,USD 100,81,0
+data/2022/z_E.csv,TUN_M,USD 100,81,0
+data/2022/z_E.csv,TUN_R,USD 100,81,0
+data/2022/z_E.csv,TUR_E,USD 100,81,0
+data/2022/z_E.csv,TUR_M,USD 100,81,0
+data/2022/z_E.csv,TUR_R,USD 100,81,0
+data/2022/z_E.csv,TWN_E,USD 100,81,0
+data/2022/z_E.csv,TWN_M,USD 100,81,0
+data/2022/z_E.csv,TWN_R,USD 100,81,0
+data/2022/z_E.csv,UKR_E,USD 100,81,0
+data/2022/z_E.csv,UKR_M,USD 100,81,0
+data/2022/z_E.csv,UKR_R,USD 100,81,0
+data/2022/z_E.csv,USA_E,USD 100,81,0
+data/2022/z_E.csv,USA_M,USD 100,81,0
+data/2022/z_E.csv,USA_R,USD 100,81,0
+data/2022/z_E.csv,VNM_E,USD 100,81,0
+data/2022/z_E.csv,VNM_M,USD 100,81,0
+data/2022/z_E.csv,VNM_R,USD 100,81,0
+data/2022/z_E.csv,ZAF_E,USD 100,81,0
+data/2022/z_E.csv,ZAF_M,USD 100,81,0
+data/2022/z_E.csv,ZAF_R,USD 100,81,0
+data/2022/z_E.csv,ROW_E,USD 100,81,0
+data/2022/z_E.csv,ROW_M,USD 100,81,0
+data/2022/z_E.csv,ROW_R,USD 100,81,0
+data/2022/z_M.csv,supplier,label,81,0
+data/2022/z_M.csv,AGO_E,USD 100,81,0
+data/2022/z_M.csv,AGO_M,USD 100,81,0
+data/2022/z_M.csv,AGO_R,USD 100,81,0
+data/2022/z_M.csv,ARE_E,USD 100,81,0
+data/2022/z_M.csv,ARE_M,USD 100,81,0
+data/2022/z_M.csv,ARE_R,USD 100,81,0
+data/2022/z_M.csv,ARG_E,USD 100,81,0
+data/2022/z_M.csv,ARG_M,USD 100,81,0
+data/2022/z_M.csv,ARG_R,USD 100,81,0
+data/2022/z_M.csv,AUS_E,USD 100,81,0
+data/2022/z_M.csv,AUS_M,USD 100,81,0
+data/2022/z_M.csv,AUS_R,USD 100,81,0
+data/2022/z_M.csv,AUT_E,USD 100,81,0
+data/2022/z_M.csv,AUT_M,USD 100,81,0
+data/2022/z_M.csv,AUT_R,USD 100,81,0
+data/2022/z_M.csv,BEL_E,USD 100,81,0
+data/2022/z_M.csv,BEL_M,USD 100,81,0
+data/2022/z_M.csv,BEL_R,USD 100,81,0
+data/2022/z_M.csv,BGD_E,USD 100,81,0
+data/2022/z_M.csv,BGD_M,USD 100,81,0
+data/2022/z_M.csv,BGD_R,USD 100,81,0
+data/2022/z_M.csv,BGR_E,USD 100,81,0
+data/2022/z_M.csv,BGR_M,USD 100,81,0
+data/2022/z_M.csv,BGR_R,USD 100,81,0
+data/2022/z_M.csv,BLR_E,USD 100,81,0
+data/2022/z_M.csv,BLR_M,USD 100,81,0
+data/2022/z_M.csv,BLR_R,USD 100,81,0
+data/2022/z_M.csv,BRA_E,USD 100,81,0
+data/2022/z_M.csv,BRA_M,USD 100,81,0
+data/2022/z_M.csv,BRA_R,USD 100,81,0
+data/2022/z_M.csv,BRN_E,USD 100,81,0
+data/2022/z_M.csv,BRN_M,USD 100,81,0
+data/2022/z_M.csv,BRN_R,USD 100,81,0
+data/2022/z_M.csv,CAN_E,USD 100,81,0
+data/2022/z_M.csv,CAN_M,USD 100,81,0
+data/2022/z_M.csv,CAN_R,USD 100,81,0
+data/2022/z_M.csv,CHE_E,USD 100,81,0
+data/2022/z_M.csv,CHE_M,USD 100,81,0
+data/2022/z_M.csv,CHE_R,USD 100,81,0
+data/2022/z_M.csv,CHL_E,USD 100,81,0
+data/2022/z_M.csv,CHL_M,USD 100,81,0
+data/2022/z_M.csv,CHL_R,USD 100,81,0
+data/2022/z_M.csv,CHN_E,USD 100,81,0
+data/2022/z_M.csv,CHN_M,USD 100,81,0
+data/2022/z_M.csv,CHN_R,USD 100,81,0
+data/2022/z_M.csv,CIV_E,USD 100,81,0
+data/2022/z_M.csv,CIV_M,USD 100,81,0
+data/2022/z_M.csv,CIV_R,USD 100,81,0
+data/2022/z_M.csv,CMR_E,USD 100,81,0
+data/2022/z_M.csv,CMR_M,USD 100,81,0
+data/2022/z_M.csv,CMR_R,USD 100,81,0
+data/2022/z_M.csv,COD_E,USD 100,81,0
+data/2022/z_M.csv,COD_M,USD 100,81,0
+data/2022/z_M.csv,COD_R,USD 100,81,0
+data/2022/z_M.csv,COL_E,USD 100,81,0
+data/2022/z_M.csv,COL_M,USD 100,81,0
+data/2022/z_M.csv,COL_R,USD 100,81,0
+data/2022/z_M.csv,CRI_E,USD 100,81,0
+data/2022/z_M.csv,CRI_M,USD 100,81,0
+data/2022/z_M.csv,CRI_R,USD 100,81,0
+data/2022/z_M.csv,CYP_E,USD 100,81,0
+data/2022/z_M.csv,CYP_M,USD 100,81,0
+data/2022/z_M.csv,CYP_R,USD 100,81,0
+data/2022/z_M.csv,CZE_E,USD 100,81,0
+data/2022/z_M.csv,CZE_M,USD 100,81,0
+data/2022/z_M.csv,CZE_R,USD 100,81,0
+data/2022/z_M.csv,DEU_E,USD 100,81,0
+data/2022/z_M.csv,DEU_M,USD 100,81,0
+data/2022/z_M.csv,DEU_R,USD 100,81,0
+data/2022/z_M.csv,DNK_E,USD 100,81,0
+data/2022/z_M.csv,DNK_M,USD 100,81,0
+data/2022/z_M.csv,DNK_R,USD 100,81,0
+data/2022/z_M.csv,EGY_E,USD 100,81,0
+data/2022/z_M.csv,EGY_M,USD 100,81,0
+data/2022/z_M.csv,EGY_R,USD 100,81,0
+data/2022/z_M.csv,ESP_E,USD 100,81,0
+data/2022/z_M.csv,ESP_M,USD 100,81,0
+data/2022/z_M.csv,ESP_R,USD 100,81,0
+data/2022/z_M.csv,EST_E,USD 100,81,0
+data/2022/z_M.csv,EST_M,USD 100,81,0
+data/2022/z_M.csv,EST_R,USD 100,81,0
+data/2022/z_M.csv,FIN_E,USD 100,81,0
+data/2022/z_M.csv,FIN_M,USD 100,81,0
+data/2022/z_M.csv,FIN_R,USD 100,81,0
+data/2022/z_M.csv,FRA_E,USD 100,81,0
+data/2022/z_M.csv,FRA_M,USD 100,81,0
+data/2022/z_M.csv,FRA_R,USD 100,81,0
+data/2022/z_M.csv,GBR_E,USD 100,81,0
+data/2022/z_M.csv,GBR_M,USD 100,81,0
+data/2022/z_M.csv,GBR_R,USD 100,81,0
+data/2022/z_M.csv,GRC_E,USD 100,81,0
+data/2022/z_M.csv,GRC_M,USD 100,81,0
+data/2022/z_M.csv,GRC_R,USD 100,81,0
+data/2022/z_M.csv,HKG_E,USD 100,81,0
+data/2022/z_M.csv,HKG_M,USD 100,81,0
+data/2022/z_M.csv,HKG_R,USD 100,81,0
+data/2022/z_M.csv,HRV_E,USD 100,81,0
+data/2022/z_M.csv,HRV_M,USD 100,81,0
+data/2022/z_M.csv,HRV_R,USD 100,81,0
+data/2022/z_M.csv,HUN_E,USD 100,81,0
+data/2022/z_M.csv,HUN_M,USD 100,81,0
+data/2022/z_M.csv,HUN_R,USD 100,81,0
+data/2022/z_M.csv,IDN_E,USD 100,81,0
+data/2022/z_M.csv,IDN_M,USD 100,81,0
+data/2022/z_M.csv,IDN_R,USD 100,81,0
+data/2022/z_M.csv,IND_E,USD 100,81,0
+data/2022/z_M.csv,IND_M,USD 100,81,0
+data/2022/z_M.csv,IND_R,USD 100,81,0
+data/2022/z_M.csv,IRL_E,USD 100,81,0
+data/2022/z_M.csv,IRL_M,USD 100,81,0
+data/2022/z_M.csv,IRL_R,USD 100,81,0
+data/2022/z_M.csv,ISL_E,USD 100,81,0
+data/2022/z_M.csv,ISL_M,USD 100,81,0
+data/2022/z_M.csv,ISL_R,USD 100,81,0
+data/2022/z_M.csv,ISR_E,USD 100,81,0
+data/2022/z_M.csv,ISR_M,USD 100,81,0
+data/2022/z_M.csv,ISR_R,USD 100,81,0
+data/2022/z_M.csv,ITA_E,USD 100,81,0
+data/2022/z_M.csv,ITA_M,USD 100,81,0
+data/2022/z_M.csv,ITA_R,USD 100,81,0
+data/2022/z_M.csv,JOR_E,USD 100,81,0
+data/2022/z_M.csv,JOR_M,USD 100,81,0
+data/2022/z_M.csv,JOR_R,USD 100,81,0
+data/2022/z_M.csv,JPN_E,USD 100,81,0
+data/2022/z_M.csv,JPN_M,USD 100,81,0
+data/2022/z_M.csv,JPN_R,USD 100,81,0
+data/2022/z_M.csv,KAZ_E,USD 100,81,0
+data/2022/z_M.csv,KAZ_M,USD 100,81,0
+data/2022/z_M.csv,KAZ_R,USD 100,81,0
+data/2022/z_M.csv,KHM_E,USD 100,81,0
+data/2022/z_M.csv,KHM_M,USD 100,81,0
+data/2022/z_M.csv,KHM_R,USD 100,81,0
+data/2022/z_M.csv,KOR_E,USD 100,81,0
+data/2022/z_M.csv,KOR_M,USD 100,81,0
+data/2022/z_M.csv,KOR_R,USD 100,81,0
+data/2022/z_M.csv,LAO_E,USD 100,81,0
+data/2022/z_M.csv,LAO_M,USD 100,81,0
+data/2022/z_M.csv,LAO_R,USD 100,81,0
+data/2022/z_M.csv,LTU_E,USD 100,81,0
+data/2022/z_M.csv,LTU_M,USD 100,81,0
+data/2022/z_M.csv,LTU_R,USD 100,81,0
+data/2022/z_M.csv,LUX_E,USD 100,81,0
+data/2022/z_M.csv,LUX_M,USD 100,81,0
+data/2022/z_M.csv,LUX_R,USD 100,81,0
+data/2022/z_M.csv,LVA_E,USD 100,81,0
+data/2022/z_M.csv,LVA_M,USD 100,81,0
+data/2022/z_M.csv,LVA_R,USD 100,81,0
+data/2022/z_M.csv,MAR_E,USD 100,81,0
+data/2022/z_M.csv,MAR_M,USD 100,81,0
+data/2022/z_M.csv,MAR_R,USD 100,81,0
+data/2022/z_M.csv,MEX_E,USD 100,81,0
+data/2022/z_M.csv,MEX_M,USD 100,81,0
+data/2022/z_M.csv,MEX_R,USD 100,81,0
+data/2022/z_M.csv,MLT_E,USD 100,81,0
+data/2022/z_M.csv,MLT_M,USD 100,81,0
+data/2022/z_M.csv,MLT_R,USD 100,81,0
+data/2022/z_M.csv,MMR_E,USD 100,81,0
+data/2022/z_M.csv,MMR_M,USD 100,81,0
+data/2022/z_M.csv,MMR_R,USD 100,81,0
+data/2022/z_M.csv,MYS_E,USD 100,81,0
+data/2022/z_M.csv,MYS_M,USD 100,81,0
+data/2022/z_M.csv,MYS_R,USD 100,81,0
+data/2022/z_M.csv,NGA_E,USD 100,81,0
+data/2022/z_M.csv,NGA_M,USD 100,81,0
+data/2022/z_M.csv,NGA_R,USD 100,81,0
+data/2022/z_M.csv,NLD_E,USD 100,81,0
+data/2022/z_M.csv,NLD_M,USD 100,81,0
+data/2022/z_M.csv,NLD_R,USD 100,81,0
+data/2022/z_M.csv,NOR_E,USD 100,81,0
+data/2022/z_M.csv,NOR_M,USD 100,81,0
+data/2022/z_M.csv,NOR_R,USD 100,81,0
+data/2022/z_M.csv,NZL_E,USD 100,81,0
+data/2022/z_M.csv,NZL_M,USD 100,81,0
+data/2022/z_M.csv,NZL_R,USD 100,81,0
+data/2022/z_M.csv,PAK_E,USD 100,81,0
+data/2022/z_M.csv,PAK_M,USD 100,81,0
+data/2022/z_M.csv,PAK_R,USD 100,81,0
+data/2022/z_M.csv,PER_E,USD 100,81,0
+data/2022/z_M.csv,PER_M,USD 100,81,0
+data/2022/z_M.csv,PER_R,USD 100,81,0
+data/2022/z_M.csv,PHL_E,USD 100,81,0
+data/2022/z_M.csv,PHL_M,USD 100,81,0
+data/2022/z_M.csv,PHL_R,USD 100,81,0
+data/2022/z_M.csv,POL_E,USD 100,81,0
+data/2022/z_M.csv,POL_M,USD 100,81,0
+data/2022/z_M.csv,POL_R,USD 100,81,0
+data/2022/z_M.csv,PRT_E,USD 100,81,0
+data/2022/z_M.csv,PRT_M,USD 100,81,0
+data/2022/z_M.csv,PRT_R,USD 100,81,0
+data/2022/z_M.csv,ROU_E,USD 100,81,0
+data/2022/z_M.csv,ROU_M,USD 100,81,0
+data/2022/z_M.csv,ROU_R,USD 100,81,0
+data/2022/z_M.csv,RUS_E,USD 100,81,0
+data/2022/z_M.csv,RUS_M,USD 100,81,0
+data/2022/z_M.csv,RUS_R,USD 100,81,0
+data/2022/z_M.csv,SAU_E,USD 100,81,0
+data/2022/z_M.csv,SAU_M,USD 100,81,0
+data/2022/z_M.csv,SAU_R,USD 100,81,0
+data/2022/z_M.csv,SEN_E,USD 100,81,0
+data/2022/z_M.csv,SEN_M,USD 100,81,0
+data/2022/z_M.csv,SEN_R,USD 100,81,0
+data/2022/z_M.csv,SGP_E,USD 100,81,0
+data/2022/z_M.csv,SGP_M,USD 100,81,0
+data/2022/z_M.csv,SGP_R,USD 100,81,0
+data/2022/z_M.csv,STP_E,USD 100,81,0
+data/2022/z_M.csv,STP_M,USD 100,81,0
+data/2022/z_M.csv,STP_R,USD 100,81,0
+data/2022/z_M.csv,SVK_E,USD 100,81,0
+data/2022/z_M.csv,SVK_M,USD 100,81,0
+data/2022/z_M.csv,SVK_R,USD 100,81,0
+data/2022/z_M.csv,SVN_E,USD 100,81,0
+data/2022/z_M.csv,SVN_M,USD 100,81,0
+data/2022/z_M.csv,SVN_R,USD 100,81,0
+data/2022/z_M.csv,SWE_E,USD 100,81,0
+data/2022/z_M.csv,SWE_M,USD 100,81,0
+data/2022/z_M.csv,SWE_R,USD 100,81,0
+data/2022/z_M.csv,THA_E,USD 100,81,0
+data/2022/z_M.csv,THA_M,USD 100,81,0
+data/2022/z_M.csv,THA_R,USD 100,81,0
+data/2022/z_M.csv,TUN_E,USD 100,81,0
+data/2022/z_M.csv,TUN_M,USD 100,81,0
+data/2022/z_M.csv,TUN_R,USD 100,81,0
+data/2022/z_M.csv,TUR_E,USD 100,81,0
+data/2022/z_M.csv,TUR_M,USD 100,81,0
+data/2022/z_M.csv,TUR_R,USD 100,81,0
+data/2022/z_M.csv,TWN_E,USD 100,81,0
+data/2022/z_M.csv,TWN_M,USD 100,81,0
+data/2022/z_M.csv,TWN_R,USD 100,81,0
+data/2022/z_M.csv,UKR_E,USD 100,81,0
+data/2022/z_M.csv,UKR_M,USD 100,81,0
+data/2022/z_M.csv,UKR_R,USD 100,81,0
+data/2022/z_M.csv,USA_E,USD 100,81,0
+data/2022/z_M.csv,USA_M,USD 100,81,0
+data/2022/z_M.csv,USA_R,USD 100,81,0
+data/2022/z_M.csv,VNM_E,USD 100,81,0
+data/2022/z_M.csv,VNM_M,USD 100,81,0
+data/2022/z_M.csv,VNM_R,USD 100,81,0
+data/2022/z_M.csv,ZAF_E,USD 100,81,0
+data/2022/z_M.csv,ZAF_M,USD 100,81,0
+data/2022/z_M.csv,ZAF_R,USD 100,81,0
+data/2022/z_M.csv,ROW_E,USD 100,81,0
+data/2022/z_M.csv,ROW_M,USD 100,81,0
+data/2022/z_M.csv,ROW_R,USD 100,81,0
+data/2022/z_R.csv,supplier,label,81,0
+data/2022/z_R.csv,AGO_E,USD 100,81,0
+data/2022/z_R.csv,AGO_M,USD 100,81,0
+data/2022/z_R.csv,AGO_R,USD 100,81,0
+data/2022/z_R.csv,ARE_E,USD 100,81,0
+data/2022/z_R.csv,ARE_M,USD 100,81,0
+data/2022/z_R.csv,ARE_R,USD 100,81,0
+data/2022/z_R.csv,ARG_E,USD 100,81,0
+data/2022/z_R.csv,ARG_M,USD 100,81,0
+data/2022/z_R.csv,ARG_R,USD 100,81,0
+data/2022/z_R.csv,AUS_E,USD 100,81,0
+data/2022/z_R.csv,AUS_M,USD 100,81,0
+data/2022/z_R.csv,AUS_R,USD 100,81,0
+data/2022/z_R.csv,AUT_E,USD 100,81,0
+data/2022/z_R.csv,AUT_M,USD 100,81,0
+data/2022/z_R.csv,AUT_R,USD 100,81,0
+data/2022/z_R.csv,BEL_E,USD 100,81,0
+data/2022/z_R.csv,BEL_M,USD 100,81,0
+data/2022/z_R.csv,BEL_R,USD 100,81,0
+data/2022/z_R.csv,BGD_E,USD 100,81,0
+data/2022/z_R.csv,BGD_M,USD 100,81,0
+data/2022/z_R.csv,BGD_R,USD 100,81,0
+data/2022/z_R.csv,BGR_E,USD 100,81,0
+data/2022/z_R.csv,BGR_M,USD 100,81,0
+data/2022/z_R.csv,BGR_R,USD 100,81,0
+data/2022/z_R.csv,BLR_E,USD 100,81,0
+data/2022/z_R.csv,BLR_M,USD 100,81,0
+data/2022/z_R.csv,BLR_R,USD 100,81,0
+data/2022/z_R.csv,BRA_E,USD 100,81,0
+data/2022/z_R.csv,BRA_M,USD 100,81,0
+data/2022/z_R.csv,BRA_R,USD 100,81,0
+data/2022/z_R.csv,BRN_E,USD 100,81,0
+data/2022/z_R.csv,BRN_M,USD 100,81,0
+data/2022/z_R.csv,BRN_R,USD 100,81,0
+data/2022/z_R.csv,CAN_E,USD 100,81,0
+data/2022/z_R.csv,CAN_M,USD 100,81,0
+data/2022/z_R.csv,CAN_R,USD 100,81,0
+data/2022/z_R.csv,CHE_E,USD 100,81,0
+data/2022/z_R.csv,CHE_M,USD 100,81,0
+data/2022/z_R.csv,CHE_R,USD 100,81,0
+data/2022/z_R.csv,CHL_E,USD 100,81,0
+data/2022/z_R.csv,CHL_M,USD 100,81,0
+data/2022/z_R.csv,CHL_R,USD 100,81,0
+data/2022/z_R.csv,CHN_E,USD 100,81,0
+data/2022/z_R.csv,CHN_M,USD 100,81,0
+data/2022/z_R.csv,CHN_R,USD 100,81,0
+data/2022/z_R.csv,CIV_E,USD 100,81,0
+data/2022/z_R.csv,CIV_M,USD 100,81,0
+data/2022/z_R.csv,CIV_R,USD 100,81,0
+data/2022/z_R.csv,CMR_E,USD 100,81,0
+data/2022/z_R.csv,CMR_M,USD 100,81,0
+data/2022/z_R.csv,CMR_R,USD 100,81,0
+data/2022/z_R.csv,COD_E,USD 100,81,0
+data/2022/z_R.csv,COD_M,USD 100,81,0
+data/2022/z_R.csv,COD_R,USD 100,81,0
+data/2022/z_R.csv,COL_E,USD 100,81,0
+data/2022/z_R.csv,COL_M,USD 100,81,0
+data/2022/z_R.csv,COL_R,USD 100,81,0
+data/2022/z_R.csv,CRI_E,USD 100,81,0
+data/2022/z_R.csv,CRI_M,USD 100,81,0
+data/2022/z_R.csv,CRI_R,USD 100,81,0
+data/2022/z_R.csv,CYP_E,USD 100,81,0
+data/2022/z_R.csv,CYP_M,USD 100,81,0
+data/2022/z_R.csv,CYP_R,USD 100,81,0
+data/2022/z_R.csv,CZE_E,USD 100,81,0
+data/2022/z_R.csv,CZE_M,USD 100,81,0
+data/2022/z_R.csv,CZE_R,USD 100,81,0
+data/2022/z_R.csv,DEU_E,USD 100,81,0
+data/2022/z_R.csv,DEU_M,USD 100,81,0
+data/2022/z_R.csv,DEU_R,USD 100,81,0
+data/2022/z_R.csv,DNK_E,USD 100,81,0
+data/2022/z_R.csv,DNK_M,USD 100,81,0
+data/2022/z_R.csv,DNK_R,USD 100,81,0
+data/2022/z_R.csv,EGY_E,USD 100,81,0
+data/2022/z_R.csv,EGY_M,USD 100,81,0
+data/2022/z_R.csv,EGY_R,USD 100,81,0
+data/2022/z_R.csv,ESP_E,USD 100,81,0
+data/2022/z_R.csv,ESP_M,USD 100,81,0
+data/2022/z_R.csv,ESP_R,USD 100,81,0
+data/2022/z_R.csv,EST_E,USD 100,81,0
+data/2022/z_R.csv,EST_M,USD 100,81,0
+data/2022/z_R.csv,EST_R,USD 100,81,0
+data/2022/z_R.csv,FIN_E,USD 100,81,0
+data/2022/z_R.csv,FIN_M,USD 100,81,0
+data/2022/z_R.csv,FIN_R,USD 100,81,0
+data/2022/z_R.csv,FRA_E,USD 100,81,0
+data/2022/z_R.csv,FRA_M,USD 100,81,0
+data/2022/z_R.csv,FRA_R,USD 100,81,0
+data/2022/z_R.csv,GBR_E,USD 100,81,0
+data/2022/z_R.csv,GBR_M,USD 100,81,0
+data/2022/z_R.csv,GBR_R,USD 100,81,0
+data/2022/z_R.csv,GRC_E,USD 100,81,0
+data/2022/z_R.csv,GRC_M,USD 100,81,0
+data/2022/z_R.csv,GRC_R,USD 100,81,0
+data/2022/z_R.csv,HKG_E,USD 100,81,0
+data/2022/z_R.csv,HKG_M,USD 100,81,0
+data/2022/z_R.csv,HKG_R,USD 100,81,0
+data/2022/z_R.csv,HRV_E,USD 100,81,0
+data/2022/z_R.csv,HRV_M,USD 100,81,0
+data/2022/z_R.csv,HRV_R,USD 100,81,0
+data/2022/z_R.csv,HUN_E,USD 100,81,0
+data/2022/z_R.csv,HUN_M,USD 100,81,0
+data/2022/z_R.csv,HUN_R,USD 100,81,0
+data/2022/z_R.csv,IDN_E,USD 100,81,0
+data/2022/z_R.csv,IDN_M,USD 100,81,0
+data/2022/z_R.csv,IDN_R,USD 100,81,0
+data/2022/z_R.csv,IND_E,USD 100,81,0
+data/2022/z_R.csv,IND_M,USD 100,81,0
+data/2022/z_R.csv,IND_R,USD 100,81,0
+data/2022/z_R.csv,IRL_E,USD 100,81,0
+data/2022/z_R.csv,IRL_M,USD 100,81,0
+data/2022/z_R.csv,IRL_R,USD 100,81,0
+data/2022/z_R.csv,ISL_E,USD 100,81,0
+data/2022/z_R.csv,ISL_M,USD 100,81,0
+data/2022/z_R.csv,ISL_R,USD 100,81,0
+data/2022/z_R.csv,ISR_E,USD 100,81,0
+data/2022/z_R.csv,ISR_M,USD 100,81,0
+data/2022/z_R.csv,ISR_R,USD 100,81,0
+data/2022/z_R.csv,ITA_E,USD 100,81,0
+data/2022/z_R.csv,ITA_M,USD 100,81,0
+data/2022/z_R.csv,ITA_R,USD 100,81,0
+data/2022/z_R.csv,JOR_E,USD 100,81,0
+data/2022/z_R.csv,JOR_M,USD 100,81,0
+data/2022/z_R.csv,JOR_R,USD 100,81,0
+data/2022/z_R.csv,JPN_E,USD 100,81,0
+data/2022/z_R.csv,JPN_M,USD 100,81,0
+data/2022/z_R.csv,JPN_R,USD 100,81,0
+data/2022/z_R.csv,KAZ_E,USD 100,81,0
+data/2022/z_R.csv,KAZ_M,USD 100,81,0
+data/2022/z_R.csv,KAZ_R,USD 100,81,0
+data/2022/z_R.csv,KHM_E,USD 100,81,0
+data/2022/z_R.csv,KHM_M,USD 100,81,0
+data/2022/z_R.csv,KHM_R,USD 100,81,0
+data/2022/z_R.csv,KOR_E,USD 100,81,0
+data/2022/z_R.csv,KOR_M,USD 100,81,0
+data/2022/z_R.csv,KOR_R,USD 100,81,0
+data/2022/z_R.csv,LAO_E,USD 100,81,0
+data/2022/z_R.csv,LAO_M,USD 100,81,0
+data/2022/z_R.csv,LAO_R,USD 100,81,0
+data/2022/z_R.csv,LTU_E,USD 100,81,0
+data/2022/z_R.csv,LTU_M,USD 100,81,0
+data/2022/z_R.csv,LTU_R,USD 100,81,0
+data/2022/z_R.csv,LUX_E,USD 100,81,0
+data/2022/z_R.csv,LUX_M,USD 100,81,0
+data/2022/z_R.csv,LUX_R,USD 100,81,0
+data/2022/z_R.csv,LVA_E,USD 100,81,0
+data/2022/z_R.csv,LVA_M,USD 100,81,0
+data/2022/z_R.csv,LVA_R,USD 100,81,0
+data/2022/z_R.csv,MAR_E,USD 100,81,0
+data/2022/z_R.csv,MAR_M,USD 100,81,0
+data/2022/z_R.csv,MAR_R,USD 100,81,0
+data/2022/z_R.csv,MEX_E,USD 100,81,0
+data/2022/z_R.csv,MEX_M,USD 100,81,0
+data/2022/z_R.csv,MEX_R,USD 100,81,0
+data/2022/z_R.csv,MLT_E,USD 100,81,0
+data/2022/z_R.csv,MLT_M,USD 100,81,0
+data/2022/z_R.csv,MLT_R,USD 100,81,0
+data/2022/z_R.csv,MMR_E,USD 100,81,0
+data/2022/z_R.csv,MMR_M,USD 100,81,0
+data/2022/z_R.csv,MMR_R,USD 100,81,0
+data/2022/z_R.csv,MYS_E,USD 100,81,0
+data/2022/z_R.csv,MYS_M,USD 100,81,0
+data/2022/z_R.csv,MYS_R,USD 100,81,0
+data/2022/z_R.csv,NGA_E,USD 100,81,0
+data/2022/z_R.csv,NGA_M,USD 100,81,0
+data/2022/z_R.csv,NGA_R,USD 100,81,0
+data/2022/z_R.csv,NLD_E,USD 100,81,0
+data/2022/z_R.csv,NLD_M,USD 100,81,0
+data/2022/z_R.csv,NLD_R,USD 100,81,0
+data/2022/z_R.csv,NOR_E,USD 100,81,0
+data/2022/z_R.csv,NOR_M,USD 100,81,0
+data/2022/z_R.csv,NOR_R,USD 100,81,0
+data/2022/z_R.csv,NZL_E,USD 100,81,0
+data/2022/z_R.csv,NZL_M,USD 100,81,0
+data/2022/z_R.csv,NZL_R,USD 100,81,0
+data/2022/z_R.csv,PAK_E,USD 100,81,0
+data/2022/z_R.csv,PAK_M,USD 100,81,0
+data/2022/z_R.csv,PAK_R,USD 100,81,0
+data/2022/z_R.csv,PER_E,USD 100,81,0
+data/2022/z_R.csv,PER_M,USD 100,81,0
+data/2022/z_R.csv,PER_R,USD 100,81,0
+data/2022/z_R.csv,PHL_E,USD 100,81,0
+data/2022/z_R.csv,PHL_M,USD 100,81,0
+data/2022/z_R.csv,PHL_R,USD 100,81,0
+data/2022/z_R.csv,POL_E,USD 100,81,0
+data/2022/z_R.csv,POL_M,USD 100,81,0
+data/2022/z_R.csv,POL_R,USD 100,81,0
+data/2022/z_R.csv,PRT_E,USD 100,81,0
+data/2022/z_R.csv,PRT_M,USD 100,81,0
+data/2022/z_R.csv,PRT_R,USD 100,81,0
+data/2022/z_R.csv,ROU_E,USD 100,81,0
+data/2022/z_R.csv,ROU_M,USD 100,81,0
+data/2022/z_R.csv,ROU_R,USD 100,81,0
+data/2022/z_R.csv,RUS_E,USD 100,81,0
+data/2022/z_R.csv,RUS_M,USD 100,81,0
+data/2022/z_R.csv,RUS_R,USD 100,81,0
+data/2022/z_R.csv,SAU_E,USD 100,81,0
+data/2022/z_R.csv,SAU_M,USD 100,81,0
+data/2022/z_R.csv,SAU_R,USD 100,81,0
+data/2022/z_R.csv,SEN_E,USD 100,81,0
+data/2022/z_R.csv,SEN_M,USD 100,81,0
+data/2022/z_R.csv,SEN_R,USD 100,81,0
+data/2022/z_R.csv,SGP_E,USD 100,81,0
+data/2022/z_R.csv,SGP_M,USD 100,81,0
+data/2022/z_R.csv,SGP_R,USD 100,81,0
+data/2022/z_R.csv,STP_E,USD 100,81,0
+data/2022/z_R.csv,STP_M,USD 100,81,0
+data/2022/z_R.csv,STP_R,USD 100,81,0
+data/2022/z_R.csv,SVK_E,USD 100,81,0
+data/2022/z_R.csv,SVK_M,USD 100,81,0
+data/2022/z_R.csv,SVK_R,USD 100,81,0
+data/2022/z_R.csv,SVN_E,USD 100,81,0
+data/2022/z_R.csv,SVN_M,USD 100,81,0
+data/2022/z_R.csv,SVN_R,USD 100,81,0
+data/2022/z_R.csv,SWE_E,USD 100,81,0
+data/2022/z_R.csv,SWE_M,USD 100,81,0
+data/2022/z_R.csv,SWE_R,USD 100,81,0
+data/2022/z_R.csv,THA_E,USD 100,81,0
+data/2022/z_R.csv,THA_M,USD 100,81,0
+data/2022/z_R.csv,THA_R,USD 100,81,0
+data/2022/z_R.csv,TUN_E,USD 100,81,0
+data/2022/z_R.csv,TUN_M,USD 100,81,0
+data/2022/z_R.csv,TUN_R,USD 100,81,0
+data/2022/z_R.csv,TUR_E,USD 100,81,0
+data/2022/z_R.csv,TUR_M,USD 100,81,0
+data/2022/z_R.csv,TUR_R,USD 100,81,0
+data/2022/z_R.csv,TWN_E,USD 100,81,0
+data/2022/z_R.csv,TWN_M,USD 100,81,0
+data/2022/z_R.csv,TWN_R,USD 100,81,0
+data/2022/z_R.csv,UKR_E,USD 100,81,0
+data/2022/z_R.csv,UKR_M,USD 100,81,0
+data/2022/z_R.csv,UKR_R,USD 100,81,0
+data/2022/z_R.csv,USA_E,USD 100,81,0
+data/2022/z_R.csv,USA_M,USD 100,81,0
+data/2022/z_R.csv,USA_R,USD 100,81,0
+data/2022/z_R.csv,VNM_E,USD 100,81,0
+data/2022/z_R.csv,VNM_M,USD 100,81,0
+data/2022/z_R.csv,VNM_R,USD 100,81,0
+data/2022/z_R.csv,ZAF_E,USD 100,81,0
+data/2022/z_R.csv,ZAF_M,USD 100,81,0
+data/2022/z_R.csv,ZAF_R,USD 100,81,0
+data/2022/z_R.csv,ROW_E,USD 100,81,0
+data/2022/z_R.csv,ROW_M,USD 100,81,0
+data/2022/z_R.csv,ROW_R,USD 100,81,0
+detailed/2019_accounts.csv,node,label,4050,0
+detailed/2019_accounts.csv,out,USD 100,4050,0
+detailed/2019_accounts.csv,va,USD 100,4050,0
+detailed/2019_accounts.csv,tls,USD 100,4050,0
+detailed/2019_accounts.csv,cost_gap,USD 100,4050,0
+detailed/2019_bundles.csv,node,label,4050,0
+detailed/2019_bundles.csv,sales_to_US_E,USD 100,4050,0
+detailed/2019_bundles.csv,foreign,ratio,4050,0
+detailed/2019_bundles.csv,domestic,ratio,4050,0
+detailed/2019_bundles.csv,foreign_E,ratio,4050,0
+detailed/2019_bundles_run.csv,year,year,1,0
+detailed/2019_bundles_run.csv,steps,count,1,0
+detailed/2019_bundles_run.csv,residual_below_1e_14,indicator,1,0
+detailed/2019_goods.csv,node,label,1539,0
+detailed/2019_goods.csv,p,ratio,1539,0
+detailed/2019_goods.csv,x0,baseline USD million,1539,0
+detailed/2019_goods.csv,dx_0,baseline USD million,1539,0
+detailed/2019_goods.csv,dx_1,baseline USD million,1539,0
+detailed/2019_goods.csv,dx_2,baseline USD million,1539,0
+detailed/2019_goods.csv,dx_4,baseline USD million,1539,0
+detailed/2019_goods.csv,dx_8,baseline USD million,1539,0
+detailed/2019_goods.csv,dx_12,baseline USD million,1539,0
+detailed/2019_rest.csv,node,label,2511,0
+detailed/2019_rest.csv,p,ratio,2511,0
+detailed/2019_rest.csv,x0,baseline USD million,2511,0
+detailed/2019_rest.csv,dx_0,baseline USD million,2511,0
+detailed/2019_rest.csv,dx_1,baseline USD million,2511,0
+detailed/2019_rest.csv,dx_2,baseline USD million,2511,0
+detailed/2019_rest.csv,dx_4,baseline USD million,2511,0
+detailed/2019_rest.csv,dx_8,baseline USD million,2511,0
+detailed/2019_rest.csv,dx_12,baseline USD million,2511,0
+detailed/2019_run.csv,year,year,1,0
+detailed/2019_run.csv,first_column_norm,ratio,1,0
+detailed/2019_run.csv,power,count,1,0
+detailed/2019_run.csv,power_column_norm,ratio,1,0
+detailed/2019_run.csv,price_steps,count,1,0
+detailed/2019_run.csv,price_gap_below_1e_15,indicator,1,0
+detailed/2019_run.csv,quantity_steps,count,1,0
+detailed/2019_run.csv,quantity_gap_below_1e_14,indicator,1,0
+detailed/2019_run.csv,P_0,ratio,1,0
+detailed/2019_run.csv,P_1,ratio,1,0
+detailed/2019_run.csv,P_2,ratio,1,0
+detailed/2019_run.csv,P_4,ratio,1,0
+detailed/2019_run.csv,P_8,ratio,1,0
+detailed/2019_run.csv,P_12,ratio,1,0
+detailed/2019_satellite.csv,area,label,1377,0
+detailed/2019_satellite.csv,industry,label,1377,0
+detailed/2019_satellite.csv,pay_usd100k,USD 100000,1377,17
+detailed/2019_satellite.csv,emp_100,100 persons,1377,221
+detailed/2022_accounts.csv,node,label,4050,0
+detailed/2022_accounts.csv,out,USD 100,4050,0
+detailed/2022_accounts.csv,va,USD 100,4050,0
+detailed/2022_accounts.csv,tls,USD 100,4050,0
+detailed/2022_accounts.csv,cost_gap,USD 100,4050,0
+detailed/2022_bundles.csv,node,label,4050,0
+detailed/2022_bundles.csv,sales_to_US_E,USD 100,4050,0
+detailed/2022_bundles.csv,foreign,ratio,4050,0
+detailed/2022_bundles.csv,domestic,ratio,4050,0
+detailed/2022_bundles.csv,foreign_E,ratio,4050,0
+detailed/2022_bundles_run.csv,year,year,1,0
+detailed/2022_bundles_run.csv,steps,count,1,0
+detailed/2022_bundles_run.csv,residual_below_1e_14,indicator,1,0
+detailed/2022_goods.csv,node,label,1539,0
+detailed/2022_goods.csv,p,ratio,1539,0
+detailed/2022_goods.csv,x0,baseline USD million,1539,0
+detailed/2022_goods.csv,dx_0,baseline USD million,1539,0
+detailed/2022_goods.csv,dx_1,baseline USD million,1539,0
+detailed/2022_goods.csv,dx_2,baseline USD million,1539,0
+detailed/2022_goods.csv,dx_4,baseline USD million,1539,0
+detailed/2022_goods.csv,dx_8,baseline USD million,1539,0
+detailed/2022_goods.csv,dx_12,baseline USD million,1539,0
+detailed/2022_rest.csv,node,label,2511,0
+detailed/2022_rest.csv,p,ratio,2511,0
+detailed/2022_rest.csv,x0,baseline USD million,2511,0
+detailed/2022_rest.csv,dx_0,baseline USD million,2511,0
+detailed/2022_rest.csv,dx_1,baseline USD million,2511,0
+detailed/2022_rest.csv,dx_2,baseline USD million,2511,0
+detailed/2022_rest.csv,dx_4,baseline USD million,2511,0
+detailed/2022_rest.csv,dx_8,baseline USD million,2511,0
+detailed/2022_rest.csv,dx_12,baseline USD million,2511,0
+detailed/2022_run.csv,year,year,1,0
+detailed/2022_run.csv,first_column_norm,ratio,1,0
+detailed/2022_run.csv,power,count,1,0
+detailed/2022_run.csv,power_column_norm,ratio,1,0
+detailed/2022_run.csv,price_steps,count,1,0
+detailed/2022_run.csv,price_gap_below_1e_15,indicator,1,0
+detailed/2022_run.csv,quantity_steps,count,1,0
+detailed/2022_run.csv,quantity_gap_below_1e_14,indicator,1,0
+detailed/2022_run.csv,P_0,ratio,1,0
+detailed/2022_run.csv,P_1,ratio,1,0
+detailed/2022_run.csv,P_2,ratio,1,0
+detailed/2022_run.csv,P_4,ratio,1,0
+detailed/2022_run.csv,P_8,ratio,1,0
+detailed/2022_run.csv,P_12,ratio,1,0
+detailed/2022_satellite.csv,area,label,1377,0
+detailed/2022_satellite.csv,industry,label,1377,0
+detailed/2022_satellite.csv,pay_usd100k,USD 100000,1377,17
+detailed/2022_satellite.csv,emp_100,100 persons,1377,221
+detailed/raw_errors.csv,year,year,6,0
+detailed/raw_errors.csv,bundle,label,6,0
+detailed/raw_errors.csv,S,integer per methods.md,6,0
+detailed/raw_errors.csv,a1,integer per methods.md,6,0
+detailed/raw_errors.csv,a2,integer per methods.md,6,0
+detailed/raw_errors.csv,T,USD 100,6,0
+detailed/raw_errors.csv,R,integer per methods.md,6,0
+discovery.csv,date_utc,UTC date,45,0
+discovery.csv,request,text,45,0
+discovery.csv,status,text,45,0
+discovery.csv,matched,count or position,45,36
+discovery.csv,displayed,count or position,45,36
+discovery.csv,truncated,text,45,36
+discovery.csv,decision,text,45,0
+elasticities.csv,study,label,13,0
+elasticities.csv,period,label,13,0
+elasticities.csv,code,label,13,0
+elasticities.csv,upper,elasticity,13,0
+elasticities.csv,lower,elasticity,13,12
+hits.csv,query,text,497,0
+hits.csv,rank,count or position,497,0
+hits.csv,document_id,text,497,0
+hits.csv,fragment,text,497,312
+queries.csv,query,text,54,0
+queries.csv,date_utc,UTC date,54,0
+queries.csv,query_as_sent,text,54,0
+queries.csv,hits_seen,count or position,54,0
+queries.csv,token_budget,count or position,54,0
+results/allocation.csv,year,year,240,0
+results/allocation.csv,partition,label,240,0
+results/allocation.csv,metric,label,240,0
+results/allocation.csv,block,label,240,0
+results/allocation.csv,sigma,elasticity,240,0
+results/allocation.csv,initial,persons or USD million by metric,240,0
+results/allocation.csv,output_weighted,persons or USD million by metric,240,0
+results/allocation.csv,positive_VA_weighted,persons or USD million by metric,240,0
+results/allocation.csv,twofold_low,persons or USD million by metric,240,0
+results/allocation.csv,twofold_high,persons or USD million by metric,240,0
+results/allocation.csv,unrestricted_low,persons or USD million by metric,240,0
+results/allocation.csv,unrestricted_high,persons or USD million by metric,240,0
+results/allocation.csv,free_share_to_tie,ratio,240,158
+results/baseline.csv,year,year,440,0
+results/baseline.csv,case,label,440,0
+results/baseline.csv,block,label,440,0
+results/baseline.csv,b,share of initial budget,440,0
+results/baseline.csv,x,baseline USD million,440,0
+results/baseline.csv,pay,USD million,440,0
+results/baseline.csv,emp,persons,440,0
+results/baseline.csv,va,USD million,440,0
+results/baseline.csv,tax,USD million,440,0
+results/baseline.csv,residual,USD million,440,0
+results/baseline.csv,leak,USD million,440,0
+results/bill.csv,year,year,18,0
+results/bill.csv,bundle,label,18,0
+results/bill.csv,purchases_usd100,USD 100,18,0
+results/bill.csv,savings_usd100,USD 100,18,0
+results/bill.csv,a,ratio,18,0
+results/bill.csv,unit_ratio_all,ratio,18,0
+results/bill.csv,gamma_at_double,ratio,18,0
+results/bill.csv,max_gamma_within_double,ratio,18,0
+results/bundle_bounds.csv,year,year,12,0
+results/bundle_bounds.csv,bundle,label,12,0
+results/bundle_bounds.csv,partition,label,12,0
+results/bundle_bounds.csv,order_error_max,ratio,12,0
+results/bundle_bounds.csv,feedback_max,ratio,12,0
+results/bundle_bounds.csv,US_upper,persons per USD million,12,0
+results/bundle_bounds.csv,direct_low,persons per USD million,12,0
+results/bundle_bounds.csv,direct_high,persons per USD million,12,0
+results/bundle_bounds.csv,ex_MAR_lower,persons per USD million,12,0
+results/bundle_bounds.csv,sufficient_share_strictly_above,ratio,12,0
+results/bundle_bounds.csv,opposite_at_one,indicator,12,0
+results/capacity.csv,year,year,36,0
+results/capacity.csv,sigma,elasticity,36,0
+results/capacity.csv,capacity_ratio,ratio,36,0
+results/capacity.csv,tau_eff,ratio,36,0
+results/capacity.csv,unit_rent,ratio,36,0
+results/capacity.csv,rent,USD million,36,0
+results/capacity.csv,US_E_ratio,ratio,36,0
+results/capacity.csv,p_USA_E,ratio,36,0
+results/capacity.csv,P,ratio,36,0
+results/capacity.csv,pay_E,USD million,36,0
+results/capacity.csv,pay_USA,USD million,36,0
+results/capacity.csv,pay_covered,USD million,36,0
+results/capacity.csv,emp_E,persons,36,0
+results/capacity.csv,emp_USA,persons,36,0
+results/capacity.csv,emp_covered,persons,36,0
+results/capacity.csv,va_E,USD million,36,0
+results/capacity.csv,va_USA,USD million,36,0
+results/capacity.csv,va_covered,USD million,36,0
+results/certificate.csv,year,year,132,0
+results/certificate.csv,measure,label,132,0
+results/certificate.csv,block,label,132,0
+results/certificate.csv,base_lo,by measure per dictionary.md,132,0
+results/certificate.csv,base_hi,by measure per dictionary.md,132,0
+results/certificate.csv,F0_lo,by measure per dictionary.md,132,0
+results/certificate.csv,F0_hi,by measure per dictionary.md,132,0
+results/certificate.csv,F12_lo,by measure per dictionary.md,132,0
+results/certificate.csv,F12_hi,by measure per dictionary.md,132,0
+results/certificate.csv,dF_lo,measure per elasticity in F,132,0
+results/certificate.csv,dF_hi,measure per elasticity in F,132,0
+results/certificate.csv,crossing,label,132,0
+results/certificate.csv,sigma_lo_ticks,elasticity steps of 2^-23,132,24
+results/certificate.csv,sigma_hi_ticks,elasticity steps of 2^-23,132,24
+results/certificate.csv,left_F_lo,by measure per dictionary.md,132,24
+results/certificate.csv,left_F_hi,by measure per dictionary.md,132,24
+results/certificate.csv,right_F_lo,by measure per dictionary.md,132,24
+results/certificate.csv,right_F_hi,by measure per dictionary.md,132,24
+results/channels.csv,year,year,240,0
+results/channels.csv,sigma,elasticity,240,0
+results/channels.csv,metric,label,240,0
+results/channels.csv,block,label,240,0
+results/channels.csv,intensity,persons or USD million by metric,240,0
+results/channels.csv,scale,persons or USD million by metric,240,0
+results/channels.csv,switch,persons or USD million by metric,240,0
+results/channels.csv,change,persons or USD million by metric,240,0
+results/channels.csv,US_E_final_only,persons or USD million by metric,240,0
+results/channels.csv,remaining,persons or USD million by metric,240,0
+results/checks.csv,year,year,8,0
+results/checks.csv,method,label,8,0
+results/checks.csv,max_column_sum,ratio,8,0
+results/checks.csv,max_abs_residual_rate,ratio,8,0
+results/checks.csv,max_price_1,ratio,8,0
+results/checks.csv,max_closure_below_1e_10,indicator,8,0
+results/checks.csv,integer_radius,integer per methods.md,8,6
+results/checks.csv,scale,integer per methods.md,8,6
+results/checks.csv,ticks_per_unit,integer per methods.md,8,6
+results/claims.csv,year,year,324,0
+results/claims.csv,sigma,elasticity,324,0
+results/claims.csv,mobile,ratio,324,0
+results/claims.csv,foreign_share_US,ratio,324,0
+results/claims.csv,US_share_abroad,ratio,324,0
+results/claims.csv,dVA_US,USD million,324,0
+results/claims.csv,dB_US,USD million,324,0
+results/claims.csv,dB_foreign_low,USD million,324,0
+results/claims.csv,dB_foreign_high,USD million,324,0
+results/claims.csv,claim_US_low,USD million,324,0
+results/claims.csv,claim_US_high,USD million,324,0
+results/claims.csv,claim_foreign_low,USD million,324,0
+results/claims.csv,claim_foreign_high,USD million,324,0
+results/composition.csv,year,year,592,0
+results/composition.csv,metric,label,592,0
+results/composition.csv,node,label,592,0
+results/composition.csv,group_total,USD 100000 or 100 persons,592,0
+results/composition.csv,detail_sum,USD 100000 or 100 persons,592,0
+results/composition.csv,gap,USD 100000 or 100 persons,592,0
+results/composition.csv,factor,ratio,592,0
+results/concentration.csv,year,year,792,0
+results/concentration.csv,bundle,label,792,0
+results/concentration.csv,partition,label,792,0
+results/concentration.csv,reporter,label,792,0
+results/concentration.csv,contribution_low,persons per USD million,792,0
+results/concentration.csv,without_low,persons per USD million,792,0
+results/concentration.csv,share_required_above_if_binding,ratio,792,0
+results/concentration.csv,guarantee_without,indicator,792,0
+results/contracts.csv,year,year,96,0
+results/contracts.csv,sigma,elasticity,96,0
+results/contracts.csv,metric,label,96,0
+results/contracts.csv,block,label,96,0
+results/contracts.csv,open,persons or USD million by metric,96,0
+results/contracts.csv,fixed_mix,persons or USD million by metric,96,0
+results/contracts.csv,half,persons or USD million by metric,96,0
+results/contracts.csv,fixed_share_to_tie,ratio,96,53
+results/delete.csv,year,year,960,0
+results/delete.csv,sigma,elasticity,960,0
+results/delete.csv,deleted,label,960,0
+results/delete.csv,pay_others,USD million,960,12
+results/delete.csv,emp_others,persons,960,156
+results/detail.csv,year,year,12,0
+results/detail.csv,sigma,elasticity,12,0
+results/detail.csv,P,ratio,12,0
+results/detail.csv,p_USA_E,ratio,12,0
+results/detail.csv,q_USA_E,baseline USD million,12,0
+results/detail.csv,x0_USA_E,baseline USD million,12,0
+results/detail.csv,dx_USA_E,baseline USD million,12,0
+results/detail.csv,va_USA,USD million,12,0
+results/detail.csv,va_covered,USD million,12,0
+results/detail.csv,tax,USD million,12,0
+results/detail.csv,residual,USD million,12,0
+results/industries.csv,year,year,192,0
+results/industries.csv,sigma,elasticity,192,0
+results/industries.csv,region,label,192,0
+results/industries.csv,sector,label,192,0
+results/industries.csv,dx,baseline USD million,192,0
+results/industries.csv,pay,USD million,192,0
+results/industries.csv,emp,persons,192,0
+results/inputs.csv,year,year,180,0
+results/inputs.csv,bundle,label,180,0
+results/inputs.csv,sigma,elasticity,180,0
+results/inputs.csv,tau,ratio,180,0
+results/inputs.csv,rho,ratio,180,0
+results/inputs.csv,mu,ratio,180,0
+results/inputs.csv,denominator,ratio,180,0
+results/inputs.csv,p_USA_E,ratio,180,0
+results/inputs.csv,P,ratio,180,0
+results/inputs.csv,foreign_share,ratio,180,0
+results/inputs.csv,extra_unit_bill,ratio,180,0
+results/inputs.csv,additional_input_bill,USD million,180,0
+results/inputs.csv,ret_x_USA_E,baseline USD million,180,0
+results/inputs.csv,inp_x_USA_E,baseline USD million,180,0
+results/inputs.csv,ret_pay_USA,USD million,180,0
+results/inputs.csv,inp_pay_USA,USD million,180,0
+results/inputs.csv,ret_emp_USA,persons,180,0
+results/inputs.csv,inp_emp_USA,persons,180,0
+results/inputs.csv,ret_va_USA,USD million,180,0
+results/inputs.csv,inp_va_USA,USD million,180,0
+results/inputs.csv,ret_pay_covered,USD million,180,0
+results/inputs.csv,inp_pay_covered,USD million,180,0
+results/inputs.csv,ret_emp_covered,persons,180,0
+results/inputs.csv,inp_emp_covered,persons,180,0
+results/inputs.csv,ret_va_covered,USD million,180,0
+results/inputs.csv,inp_va_covered,USD million,180,0
+results/inputs.csv,ret_emp_ex_MAR,persons,180,0
+results/inputs.csv,ret_omitted_pos,baseline USD million,180,0
+results/inputs.csv,ret_omitted_neg,baseline USD million,180,0
+results/inputs.csv,inp_emp_ex_MAR,persons,180,0
+results/inputs.csv,inp_omitted_pos,baseline USD million,180,0
+results/inputs.csv,inp_omitted_neg,baseline USD million,180,0
+results/joint.csv,year,year,108,0
+results/joint.csv,metric,label,108,0
+results/joint.csv,block,label,108,0
+results/joint.csv,sigma,elasticity,108,0
+results/joint.csv,rule,label,108,0
+results/joint.csv,active_unknown,count,108,0
+results/joint.csv,n_pos,count,108,0
+results/joint.csv,n_neg,count,108,0
+results/joint.csv,sum_pos,baseline USD million or potential USD million pay,108,0
+results/joint.csv,sum_neg,baseline USD million or potential USD million pay,108,0
+results/joint.csv,low,persons or USD million by metric,108,0
+results/joint.csv,high,persons or USD million by metric,108,0
+results/joint.csv,cap_to_tie,persons per baseline USD million or fraction of VA,108,24
+results/joint.csv,test_cap,persons per baseline USD million or fraction of VA,108,0
+results/joint.csv,joint_low,persons or USD million by metric,108,0
+results/joint.csv,joint_high,persons or USD million by metric,108,0
+results/mix.csv,year,year,4,0
+results/mix.csv,partition,label,4,0
+results/mix.csv,old_foreign,ratio,4,0
+results/mix.csv,old_US_upper,persons per USD million,4,0
+results/mix.csv,old_67_lower,persons per USD million,4,0
+results/mix.csv,old_pass_any_share,indicator,4,0
+results/mix.csv,least_foreign_among_extra_inf,ratio,4,0
+results/mix.csv,foreign_only_cap_upper,ratio,4,0
+results/mix.csv,best_cap_lower,ratio,4,0
+results/mix.csv,best_cap_upper,ratio,4,0
+results/mix.csv,strict_below_double,indicator,4,0
+results/mix.csv,cuts,count,4,0
+results/mix.csv,example_cap,ratio,4,0
+results/mix.csv,example_F,ratio,4,0
+results/mix.csv,example_D,ratio,4,0
+results/mix.csv,cap_90_05,ratio,4,0
+results/mix.csv,US_upper_90_05,persons per USD million,4,0
+results/mix.csv,lower_67_90_05,persons per USD million,4,0
+results/mix.csv,opposite_90_05,indicator,4,0
+results/nested.csv,year,year,310,0
+results/nested.csv,source,label,310,0
+results/nested.csv,period,label,310,60
+results/nested.csv,code,label,310,0
+results/nested.csv,upper,elasticity,310,0
+results/nested.csv,lower,elasticity,310,0
+results/nested.csv,metric,label,310,0
+results/nested.csv,block,label,310,0
+results/nested.csv,P,ratio,310,0
+results/nested.csv,P_foreign,ratio,310,0
+results/nested.csv,domestic_share,ratio,310,0
+results/nested.csv,initial,persons or USD million by metric,310,0
+results/nested.csv,home_per_dollar,persons or USD million per million by metric,310,0
+results/nested.csv,foreign_per_dollar,persons or USD million per million by metric,310,0
+results/nested.csv,change,persons or USD million by metric,310,0
+results/nested.csv,share_to_tie,ratio,310,62
+results/nested.csv,upper_to_tie,elasticity,310,62
+results/nested.csv,foreign_min_change,persons or USD million by metric,310,0
+results/nested.csv,foreign_max_change,persons or USD million by metric,310,0
+results/nested.csv,fraction_imports_to_tie,ratio,310,18
+results/nested.csv,destination,label,310,18
+results/nested.csv,twofold_low,persons or USD million by metric,310,0
+results/nested.csv,twofold_high,persons or USD million by metric,310,0
+results/nodes_2019.csv,year,year,1458,0
+results/nodes_2019.csv,sigma,elasticity,1458,0
+results/nodes_2019.csv,node,label,1458,0
+results/nodes_2019.csv,p,ratio,1458,0
+results/nodes_2019.csv,b,share of initial budget,1458,0
+results/nodes_2019.csv,q,baseline USD million,1458,0
+results/nodes_2019.csv,x0,baseline USD million,1458,0
+results/nodes_2019.csv,dX,baseline USD million,1458,0
+results/nodes_2019.csv,pay0,USD million,1458,18
+results/nodes_2019.csv,pay,USD million,1458,18
+results/nodes_2019.csv,emp0,persons,1458,234
+results/nodes_2019.csv,emp,persons,1458,234
+results/nodes_2019.csv,va0,USD million,1458,0
+results/nodes_2019.csv,va,USD million,1458,0
+results/nodes_2022.csv,year,year,1458,0
+results/nodes_2022.csv,sigma,elasticity,1458,0
+results/nodes_2022.csv,node,label,1458,0
+results/nodes_2022.csv,p,ratio,1458,0
+results/nodes_2022.csv,b,share of initial budget,1458,0
+results/nodes_2022.csv,q,baseline USD million,1458,0
+results/nodes_2022.csv,x0,baseline USD million,1458,0
+results/nodes_2022.csv,dX,baseline USD million,1458,0
+results/nodes_2022.csv,pay0,USD million,1458,18
+results/nodes_2022.csv,pay,USD million,1458,18
+results/nodes_2022.csv,emp0,persons,1458,234
+results/nodes_2022.csv,emp,persons,1458,234
+results/nodes_2022.csv,va0,USD million,1458,0
+results/nodes_2022.csv,va,USD million,1458,0
+results/omissions.csv,year,year,24,0
+results/omissions.csv,sigma,elasticity,24,0
+results/omissions.csv,reporters,count,24,0
+results/omissions.csv,emp,persons,24,0
+results/omissions.csv,missing_nodes,count,24,0
+results/omissions.csv,n_pos,count,24,0
+results/omissions.csv,n_neg,count,24,0
+results/omissions.csv,sum_pos,baseline USD million,24,0
+results/omissions.csv,sum_neg,baseline USD million,24,0
+results/omissions.csv,support,label,24,0
+results/omissions.csv,intensity_to_tie,persons per baseline USD million,24,18
+results/omissions.csv,pay,USD million,24,0
+results/omissions.csv,pay_low,USD million,24,0
+results/omissions.csv,pay_high,USD million,24,0
+results/origins.csv,year,year,162,0
+results/origins.csv,origin,label,162,0
+results/origins.csv,gfcf_usd100,USD 100,162,0
+results/origins.csv,weight,ratio,162,0
+results/origins.csv,pay,indicator,162,0
+results/origins.csv,emp,indicator,162,0
+results/origins.csv,individual_case,indicator,162,0
+results/retained.csv,year,year,90,0
+results/retained.csv,technology,label,90,0
+results/retained.csv,metric,label,90,0
+results/retained.csv,block,label,90,0
+results/retained.csv,bundle,label,90,0
+results/retained.csv,required,persons or USD million per million by metric,90,0
+results/retained.csv,mu,ratio,90,0
+results/retained.csv,saving,ratio,90,0
+results/retained.csv,x0_US_E,baseline USD million,90,0
+results/retained.csv,purchases_usd100,USD 100,90,0
+results/retained.csv,center,persons or USD million per million by metric,90,0
+results/retained.csv,two_low,persons or USD million per million by metric,90,0
+results/retained.csv,two_high,persons or USD million per million by metric,90,0
+results/retained.csv,free_low,persons or USD million per million by metric,90,0
+results/retained.csv,free_high,persons or USD million per million by metric,90,0
+results/retained.csv,ROW_cap,persons or USD million per million by metric,90,0
+results/retained.csv,tie_center,ratio,90,0
+results/retained.csv,tie_at_two_low,ratio,90,0
+results/retained.csv,tie_at_two_high,ratio,90,0
+results/retained.csv,tie_at_free_low,ratio,90,0
+results/retained.csv,tie_at_free_high,ratio,90,0
+results/retained.csv,retain,persons or USD million by metric,90,0
+results/retained.csv,quarter,persons or USD million by metric,90,0
+results/retained.csv,all,persons or USD million by metric,90,0
+results/retained.csv,quarter_free_low,persons or USD million by metric,90,0
+results/retained.csv,quarter_free_high,persons or USD million by metric,90,0
+results/retained.csv,all_free_low,persons or USD million by metric,90,0
+results/retained.csv,all_free_high,persons or USD million by metric,90,0
+results/retained.csv,all_two_high_plus_ROW,persons or USD million by metric,90,0
+results/scenarios.csv,year,year,264,0
+results/scenarios.csv,case,label,264,0
+results/scenarios.csv,a,ratio,264,0
+results/scenarios.csv,tau,ratio,264,0
+results/scenarios.csv,sigma,elasticity,264,0
+results/scenarios.csv,eta,elasticity,264,0
+results/scenarios.csv,p_USA_E,ratio,264,0
+results/scenarios.csv,P,ratio,264,0
+results/scenarios.csv,q_USA_E,baseline USD million,264,0
+results/scenarios.csv,share_USA_E,ratio,264,0
+results/scenarios.csv,spending,USD million,264,0
+results/scenarios.csv,dX,baseline USD million,264,0
+results/scenarios.csv,dX_USA,baseline USD million,264,0
+results/scenarios.csv,pay_USA,USD million,264,0
+results/scenarios.csv,pay_E,USD million,264,0
+results/scenarios.csv,pay_suppliers,USD million,264,0
+results/scenarios.csv,pay_USA_M,USD million,264,0
+results/scenarios.csv,pay_USA_R,USD million,264,0
+results/scenarios.csv,pay_foreign,USD million,264,0
+results/scenarios.csv,pay_foreign_E,USD million,264,0
+results/scenarios.csv,pay_foreign_M,USD million,264,0
+results/scenarios.csv,pay_foreign_R,USD million,264,0
+results/scenarios.csv,pay_covered,USD million,264,0
+results/scenarios.csv,emp_USA,persons,264,0
+results/scenarios.csv,emp_E,persons,264,0
+results/scenarios.csv,emp_suppliers,persons,264,0
+results/scenarios.csv,emp_USA_M,persons,264,0
+results/scenarios.csv,emp_USA_R,persons,264,0
+results/scenarios.csv,emp_foreign,persons,264,0
+results/scenarios.csv,emp_foreign_E,persons,264,0
+results/scenarios.csv,emp_foreign_M,persons,264,0
+results/scenarios.csv,emp_foreign_R,persons,264,0
+results/scenarios.csv,emp_covered,persons,264,0
+results/scenarios.csv,va_USA,USD million,264,0
+results/scenarios.csv,va_E,USD million,264,0
+results/scenarios.csv,va_suppliers,USD million,264,0
+results/scenarios.csv,va_USA_M,USD million,264,0
+results/scenarios.csv,va_USA_R,USD million,264,0
+results/scenarios.csv,va_foreign,USD million,264,0
+results/scenarios.csv,va_foreign_E,USD million,264,0
+results/scenarios.csv,va_foreign_M,USD million,264,0
+results/scenarios.csv,va_foreign_R,USD million,264,0
+results/scenarios.csv,va_covered,USD million,264,0
+results/scenarios.csv,tax,USD million,264,0
+results/scenarios.csv,residual,USD million,264,0
+results/scenarios.csv,leak,USD million,264,0
+results/scenarios.csv,retained,USD million,264,0
+results/scenarios.csv,pay_signs,label,264,0
+results/scenarios.csv,emp_signs,label,264,0
+review/screen.csv,query_id,text,21,0
+review/screen.csv,date_utc,UTC date,21,0
+review/screen.csv,source,text,21,0
+review/screen.csv,query,text,21,0
+review/screen.csv,rank,count or position,21,0
+review/screen.csv,title,text,21,0
+review/screen.csv,url,text,21,0
+review/screen.csv,previous_hit,text,21,10
+review/screen.csv,screen,text,21,0
+screen.csv,document_id,text,347,0
+screen.csv,url,text,347,0
+screen.csv,source_key,text,347,330
+screen.csv,decision,text,347,0
+tables/bundles.csv,gamma,ratio,101,0
+tables/bundles.csv,US,persons,101,0
+tables/bundles.csv,covered,persons,101,0
+tables/bundles.csv,without,persons,101,0
+tables/bundles.csv,us_upper,persons,101,0
+tables/bundles.csv,floor,persons,101,0
+tables/switch.csv,sigma,elasticity,121,0
+tables/switch.csv,producer,percent,121,0
+tables/switch.csv,uspay,percent,121,0
+tables/switch.csv,pay,percent,121,0
+tables/switch.csv,usemp,percent,121,0
+tables/switch.csv,emp,percent,121,0
+tables/switch.csv,price,percent,121,0

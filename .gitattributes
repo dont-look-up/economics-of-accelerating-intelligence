@@ -19,3 +19,4 @@ studies/synthesis/history/review/before.txt -whitespace
 studies/wp05-trade/supply/supply.py whitespace=-blank-at-eof
 # Keep the dated bank benchmark design byte-identical to its sealed digest.
 studies/wp06-fiscal/banks/benchmark-design.md whitespace=-blank-at-eof
+studies/wp06-fiscal/banks/model-design.md whitespace=-blank-at-eof

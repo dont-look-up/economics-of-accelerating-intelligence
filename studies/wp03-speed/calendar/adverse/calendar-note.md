@@ -1,0 +1,5 @@
+# Post-result check · Dependence on two date blocks
+
+15 December 2026 UTC. In the original search the separate-origin minimum has a slow peak in April 2020. The one-control minimum has a slow peak in December 2009. For both classes retain only starts whose first 60 calendar observations avoid **every month of 2008, 2009 and 2020**. This restriction was chosen after the two dates were known. These are calendar exclusions, not a classification of business cycles. It does not remove earlier effects on the initial distribution. Empty tails need no additional restriction since the peak cannot rise after the last arrival.
+
+Repeat the material one-point calculation. Seek a lower bound using the same proof across all included starts, and upper witnesses from any feasible schedule. To limit search cost target a gap of 0.001 or better if possible. Preserve any remaining gap. Keep the original 251-start results as the main test. This check targets dependence of the extremum on a few dates. It cannot establish transport across countries or probability of an economic crisis.

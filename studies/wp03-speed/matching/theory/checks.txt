@@ -1,0 +1,13 @@
+convex 4005 pairs. W2,W3,P2,P3: 709/300 91/60 23/30 12/25
+concave 4005 pairs. W2,W3,P2,P3: 151/50 81/25 4/5 49/75
+jump 4005 pairs. W2,W3,P2,P3: 4/3 4/3 5/8 7/16
+calendar pulse 26 1/300
+calendar pulse 2 -1/1200
+calendar peak reversal: fast,slow 0.008333333333333333 0.035720309865463505
+slow variable  W=0.718690963 P=0.838353063
+fast variable  W=0.703247383 P=0.922962280
+constant 6     W=0.706496598 P=0.876773982
+constant 12    W=0.699954307 P=0.934698572
+gapped 12      W=0.798623275 P=0.529888950
+front spike    W=0.730274778 P=0.698905854
+linear hazard peak: variable,uniform 0.8867597203351283 0.8504060682786322

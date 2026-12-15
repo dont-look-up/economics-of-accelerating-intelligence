@@ -1,0 +1,564 @@
+\documentclass[11pt,a4paper]{article}
+\input{../../../publications/v02/preamble.tex}
+\hypersetup{pdftitle={When a country row represents a region},pdfsubject={Measuring international diffusion of generative AI under regional imputation}}
+\paperhead{WP01\enspace / \enspace G}{International diffusion and the unit of observation \enspace / \enspace Research draft 0.2}
+\newcommand{\gh}{\gitroot/blob/main/studies/wp01-measurement/global}
+\newcommand{\file}[2]{\href{\gh/#1}{#2}}
+\newcommand{\pp}{\ \mathrm{pp}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\bx}{\mathbf x}
+\newcommand{\by}{\mathbf y}
+\newcommand{\calW}{\mathcal W}
+\renewcommand{\draftdate}{15 December 2026}
+\begin{document}
+\opening{WP01-G \quad / \quad MEASUREMENT}{When a country row\\represents a region}{What international AI use data reveal about a widening divide}{Research draft 0.2 \quad / \quad \draftdate}
+
+\noindent A regional estimate can be accurate even when the countries assigned that estimate are moving in opposite directions. This matters especially for generative AI. In a comparison of the upper and lower quarters of 141 economies ranked by GDP per resident, the labels previously marked as regionally imputed account for \textbf{69.13\%} of the lower group's working-age population and \textbf{0.07\%} of the upper group's. Reweighting countries by size leaves a substantial measurement asymmetry.
+
+\subsection*{Abstract}
+The absolute difference in Microsoft's displayed AI User Share grows by 1.011 percentage points between the 2026 Q1 and Q2 columns with equal weight per economy. The ratio rises by 0.201\%, a sign that can disappear within display precision. All 36 labels that share a four-period trajectory also carry regional imputation markers in the earlier technical paper. We distinguish that historical observation from assumptions about subsequent aggregation.
+
+We derive sharp bounds for national changes consistent with two group averages and a finite design for measuring additional member changes. Under a specified two-point cap, information about which weights were used can matter more than a large increase in the number of national observations. In the working-age comparison, seven exact member changes suffice under one known rule. If each group could use either of two rules, exact recovery in the worst case requires 27. A hidden rule can leave additional ambiguity even after a data release that would suffice under each rule separately.
+
+A separate comparison across European surveys shows why evidence of use cannot by itself establish the pace of labor substitution. In the European Union, 46.13\% of recent generative AI users reported professional use. The corresponding share of people aged 16--74 is about 15.07\%. Neither quantity measures how many paid hours the technology replaced.
+
+\statement{Decision}{For a country comparison, first establish the reporting unit, the weights and the product list. To study employment, add measurements of task volume, rework, quality and hiring.}
+\minor{JEL C14, C43, O33, O57 \quad / \quad partial identification, diffusion, ecological inference, optimal recovery.}
+\minor{\statusline\quad \file{README.md}{Code and data} \enspace / \enspace \file{DE.md}{Deutsch} \enspace / \enspace \file{review/response.md}{Challenges and responses}.}
+\clearpage
+
+\section{A comparison with two denominators}
+Suppose the growth in use across eight economies is measured once. Six belong to a low-income comparison group. Two have no comparable GDP observation and are excluded from that group. An increase concentrated in the two missing economies will nevertheless appear in all six rows. The six-country average can rise on paper while the true rate in each of the six is unchanged. Conversely, a concentrated rise among the six could be diluted by the two. This is a problem of identifying the estimand even if the pooled number is measured perfectly.
+
+Such configurations occur in the data. Burundi, Eritrea, Ethiopia, Somalia, South Sudan, Sudan, Tanzania and Uganda have the same four entries in the Microsoft release. Eritrea and South Sudan lack matched 2024 GDP in our extract. Misra et al. (2025, \S2.4) describe pooling these eight jurisdictions for an earlier estimate. We can check published labels, compare historical markers and ask what a pooled observation would imply. We cannot inspect proprietary telemetry or assign national movements to individuals.
+
+\subsection{Three decisions}
+An analyst evaluating an inequality claim needs the widening of a specified contrast. An agency choosing additional observations needs the width that \emph{would remain} after learning them. An employment researcher needs the change in hours required for a comparable output. Our estimates cover the first two decisions. For the third we specify the missing link and show which denominators can be reconciled.
+
+These distinctions affect the appropriate remedy. More precise working-age totals will not recover a country's missing numerator. A household survey can reach devices outside a telemetry system, yet the reference population, recall period and definition of AI still matter. A workplace record of successful task completion can be informative even where a national uptake rank is uncertain.
+
+\subsection{What existing work already establishes}
+Microsoft's September 2026 report documents a gap between its Global North and South aggregates. We define a different pre-specified contrast using 2024 output per resident. Filippucci et al. (2026, Annex A, Figures A.1--A.3) already compare a 62-country survey with official indicators, platform use including Microsoft, and business adoption measures. A second plot of national adoption rates would add little on its own. We ask how historical imputation marks line up with the new release, how much national behavior is identified and which information would shrink the remaining set.
+
+The distinction between aggregate and component behavior is central to ecological inference. Jiang et al. (2019, online) tighten bounds using contextual restrictions and evaluate them against known outcomes. Here no micro-level truth is observed. We impose explicit level and movement restrictions and show exactly where each binds. The disclosure exercise adapts worst-case recovery of a linear functional (Foucart, 2020) to a choice among country measurements and uncertain aggregation equations. We make no general priority claim for linear programming duality, optimal recovery or the use of sharp bounds.
+\clearpage
+
+\section{Which population enters the claim?}
+\subsection{Sources and calendar}
+The September 2026 release of Microsoft's AI Diffusion data (G1) supplies 147 economy labels, including territories, and four dates. AI User Share aims to measure the percentage of 15--64 year olds using a generative AI product. We keep the labels H1 and H2 2025 and Q1 and Q2 2026. The report describes June. The methods paper discusses extended observation windows. An entry need not average three or six disjoint months. The main result is a difference across columns of one release. It is never annualized.
+
+The earlier methods paper (G2, \S2) describes active-use filters on Windows PC and tablet telemetry, adjustments for device shares and internet access, and blending toward a global estimate where opt-in rates are low. Its calculation of user overlap makes an independence assumption for desktop and mobile activity. Coverage can vary with both income and technology. The Q2 report (p.~10) flags omitted tools, especially in China, and a planned expansion. A change in product coverage could be mistaken for new adoption. We do not presume that every earlier correction was unchanged in 2026.
+
+We match nominal 2024 GDP in current US dollars and population from the World Development Indicators (G3). Ranking uses GDP divided by residents. This ranks economies at market exchange rates, with no purchasing-power adjustment. It does not rank the incomes of individual residents. Fixed 2024 population aged 15--64 and ILO employment (G4) provide alternative weights. Total employment includes self-employment and extends beyond age 64.
+
+\begin{table}[h]
+\caption{Two large changes in the population under study}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Frame & Labels & Residents & Ages 15--64 & Employment & GDP\\
+\midrule
+Published &147&98.31&98.34&97.42&98.01\\
+Matched for ranking &141&97.68&97.72&96.96&98.01\\
+All weights observed &136&95.94&96.15&96.96&97.75\\
+Both extreme quarters &70&31.52&29.10&30.15&61.12\\
+Matched, no repeats &108&83.89&86.00&85.48&96.77\\
+\bottomrule
+\end{tabular*}
+\minor{Percent of each source's 2024 world aggregate, using available weights only. Individual employment weights cover 67 of 70 tail labels. GDP is nominal. Rows overlap. Source G3--G4 and \file{results/coverage.csv}{coverage calculations}.}
+\end{table}
+
+Taiwan and French Guiana have no population match in this extract. Cuba, Eritrea, South Sudan and Syria lack 2024 GDP. We retain their labels outside the ranking. We take $\lfloor141/4\rfloor=35$ observations per tail, breaking any income ties by three-letter code. The lower tail includes 29 labels in sub-Saharan Africa. The upper contains 21 in Europe and Central Asia. GDP rank thus selects very different institutional and geographic compositions. There is no random assignment of income, device coverage or AI use.
+\clearpage
+
+\subsection{The middle matters}
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[journal,width=.99\linewidth,height=6.45cm,xmin=0,xmax=142,ymin=-.38,ymax=3.77,
+xtick={1,35,70,107,141},ytick={0,1,2,3},
+xlabel={2024 GDP per resident rank, low to high},ylabel={Q2 minus Q1, points},
+legend style={at={(.02,.98)},anchor=north west,fill=white,draw=none,font=\sffamily\footnotesize,cells={anchor=west}}]
+\path[fill=fog] (axis cs:0,-.38) rectangle (axis cs:35.5,3.77);
+\path[fill=fog] (axis cs:106.5,-.38) rectangle (axis cs:142,3.77);
+\draw[slate,dashed,thin] (axis cs:0,0)--(axis cs:142,0);
+\addplot[only marks,mark=*,mark size=1.35pt,sea] table[x=rank,y=change,col sep=comma]{display/other.csv};
+\addlegendentry{Other labels}
+\addplot[only marks,mark=diamond*,mark size=2.25pt,coral] table[x=rank,y=change,col sep=comma]{display/marked.csv};
+\addlegendentry{Marked as imputed in 2025}
+\node[anchor=east,font=\sffamily\footnotesize,text=ink] at (axis cs:118.7,3.5) {South Korea};
+\end{axis}
+\end{tikzpicture}
+\caption{The two shaded groups omit most of the world's population. Each point is a label in the file, including those sharing estimates. The marker comes from an earlier technical paper.}
+\end{figure}
+
+\noindent The 71 middle economies include India, China, Indonesia, Brazil, South Africa and the Philippines. Their experiences do not enter the primary difference. Removing India and China while fixing the original tail membership leaves it unchanged by construction. They matter to the scope of the answer and to rankings recalculated on a different frame.
+
+\begin{table}[h]
+\caption{Selected labels across the distribution}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Group & Economy & Q1 & Q2 & Change (pp) & Relative (\%)\\
+\midrule
+Lower & Nigeria (marked) &10.1&10.4&0.3&2.97\\
+Middle & India &17.6&18.5&0.9&5.11\\
+& Indonesia &14.1&14.8&0.7&4.96\\
+& Brazil &19.1&20.2&1.1&5.76\\
+& China &16.4&17.5&1.1&6.71\\
+& South Africa &23.1&23.9&0.8&3.46\\
+Upper & Japan &22.5&24.7&2.2&9.78\\
+& South Korea &37.1&40.6&3.5&9.43\\
+& United Kingdom &42.2&43.7&1.5&3.55\\
+& Germany &31.1&32.3&1.2&3.86\\
+& United States &31.3&33.0&1.7&5.43\\
+\bottomrule
+\end{tabular*}
+\minor{G1. Illustrative cases within the fixed sample. The location of the largest point gain differs from the location of the largest proportional gain. An omitted product may affect markets differently.}
+\end{table}
+\clearpage
+
+\section{A gap in levels and a ratio of levels}
+Let $p_{it}$ denote a displayed percentage, $t=1,2$, and let $a_i$ be a fixed nonnegative weight. Write $H_t$ and $L_t$ for normalized weighted means within the upper and lower groups. Put $c_i=a_i/\sum_H a_j$ in the upper group, $c_i=-a_i/\sum_L a_j$ in the lower and $c_i=0$ elsewhere. Exclude unavailable weights before normalization. The two endpoints are
+\begin{align}
+ D&=\sum_i c_i(p_{i2}-p_{i1})=\Delta H-\Delta L,\label{eq:contrast}\\
+ R&=\frac{H_2/L_2}{H_1/L_1}-1
+   =\frac{\Delta H\, L_1-\Delta L\, H_1}{H_1L_2}.\label{eq:ratio}
+\end{align}
+For positive means, a widening difference and relative catch-up occur precisely if
+$\Delta L<\Delta H<(H_1/L_1)\Delta L$. In a population with a fourfold starting ratio, the upper mean could rise by three points and the lower by one, with both statements true. Taking logs preserves the sign of the proportional result.
+
+\begin{table}[h]
+\caption{The answer depends on the scale and comparison date}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Weights or baseline &$L_1$ &$L_2$ &$H_1$ &$H_2$ &$D$ (pp) &$100R$\\
+\midrule
+Equal (primary)&9.597&9.946&35.414&36.774&1.011&0.201\\
+Residents&9.613&10.001&33.986&35.622&1.248&0.750\\
+Ages 15--64&9.658&10.047&34.170&35.814&1.255&0.753\\
+Employed persons&9.729&10.117&33.944&35.608&1.276&0.878\\
+\midrule
+Equal, H2 2025 &8.746&9.946&32.611&36.774&2.963&$-0.841$\\
+Equal, H1 2025 &8.171&9.946&30.397&36.774&4.603&$-0.603$\\
+\bottomrule
+\end{tabular*}
+\minor{G1, G3, G4. End date is Q2 2026 throughout. The first four rows begin in Q1 2026. The weighting exercise averages user shares, including nonprofessional use. Arithmetic uses unrounded means. See \file{results/contrasts.csv}{all 69 contrasts}.}
+\end{table}
+
+The simple mean gap grows from 25.817 to 26.829 points. The associated ratio rises from 3.6901 to 3.6975. Over either longer comparison the relative result reverses. There is no contradiction in these observations. Nor do they identify a trend break.
+
+\subsection{Composition checks}
+Using thirds gives $D=0.896$, and halves with the middle observation omitted give $0.699$. Holding the bins fixed and deleting one label at a time gives $[0.948,1.034]$. Omitting the US, China, India and Germany together yields $1.006$ with fixed bins and $0.997$ after reranking. Deleting all repeated paths leaves just nine lower and 34 upper observations, giving $1.037$. Giving a trajectory one vote within each bin gives $1.017$. These are different samples or weights. Their agreement about displayed absolute growth is informative, but does not recover omitted national rates.
+\clearpage
+
+\section{Precision and missing weights}
+\subsection{The ratio has very little margin}
+First treat the rows as if each were its intended national measure and suppose its two levels may have errors no larger than $e_1,e_2$ points. For the relevant perturbations no rate reaches 0 or 100. The identified interval for $D$ is then $D\pm2(e_1+e_2)$. An error constant within label cancels. If the movement in each error is bounded by $b$, the corresponding radius is $2b$. A common drift shared by both tails cancels as well.
+
+For $R$, the adverse corner reduces $H_2,L_1$ and raises $H_1,L_2$. For a common bound $e$ the cross-product test for zero becomes
+\[
+ (H_2-e)(L_1-e)=(H_1+e)(L_2+e).
+\]
+The quadratic terms cancel. The smallest common error permitting zero is therefore
+\begin{equation}
+ e_R^*=\frac{|H_2 L_1-H_1 L_2|}{H_2+H_1+L_1+L_2},
+ \qquad e_D^*=\frac{|D|}{4}.
+\end{equation}
+For the primary contrast the two values are 0.007715 and 0.252857 points. With errors of 0.05 at both dates $D$ ranges from 0.811 to 1.211. Even allowing only 0.005 at the first date and 0.05 at the second, $\log(1+R)$ spans $[-0.00503,0.00907]$. Both are display experiments. Trailing zeroes in a file are insufficient evidence of measurement precision.
+
+\subsection{Two versions of the same quarter}
+The 147 pairs in the CSV show 145 increases and two declines, in Papua New Guinea and Syria. All 441 earlier cells shared by the Q1 and Q2 spreadsheets agree. Yet the appendix to the Q2 report has four Q1 levels one tenth of a point higher than the Q2 CSV, for Algeria, Cambodia, The Gambia and Ukraine. Q2 levels all agree. Using the PDF gives 143 increases, two ties and two declines. Only The Gambia belongs to a tail. Its higher initial level lowers lower-group growth and increases $D$ by $0.1/35$, to 1.014286. We keep the planned CSV and preserve the discrepancy.
+
+The report states a global June share of 18.8\%. With the 145 available 2024 age masses and displayed levels we obtain 18.719\%. Restricting to the 141 matched observations gives 18.790\%. The latter rounds to the headline. Choosing the latter frame because it matches would conceal unknown population vintages, denominators, territories and aggregation rules. We do not claim to reproduce the exact global aggregate.
+\clearpage
+
+\subsection{Bounding the missing employment masses}
+Some of the international weights are themselves estimated. We ask a narrower question here. Holding G1 displayed shares fixed, how far can omitted employment weights alone move the result?
+
+The ILO area roster has 189 included members. The 175 with a separate 2024 observation sum to 3,501,004,580 employed persons, leaving roughly 69.84 million against the world total. Fourteen countries or territories may contribute to that residual. Among the five unmatched employment weights in the GDP frame, Afghanistan, Central African Republic and Sudan fall in the lower tail. Lebanon and Ukraine are in the middle. All 35 upper-tail employment observations are available. Assigning the entire residual to these five matched labels would assume away missing countries outside the frame.
+
+Let $M_j$ be the residual in regional block $j$ after subtracting all reported members in that block. The exercise requires a common area definition and additivity of the regional margins for a fixed roster. Allocate $m_i\geq0$ with $\sum_{i\in j}m_i=M_j$ among its missing members, including those outside the comparison. Write $s_i=1$ for a lower-tail member and zero otherwise. The change in the lower-group average is
+\begin{equation}
+ \Delta L(m)=\frac{B+\sum_i s_i m_i\Delta p_i}{A+\sum_i s_i m_i},
+ \qquad A>0,
+\end{equation}
+where $A,B$ are observed employment mass and the corresponding change numerator. This linear-fractional function takes its extrema at vertices of the product of simplices. Along any line segment its value is a weighted average of endpoint values with weights proportional to the positive denominators. The same argument applies to the ratio of two lower-tail levels with the same weights. This proof would need modification with missing masses in both tails tied to one another.
+
+\begin{table}[h]
+\caption{An uncertain weight is different from an uncertain rate}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Employment weight restriction & $D$ (points) & $100R$ (percent)\\
+\midrule
+Separate reported areas & 1.27587 & 0.87764\\
+World residual & 1.27442 to 1.29881 & 0.75688 to 0.93289\\
+Regional residuals & 1.27841 to 1.27878 & 0.86227 to 0.88437\\
+Regional and $\pm0.05$ level errors & 1.07841 to 1.47878 & $-0.4470$ to 2.2061\\
+\bottomrule
+\end{tabular*}
+\minor{G4 and \file{employment/appendix.md}{employment appendix}. A separate area estimate can contain modeled inputs. Last row allows independent errors around each published label in each period. Bounds are conditional and use displayed employment totals.}
+\end{table}
+
+The 20 detailed regions cover the roster. Eleven are complete and nine need residuals. The regional sums miss the world total by one person. The appendix constructs joint rounding-compatible levels and bounds the resulting change in $D$ by 0.000003 points. Four of nine attempted income margins fail using a live classification. We reject that overlay for these totals and give priority to geography alone. The resulting matched coverage is 97.67--98.27\% of estimated world employment.
+\clearpage
+
+\section{When a label ceases to be an observation}
+\subsection{Checking the historical classifications}
+The 147 labels reduce to 117 distinct four-period paths. Thirty-six labels form six repeated blocks. A tie at one date could be a coincidence of rounding. To investigate the repeats, we subsequently transcribed the regional-imputation markers in Table 2 of Misra et al. (2025, pp.~14--18). The set of marked labels agrees exactly with the 36. Even their partition by the older two-decimal displayed usage rates agrees with the six later path groups. This is a within-provider check with overlapping data. It is not independent confirmation of the 2026 estimator.
+
+\begin{table}[h]
+\caption{Where aggregation crosses the boundary of the comparison}
+\centering\small
+\begin{tabularx}{\linewidth}{@{}lYrrrr@{}}
+\toprule
+Block & Lower-tail members & Other members$^\dagger$ & 2025 & Q1 & Q2\\
+\midrule
+C1 & AFG TJK & TKM & 5.15 & 6.1&6.3\\
+C2 & BDI ETH SDN SOM TZA UGA & ERI* SSD* & 6.37 &7.6&8.0\\
+C3 & CAF CMR COD TCD & COG & 7.04 &8.7&9.1\\
+C4 & None & GUF* GUY$^+$ SUR VEN & 8.34 &10.3&11.3\\
+C5 & BEN BFA GIN GNB LBR MLI MRT NER NGA SLE TGO & GHA & 8.71 &10.1&10.4\\
+C6 & MDG MOZ MWI & AGO & 8.91 &10.9&11.4\\
+\bottomrule
+\end{tabularx}
+\minor{$^\dagger$Middle unless marked $^+$ for upper or * for outside the matched frame. Three-letter identifiers appear with names in the \file{data/frame.csv}{data frame}. Earlier values are from the flagged 2025 entries. Later values use G1. The C2 membership is explicit in the earlier methods section. The exact 2026 partition and weights are unknown.}
+\end{table}
+
+The marked lower-group members account for 26 of 35 labels and 552.45 of 799.11 million people aged 15--64. Guyana, the sole marked upper-group member, accounts for 0.53 of 742.30 million. The population fractions are 69.13\% and 0.07\%. Among the 141 matched labels, all marked economies combined represent 12.00\% of the population in that age range but only 1.26\% of nominal GDP. Which denominator an analyst reports can radically alter the appearance of the measurement problem.
+
+\subsection{The strongest benign interpretation}
+A regional estimator may reduce sampling noise for small markets. Repeating a common value is harmless to a properly weighted linear comparison when the target places the same weight per unit of conserved mass throughout that group. For example, $\sum c_i p_i=\lambda\sum w_i p_i$ whenever $c_i=\lambda w_i$. This is why it matters that the tails cut across regional boundaries. Ghana is in the middle while all eleven other members of C5 are in the lower group. Deleting C5 changes the equal-weight proportional estimate from $+0.201\%$ to $-0.114\%$ and leaves a positive point change of 0.989.
+\clearpage
+
+\section{What two pooled levels identify}
+For one group let $w_i>0$ sum to one and suppose the reported levels $p,q$ are the corresponding weighted averages of latent national percentages $x_i,z_i$. Write $d=q-p$, $u_i=z_i-x_i$. A policy analyst may impose $a\leq u_i\leq b$, with $a,b$ common to a pool. Examples are unrestricted support $[-100,100]$, no declines $[0,100]$ in a growing pool, and $[d-r,d+r]$ clipped to that support. These are alternative restrictions. In particular, imposing no declines because the aggregate grew would assume away the question.
+
+\begin{prop}[Exact change projection]\label{prop:projection}
+For $0\leq p,q\leq100$, admissible changes are precisely the vectors within the stated component bounds and $[-100,100]$ satisfying
+\begin{equation}
+ \sum_i w_i u_i=d,\qquad
+ P=\sum_i w_i (u_i)_+\leq \min(q,100-p).
+ \label{eq:mass}
+\end{equation}
+\end{prop}
+\begin{proof}
+Given the changes, a starting percentage must satisfy $(-u_i)_+\leq x_i\leq 100-(u_i)_+$. Weighted starts can therefore attain every value in $[P-d,100-P]$ by filling the intervals continuously. This contains $p$ if and only if (\ref{eq:mass}) holds. Setting $z_i=x_i+u_i$ then achieves $q$. Necessity follows from the same intervals.
+\end{proof}
+
+The last inequality rules out changes that have the right net movement yet require more users than exist at the end or more nonusers than exist at the beginning. At $p=q=1$ with two equal masses, a $+10,-10$ pair preserves the mean but requires five points of positive mass. Only one is feasible.
+
+\subsection{Constructing both extrema}
+For maximization sort $h_i=c_i/w_i$ in descending order and write $y_i=w_i u_i$. Starting at $a w_i$, allocate the remaining $d-a$ units in that order up to $b w_i$. An exchange toward larger $h_i$ can only improve the objective. If this fills too much positive mass, write $K=\min(q,100-p)$. Allocate $K$ units positive from the top and $K-d$ negative from the bottom, with capacities $b w_i$ and $-a w_i$. In this binding case $a<0<b$. The two new allocations truncate disjoint positive and negative portions of the initial optimum. Thus they do not overlap. For any smaller positive mass the best allocation uses the same order. Increasing both signed magnitudes together up to the truncation can only improve the objective, since each newly positive unit has weakly greater $h_i$ than the corresponding negative one.
+
+Negating $c$ gives the lower bound. Apply the proof to recover levels. Independent maximization across groups is exact when there are no common constraints. If the mass of a group member is unknown we explicitly relax the entire group's conservation equation in the age model. This occurs for C4. The computed interval is sharp for that relaxation. It can be wider than the interval under a specified but unavailable demographic total.
+\clearpage
+
+\subsection{How much dispersion would undo the sign?}
+\begin{table}[h]
+\caption{Conditional bounds for changes in the national gap}
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llllrrr@{}}
+\toprule
+Target & Blocks & Weights & Moves & Lower & Upper & First $r$\\
+\midrule
+Equal & C2 & Age & Free &$-3.981$&5.881&10.605\\
+Equal & C2 & Age & Rising &0.779&1.080&---\\
+Equal & All & Age & Free &$-30.075$&31.827&1.880\\
+Equal & All & Age & Rising &$-1.056$&4.103&5.392\\
+Equal & All & Equal & Free &$-7.863$&10.040&5.057\\
+Equal & All & Equal & Rising &0.920&1.360&---\\
+Age & All & Age & Free &$-4.225$&6.730&17.071\\
+Age & All & Age & Rising &1.226&1.576&---\\
+Age & All & Equal & Free &$-26.073$&28.509&2.289\\
+\bottomrule
+\end{tabular*}
+\minor{G6. Points throughout. Target sets the tail weights. Weights sets the hypothesized averaging rule for pooled rates. Rising permits unchanged members. The two bounds omit any deviation cap. The last column adds the smallest symmetric cap around each pool change that permits zero. A dash denotes impossibility on the stated support.}
+\end{table}
+
+If only C2 is pooled, some feasible national changes reverse the sign, but they involve large movements. A deviation of at least 10.605 points is needed under age conservation. Ruling out declines among those eight countries alone is enough to certify the sign when all other observations are exact. Under six candidate pools, the comparable unrestricted threshold falls to 1.880. At a radius of two points the minimum is $-0.0648$. Excluding Guyana while keeping the other nominal group memberships fixed moves the minimum to $+0.00294$. Treating C4 as entirely individual instead gives $-0.00765$. The precise boundary depends on the treatment of this small group.
+
+The wide unconditional intervals allow extreme offsets. We report them to show what the data alone permit within the model. They do not imply that an extreme offset occurred. A claim of modest within-block dispersion would need validation against disaggregated measurements, preferably including countries on each side of a group boundary.
+
+\subsection{A separate check of sharpness}
+An independent implementation works directly on $(x_i,z_i)$ rather than their projection. It prices both mean equations and evaluates support over a clipped square for each member. The resulting two-price optimum agrees on all 96 endpoints, with separate tests of serialized feasible witnesses and the grid of caps. The sign boundary uses bisection on a monotone support function. Its interval is at most $200/2^{42}$ points wide before output rounding. That precision describes the calculation alone.
+\clearpage
+
+\section{What should be measured next?}
+\subsection{Information and error}
+Let $x_i$ now denote a member's \emph{deviation} from its displayed block change. Fix $|x_i|\leq r=2$ points in the six blocks and zero elsewhere. Use the displayed starts. All block endpoints have enough slack for these moves. A positive mass vector $w$ requires $w^\top\bx=0$. We now work with unnormalized masses. The contrast of interest is $\theta(\bx)=D+c^\top\bx$. A measurement of member $i$ gives its deviation with bounded error $e\in[0,r]$. There is one common unknown set of answers, so two histories $\bx,\by$ can coexist precisely when
+\begin{equation}
+ |x_i-y_i|\leq2e\quad (i\in S).
+\end{equation}
+Their midpoint is one admissible answer. A nonadaptive list $S$ of cost $|S|$ minimizes the worst attainable diameter of $\theta$ over possible answers. Under absolute loss, the midpoint of the two extreme consistent values has worst error half the diameter. The midpoint need not itself come from a feasible history.
+
+\begin{description}[leftmargin=7mm,style=nextline,itemsep=3pt]
+\item[\textcolor{sea}{A \quad Age weights known at design}] A fixed 2024 age mass is used in each block, with C4 relaxed as above.
+\item[\textcolor{sea}{B \quad Rule announced with results}] The agency selects the list first. Each block may conserve either age or equal mass. After disclosure the two histories must use the same rule.
+\item[\textcolor{sea}{C \quad Rule still hidden}] The same set of answers can be consistent with different rules. Each history can use its own admissible vector in each block.
+\end{description}
+
+An unconstrained C4 contains its equal-mass alternative. The choices across groups are independent in the sense of a product of sets. There is no probability distribution. If the provider must use a common rule in all groups, the bounds in B and C remain upper bounds, but need not be sharp. No probabilistic assumptions enter the cross-rule calculation.
+
+\subsection{Why this distinction matters}
+Consider two countries, $c=(1,0)$, with weights $(1,2)$ or $(1,1)$. Measure country 2 exactly. Under the first rule its observed deviation $-1$ forces country 1 to be at $2$. Under the second rule it forces $1$. The answer identifies the target given either rule, but leaves a full point of ambiguity if the rule remains unknown. Using only the maximum within-rule diameter would report zero. The error comes from treating the measurement procedure as known after disclosure.
+\clearpage
+
+\subsection{Two prices and an exact design}
+\begin{prop}[Cross-rule support]\label{prop:cross}
+Fix one group and two positive mass vectors $w,v$. Set $s_i=e$ for $i\in S$ and $s_i=r$ otherwise. The largest difference $c^\top(\bx-\by)$ consistent with $w^\top\bx=v^\top\by=0$ and a common answer equals
+\begin{align}
+ W_{wv}(S)=\min_{\lambda,\mu\in\mathbb R}\sum_i
+ \big\{&s_i\big(|c_i-\lambda w_i|+|c_i-\mu v_i|\big)\nonumber\\
+       &+(r-s_i)|\lambda w_i-\mu v_i|\big\}.\label{eq:dual}
+\end{align}
+For $v=w$, this is $2\min_\lambda\sum_i s_i|c_i-\lambda w_i|$.
+\end{prop}
+\begin{proof}
+Price the two balance restrictions to obtain coefficients $a=c_i-\lambda w_i$ and $-b=-(c_i-\mu v_i)$. Write $h=(x_i-y_i)/2$ and $m=(x_i+y_i)/2$. The box imposes $|h|+|m|\leq r$, with $|h|\leq s_i$. The objective is $(a+b)h+(a-b)m$. Its maximum is
+\[
+ r|a-b|+s_i\max\{0,|a+b|-|a-b|\}.
+\]
+Using $\max\{|a+b|,|a-b|\}=|a|+|b|$ gives the summand of (\ref{eq:dual}). Linear programming duality applies because zero is feasible and the primal is bounded. With identical mass vectors the convex objective is symmetric in its two prices. Averaging an optimal pair and its swap therefore gives equal prices without increasing the cost.
+\end{proof}
+
+The one-price minimum uses a weighted median of $c_i/w_i$, with masses $s_i w_i$. With two prices the function is affine within each cell cut by the vertical and horizontal lines at $c_i/w_i,c_i/v_i$ and the lines $\lambda w_i=\mu v_i$. Including unused lines only subdivides cells. Every closed cell has a vertex and is pointed because the vertical and horizontal lines bound its recession directions to a quadrant or less. A finite attained minimum of an affine function over such a cell is attained at a vertex. Enumerating intersections therefore suffices. An unconstrained block contributes $2\sum s_i|c_i|$.
+
+For each block we take the maximum over permitted rule pairs. Reversal of a pair leaves the value unchanged by interchanging and negating both histories. Enumerate each local subset, retaining the smallest cost $f_j(k)$ at each local budget $k$ and all tied counts. With disjoint blocks and separable choices, use
+\begin{equation}
+ F_j(b)=\min_{0\leq k\leq \min(b,n_j)}
+ \{F_{j-1}(b-k)+f_j(k)\},\quad F_0(0)=0.
+\end{equation}
+Other initial states are infeasible. The largest block has 12 members. Integer rescaling and rational comparisons avoid artificial tie breaking. Counts multiply within a split and add across tied splits. We report the lexicographically first optimum.
+\clearpage
+
+\subsection{Exact recovery and the value of knowing the rule}
+\begin{prop}[Exact answers]\label{prop:exact}
+Let $U$ denote the unmeasured indices and $S$ the measured ones in a block. For a known positive mass vector, zero width at $e=0$ is equivalent to $c_U$ being proportional to $w_U$. If two nonproportional positive mass vectors are possible and remain hidden, zero width is equivalent to $c_U=0$.
+\end{prop}
+\begin{proof}
+For a common known vector the difference vanishes precisely on the null space of $w_U^\top$ when $c_U$ belongs to its row space. A violating direction scales into the box since $r>0$. With two vectors the free variables are $(x_U,y_U,x_S=y_S)$. For the contrast to vanish on the null space of the two balance equations requires
+\[
+ c_U=\lambda w_U=\mu v_U,\qquad \lambda w_S=\mu v_S.
+\]
+Together these imply $\lambda w=\mu v$ on the full block. Nonproportionality forces both multipliers to vanish. The converse follows immediately from observing every member with nonzero coefficient.
+\end{proof}
+
+For A, leave the largest equal-ratio class unmeasured in each constrained group and measure every nonzero coefficient in C4. In the working-age comparison, seven measurements suffice. In C2 the six included countries have the same ratio $c_i/w_i$. Measuring the two excluded ones determines the included group's weighted total. The analogous choice in C5 is Ghana. Only Guyana in the optimal seven has a direct nonzero coefficient in the target. The other six resolve what happens on the far side of a boundary.
+
+With one known rule, even a deterministic adaptive policy must cope with all measured deviations reported as zero. On that path the symmetric pair of feasible histories maximizing the known-rule half-difference has the same observations when answers are exact. Thus the nonadaptive optimum is also a worst-case lower bound for such a policy. This particular proof does not establish the adaptive value of C, where noncentral common answers can matter.
+
+\begin{table}[h]
+\caption{Number of exact member changes needed for zero diameter}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Target & A, known & B, revealed & C, hidden\\
+\midrule
+Ages 15--64 &7 (1)&27 (720)&27 (1)\\
+Equal economy &27 (720)&27 (720)&27 (1)\\
+\bottomrule
+\end{tabular*}
+\minor{G7. Number of tied lists at the first zero in parentheses. B requires the single-rule condition to hold for both possible vectors individually. C needs every nonzero target member in the six blocks. Membership, unit costs, exact pooled changes and a strictly positive radius are fixed.}
+\end{table}
+\clearpage
+
+\subsection{How costly is the wrong list?}
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[journal,width=\linewidth,height=7.3cm,xmin=0,xmax=36,ymin=-.04,ymax=2.32,xtick={0,7,14,21,27,36},
+ytick={0,.5,1,1.5,2},xlabel={Number of national changes measured},ylabel={Worst remaining width (points)},
+legend style={at={(.98,.98)},anchor=north east,fill=white,draw=none,font=\sffamily\footnotesize,cells={anchor=west}}]
+\draw[faint,thick] (axis cs:7,0)--(axis cs:7,2.26);
+\addplot[coral,thick,densely dashed,no marks] table[x=budget,y=transfer,col sep=comma]{display/frontier.csv};
+\addlegendentry{A list reused under C}
+\addplot[slate,thick,dashdotted,no marks] table[x=budget,y=noisy,col sep=comma]{display/frontier.csv};
+\addlegendentry{C, error up to 0.25}
+\addplot[a] table[x=budget,y=hidden,col sep=comma]{display/frontier.csv};
+\addlegendentry{C, exact}
+\addplot[blue,very thick,dotted,no marks] table[x=budget,y=known,col sep=comma]{display/frontier.csv};
+\addlegendentry{A, exact}
+\addplot[only marks,mark=*,mark size=2pt,sea,forget plot] coordinates {(7,.64322665)};
+\node[anchor=south west,font=\sffamily\footnotesize,sea] at (axis cs:7.5,.60) {0.643};
+\end{axis}
+\end{tikzpicture}
+\caption{Measuring the largest possible reduction in ambiguity. Working-age target. A and C optimize separately at each budget. Reuse takes one lexicographic winner under A. With ties, the reuse curve depends on that convention. The optimal lists need not be nested.}
+\end{figure}
+
+\begin{table}[h]
+\caption{Seven measurements and the accuracy of each answer}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+Error (pp) & Known & Revealed & Hidden & A list in C\\
+\midrule
+0 &0.0000&0.5749&0.6432&1.7028\\
+0.05&0.0074&0.6159&0.6880&1.7151\\
+0.25&0.0368&0.7800&0.8669&1.7642\\
+1.00&0.1470&1.3954&1.3954&1.9481\\
+\bottomrule
+\end{tabular*}
+\minor{Worst remaining diameter, in points. At budget seven, A selects AGO, COG, ERI, GHA, GUY, SSD, TKM. B and C select AGO, COD, ETH, NGA, SDN, TZA, UGA. International identifiers are given in Table 5 and the \file{data/frame.csv}{source crosswalk}.}
+\end{table}
+
+Under A, selecting the seven largest working-age populations leaves the entire original width of 0.2941. Under C the size-based list leaves 0.6497 against the optimized 0.6432. Knowing the rule changes the performance of the simple heuristic. At seven exact responses, C5 accounts for 0.06750 of the 0.06832 additional points of ambiguity between B and C. The common Nigerian answer in one attaining pair lies about 0.797 points above its displayed change. Restricting answers to their displayed centers would miss this possibility.
+\clearpage
+
+\section{The sign is a different decision}
+A short interval need not certify an increase, and a wide one can. The working-age target starts at 1.25499 points. At radius two and with exact references, even C retains a positive minimum before measuring anything. If the decision is only to sign the change under those assumptions, there is no reason to commission 27 observations. Those observations answer the separate question of exact recovery.
+
+\subsection{When two tolerable errors interact}
+Here we depart from the earlier, separate sensitivity analyses and combine them explicitly. Consider the pre-disclosure case only. Keep the member radius at two, centered on the true reference change in each block. Allow the displayed reference levels to differ from the true references by at most $\delta_1,\delta_2$ points. The reference error is common within each block, including singletons, and may differ across them. Unknown deviations remain relative to the shifted reference. There is slack at the level endpoints throughout the grid.
+
+Let $W(0)$ be the zero-budget diameter at exact references. The admissible set of deviations is centrally symmetric, even under a union of rules. Hence the lower endpoint becomes
+\begin{equation}
+ D-\tfrac12 W(0)-(\delta_1+\delta_2)
+          \sum_j\left|\sum_{i\in j}c_i\right|
+  =D-\tfrac12 W(0)-2(\delta_1+\delta_2).
+\end{equation}
+The last equality uses that no block contains both an upper and a lower member. The opposite signs of the extreme shifts can be chosen separately in each block. The upper endpoint uses plus signs. With a block spanning both tails, common errors could offset. With constrained cross-block errors, the adversarial choices might be infeasible.
+
+\begin{table}[h]
+\caption{Smallest consistent change in the age-weighted gap, in points}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+$\delta_1$ & $\delta_2$ & Age rule, A & Hidden rule, C\\
+\midrule
+0 &0&1.1080&0.1583\\
+0.005&0.05&0.9980&0.0483\\
+0.05&0.05&0.9080&$-0.0417$\\
+0.25&0.25&0.1080&$-0.8417$\\
+\bottomrule
+\end{tabular*}
+\minor{G8. A new, post-analysis sensitivity. \file{display/joint.csv}{Every case} is also evaluated by optimizing the original level problem after shifting the means. No new national releases are used here.}
+\end{table}
+
+The common reference error permitting zero under C is 0.03957 points. Under A it is 0.27699. A display error of 0.05 alone leaves a positive sign. The hidden-rule model at radius two alone also leaves a positive sign. Both together allow a decline. Nothing in this bound establishes that a decline occurred. Retaining two-decimal precision in the first period would change even that answer.
+\clearpage
+
+\section{An external check on the use concept}
+\subsection{What a rank can validate}
+Eurostat measures recent use of generative AI by people aged 16--74 and use of a broader range of AI technologies by enterprises with at least ten persons employed in covered activities. Neither exactly matches the vendor series. In particular, the enterprise series counts enterprises. It does not give one vote per worker. We compare positions among the 22 EU economies with all required 2025 measures. Ranks are ascending with midranks for ties.
+
+\begin{figure}[h]
+\centering
+\begin{minipage}[c]{.48\linewidth}
+\begin{tikzpicture}
+\begin{axis}[journal,width=\linewidth,height=7.35cm,xmin=0,xmax=23,ymin=0,ymax=24,
+xtick={1,5,10,15,20},ytick={1,5,10,15,20},xlabel={Microsoft H1 rank},ylabel={Eurostat personal use rank}]
+\addplot[slate,thin,dashed] coordinates {(1,1) (22,22)};
+\addplot[sea,mark=*,only marks,mark size=1.9pt] table[col sep=comma,x=vendor,y=person]{display/survey.csv};
+\node[anchor=west,font=\sffamily\footnotesize,text=ink] at (axis cs:2.6,18) {Greece};
+\node[anchor=east,font=\sffamily\footnotesize,text=ink] at (axis cs:8.5,21) {Finland};
+\node[anchor=east,font=\sffamily\footnotesize,text=ink] at (axis cs:20.5,11) {France};
+\end{axis}
+\end{tikzpicture}
+\end{minipage}\hfill
+\begin{minipage}[c]{.485\linewidth}
+\raggedright\small
+{\sffamily\bfseries\color{sea}Which pairs agree?}\par\medskip
+Among 231 country pairs, the two measures order 149 pairs the same way, 81 oppositely and one with a survey tie. Only two economies belong to both top fives. Greece ranks second from the bottom in one ordering and eighteenth in the other. Finland ranks ninth and twenty-first.\\[6pt]
+The diagonal indicates exact rank agreement. Age, recall period, product coverage and selection could all contribute to discrepancies.
+\end{minipage}
+\caption{The same 22 economies under two definitions. G1 and G5, 2025. The following comparisons use the same sample unless indicated.}
+\end{figure}
+
+\begin{table}[h]
+\caption{Rank correlation and sensitivity to composition}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Pair & Spearman & Leave one out & GDP residuals\\
+\midrule
+H1 and persons &0.420&0.333 to 0.533 &$-0.185$\\
+H2 and persons &0.406&0.317 to 0.518 &$-0.203$\\
+H1 and enterprises &0.473&0.394 to 0.536 &$-0.311$\\
+Persons and enterprises &0.723&0.681 to 0.832 &0.297\\
+Small and large firms &0.906&0.892 to 0.926 &0.672\\
+\bottomrule
+\end{tabular*}
+\minor{G9. Last column correlates residuals after separate linear projections of each rank on an intercept and GDP per resident rank. Mechanical conditioning can alter signs. No treatment parameter or sampling precision is implied.}
+\end{table}
+
+The personal and enterprise correlation falls to 0.627 across all 27 EU members. H1 versus persons rises to 0.618 on the 26-economy extended frame. The Netherlands enterprise display of 33.21 in one table and 33.2 with a break flag in another is compatible with rounding. Dropping it gives 0.379 for H1 versus persons. These comparisons expose dependence on the sampled markets and definitions.
+\clearpage
+
+\subsection{Paid use and displaced hours}
+In the EU's 2025 survey let $U$ denote recent use of generative tools, $P$ professional use among users and $g$ an age band. For a matched population and window,
+\[
+ \Pr(P\cap U\mid g)=\Pr(U\mid g)\Pr(P\mid U,g).
+\]
+This product requires no independence assumption. The denominator of the result includes people outside paid employment. Replacing it with the number employed would require a cross-tabulation and a definition aligned with the labor survey.
+
+\begin{table}[h]
+\caption{The highest user share and highest work-use share occur at different ages}
+\centering
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Ages & Recent users & Work among users & Both, all persons\\
+\midrule
+16--24&63.81&24.72&15.77\\
+25--34&50.65&53.25&26.97\\
+35--44&38.96&55.72&21.71\\
+45--54&28.35&56.74&16.09\\
+55--64&16.49&52.15&8.60\\
+65--74&6.50&22.69&1.47\\
+\midrule
+16--74&32.66&46.13&15.07\\
+\bottomrule
+\end{tabular*}
+\minor{Percentages, EU 2025. The total uses the reported overall figures, without averaging age bands. Rounding the two inputs to the nearest hundredth permits 15.0621--15.0700\% for the overall product. Sampling and response error remain outside that range. G5 and \file{results/work.csv}{calculations}.}
+\end{table}
+
+Let a baseline workplace basket have hour weights $\omega_j$ and autonomously completed fractions $a_{jt}$. Then $A_t=\sum_j\omega_j a_{jt}$ and the pace over $h$ years is $100(A_t-A_{t-h})/h$. A use indicator has no task weight. Even if it identified everyone using a tool professionally, all of them might use it only for assistance. Alternatively, a small central team might deploy autonomous processes affecting the tasks of a much larger workforce.
+
+A fixed-quality hour measure needs starting human time, human time after adoption, error correction, monitoring, failed attempts and amortized integration time at a common output. For task quantities $Q_{jt}$ and all-in human time $\ell_{jt}$, total hour change can be written
+\[
+ \Delta H_{\rm labor}=\sum_j Q_{j0}(\ell_{j1}-\ell_{j0})
+           +\sum_j (Q_{j1}-Q_{j0})\ell_{j1}.
+\]
+This decomposition requires corresponding tasks and quality across periods. New tasks require explicit entry. Wage costs, compute fees, hiring freezes and adjustment of contracts further separate hours from jobs. The national use data cannot even sign the two terms separately.
+\clearpage
+
+\section{What evidence would change the answer?}
+\subsection{A release standard that can be tested}
+First publish a time-stamped list of individual estimates, regional imputations and group identifiers. Include the population concept, base-year mass, reference period, treatment of small cells and whether imputations preserve a published weighted mean. This might refute our conservation model. A nonlinear correction applied after aggregation could prevent even an exact weighted mean from satisfying our equations. The correct response would be to replace the restriction, not narrow its tolerance until our preferred answer holds.
+
+Second retain a common-product series when the product list expands. Let $p_{t,S}$ be measured use under old coverage $S$ and $S'$ be a larger set. Then
+\[
+ p_{2,S'}-p_{1,S}=(p_{2,S'}-p_{2,S})+(p_{2,S}-p_{1,S}).
+\]
+One bridge date identifies the part of that specific change attributable to coverage at date 2 under an unchanged estimator. It cannot reconstruct an earlier history without more information. A provider needing to protect small-cell privacy could publish the comparison of interest directly or release the outside-tail residual of a pooled total. Our list experiment restricts the query set to individual changes and cannot establish its optimality among richer statistics.
+
+Third, match the unit of analysis to the action under consideration. A government evaluating whether a region needs broader access should examine measured use, prices and connectivity. A government estimating displaced labor needs workflow records, hiring and separation data. A repeated workflow sample should stratify by employer size, sector, employment status and informality, retain failed attempts and measure time through acceptance. It must also cover firms that stopped using the technology. A sample of continuing users alone would select on success.
+
+\subsection{A falsifiable reading}
+A new disaggregated series could confirm that every national change in C2 was nonnegative. That would exclude the negative C2-only result conditional on our other observations and conservation assumptions. Conversely, a weighted sum of disclosed changes inconsistent with the reference and disclosed weights would falsify the corresponding block model, even if our directional prediction happened to be right. Finally, a common-product time series could shrink or reverse the point gap. Without these checks, high coverage and stability to deleting large countries cannot deliver national identification.
+
+\statement{Conclusion}{The published numbers support a wider absolute gap under many weights. They leave the national incidence of that widening open. The economically useful question for a new release is which uncertainty prevents a particular decision. Exact recovery of a level, a defensible sign and a causal labor effect each require different evidence.}
+\clearpage
+
+\section*{Sources and reproduction}
+\addcontentsline{toc}{section}{Sources and reproduction}
+\small
+\record{G1}{Microsoft AI Economy Institute (2026). \href{https://github.com/microsoft/ai-diffusion-report/tree/507c31611c2af77abf44de43036f3ea1d599c248}{Global AI Diffusion, Q2 2026}. September report, pp.~2, 10--11, 13--16, plus release CSV and \href{https://github.com/microsoft/ai-diffusion-report/tree/8fe84a3b797e89846e892592dbb9d0022e9b7dd2}{prior Q1 CSV}. \file{employment/report_differences.csv}{Version differences}.}
+\record{G2}{Misra, A., J. Wang, S. McCullers, K. White and J. Lavista Ferres (2025). \href{https://arxiv.org/abs/2511.02781v1}{Measuring AI Diffusion}. Technical paper, \S2 and Table 2, pp.~14--18. \file{imputation/flags.csv}{Historical marker transcription}.}
+\record{G3}{World Bank, World Development Indicators. 2024 population, population ages 15--64 and GDP in current USD. See \href{\gitroot/blob/main/shared/data/sources.json}{input registry} for series, vintages, hashes and rights.}
+\record{G4}{International Labour Organization. ILO modelled estimates, November 2026, employment by sex and economic activity, 2024 annual totals. \file{employment/sources.md}{Source notes E1--E7} and \file{employment/allocations.csv}{conditional allocations}.}
+\record{G5}{Eurostat. 2025 ICT usage in households and enterprises. Indicators \href{https://ec.europa.eu/eurostat/databrowser/view/isoc_ai_iaiu/default/table}{isoc\_ai\_iaiu} and \href{https://ec.europa.eu/eurostat/databrowser/view/isoc_eb_ai/default/table}{isoc\_eb\_ai}. Custom tabulations, 14 December 2026. \href{\gitroot/blob/main/shared/data/README.md}{Credits and reuse terms}.}
+
+\subsection*{Related work}
+\record{Filippucci, F., P. Gal, T. Kozluk, M. Schief, F. Unsal and A. Cancellieri (2026).}{\href{https://doi.org/10.1787/ab2795bf-en}{AI adoption is widespread but still shallow}. OECD Artificial Intelligence Papers 71, Annex A.}
+\record{Foucart, S. (2020).}{\href{https://arxiv.org/abs/2004.00195v1}{Instances of Computational Optimal Recovery. Refined Approximability Models}. Preprint, \S\S1--2.}
+\record{Jiang, W., G. King, A. Schmaltz and M. A. Tanner (2019, online).}{\href{https://doi.org/10.1017/pan.2019.19}{Ecological Regression with Partial Identification}. Political Analysis.}
+
+\subsection*{Audit trail}
+\record{G6--G9}{\file{results/pools.csv}{G6 bounds} and \file{results/witnesses.csv}{attaining allocations}. \file{disclosure/robust.csv}{G7 disclosure frontiers}, \file{review/hidden/attainment.csv}{independent exact witnesses}. \file{imputation/README.md}{G8 joint sensitivity}. \file{results/survey.csv}{G9 ranks}, \file{results/pairs.csv}{pair orderings}.}
+\record{Sequence}{The \file{design.md}{descriptive comparison} followed inspection of release headlines. Subsequent designs on \file{pooling-amendment.md}{pooling}, \file{release-design.md}{information}, \file{benchmark-design.md}{surveys} and \file{unknown-design.md}{uncertain weights} followed earlier results. The marker cross-check and joint sensitivity were added during drafting. All are internal.}
+\record{Execution}{In the \file{README.md}{study directory}, run \texttt{python3 -B -m unittest -v} and the separate verification commands in the README. Code uses Python's standard library. The original-source path additionally needs pinned inputs. Figures read generated tables. \file{review/response.md}{Reviewer record}.}
+\minor{Information cutoff 14 December 2026 UTC. AI-assisted draft. The checks share data and a model environment. Independent human and provider review remain outstanding. No institutional endorsement is implied.}
+\end{document}

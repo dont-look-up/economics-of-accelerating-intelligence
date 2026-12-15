@@ -1,8 +1,12 @@
 # WP01-G · When a country row represents a region
 
+[English manuscript](paper.pdf) · [LaTeX](paper.tex) · [Numerical and source index](records.md)
+
 Research draft 0.2. The unit of observation changes what can be learned about uneven diffusion of generative AI. [Deutsch](DE.md) · [original analysis plan](design.md) · [critical checks and responses](review/response.md) · [input terms](../../../shared/data/README.md).
 
 The displayed gap in AI User Share between upper and lower GDP-per-resident quarters of 141 matched economies grows by 1.0114 percentage points from the Q1 to Q2 2026 columns. Its proportional change is fragile. Most lower-quarter labels share their entire displayed trajectory with at least one other label. Under conditional pooling models it is possible to reverse even the sign of the absolute change for latent national rates. Identifying a population-weighted contrast may require information about members **outside** the target population. These are measurements of use and algebraic sensitivity results. They provide no estimate of displaced hours.
+
+The 2025 technical paper marks all 36 repeated labels as regionally imputed. Those labels cover 69.13% of lower-tail residents aged 15–64 and 0.07% of the upper group. [The marker audit and joint analysis](imputation/README.md) document a subsequent check. Neither these flags nor path equality establishes the 2026 weights.
 
 ## Audit trail
 
@@ -30,13 +34,15 @@ python3 -B review/reconcile.py
 (cd employment && python3 -B -m unittest -v && shasum -a 256 -c SHA256SUMS)
 ```
 
-The test suite regenerates every numerical table in a temporary directory, including the three survey comparisons and release design. To inspect a separate run use all three commands below. Published results are under [results](results).
+The parent test suite independently rechecks the 11 printed tables against their numeric inputs and regenerates each parent numerical table in a temporary directory, including the three survey comparisons and release design. To inspect a separate run use all three commands below. Published results are under [results](results).
 
 ```sh
 python3 analyze.py --out build/check
 python3 information.py --out build/check
 python3 survey.py --out build/check
 diff -r results build/check
+python3 -B figure_data.py --out build/display
+diff -r display build/display
 python3 -B uncertainty.py --out build/check-disclosure
 diff -r disclosure build/check-disclosure
 ```
@@ -69,3 +75,11 @@ Misra et al. (2025), [Measuring AI Diffusion](https://doi.org/10.48550/arXiv.251
 With all six candidate blocks held fixed and errors confined to deviations of two points from the displayed changes, the most informative seven measurements depend sharply on what else will be released. [All 888 plans](disclosure/robust.csv) and [exact attaining pairs at budget seven](disclosure/certificates.csv) implement the [uncertain-rule design](unknown-design.md). Diameter is the largest difference consistent with one possible set of reported answers. It is measured in percentage points. The age-weighted result with exact data has diameter 0 under the known age rule, 0.5749 when each rule is disclosed after choosing observations and 0.6432 when it remains hidden. Transferring the first list of countries to the last setting would leave 1.7028. Aggregation rules may differ by block. The six blocks are fixed throughout this decision experiment.
 
 See [independent derivation and computations](review/hidden/review.md), [study-wide checks](review/response.md) and the [employment-weight appendix](employment/README.md). In the disclosure table, error is an absolute bound on the newly measured member change. The prior plan is the lexicographic first exact, age-conserving optimum for that target and budget. The competing size rule takes the largest working-age populations with missing mass last. See the original [known-rule experiment](release-design.md) for scope. No one is assumed to release personal records.
+
+## Manuscript
+
+The [article](paper.pdf) includes three charts from [derived data](display) and 11 tables. All table result rows are checked by [test_typeset.py](test_typeset.py). Run with pdfLaTeX and the packages in the [shared style](../../../publications/v02/preamble.tex) in the original directory structure. The content was checked with TeX Live 2022.
+
+    mkdir -p build
+    pdflatex -halt-on-error -interaction=nonstopmode -output-directory=build paper.tex
+    pdflatex -halt-on-error -interaction=nonstopmode -output-directory=build paper.tex

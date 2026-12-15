@@ -1,0 +1,17 @@
+arm,upper,sample_sd,applications,interviews,offers,joint
+control,reached,0,1,1,1,1
+control,reached,1,1,1,1,1
+control,assigned,0,1,1,1,1
+control,assigned,1,1,1,1,1
+preference,reached,0,1,1,2,1
+preference,reached,1,1,1,1,1
+preference,assigned,0,2,1,2,1
+preference,assigned,1,1,1,1,1
+AI,reached,0,1,1,2,1
+AI,reached,1,1,1,2,1
+AI,assigned,0,1,1,2,1
+AI,assigned,1,1,1,2,1
+combined,reached,0,1,1,1,1
+combined,reached,1,1,1,1,1
+combined,assigned,0,1,5,3,1
+combined,assigned,1,1,1,1,1

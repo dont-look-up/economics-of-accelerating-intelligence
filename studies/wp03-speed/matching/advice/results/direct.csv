@@ -1,0 +1,46 @@
+outcome,arm,intensity,comparison,contrast,se_low,se_high,rounding,se_outer,lower_outer,upper_outer
+any job finding,recommend,low,vs_contemporaneous_control,0.01,0.007,0.007,0.0005,0.0075,-0.0052,0.0252
+any job finding,recommend,medium,vs_contemporaneous_control,0.011,0.003,0.017,0.001,0.018,-0.02528,0.04728
+any job finding,recommend,medium,vs_treated_in_low,-0.005,0.002,0.018,0.001,0.019,-0.04324,0.03324
+any job finding,recommend,high,vs_contemporaneous_control,-0.009,0.004,0.018,0.001,0.019,-0.04724,0.02924
+any job finding,recommend,high,vs_treated_in_low,-0.013,0.002,0.02,0.001,0.021,-0.05516,0.02916
+any job finding,vacancy,low,vs_contemporaneous_control,0.016,0.008,0.008,0.0005,0.0085,-0.00116,0.03316
+any job finding,vacancy,medium,vs_contemporaneous_control,0.002,0.001,0.017,0.001,0.018,-0.03428,0.03828
+any job finding,vacancy,medium,vs_treated_in_low,-0.02,0.001,0.017,0.001,0.018,-0.05628,0.01628
+any job finding,vacancy,high,vs_contemporaneous_control,0.0,0.003,0.019,0.001,0.02,-0.0402,0.0402
+any job finding,vacancy,high,vs_treated_in_low,-0.01,0.002,0.02,0.001,0.021,-0.05216,0.03216
+any job finding,joint,low,vs_contemporaneous_control,0.011,0.008,0.008,0.0005,0.0085,-0.00616,0.02816
+any job finding,joint,medium,vs_contemporaneous_control,0.004,0.002,0.018,0.001,0.019,-0.03424,0.04224
+any job finding,joint,medium,vs_treated_in_low,-0.013,0.002,0.018,0.001,0.019,-0.05124,0.02524
+any job finding,joint,high,vs_contemporaneous_control,-0.006,0.004,0.02,0.001,0.021,-0.04816,0.03616
+any job finding,joint,high,vs_treated_in_low,-0.011,0.003,0.021,0.001,0.022,-0.05512,0.03312
+hours,recommend,low,vs_contemporaneous_control,31.3,11.0,11.0,0.05,11.05,9.592,53.008
+hours,recommend,medium,vs_contemporaneous_control,1.3,2.5,24.5,0.1,24.6,-47.016,49.616
+hours,recommend,medium,vs_treated_in_low,-49.6,1.7,28.7,0.1,28.8,-106.148,6.948
+hours,recommend,high,vs_contemporaneous_control,-11.5,3.5,25.5,0.1,25.6,-61.776,38.776
+hours,recommend,high,vs_treated_in_low,-43.4,1.5,27.5,0.1,27.6,-97.596,10.796
+hours,vacancy,low,vs_contemporaneous_control,36.2,11.3,11.3,0.05,11.35,13.904,58.496
+hours,vacancy,medium,vs_contemporaneous_control,21.7,2.1,24.7,0.1,24.8,-27.008,70.408
+hours,vacancy,medium,vs_treated_in_low,-34.1,1.8,28.6,0.1,28.7,-90.452,22.252
+hours,vacancy,high,vs_contemporaneous_control,-0.1,4.7,27.3,0.1,27.4,-53.904,53.704
+hours,vacancy,high,vs_treated_in_low,-36.9,3.0,29.0,0.1,29.1,-94.036,20.236
+hours,joint,low,vs_contemporaneous_control,14.6,12.1,12.1,0.05,12.15,-9.264,38.464
+hours,joint,medium,vs_contemporaneous_control,4.7,4.0,28.2,0.1,28.3,-50.868,60.268
+hours,joint,medium,vs_treated_in_low,-29.5,0.9,31.3,0.1,31.4,-91.144,32.144
+hours,joint,high,vs_contemporaneous_control,-3.1,4.9,29.1,0.1,29.2,-60.432,54.232
+hours,joint,high,vs_treated_in_low,-18.3,4.0,30.0,0.1,30.1,-77.396,40.796
+earnings,recommend,low,vs_contemporaneous_control,6428.0,2131.0,2131.0,0.5,2131.5,2249.76,10606.24
+earnings,recommend,medium,vs_contemporaneous_control,986.0,353.0,4615.0,1.0,4616.0,-8062.36,10034.36
+earnings,recommend,medium,vs_treated_in_low,-4726.0,927.0,5895.0,1.0,5896.0,-16283.16,6831.16
+earnings,recommend,high,vs_contemporaneous_control,-1782.0,598.0,4860.0,1.0,4861.0,-11310.56,7746.56
+earnings,recommend,high,vs_treated_in_low,-8007.0,879.0,4579.0,1.0,4580.0,-16984.8,970.8
+earnings,vacancy,low,vs_contemporaneous_control,6013.0,2293.0,2293.0,0.5,2293.5,1517.24,10508.76
+earnings,vacancy,medium,vs_contemporaneous_control,3261.0,643.0,5229.0,1.0,5230.0,-6990.8,13512.8
+earnings,vacancy,medium,vs_treated_in_low,-2036.0,475.0,6347.0,1.0,6348.0,-14479.08,10407.08
+earnings,vacancy,high,vs_contemporaneous_control,233.0,742.0,5328.0,1.0,5329.0,-10212.84,10678.84
+earnings,vacancy,high,vs_treated_in_low,-5577.0,1185.0,4885.0,1.0,4886.0,-15154.56,4000.56
+earnings,joint,low,vs_contemporaneous_control,2656.0,2546.0,2546.0,0.5,2546.5,-2335.64,7647.64
+earnings,joint,medium,vs_contemporaneous_control,309.0,803.0,5895.0,1.0,5896.0,-11248.16,11866.16
+earnings,joint,medium,vs_treated_in_low,-1631.0,62.0,6760.0,1.0,6761.0,-14883.56,11621.56
+earnings,joint,high,vs_contemporaneous_control,-8.0,739.0,5831.0,1.0,5832.0,-11439.72,11423.72
+earnings,joint,high,vs_treated_in_low,-2461.0,1435.0,5135.0,1.0,5136.0,-12528.56,7606.56

@@ -1,0 +1,43 @@
+# WP03-L · Internal check of the local comparison
+
+A second AI implementation used the three [locked protocols](INPUTS.sha256). I knew my earlier finite dynamic and static results and that a local exercise was in progress. I had no access to the chapter's local derivations, code or outputs until I had fixed the [first calculation](FIRST.sha256). This is an internal replication conditional on common design choices. The finite point examples were already partly familiar. These are analytical and synthetic results, without new observations or an externally reviewed calibration.
+
+**Finding.** Faster placement of the same small mass can increase targeted waiting while reducing ordinary or even total waiting. At the 12 versus 60 month reference, write the short-minus-long difference as \(D^2 Q+O(D^3)\). For \(\beta=.5,\tau=3\) the total coefficient is \(2.41698543-7.35697312\rho\). The target coefficient remains \(4.36084917\) for every fixed \(\rho\). Thus ordinary applicants already gain at zero scale. Above \(\rho_*=.32852987\) the total coefficient is negative. The result concerns differences in completed waiting, with ordinary inflow continuing. It does not establish a net welfare gain or a response in any particular labour market.
+
+[Derivation and precision](proof.md) include the normalization by \(D/B\), integrable small-shock remainder, covariance method for product integrals, a sign proof under integer duration ratios and a terminal bound. [The scalar converse](converse.md) uses fixed total mass in exactly two packets. A smooth increasing total exit law gives a strict positive comparison for every pair of constant ramps at that mass and a negative comparison for some finite pulse compressions.
+
+## First calculation
+
+The [plan](plan.md) and [code](BEFORE.sha256) precede the 05:38:38 UTC seal on 15 December 2026. The 656 rows in five files include two extra pole checks, one of which has all three linear rates equal. The fixed-period numerical checks passed on their first design run. In seeking the protocols I first tried the working directory instead of the repository subfolder. This returned no file. No failed design outcome was replaced. The independent finite code controls cancellation by integrating the accounting terms in normalized deviations. The analytic method solves the linear covariance equation rather than expanding kernels at their poles.
+
+- [Linear states](first/linear.csv) report the three integrals \(G,J,H\) in the proof and compare them against direct state integration. Across 132 rows the largest difference is \(6.37\times10^{-12}\). [Contrasts](first/contrasts.csv) report 88 duration comparisons, including the additional repeated roots. The largest cross-method coefficient or threshold difference is \(1.17\times10^{-10}\) or less. `Q0` and `Q1` multiply \(D^2\) at \(\rho=0,1\) and `B_Q0` multiplies \(D^2/B\).
+- Of the 80 design comparisons, 76 have strictly positive total and targeted quadratic coefficients at zero scale. Four equal zero under instantaneous exact tracking. At zero scale ordinary waiting has 58 negative, 18 positive and four zero coefficients. At unit scale, 68 total and all 80 ordinary coefficients are negative. Counts describe a constructed grid. Several labels yield identical results.
+- The minimum strictly positive delayed threshold on the grid is .0025252524 at \(\beta=1,\tau=1\) for 60 versus 240. The [limit checks](first/limits.csv) and proof show there is no universal positive floor at a fixed delay across ever slower ramps. For \(\beta=1\) fixed-duration thresholds also tend to zero quadratically with the lag.
+- [Finite cases](first/finite.csv) compute 400 labelled contrasts. Each sign triple gives the local coefficient, the finite difference divided by \(D^2\) (both with a \(10^{-8}\) band), then the finite unscaled difference with a \(10^{-6}\) band. At \(D=.1\) seven of the 100 prescribed design labels have strictly opposite total signs on the first two measures. At \(D=.001\) none does. Zeros and duplicate labels are retained. At \(\beta=0,\tau=0,\rho=1\), the local coefficient is +2.68626 but the finite coefficient is −7.16117 at .1 and +2.53396 at .001. A local reversal threshold need not be the finite one.
+- [Pulse results](first/pulses.csv) also preserve a sign change under smoothing. At pulse width .1 the constructed difference is positive. At width .01 the sign is negative, approaching the atomic contrast of \(-8.99\times10^{-6}\) as width decreases. No fixed rate ceiling is imposed.
+
+## Comparison and unresolved precision
+
+After both seals, I read the chapter implementation, results, methods and the relevant C++ headers. The [comparison plan](comparison-plan.md) preceded a distinct [additional 150 finite contrasts](comparison/additional.csv). The first files cover 375 finite cases in common with the chapter. Its other 150 labels are therefore post-disclosure checks. The 25 independent triple-pole finite cases and the 120-month single-duration rows are supplementary.
+
+The [comparison record](comparison/comparisons.csv) includes every chapter linear row, every local criterion and all 525 finite labels. Analytical terms agree within \(5.0\times10^{-13}\) on 315 integrals and 588 contrast fields. The largest difference between the two direct quadratures is below \(7.84\times10^{-10}\). The chapter logs its initial 16-step failure and its refinement. All 1,050 decisions in original units agree. Finite levels and inputs agree within \(7.79\times10^{-12}\).
+
+The divided finite quantities have a larger discrepancy, up to \(2.03\times10^{-6}\) for \(\beta=.5,\tau=6,D=.001,\rho=2\rho_*\) on total waiting. Subtracting two integrated levels then dividing by \(10^{-6}\) also magnifies a \(2\times10^{-12}\) discrepancy by a million. On this row direct integration of the normalized products gives −3.94246441789. I refined the four largest level and scaled discrepancies by group [at 64 and 128 steps per month](stress.csv) after comparison. The independent coefficients change by less than \(1.82\times10^{-10}\) against the first or additional rows. The discrepancy after division therefore remains visible. The chapter's finite scaled values should not be treated as uniformly accurate to eight decimal places. No corresponding discrepancy arises in the linear coefficients.
+
+## Audit of the chapter's stability argument
+
+The compactness and equilibrium argument in [methods](../methods.md) applies to finite \(q\) and the stipulated positive post-ramp weights. Choosing \(v_*>2^{-1/q}B\) is needed for the stated uniform negative drift at large ordinary stock. A bound fixed at three quarters would fail for large \(q\). The Lyapunov cross terms cancel at zero exposed stock. With positive exposed stock the extra perturbation is integrable because the hazard has a strictly positive lower bound on that compact domain, implying exponential decay. The decaying regime after the last inflow is essential.
+
+I find the local stopping constants conservative on the specified numerical parameter ranges. For positive lag the bound on the combined remainder follows from \(402r_0/B<.01\), \(r_0\le4E_0\) and the strictly negative exit term on \(256X\). With zero lag, bound the actual target directly. At ordinary stock \(b=B+u\) use Taylor's formula on the vacancy rule with \(X=0\) and then bound the difference from switching on \(X\) by \(6X\). This gives \(|v|\le |u|+2u^2/B+6X\) locally. Merely substituting \(u^2\) for \(r_0^2\) in the joint remainder bound would be insufficient. Then \(r_0^2\le5u^2+108X^2\), giving the displayed differential inequality for \(|u|\). For the literal minimum with positive tracking the argument assumes nonnegative excesses, no extra post-ramp hiring term and unit weights. A hard cap without reserve or tracking is outside it. Neither exact-state tail estimate controls the previous numerical trajectory.
+
+## Replay
+
+From this review folder run these standard-library commands on Python 3.10 or later. The three programs use their own folder for artifacts. `--chapter PATH` overrides the default parent directory on the first two commands. The third program performs the four post-comparison refinements and prints its table.
+
+```sh
+python3 -B verify.py
+python3 -B compare.py
+python3 -B stress.py
+```
+
+The first two runs passed on Python 3.10.8 and 3.14.1. The default comparison expects the chapter's original `LOCAL-FIRST.sha256` and the corresponding files. Use `--live` for a revised version while retaining the three locked design files. Both runs check archival digests if present. No network services, random draws or optimizer libraries are required.

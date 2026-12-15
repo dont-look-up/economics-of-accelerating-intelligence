@@ -1,0 +1,7 @@
+arm,column,n,ticks0,ticks1,ticks2,ticks3,ticks4,ticks5,ticks6
+control,1_binary,121710,47964,0,0,0,0,0,73746
+control,1_fraction,121710,47963,1,0,0,0,1,73745
+control,3,121710,47964,17643,0,0,35277,0,20826
+offer,1_binary,123499,48189,0,0,0,0,0,75310
+offer,1_fraction,123499,48188,1,0,0,0,1,75309
+offer,3,123499,48189,17976,0,0,36071,0,21263

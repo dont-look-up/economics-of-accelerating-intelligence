@@ -1,0 +1,12 @@
+id,country,measure,unit,estimate,se,reported_n,observation
+FR9a,France,any job in 6 months,pp,0.011,0.230,212277,individual
+FR9b,France,any job in 18 months,pp,0.022,0.213,212277,individual
+FR9c,France,unemployment in 18 months,days,-0.382,0.833,212277,individual
+MZ3,Mozambique,any platform invitation paid work,fraction,-0.01,0.02,5325,panel observation
+SE4a,Sweden,share of months with earnings A,fraction,0.00389,0.00197,245209,active user
+SE4b,Sweden,share of months with earnings B,fraction,0.00378,0.00178,245209,active user
+SE4c,Sweden,share of months with earnings C,fraction,0.00313,0.00177,245209,active user
+US4a,United States,AI scores pooled employment,fraction,0.060,0.028,1723,follow-up record
+US4b,United States,AI arm alone employment,fraction,0.023,0.042,1723,follow-up record
+US4c,United States,combined arm employment,fraction,0.070,0.039,1723,follow-up record
+US4d,United States,AI scores pooled days to job among reporters,days,-9.655,6.984,491,conditional follow-up record

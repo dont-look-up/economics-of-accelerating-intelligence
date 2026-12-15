@@ -1,0 +1,13 @@
+arm,restriction,n_1,n_2,n_3,n_pool,n_profiles,min_records,max_records
+control,means,27,20,19,174,964,335,566
+preference,means,21,22,29,195,824,207,574
+AI,means,20,19,18,171,544,243,562
+combined,means,25,21,20,214,1499,251,642
+control,means_sd,12,14,10,137,233,381,495
+preference,means_sd,13,6,12,132,92,401,446
+AI,means_sd,13,9,10,146,146,366,488
+combined,means_sd,15,16,16,72,55,395,468
+control,population,0,0,0,174,0,,
+preference,population,0,0,0,0,0,,
+AI,population,0,0,0,0,0,,
+combined,population,0,0,0,0,0,,

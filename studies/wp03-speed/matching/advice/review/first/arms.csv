@@ -1,0 +1,82 @@
+outcome,arm,intensity,kind,estimate,round,se_min,se_max,se_min_round,se_max_round,lo,hi,lo_round,hi_round,sign_separated
+any job finding,recommend,low,direct,0.01,0.0005,0.007,0.007,0.0065,0.0075,-0.00372,0.02372,-0.0052,0.0252,0
+any job finding,recommend,low,level,0.01,0.0005,0.007,0.007,0.0065,0.0075,-0.00372,0.02372,-0.0052,0.0252,0
+any job finding,recommend,low,against_low_treated,0,0,0,0,0,0,0,0,0,0,0
+any job finding,vacancy,low,direct,0.016,0.0005,0.008,0.008,0.0075,0.0085,0.00032,0.03168,-0.00116,0.03316,0
+any job finding,vacancy,low,level,0.016,0.0005,0.008,0.008,0.0075,0.0085,0.00032,0.03168,-0.00116,0.03316,0
+any job finding,vacancy,low,against_low_treated,0,0,0,0,0,0,0,0,0,0,0
+any job finding,joint,low,direct,0.011,0.0005,0.008,0.008,0.0075,0.0085,-0.00468,0.02668,-0.00616,0.02816,0
+any job finding,joint,low,level,0.011,0.0005,0.008,0.008,0.0075,0.0085,-0.00468,0.02668,-0.00616,0.02816,0
+any job finding,joint,low,against_low_treated,0,0,0,0,0,0,0,0,0,0,0
+any job finding,recommend,medium,direct,0.011,0.001,0.003,0.017,0.002,0.018,-0.02232,0.04432,-0.02528,0.04728,0
+any job finding,recommend,medium,level,0.005,0.0015,0,0.025,0,0.0265,-0.044,0.054,-0.04844,0.05844,0
+any job finding,recommend,medium,against_low_treated,-0.005,0.001,0.002,0.018,0.001,0.019,-0.04028,0.03028,-0.04324,0.03324,0
+any job finding,vacancy,medium,direct,0.002,0.001,0.001,0.017,0,0.018,-0.03132,0.03532,-0.03428,0.03828,0
+any job finding,vacancy,medium,level,-0.004,0.0015,0,0.025,0,0.0265,-0.053,0.045,-0.05744,0.04944,0
+any job finding,vacancy,medium,against_low_treated,-0.02,0.001,0.001,0.017,0,0.018,-0.05332,0.01332,-0.05628,0.01628,0
+any job finding,joint,medium,direct,0.004,0.001,0.002,0.018,0.001,0.019,-0.03128,0.03928,-0.03424,0.04224,0
+any job finding,joint,medium,level,-0.002,0.0015,0,0.026,0,0.0275,-0.05296,0.04896,-0.0574,0.0534,0
+any job finding,joint,medium,against_low_treated,-0.013,0.001,0.002,0.018,0.001,0.019,-0.04828,0.02228,-0.05124,0.02524,0
+any job finding,recommend,high,direct,-0.009,0.001,0.004,0.018,0.003,0.019,-0.04428,0.02628,-0.04724,0.02924,0
+any job finding,recommend,high,level,-0.003,0.0015,0,0.027,0,0.0285,-0.05592,0.04992,-0.06036,0.05436,0
+any job finding,recommend,high,against_low_treated,-0.013,0.001,0.002,0.02,0.001,0.021,-0.0522,0.0262,-0.05516,0.02916,0
+any job finding,vacancy,high,direct,0,0.001,0.003,0.019,0.002,0.02,-0.03724,0.03724,-0.0402,0.0402,0
+any job finding,vacancy,high,level,0.006,0.0015,0,0.028,0,0.0295,-0.04888,0.06088,-0.05332,0.06532,0
+any job finding,vacancy,high,against_low_treated,-0.01,0.001,0.002,0.02,0.001,0.021,-0.0492,0.0292,-0.05216,0.03216,0
+any job finding,joint,high,direct,-0.006,0.001,0.004,0.02,0.003,0.021,-0.0452,0.0332,-0.04816,0.03616,0
+any job finding,joint,high,level,0,0.0015,0,0.029,0,0.0305,-0.05684,0.05684,-0.06128,0.06128,0
+any job finding,joint,high,against_low_treated,-0.011,0.001,0.003,0.021,0.002,0.022,-0.05216,0.03016,-0.05512,0.03312,0
+hours,recommend,low,direct,31.3,0.05,11,11,10.95,11.05,9.74,52.86,9.592,53.008,1
+hours,recommend,low,level,31.3,0.05,11,11,10.95,11.05,9.74,52.86,9.592,53.008,1
+hours,recommend,low,against_low_treated,0,0,0,0,0,0,0,0,0,0,0
+hours,vacancy,low,direct,36.2,0.05,11.3,11.3,11.25,11.35,14.052,58.348,13.904,58.496,1
+hours,vacancy,low,level,36.2,0.05,11.3,11.3,11.25,11.35,14.052,58.348,13.904,58.496,1
+hours,vacancy,low,against_low_treated,0,0,0,0,0,0,0,0,0,0,0
+hours,joint,low,direct,14.6,0.05,12.1,12.1,12.05,12.15,-9.116,38.316,-9.264,38.464,0
+hours,joint,low,level,14.6,0.05,12.1,12.1,12.05,12.15,-9.116,38.316,-9.264,38.464,0
+hours,joint,low,against_low_treated,0,0,0,0,0,0,0,0,0,0,0
+hours,recommend,medium,direct,1.3,0.1,2.5,24.5,2.4,24.6,-46.72,49.32,-47.016,49.616,0
+hours,recommend,medium,level,-18.3,0.15,0,39.7,0,39.85,-96.112,59.512,-96.556,59.956,0
+hours,recommend,medium,against_low_treated,-49.6,0.1,1.7,28.7,1.6,28.8,-105.852,6.652,-106.148,6.948,0
+hours,vacancy,medium,direct,21.7,0.1,2.1,24.7,2,24.8,-26.712,70.112,-27.008,70.408,0
+hours,vacancy,medium,level,2.1,0.15,0,39.9,0,40.05,-76.104,80.304,-76.548,80.748,0
+hours,vacancy,medium,against_low_treated,-34.1,0.1,1.8,28.6,1.7,28.7,-90.156,21.956,-90.452,22.252,0
+hours,joint,medium,direct,4.7,0.1,4,28.2,3.9,28.3,-50.572,59.972,-50.868,60.268,0
+hours,joint,medium,level,-14.9,0.15,0,43.4,0,43.55,-99.964,70.164,-100.408,70.608,0
+hours,joint,medium,against_low_treated,-29.5,0.1,0.9,31.3,0.8,31.4,-90.848,31.848,-91.144,32.144,0
+hours,recommend,high,direct,-11.5,0.1,3.5,25.5,3.4,25.6,-61.48,38.48,-61.776,38.776,0
+hours,recommend,high,level,-12.1,0.15,0,38.5,0,38.65,-87.56,63.36,-88.004,63.804,0
+hours,recommend,high,against_low_treated,-43.4,0.1,1.5,27.5,1.4,27.6,-97.3,10.5,-97.596,10.796,0
+hours,vacancy,high,direct,-0.1,0.1,4.7,27.3,4.6,27.4,-53.608,53.408,-53.904,53.704,0
+hours,vacancy,high,level,-0.7,0.15,0,40.3,0,40.45,-79.688,78.288,-80.132,78.732,0
+hours,vacancy,high,against_low_treated,-36.9,0.1,3,29,2.9,29.1,-93.74,19.94,-94.036,20.236,0
+hours,joint,high,direct,-3.1,0.1,4.9,29.1,4.8,29.2,-60.136,53.936,-60.432,54.232,0
+hours,joint,high,level,-3.7,0.15,0,42.1,0,42.25,-86.216,78.816,-86.66,79.26,0
+hours,joint,high,against_low_treated,-18.3,0.1,4,30,3.9,30.1,-77.1,40.5,-77.396,40.796,0
+earnings,recommend,low,direct,6428,0.5,2131,2131,2130.5,2131.5,2251.24,10604.76,2249.76,10606.24,1
+earnings,recommend,low,level,6428,0.5,2131,2131,2130.5,2131.5,2251.24,10604.76,2249.76,10606.24,1
+earnings,recommend,low,against_low_treated,0,0,0,0,0,0,0,0,0,0,0
+earnings,vacancy,low,direct,6013,0.5,2293,2293,2292.5,2293.5,1518.72,10507.28,1517.24,10508.76,1
+earnings,vacancy,low,level,6013,0.5,2293,2293,2292.5,2293.5,1518.72,10507.28,1517.24,10508.76,1
+earnings,vacancy,low,against_low_treated,0,0,0,0,0,0,0,0,0,0,0
+earnings,joint,low,direct,2656,0.5,2546,2546,2545.5,2546.5,-2334.16,7646.16,-2335.64,7647.64,0
+earnings,joint,low,level,2656,0.5,2546,2546,2545.5,2546.5,-2334.16,7646.16,-2335.64,7647.64,0
+earnings,joint,low,against_low_treated,0,0,0,0,0,0,0,0,0,0,0
+earnings,recommend,medium,direct,986,1,353,4615,352,4616,-8059.4,10031.4,-8062.36,10034.36,0
+earnings,recommend,medium,level,1702,1.5,0,8026,0,8027.5,-14028.96,17432.96,-14033.4,17437.4,0
+earnings,recommend,medium,against_low_treated,-4726,1,927,5895,926,5896,-16280.2,6828.2,-16283.16,6831.16,0
+earnings,vacancy,medium,direct,3261,1,643,5229,642,5230,-6987.84,13509.84,-6990.8,13512.8,0
+earnings,vacancy,medium,level,3977,1.5,0,8640,0,8641.5,-12957.4,20911.4,-12961.84,20915.84,0
+earnings,vacancy,medium,against_low_treated,-2036,1,475,6347,474,6348,-14476.12,10404.12,-14479.08,10407.08,0
+earnings,joint,medium,direct,309,1,803,5895,802,5896,-11245.2,11863.2,-11248.16,11866.16,0
+earnings,joint,medium,level,1025,1.5,0,9306,0,9307.5,-17214.76,19264.76,-17219.2,19269.2,0
+earnings,joint,medium,against_low_treated,-1631,1,62,6760,61,6761,-14880.6,11618.6,-14883.56,11621.56,0
+earnings,recommend,high,direct,-1782,1,598,4860,597,4861,-11307.6,7743.6,-11310.56,7746.56,0
+earnings,recommend,high,level,-1579,1.5,0,6710,0,6711.5,-14730.6,11572.6,-14735.04,11577.04,0
+earnings,recommend,high,against_low_treated,-8007,1,879,4579,878,4580,-16981.84,967.84,-16984.8,970.8,0
+earnings,vacancy,high,direct,233,1,742,5328,741,5329,-10209.88,10675.88,-10212.84,10678.84,0
+earnings,vacancy,high,level,436,1.5,0,7178,0,7179.5,-13632.88,14504.88,-13637.32,14509.32,0
+earnings,vacancy,high,against_low_treated,-5577,1,1185,4885,1184,4886,-15151.6,3997.6,-15154.56,4000.56,0
+earnings,joint,high,direct,-8,1,739,5831,738,5832,-11436.76,11420.76,-11439.72,11423.72,0
+earnings,joint,high,level,195,1.5,0,7681,0,7682.5,-14859.76,15249.76,-14864.2,15254.2,0
+earnings,joint,high,against_low_treated,-2461,1,1435,5135,1434,5136,-12525.6,7603.6,-12528.56,7606.56,0

@@ -1,0 +1,17 @@
+arm,wave,applications,interviews,offers
+control,1,25.758,1.28,0.962
+preference,1,21.905,1.291,0.899
+AI,1,16.627,1.676,1.049
+combined,1,19.871,1.421,0.754
+control,2,18.846,1.886,1.154
+preference,2,16.145,1.153,0.669
+AI,2,13.723,1.438,0.58
+combined,2,19.109,1.45,1.031
+control,3,24.738,1.66,0.95
+preference,3,15.371,0.921,1.245
+AI,3,12.376,1.456,0.993
+combined,3,15.065,1.702,0.899
+control,pool,23.397,1.584,1.014
+preference,pool,17.977,1.122,0.954
+AI,pool,14.248,1.529,0.898
+combined,pool,17.936,1.53,0.882

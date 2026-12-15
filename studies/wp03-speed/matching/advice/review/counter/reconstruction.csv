@@ -1,0 +1,5 @@
+arm,n1,n2,n3,employed1,employed2,employed3,pooled_n,pooled_employed,applications,interviews,offers
+control,157,123,141,79,69,83,421,231,9850,667,427
+preference,158,124,151,77,68,85,433,230,7784,486,413
+AI,142,112,149,77,62,90,403,229,5742,616,362
+combined,171,129,168,102,81,106,468,289,8394,716,413

@@ -1,0 +1,13 @@
+id,estimand,unit,arm,reference,low,low_se,medium,medium_se,high,high_se,continuous,continuous_se,slope,slope_se
+DK5,any job finding,fraction,control,low,0,0,-0.006,0.008,0.006,0.009,0,0,0.003,0.015
+DK5,any job finding,fraction,recommend,control,0.010,0.007,0.001,0.010,-0.019,0.011,0.036,0.021,-0.048,0.032
+DK5,any job finding,fraction,vacancy,control,0.016,0.008,-0.014,0.009,-0.016,0.011,0.036,0.026,-0.046,0.038
+DK5,any job finding,fraction,joint,control,0.011,0.008,-0.007,0.010,-0.017,0.012,0.037,0.026,-0.051,0.041
+DK5,hours,hours,control,low,0,0,-19.6,15.2,-0.6,13.0,0,0,-19.8,23.2
+DK5,hours,hours,recommend,control,31.3,11.0,-30.0,13.5,-42.8,14.5,72.1,35.0,-100.5,52.2
+DK5,hours,hours,vacancy,control,36.2,11.3,-14.5,13.4,-36.3,16.0,93.2,37.5,-112.5,55.4
+DK5,hours,hours,joint,control,14.6,12.1,-9.9,16.1,-17.7,17.0,46.0,43.3,-61.5,64.7
+DK5,earnings,DKK,control,low,0,0,716,3411,203,1850,0,0,1783,4619
+DK5,earnings,DKK,recommend,control,6428,2131,-5442,2484,-8210,2729,18222,8264,-25346,12301
+DK5,earnings,DKK,vacancy,control,6013,2293,-2752,2936,-5780,3035,19577,8301,-25112,12388
+DK5,earnings,DKK,joint,control,2656,2546,-2347,3349,-2664,3285,11427,8551,-15946,12715

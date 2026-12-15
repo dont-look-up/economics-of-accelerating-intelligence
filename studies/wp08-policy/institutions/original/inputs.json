@@ -1,0 +1,197 @@
+{
+  "P01": {
+    "source": "Tables 3 and 9",
+    "cases": 7857,
+    "workers_per_case": 25,
+    "daily_chf": 167,
+    "cost_case": 159300,
+    "gross_dismissal_pp": -12.0,
+    "hires_pp": -1.6,
+    "net_dismissal_pp": -10.5,
+    "net_se_pp": 2.4,
+    "baseline_days": 26.16,
+    "days_se": 5.943,
+    "days_saved": [
+      26.2,
+      28,
+      23.9,
+      36.7
+    ],
+    "published_savings_case": [
+      109385,
+      116900,
+      99783,
+      153223
+    ],
+    "published_net_case": [
+      -49915,
+      -42400,
+      -59518,
+      -6078
+    ],
+    "published_net_millions": [
+      -392,
+      -333,
+      -468,
+      -48
+    ],
+    "published_savings_millions": [
+      859,
+      918,
+      784,
+      1204
+    ],
+    "published_cost_millions": 1252
+  },
+  "P04": {
+    "source": "Sections II–IV, Table 3, experience discussion after Table 4",
+    "offers": 598,
+    "users": 301,
+    "by_month_count": [
+      8,
+      8,
+      15,
+      18,
+      27,
+      224
+    ],
+    "monthly_jd": 150,
+    "outlay_jd": 243900,
+    "added_months": 2.2,
+    "initial_employment_pp": 38.4,
+    "initial_se_pp": 2.6,
+    "interaction_pp": [
+      -36.7,
+      -36.9
+    ],
+    "followup_months": [
+      6,
+      14,
+      27
+    ],
+    "later_p": [
+      0.465,
+      0.572
+    ],
+    "max_months": 6
+  },
+  "P05": {
+    "source": "Table 2 evaluation then cohort",
+    "formal_control": [
+      258922,
+      220126
+    ],
+    "formal_earnings_effect": [
+      35331,
+      26825
+    ],
+    "formal_earnings_se": [
+      10766,
+      4267
+    ],
+    "formal_employment_pp": [
+      4.2,
+      3.8
+    ],
+    "formal_employment_se_pp": [
+      1.2,
+      0.5
+    ]
+  },
+  "P07": {
+    "source": "Table 4 LT arm",
+    "total_h": 61.92,
+    "se": 67.8,
+    "hours_wage_nonagself_agself": [
+      -99.85,
+      95.7,
+      66.07
+    ],
+    "control_total": 2752.04,
+    "n": 8300
+  },
+  "P08": {
+    "source": "2026 journal abstract, Table IV panel A and preceding results text for greater precision",
+    "treated_usd": 1000,
+    "control_usd": 50,
+    "pooled_employment_pp": -4.2,
+    "se_pp": 1.7,
+    "survey_employment_pp": -2.3,
+    "survey_se_pp": 1.2,
+    "ui_employment_pp": -6.6,
+    "ui_se_pp": 2.0,
+    "sample_survey_ui_pooled": [
+      2962,
+      1907,
+      2275
+    ],
+    "hours_per_week": -1.29,
+    "hours_se": 0.63,
+    "headline_2024_pp": -2.0
+  },
+  "P10": {
+    "source": "FY27 POMV Calculation, FY20–FY25, USD millions",
+    "fy20_to_fy25": [
+      64877.8,
+      81472.8,
+      75912.8,
+      77587.5,
+      80038.5,
+      84675.5
+    ],
+    "rate": 0.05,
+    "published_fy27_base_billions": 79.9,
+    "published_fy27_draw_billions": 4.0
+  },
+  "synthetic": {
+    "tax": 0.3,
+    "cost": 100,
+    "receipt": 107,
+    "private_discount": 0.05,
+    "fund_shock": -0.3,
+    "credit_growth": [
+      0,
+      0.05,
+      0.1
+    ],
+    "usable_share": [
+      1,
+      0.75
+    ],
+    "displacement_share": [
+      0,
+      0.25,
+      0.5
+    ],
+    "surcharge": 0.1,
+    "initial_fund_value": 100,
+    "rent": 100,
+    "levy": 0.2,
+    "exporter_gap": 12,
+    "donor_commitment": [
+      0,
+      6
+    ],
+    "transfer_cost_rate": 0.1,
+    "collection_share": [
+      1,
+      0.75,
+      0.4
+    ],
+    "fixed_window_months": 12,
+    "delay_months": 6
+  },
+  "P11": {
+    "source": "December 2019 author draft Table 2, columns 1–2, 1982–2014 averages",
+    "employment_rate": 0.001,
+    "employment_perm95": [
+      -0.03,
+      0.033
+    ],
+    "part_time_rate": 0.018,
+    "part_time_perm95": [
+      0.004,
+      0.032
+    ]
+  }
+}

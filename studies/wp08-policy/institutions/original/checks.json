@@ -1,0 +1,384 @@
+{
+  "D_synthetic": {
+    "completion_at_old_end_if_shifted": 0.5,
+    "compressed_over_uniform_peak": 2.0,
+    "pushed_end_month": 18
+  },
+  "P01": {
+    "break_even_days": 38.155688623,
+    "break_even_surcharge_days": 41.971257485,
+    "cost_gap_chf_million": -0.3799,
+    "gross_less_hires_pp": -10.4,
+    "reported_net_normal95_pp": [
+      -15.204,
+      -5.796
+    ],
+    "rounded_table9": [
+      {
+        "computed_minus_print": [
+          0.0,
+          0.0,
+          0.437945,
+          -0.182155
+        ],
+        "days_saved": 26.2,
+        "net_chf_case": -49915.0,
+        "net_chf_case_surcharge": -65845.0,
+        "net_chf_million": -392.182155,
+        "saved_chf_case": 109385.0,
+        "saved_chf_million": 859.437945
+      },
+      {
+        "computed_minus_print": [
+          0,
+          0,
+          0.4833,
+          -0.1368
+        ],
+        "days_saved": 28,
+        "net_chf_case": -42400,
+        "net_chf_case_surcharge": -58330.0,
+        "net_chf_million": -333.1368,
+        "saved_chf_case": 116900,
+        "saved_chf_million": 918.4833
+      },
+      {
+        "computed_minus_print": [
+          -0.5,
+          0.5,
+          -0.0088975,
+          0.3710025
+        ],
+        "days_saved": 23.9,
+        "net_chf_case": -59517.5,
+        "net_chf_case_surcharge": -75447.5,
+        "net_chf_million": -467.6289975,
+        "saved_chf_case": 99782.5,
+        "saved_chf_million": 783.9911025
+      },
+      {
+        "computed_minus_print": [
+          -0.5,
+          0.5,
+          -0.1308175,
+          0.2490825
+        ],
+        "days_saved": 36.7,
+        "net_chf_case": -6077.5,
+        "net_chf_case_surcharge": -22007.5,
+        "net_chf_million": -47.7509175,
+        "saved_chf_case": 153222.5,
+        "saved_chf_million": 1203.8691825
+      }
+    ],
+    "table3_days_normal95": [
+      14.51172,
+      37.80828
+    ],
+    "table3_net_chf_case": -50082.0,
+    "table3_net_normal95_chf_case": [
+      -98713.569,
+      -1450.431
+    ]
+  },
+  "P04": {
+    "cost_jd_per_net_month_scenarios": [
+      {
+        "displaced_share": 0,
+        "jd": 185.39069626
+      },
+      {
+        "displaced_share": 0.25,
+        "jd": 247.187595014
+      },
+      {
+        "displaced_share": 0.5,
+        "jd": 370.781392521
+      }
+    ],
+    "employment_effects_pp": [
+      38.4,
+      1.7,
+      1.5
+    ],
+    "implied_added_months": 1315.6,
+    "initial_normal95_pp": [
+      33.304,
+      43.496
+    ],
+    "jd_per_offered_person": 407.859531773,
+    "recorded_months": 1620,
+    "recorded_users": 300,
+    "residual_months_if_full_payments": 6.0,
+    "uptake": 0.503344482,
+    "users_missing_duration": 1
+  },
+  "P05": [
+    {
+      "effect_pct_control": 13.645422173,
+      "monthly_normal95_cop2013": [
+        14229.64,
+        56432.36
+      ]
+    },
+    {
+      "effect_pct_control": 12.186202448,
+      "monthly_normal95_cop2013": [
+        18461.68,
+        35188.32
+      ]
+    }
+  ],
+  "P07": {
+    "normal95_h": [
+      -70.968,
+      194.808
+    ],
+    "pct_of_control": 2.249967297,
+    "sum_h": 61.92
+  },
+  "P08": {
+    "annual_offer_difference_usd": 11400,
+    "pooled_normal95_pp": [
+      -7.532,
+      -0.868
+    ],
+    "survey_normal95_pp": [
+      -4.652,
+      0.052
+    ],
+    "ui_normal95_pp": [
+      -10.52,
+      -2.68
+    ],
+    "weekly_survey_hours_normal95": [
+      -2.5248,
+      -0.0552
+    ]
+  },
+  "P10": {
+    "base_usd_million": 79937.42,
+    "draw_usd_million": 3996.871,
+    "early_minus_correct_usd_million": -197.977,
+    "one_year_early_draw_usd_million": 3798.894,
+    "synthetic_path": [
+      {
+        "current_draw": 3.5,
+        "market": 70.0,
+        "smoothed_draw": 5.0,
+        "smoothed_over_market": 0.071428571,
+        "year": 0
+      },
+      {
+        "current_draw": 3.5,
+        "market": 70.0,
+        "smoothed_draw": 5.0,
+        "smoothed_over_market": 0.071428571,
+        "year": 1
+      },
+      {
+        "current_draw": 3.5,
+        "market": 70.0,
+        "smoothed_draw": 4.7,
+        "smoothed_over_market": 0.067142857,
+        "year": 2
+      },
+      {
+        "current_draw": 3.5,
+        "market": 70.0,
+        "smoothed_draw": 4.4,
+        "smoothed_over_market": 0.062857143,
+        "year": 3
+      },
+      {
+        "current_draw": 3.5,
+        "market": 70.0,
+        "smoothed_draw": 4.1,
+        "smoothed_over_market": 0.058571429,
+        "year": 4
+      },
+      {
+        "current_draw": 3.5,
+        "market": 70.0,
+        "smoothed_draw": 3.8,
+        "smoothed_over_market": 0.054285714,
+        "year": 5
+      },
+      {
+        "current_draw": 3.5,
+        "market": 70.0,
+        "smoothed_draw": 3.5,
+        "smoothed_over_market": 0.05,
+        "year": 6
+      },
+      {
+        "current_draw": 3.5,
+        "market": 70.0,
+        "smoothed_draw": 3.5,
+        "smoothed_over_market": 0.05,
+        "year": 7
+      }
+    ]
+  },
+  "P11": {
+    "employment_pp": [
+      0.1,
+      -3.0,
+      3.3
+    ],
+    "part_time_pp": [
+      1.8,
+      0.4,
+      3.2
+    ]
+  },
+  "R_synthetic": {
+    "deferred": [
+      {
+        "growth": 0,
+        "minimum_receipt": 107.142857143,
+        "npv": -0.095238095,
+        "npv_less_immediate": -1.428571429,
+        "pv_tax": 2.0,
+        "usable": 1
+      },
+      {
+        "growth": 0,
+        "minimum_receipt": 117.857142857,
+        "npv": -7.238095238,
+        "npv_less_immediate": -8.571428571,
+        "pv_tax": 9.142857143,
+        "usable": 0.75
+      },
+      {
+        "growth": 0.05,
+        "minimum_receipt": 105.0,
+        "npv": 1.333333333,
+        "npv_less_immediate": 0.0,
+        "pv_tax": 0.571428571,
+        "usable": 1
+      },
+      {
+        "growth": 0.05,
+        "minimum_receipt": 116.25,
+        "npv": -6.166666667,
+        "npv_less_immediate": -7.5,
+        "pv_tax": 8.071428571,
+        "usable": 0.75
+      },
+      {
+        "growth": 0.1,
+        "minimum_receipt": 102.857142857,
+        "npv": 2.761904762,
+        "npv_less_immediate": 1.428571429,
+        "pv_tax": -0.857142857,
+        "usable": 1
+      },
+      {
+        "growth": 0.1,
+        "minimum_receipt": 114.642857143,
+        "npv": -5.095238095,
+        "npv_less_immediate": -6.428571429,
+        "pv_tax": 7.0,
+        "usable": 0.75
+      }
+    ],
+    "future_tax": 32.1,
+    "immediate_npv": 1.333333333,
+    "initial_refund": 30.0,
+    "pretax_npv": 1.904761905,
+    "pv_tax_immediate": 0.571428571
+  },
+  "X_synthetic": [
+    {
+      "collection": 1,
+      "domestic_commitment": 0,
+      "feasible": true,
+      "gap_if_all_residual_sent": 0,
+      "max_delivery": 18.0,
+      "minimum_collection": 0.666666667,
+      "private_retention": 80.0,
+      "required_residual_share": 0.666666667
+    },
+    {
+      "collection": 1,
+      "domestic_commitment": 6,
+      "feasible": true,
+      "gap_if_all_residual_sent": 0,
+      "max_delivery": 12.6,
+      "minimum_collection": 0.966666667,
+      "private_retention": 80.0,
+      "required_residual_share": 0.952380952
+    },
+    {
+      "collection": 0.75,
+      "domestic_commitment": 0,
+      "feasible": true,
+      "gap_if_all_residual_sent": 0,
+      "max_delivery": 13.5,
+      "minimum_collection": 0.666666667,
+      "private_retention": 85.0,
+      "required_residual_share": 0.888888889
+    },
+    {
+      "collection": 0.75,
+      "domestic_commitment": 6,
+      "feasible": false,
+      "gap_if_all_residual_sent": 3.9,
+      "max_delivery": 8.1,
+      "minimum_collection": 0.966666667,
+      "private_retention": 85.0,
+      "required_residual_share": 1.481481481
+    },
+    {
+      "collection": 0.4,
+      "domestic_commitment": 0,
+      "feasible": false,
+      "gap_if_all_residual_sent": 4.8,
+      "max_delivery": 7.2,
+      "minimum_collection": 0.666666667,
+      "private_retention": 92.0,
+      "required_residual_share": 1.666666667
+    },
+    {
+      "collection": 0.4,
+      "domestic_commitment": 6,
+      "feasible": false,
+      "gap_if_all_residual_sent": 10.2,
+      "max_delivery": 1.8,
+      "minimum_collection": 0.966666667,
+      "private_retention": 92.0,
+      "required_residual_share": 6.666666667
+    }
+  ],
+  "followup": {
+    "calendar_discrepancy_months": 12,
+    "experience_months_table4": 2.153,
+    "hours_to_headcount_change_pct": [
+      11.111111111,
+      -5.555555556
+    ],
+    "jd_per_added_month_table4": 189.437776021,
+    "pct_above_printed_daily": 0.918869154,
+    "printed_calendar_inclusive": 28,
+    "schedule_identity": [
+      {
+        "earnings": 0,
+        "net_either_schedule": 100.0
+      },
+      {
+        "earnings": 100,
+        "net_either_schedule": 150.0
+      },
+      {
+        "earnings": 200,
+        "net_either_schedule": 200.0
+      },
+      {
+        "earnings": 300,
+        "net_either_schedule": 250.0
+      }
+    ],
+    "upper_break_even_chf_day": 168.534511488
+  }
+}

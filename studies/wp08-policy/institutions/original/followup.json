@@ -1,0 +1,19 @@
+{
+  "P04": {
+    "source": "Journal PDF pp. 493–494. Table 4 column 10 and text to right of Figure 1.",
+    "initial_months": 1.459,
+    "third_interaction_months": 0.694,
+    "pooled_employment_pp": 2.4,
+    "pooled_ci95_pp": [-1.6, 6.4],
+    "stated_months": 16,
+    "printed_start": [2011, 9],
+    "printed_end": [2013, 12]
+  },
+  "synthetic": {
+    "individual_hours_change": -0.10,
+    "total_hours_changes": [0, -0.15],
+    "income_guarantee": 100,
+    "taper": 0.5,
+    "earnings": [0, 100, 200, 300]
+  }
+}

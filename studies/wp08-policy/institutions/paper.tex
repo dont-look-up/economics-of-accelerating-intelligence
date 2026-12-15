@@ -1,0 +1,514 @@
+\documentclass[11pt]{article}
+\input{../../../publications/v02/preamble.tex}
+\renewcommand{\draftdate}{15 December 2026}
+\hypersetup{pdftitle={When does relief reach the people who lose work?},pdfsubject={WP08-B. Comparative institutions and fiscal timing. Research draft 0.2}}
+\paperhead{WP08 / B}{Institutional comparisons \quad / \quad Research draft 0.2}
+\captionsetup{hypcap=false}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt plus 1pt}
+\newcommand{\src}[1]{\hyperlink{src-#1}{\textsf{\small[#1]}}}
+\newcounter{topicnum}
+\newcommand{\topic}[2]{\clearpage\stepcounter{topicnum}\pdfbookmark[1]{#2}{topic\thetopicnum}%
+{\color{sea}\sffamily\small\bfseries #1}\par
+{\color{ink}\sffamily\fontsize{16}{18}\selectfont\bfseries #2}\par\smallskip}
+\newcommand{\sub}[1]{\par\smallskip{\color{ink}\sffamily\bfseries #1}\par\nobreak}
+\newcommand{\sign}[1]{\textcolor{sea}{\sffamily\bfseries #1}}
+\newcommand{\brief}[2]{\textbf{#1} #2\par}
+\begin{document}
+\opening{WP08 \enspace / \enspace B}{When can relief reach workers?}{Job retention, reallocation and finance across borders}{\draftdate}
+
+\textbf{Abstract.} A government must decide whether to preserve a job, finance a transition or protect income directly. We compare 18 instruments using published evidence and separate each study's outcome from the decision it could inform. In Switzerland, support reduced dismissals into registered unemployment while four estimates of the insurer's net balance remained negative. In Jordan, temporary subsidies raised cumulative experience despite small later employment differences. A second question arises if the gains accrue abroad. We derive the cash that a service exporter needs before it can rely on receipts from a taxing jurisdiction. A dispersed rollout cannot raise this reserve if it averages shifted copies of a concentrated rollout and delivery conditions are constant. A temporary interruption in settlements can reverse the ordering. The numerical cases are hypothetical. None estimates the response of these policies to AI adoption.
+
+\sub{Three observations that can change a decision}
+
+\begin{tabularx}{\linewidth}{@{}L{.185\linewidth}YY@{}}
+\toprule
+Choice & First signal & Additional observation needed\\
+\midrule
+Retain a job & Fewer dismissals after an order shock & Did demand recover and did firms stop hiring outsiders?\\[3pt]
+Subsidize entry & More time in paid work during a program & Did participants build valuable skills or replace other workers?\\[3pt]
+Share rents & Enough tax revenue over a full transition & Is a transfer available in the month a household must pay its bills?\\
+\bottomrule
+\end{tabularx}
+
+\sub{What counts as evidence here?}
+The first ten sections compare a chosen set of institutional studies and recompute selected arithmetic. The next four compare two hypothetical jurisdictions linked by a remittance agreement. We test the financing implications against the earlier evidence without transporting a program effect across countries. The closing section sets out decisions that could change with new observations. Appendix A compares instruments, Appendix B gives source versions and Appendix C gives a static funding frontier.
+
+The studies share neither a common eligible population nor a common financing intervention. Case selection followed inspection of mechanisms and available results. The broader policy questions follow \src{P27}. Counts of cases describe the design. No frequency represents a probability for the world.
+
+\minor{\statusline}
+
+\topic{01 \quad / \quad H1 AND H2}{When does paying for fewer hours preserve jobs?}
+
+\sign{I.1 \quad Quasi-experimental estimate.} Swiss establishments applied for temporary short-time work. Kopp and Siegenthaler compare approvals with denials using an event study, matching and an instrument exploiting differences in approval practice \src{P01}. Approval depended on observable characteristics. The interpretation requires credible untreated trends. The instrumental approach further requires variation in leniency unrelated to future labor demand except through approval. A common cantonal shock is a serious rival explanation.
+
+For applications in 2009--14, Table 3 cumulates the application quarter through quarter $+12$. Dismissals into registered unemployment fell by 12.0 percentage points of starting employment and hires from that pool by 1.6 points. Their displayed difference is $-10.4$ points. The separate net estimate is $-10.5$ (establishment-clustered SE 2.4). Rounding can explain the tenth. The reference population excludes unregistered flows. A decline in hires can remove opportunities from outsiders.
+
+\sub{I.2 \quad What does the insurance fund recover?}
+
+For the 7,857 cases starting in 2009, let $d$ denote avoided daily unemployment allowances per initial employee. Table 9 uses 25 employees and CHF 167 per allowance against CHF 159,300 of program cost per case. The reconstructed insurance balance is
+\[
+ B(d)=25(167)d-159{,}300,\qquad B(d)\geq 0\iff d\geq 159{,}300/4{,}175 \simeq 38.156 .
+\]
+{\small
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+Table 9 specification & $d$ & CHF net per case & CHF millions net\\
+\midrule
+Difference in differences & 26.2 & $-49{,}915$ & $-392.18$\\
+Matched & 28.0 & $-42{,}400$ & $-333.14$\\
+Matched, weighted & 23.9 & $-59{,}517.5$ & $-467.63$\\
+Instrumental variables & 36.7 & $-6{,}077.5$ & $-47.75$\\
+\bottomrule
+\end{tabularx}}
+\smallskip
+
+These are four specifications on overlapping data. The printed totals use whole millions. The largest absolute discrepancy across all gross and net figures is CHF 0.50 per case and CHF 483,300 in aggregate. The rounded aggregate columns need not subtract exactly. For the baseline, subtracting the two printed gross totals gives $859-1{,}252=-393$ million. Computing before rounding gives $-392.18$ million, consistent with the printed net of $-392$ million.
+
+Table 3 gives $d=26.160$ (SE 5.943), implying $-50{,}082$ CHF. A pointwise normal diagnostic using $\pm 1.96$ SE maps to $[-98{,}714,-1{,}450]$ CHF. It holds administrative means fixed, omits model uncertainty and applies several application cohorts to one year's cases. An allowance of CHF 168.53, just 0.92\% above the assumed amount, would place the upper endpoint approximately at zero. A hypothetical 10\% extra operating cost raises break-even to 41.97 days. The estimate leaves taxes, firm survival, output, worker security and displaced hiring outside the fund ledger. Social gains can exceed the fund deficit.
+
+\topic{02 \quad / \quad H1, H2, W1 AND W2}{Retention, work sharing and a route into a new job}
+
+\sub{I.3 \quad The same headcount can conceal different outcomes}
+
+Italian evidence uses eligibility differences by industry code and firm size \src{P03}. Short-time work reduced hours per employee while preserving headcount. Its benefits differed by pre-crisis productivity in a persistent downturn. The estimated loss from shutting down or retaining the program economy-wide also requires a matching model. A Swiss recession estimate cannot settle the value of maintaining a job after the task itself disappears.
+
+For total paid hours $Q$ and actual hours per worker $h$, the ratio of employment after and before a change is $(Q_1/Q_0)/(h_1/h_0)$. A 10\% hours cut gives an 11.1\% headcount increase only if $Q$ is fixed. A 15\% decline in $Q$ instead gives a 5.6\% decline. Weekly pay protection raises hourly labor cost by 11.1\% in this example before productivity changes. Fixed hiring costs, overtime and work intensity can move both terms.
+
+Evidence on durable standard-hours changes cuts both ways. Portuguese exposure to a 44-to-40-hour reform suggests fewer jobs destroyed \src{P02PT}. German sectoral bargaining suggests full wage compensation and possible employment losses \src{P02DE}. In France, higher subsequent job-loss risk among those initially working at least 40 hours accompanied a 40-to-39-hour change with a recent minimum-wage increase \src{P02FR}. The individual and aggregate estimands differ. In China's 1995 reform, greater domestic responsibilities for women in dual-employee households complicate any valuation of time released \src{P02CN}. Compare paid hours, second jobs and unpaid work by person.
+
+\sub{I.4 \quad Two wage instruments with different recipients}
+
+An employer hiring credit can reduce the initial cost of testing a new entrant. Under Jordan NOW, a registered employer could redeem JD 150 per month for up to six months for a qualifying recent female community-college graduate. Firm registration and a bank account mattered. Worker social-insurance registration was not a program condition \src{P04}.
+
+Reemployment insurance tops up the worker's loss when a new job pays less. A US study exploits an age-50 eligibility boundary in Trade Adjustment Assistance. The authors attribute higher cumulative earnings chiefly to shorter nonemployment \src{P04I}. Eligibility also changed the alternative to training. Local evidence near that cutoff offers little guidance for graduates lacking a wage history. Its fiscal result depends on earnings trajectories, avoided benefits and take-up. Check whether firms lower offers or whether faster placement builds a wage ladder.
+
+\sign{Decision.} For a recoverable employer-specific shock test retention against ordinary insurance. For persistent demand loss compare portable reemployment support and training with retention. An unfilled vacancy can indicate poor pay or location mismatch. Establish a skills deficit through hiring tests and observed job requirements before buying courses.
+
+\topic{03 \quad / \quad W1 AND T}{How much additional experience did a voucher buy?}
+
+\sign{I.5 \quad Randomized offers in Jordan.} Table 4 of \src{P04} reports one assignment coefficient and interactions with later rounds. Adding each interaction to the first estimate gives the employment effects below. The original authors test each later sum. The marginal standard errors alone cannot recover its covariance.
+
+\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+Round after launch & Initial (pp) & Interaction (pp) & Total (pp)\\
+\midrule
+6 months & 38.4 & --- & 38.4\\
+14 months & 38.4 & $-36.7$ & 1.7\\
+27 months & 38.4 & $-36.9$ & 1.5\\
+\bottomrule
+\end{tabularx}
+
+The first SE is 2.6 points. Later tests have $p=.465$ and $.572$. A separate pooled estimate on p.~494 is $+2.4$ points, with a reported 95\% interval $[-1.6,6.4]$. Its stated sixteen months conflict with its printed endpoints of September 2011 and December 2013, which span 28 months inclusive. We leave the calendar unresolved.
+
+Earlier employment still contributes to cumulative experience. Of 598 assigned, 301 used the voucher. Table 3 covers 300 durations summing to 1,620 months. Dividing JD 243,900 of subsidies by JD 150 gives 1,626 months. The six-month residual fits the omitted user at the cap if every payment was for a full month. That reconciliation cannot recover the missing record.
+
+Using the authors' rounded gain of 2.2 months per assigned graduate gives JD $243{,}900/(598\times2.2)=185.39$ per additional month. If other workers lose a fraction $\delta$ of that gain outside the measured contrast, this accounting cost becomes $185.39/(1-\delta)$, about JD 247 at 25\% displacement and JD 371 at 50\%. At complete offset the denominator vanishes. These assumed shares are illustrative. Table~4 column 10 gives $1.459+0.694=2.153$ additional months. Substituting this more precise figure raises the first ratio to JD 189.44. Spillovers into the trial's comparison group would also change the interpretation of the initial contrast. French job placement evidence with randomized market saturation motivates this concern \src{P32}.
+
+\sub{I.6 \quad Training content and follow-up matter}
+
+The cross-randomized 45-hour Jordan soft skills course gave a six-month employment interval from $-4.3$ to $+6.7$ points \src{P04T}. Colombia's 2005 program combined classroom instruction, apprenticeship, a stipend and provider incentives. Table 2 of \src{P05} compares offers among screened eligible youth. Monthly formal income is in 2013 Colombian pesos.
+
+{\small\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+Sample and linkage window & Control & Effect (SE) & Effect/control\\
+\midrule
+Evaluation, July 2008--Dec.\ 2014 & 258,922 & 35,331 (10,766) & 13.65\%\\
+Full cohort, 2010 only & 220,126 & 26,825 (4,267) & 12.19\%\\
+\bottomrule
+\end{tabularx}}
+
+The samples overlap. Formal employment rose by 4.2 and 3.8 points (SE 1.2 and 0.5). Missing payroll records can mean informal work or no work. No arm isolates instruction from placement. Test unsubsidized total earnings net of foregone wages and displacement over 24 and 60 months before treating a formal-sector gain as a social return.
+
+\topic{04 \quad / \quad J, U, N AND S}{When a payment changes the kind of work people do}
+
+\sign{I.7 \quad Household hours in rural Kenya.} A village-randomized experiment assigned 44 villages to a 12-year commitment, 100 to control and others to short or lump-sum transfers. The September 2023 manuscript reports early follow-up in 2019--20 \src{P07}. Table 4's long-arm offer effect on annual household hours decomposes as
+\[
+ \underbrace{-99.85}_{\text{wage work}}+
+ \underbrace{95.70+66.07}_{\text{self-employment}}=
+ \underbrace{61.92}_{\text{all work}}.
+\]
+The total equals 2.25\% of the control mean of 2,752.04 hours. With 8,300 observations across arms, its spatially adjusted SE of 67.8 gives a normal diagnostic of $[-70.97,194.81]$ hours. Use the study's total regression because the component estimates covary. Table headings identify nonfarm then farm work while the note's ordering is ambiguous. The self-employment sum is invariant. A drop in wage work alone would misdescribe this response.
+
+\sub{I.8 \quad Different records give different US estimates}
+
+In Illinois and Texas, 1,000 low-income participants were assigned USD 1,000 monthly for three years and 2,000 were assigned USD 50. The incremental offer is USD 11,400 per year. The July 2024 working-paper abstract reports a 2.0-point participation decline. The 2026 journal paper reports 4.2 points, using the preferred pooled employment measure \src{P08}. Table IV labels the variable employment. Retaining that label avoids conflating employment with active search. The discrepancy is across versions of one experiment.
+
+{\small\begin{tabularx}{\linewidth}{@{}Xrrr@{}}
+\toprule
+Table IV, panel A & $N$ & Effect (SE), pp & Normal diagnostic, pp\\
+\midrule
+Survey employment & 2,962 & $-2.3$ (1.2) & $[-4.65,0.05]$\\
+UI records & 1,907 & $-6.6$ (2.0) & $[-10.52,-2.68]$\\
+Pooled employment & 2,275 & $-4.2$ (1.7) & $[-7.53,-0.87]$\\
+\bottomrule
+\end{tabularx}}
+
+Estimates and SEs use the text immediately above Table IV for precision. The pooled row reports an adjusted $q=.030$. These overlapping records cover different workers. The contrast cannot identify the contribution of coverage alone. The survey hours coefficient is $-1.29$ per week (SE 0.63), including those with zero hours. Applying an individual response to all households or inferring a labor demand elasticity would change the estimand.
+
+\sign{A third comparison.} The Alaska annual dividend study uses a synthetic control \src{P11}. Its December 2019 draft Table 2 estimates 1982--2014 average employment at $+0.1$ points relative to the control, with a 95\% permutation interval $[-3.0,3.3]$, and part-time work at $+1.8$ points $[0.4,3.2]$. The journal abstract confirms the part-time estimate and lack of a detectable employment decline. Common demand, donor fit and one treated state limit inference. None of these three studies identifies a tax-financed national AI dividend.
+
+\topic{05 \quad / \quad J, U, N AND S}{Match the entitlement to the constraint}
+
+\sub{I.9 \quad A negative income tax can raise or lower the return to work}
+
+Let pretax earnings be $y\ge0$. For guarantee $G$ and taper $t$ in $(0,1)$, the payment is $\max(0,G-ty)$. Below $G/t$, each earned unit adds $1-t$ to cash before other taxes. Replacing a benefit withdrawn at rate $b$ changes that slope by $b-t$ while both tapers apply. Under a steeper pre-existing withdrawal, employment can become more attractive even though the new guarantee has an income effect. Housing and family benefits can add other tapers. An annual reconciliation can miss a six-month loss or leave recipients in debt.
+
+A universal $G$ financed in part by a flat tax $ty$ yields the same net schedule as that negative income tax \emph{plus} a tax of $\max(0,ty-G)$ above the break-even point. Both deliver $G+(1-t)y$ if units, timing, participation and other taxes coincide. Gross outlay is a poor comparator for equivalent net schedules. Nonfiling, income error, migrant eligibility and advance payments can break equivalence.
+
+Riddell and Riddell report positive labor responses among single mothers previously on welfare in Denver and Manitoba \src{P09S}. Their 2026 companion paper finds larger labor reductions than earlier estimates for two-parent families in other comparisons \src{P09M}. Both question assignment in Gary and Seattle. This evidence cautions against pooling different pre-program budgets or assuming the sign of a taper effect. It does not establish the slope mechanism by itself.
+
+\sub{I.10 \quad A job offer, an effective job guarantee and a service place}
+
+The Indian experiment randomized improvements in payment delivery for an existing rural guarantee. In the September 2022 author version, 86\% of beneficiary households' income gains came from outside program earnings \src{P06}. Higher private wages and employment are consistent with a better outside option or local demand. Lower land returns point to distributional costs. Creating an open-ended urban job entitlement would change the intervention.
+
+In Côte d'Ivoire a seven-month urban public works offer with complementary training shifted workers into better-paid jobs. The 2026 abstract reports limited earnings gains after the program and no persistent employment effect detected \src{P06C}. Abstract-level access leaves the size of effects that remain compatible with the estimates unresolved here. Test private hours and pay, waiting lists, arrears and the value of completed projects.
+
+Ghana's school meal rollout improved learning after two years, with bigger gains among disadvantaged pupils. The earlier manuscript identifies delays in paying caterers \src{P35}. A service can relax a child investment constraint or replace private spending. Measure incremental provision and learning alongside household savings, provider arrears and any displacement of prior users. An offer that depends on work also requires a separate route for those unable to work.
+
+\topic{06 \quad / \quad F AND O}{Who owns the gains, and when can they be spent?}
+
+\sign{I.11 \quad Public assets and the annual budget.} A government buying equity at market value swaps assets or incurs a liability. With opening assets $F_t$, net portfolio return $r_t$, end-period contributions $C_t$ and draw $D_t$,
+\[
+ F_{t+1}=(1+r_t)F_t+C_t-D_t.
+\]
+Borrowing to finance $C_t$ adds public debt and interest. Contributing tax receipts removes them from current relief. Giving the fund a free equity stake dilutes prior owners. Taxing profits and then adding the same pretax profits as dividends double counts a single source. Record after-tax distributions, undistributed earnings and capital gains separately.
+
+Alaska's FY27 rule uses 5\% of the first five of six preceding fiscal years \src{P10}. Those five endpoints are FY21--25. Their average is USD 79,937.42 million and the calculated draw USD 3,996.871 million, consistent with displayed USD 79.9 and 4.0 billion. Using FY20--24 would understate the draw by USD 197.977 million. Actual availability also depends on the earnings reserve and appropriation. Services compete with household dividends. The annual dividend estimand in \src{P11} cannot be assigned to the full draw.
+
+\sub{A balance-sheet stress test}
+
+Suppose market values were always 100 before year zero and remain 70 afterward. Hold this path fixed to isolate the rule, ignoring the feedback of spending to future balances. In spending year $s$ the five relevant endpoints are $s-6$ through $s-2$.
+
+{\small\begin{tabularx}{\linewidth}{@{}Xrrrrrrr@{}}
+\toprule
+Years from fall & 0 & 1 & 2 & 3 & 4 & 5 & 6\\
+\midrule
+5\% of current assets & 3.5 & 3.5 & 3.5 & 3.5 & 3.5 & 3.5 & 3.5\\
+5\% of lagged average & 5.0 & 5.0 & 4.7 & 4.4 & 4.1 & 3.8 & 3.5\\
+\bottomrule
+\end{tabularx}}
+
+Smoothing protects early recipients and initially draws 7.14\% of current assets. Sustained recapitalization needs depend on returns and actual commitments. A concentrated domestic portfolio can lose value when the same industries lay off workers. Foreign diversification shifts currency, custody and political risks.
+
+\sub{I.12 \quad Household ownership}
+
+Danish evidence finds that automatic employer contributions raised saving more effectively than incentives requiring active choice, which often moved funds between accounts \src{P12}. UK evidence links automatic enrollment to more unsecured debt alongside modestly better credit outcomes \src{P12D}. Neither estimate identifies an AI equity grant. Test diversified, portable defaults against equal-cost grants with a liquid component. Compare net wealth after debt, fees, displaced saving and any wage offset. Payroll access can exclude irregular workers. Employer shares can concentrate job and portfolio losses in the same firm.
+
+
+\topic{07 \quad / \quad R AND K}{A tax on rents depends on when losses are credited}
+
+\sign{I.13 \quad Accounting proposition.} A certain project costs $K$ now and produces a single receipt $X$ in one year. The private discount rate is $r$ and $V=X/(1+r)-K$. A cash-flow tax at rate $\tau$ immediately refunds $\tau K$ and collects $\tau X$ later. The private present value becomes $(1-\tau)V$. The sign of $V$ is preserved for $0\leq\tau<1$. This requires full symmetry, enforceability and finance for the initial refund.
+
+Suppose instead that a fraction $u$ of the deduction can be used in one year, with credit growth $g$. Assume the resulting net tax can be negative. The taxpayer gets
+\[
+ V_D=-K+\frac{(1-\tau)X+\tau uK(1+g)}{1+r}
+ =(1-\tau)V+\tau K\left[\frac{u(1+g)}{1+r}-1\right].
+\]
+For a positive tax and investment, $u(1+g)=1+r$ exactly restores the initial rule. With $u=1$ and $g=0$ the government taxes $X-K$, including the normal return even with full recovery of cost. In this deterministic example the state and firm use a common discount rate solely to show the counterpart. A borrowing constraint or uncertain losses can break the equivalence.
+
+\sub{Constructed example in monetary units}
+
+Use $K=100$, $X=107$, $r=5\%$ and $\tau=30\%$. Pretax value is 1.905. With immediate relief the state pays 30 now and collects 32.1 next year. Its net present revenue is 0.571. A transition budget that promises the gross future receipt today needs bridge finance.
+
+{\small\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+Loss treatment & Usable & Private PV & Tax PV & Break-even $X$\\
+\midrule
+Immediate refund & 100\% & 1.333 & 0.571 & 105.000\\
+Delayed, no interest & 100\% & $-0.095$ & 2.000 & 107.143\\
+Delayed, 5\% growth & 100\% & 1.333 & 0.571 & 105.000\\
+Delayed, 10\% growth & 100\% & 2.762 & $-0.857$ & 102.857\\
+Delayed, 5\% growth & 75\% & $-6.167$ & 8.071 & 116.250\\
+\bottomrule
+\end{tabularx}}
+
+Each row assumes the project proceeds. If a negative-value project is abandoned, its displayed future revenue vanishes. Over-indexing implies a refundable excess here. A cap at zero tax would change that row. Minimum-tax interactions can also distinguish otherwise similar rent tax bases \src{P13}.
+
+\sign{I.14 \quad Incidence.} German municipal business tax reforms suggest material wage incidence, with larger burdens for younger, lower-skilled and female workers \src{P14}. This estimate concerns a local corporate base. National capital-income taxation requires tracing shareholder, pension and nonresident status, depreciation, realization timing, credit for taxes paid elsewhere and changes in investment. Measure wage and price responses alongside statutory liabilities.
+
+\topic{08 \quad / \quad X}{When the jobs and taxable profits are in different places}
+
+\sign{I.15 \quad Feasibility bound.} Distinguish a technology developer, an owner jurisdiction and a service exporter. Suppose the developer has already received its contracted fees. Incremental economic rent $R$ accrues to owners in a second jurisdiction after those fees, and wage losses $L$ fall on households in the third. Both quantities are in one currency per period. Hold prices, trade substitution and labor supply fixed. The exercise asks whether the hypothetical owner base alone could finance replacement of a specified loss.
+
+Let the statutory rate be $t$, the collected fraction $c$, prior domestic spending $B\leq ctR$, the remitted share of the remaining receipts $s\in[0,1]$ and the fraction used in transfer administration $f<1$. The exporter receives $Z=(1-f)s(ctR-B)$. With $tR>0$ and the share chosen freely, full compensation is feasible precisely when
+\[
+ c\geq\frac{B+L/(1-f)}{tR}.
+\]
+The owners retain $R-ctR$, domestic authorities keep $B+(1-s)(ctR-B)$, intermediaries use $fs(ctR-B)$ and recipients obtain $Z$. The four amounts add to $R$. Ownership and legal taxing rights can differ. A country losing wages gets no automatic entitlement to a foreign tax receipt.
+
+\sub{Constructed transfer test}
+
+Take $R=100$, $t=20\%$, $L=12$ and $f=10\%$. The last column is the residual fraction required to cover all 12 units. More than 100\% is infeasible.
+
+{\small\begin{tabularx}{\linewidth}{@{}Xrrrr@{}}
+\toprule
+Collected fraction & Prior $B$ & Maximum $Z$ & Residual gap & Required $s$\\
+\midrule
+100\% & 0 & 18.0 & 0 & 66.7\%\\
+75\% & 0 & 13.5 & 0 & 88.9\%\\
+40\% & 0 & 7.2 & 4.8 & 166.7\%\\
+100\% & 6 & 12.6 & 0 & 95.2\%\\
+75\% & 6 & 8.1 & 3.9 & 148.1\%\\
+40\% & 6 & 1.8 & 10.2 & 666.7\%\\
+\bottomrule
+\end{tabularx}}
+
+With a domestic commitment of six units the collection threshold rises from two thirds to 96.7\%. A loss of tax base concurrent with displacement is especially consequential. Lower import prices, retained ownership stakes, new exports or replacement earnings can reduce $L$. Foreign-exchange losses, recognition disputes or slow settlements can reduce effective delivery.
+
+The OECD's January 2026 package addresses taxing rights, simplifications and safe harbors. Its July update models a 3.2--5.4\% global corporate-tax revenue increase relative to no global minimum \src{P17}. This is a model projection across multinational profits, with no identified claim for an affected exporter. Check actual remittances and domestic spending displaced before assigning a social dividend.
+
+\topic{09 \quad / \quad C, I, D AND A}{Access to technology and the cost of buying time}
+
+\sub{I.16 \quad Market access can be a complement to insurance}
+
+Competition measures can reduce rents at the same time as they reduce input prices. A budget financed from a fixed rent base can therefore overstate receipts after successful competition policy. US Federal Trade Commission staff documented cloud spending commitments and possible switching barriers \src{P15}. The same arrangements can finance scarce capacity. A portability requirement should be tested against delivered prices, quality, switching failures, multivendor use and investment. Contract evidence alone cannot settle the net effect of a remedy.
+
+The US NAIRR pilot and India's shared compute portal illustrate access through partnerships and participating suppliers \src{P16}\src{P16I}. An announced allocation can be unusable without electricity, local data, language support or connectivity \src{P21}. Compare credits, regional procurement and domestic facilities on delivered workloads including queues, outages, energy, renewal costs and foregone private provision. A lottery among qualified oversubscribed applicants could estimate additional completed projects. Track effects on excluded applicants and congestion. Credits expiring into a proprietary service may transfer future demand to one supplier.
+
+\sub{I.17 \quad Pausing a use and pausing development}
+
+Italy's 2023 processing restriction and subsequent reopening provide a dated example of a targeted interruption tied to privacy concerns \src{P18}. This sequence offers no general employment effect. A 2023 open letter proposing a six-month training pause above a specified capability benchmark documents advocacy \src{P19}. The evidence set contains no causal estimate of the global welfare effect of such a coordinated pause.
+
+Suppose a fixed mass $M>0$ of deployments would otherwise be spread evenly over $H$ months. A halt of $d<H$ months followed by even completion by the original date raises the peak from $M/H$ to $M/(H-d)$. The multiplier $H/(H-d)$ is also a lower bound on the peak ratio for any completion schedule over the remaining months. This follows because the maximum weakly exceeds the average. With $H=12$ and $d=6$ it equals two. Moving the completion date out by six months instead preserves the original peak and completes half the work by month 12.
+
+This is a constraint on deployment counts given fixed endpoints. It implies nothing about the share of workers displaced. Existing systems may spread while development slows. Foreign supply, anticipation and a change in ultimate uptake can invalidate the fixed-mass assumption. A pause may still lower losses if it avoids a concrete harm, improves verification or expands matching capacity before restart. Track those outcomes, restart queues and offshore substitution against a narrower restriction and an unchanged baseline. Specify the review authority and release criteria in advance.
+
+
+\topic{10 \quad / \quad HISTORICAL AND CROSS-BORDER EVIDENCE}{Can an institution move as fast as the shock?}
+
+\sub{I.19 \quad A disappearing occupation and the next cohort}
+
+From 1920 to 1940 US telephone exchanges replaced many operators with mechanical switching. Feigenbaum and Gross compare cities by conversion date and link individuals between censuses \src{R1}. For young women entering the labor market, growth in clerical and service work offset much of the occupational loss. They find no decline in overall employment for future cohorts. A decade later women who had been operators before the change were more likely to have moved down the occupational pay scale or left work.
+
+This comparison makes both sides of a retention decision harder. An aggregate recovery can coexist with lasting losses among incumbents. A guaranteed place in the old occupation can also delay a move to a growing one. Evidence for the first proposition comes from the cohort comparison. The second requires variation in the support offered. Conversion timing may track local growth and job opportunities. A new study should check pre-trends for incumbent and entry cohorts separately.
+
+Standard hours offer a parallel warning. A Japanese study exploiting establishment-size thresholds finds higher hourly labor costs without evidence of job creation \src{R2}. The Korean 2018--21 reform lowered the incidence of work beyond the new 52-hour ceiling, with signs that hours shifted towards other workers \src{R3}. Neither result identifies a fixed ratio between shorter hours, new jobs and unpaid work. Test hours and pay at all employers alongside new hires and household time use.
+
+\sub{I.20 \quad An agreement, a disbursement and a job}
+
+The EU instrument SURE financed emergency employment support through loans. The Commission proposed the instrument on 2 April 2020. The Council adopted the regulation on 19 May. The first loans went out in October \src{R4}. A domestic treasury able to bridge the interval could put support in place earlier. These dates identify institutional stages. They give no household waiting-time distribution.
+
+The Commission's 2025 evaluation estimates that retention programs in beneficiary countries preserved 1.03--1.62 million jobs in 2020 \src{R5}. It compares unemployment to a path inferred from pre-pandemic output and unemployment movements. The evaluation also reports qualitative evidence that SURE encouraged larger programs, while finding that its own additional contribution could not be reliably quantified. National policies, the unusual sectoral shock and other support can all alter that relationship.
+
+\statement{Which balance sheet?}{A loan can bring cash forward while adding a repayment obligation. An international share of receipts transfers resources across jurisdictions. Neither guarantees timely delivery to households. The comparison below starts at the taxing authority and ends at the recipient treasury.}
+
+\topic{11 \quad / \quad FINANCING THE TRANSITION}{How much cash must the exporter have at the start?}
+
+\sign{I.21 \quad A dated remittance agreement.} Reinterpret the numbers in I.15 as one-time totals over an entire transition. A unit of conversion generates 100 in owner rent net of the developer's fee. A levy of 20 with collection fraction $c$ leaves $100-20c$ with owners. The authority reserves $B$ for domestic spending, keeps a fraction $1-s$ of the residual and sends the remainder. Administration absorbs one tenth of the amount sent. All values share a numeraire. At full sharing, total potential delivery is
+\[
+ A=.9(20c-B),\qquad c\in\{1,.75,.40\},\qquad B\in\{0,6\}.
+\]
+The service exporter owes $L=12$ in transition payments per unit of conversion. Neither the rent nor the loss repeats annually. This stylization fixes ownership, tax compliance and fees, with no price or production response.
+
+Write $w_t\ge0$ for conversions in month $t$, summing to one. Put $W_t=\sum_{i\le t}w_i$, zero before month one. Obligations for each cohort fall evenly over $d$ months starting immediately. Full-share net revenue becomes available $k$ months after conversion. Cumulative due payments and full-share resources ready for settlement are
+\begin{equation}
+ D_t=\frac{L}{d}\sum_{i=0}^{d-1}W_{t-i},\qquad C_t=A W_{t-k}.
+ \label{eq:due}
+\end{equation}
+
+Let $q_t$ cap settlement in delivered units and let $Q_t=\sum_{i=1}^t q_i$. Unsent receipts carry forward. Delivered balances earn zero and can be stored. There is no new borrowing. Receipts precede obligations within each month. The largest cumulative amount received by month $t$ satisfies
+\begin{equation}
+ Y_t=\min(sC_t,Y_{t-1}+q_t)=\min_{0\le j\le t}\{sC_j+Q_t-Q_j\}.
+ \label{eq:cash}
+\end{equation}
+Take $Y_0=Q_0=0$ and no prior backlog. The first equality clears every available unit up to capacity. No other rule can overtake it, by induction. Iterating gives the second equality. This is a discrete cash application of a standard cumulative service argument \src{R6}.
+
+\begin{prop}[Opening cash]
+The minimum opening stock for on-time performance is
+\begin{equation}
+ K(s)=\max_{0\le j\le t\le T}\{D_t-sC_j-Q_t+Q_j\}.
+ \label{eq:stock}
+\end{equation}
+Here $T$ extends through the last payment and settlement. Of this stock, $(L-sA)_+$ cannot be recovered from the agreement.
+\end{prop}
+\begin{proof}
+Every deadline requires cash of at least $D_t-Y_t$. The maximum includes zero. With this amount, clearing at capacity leaves a nonnegative balance at every date. Settlement eventually pays $sA$, so the closing balance is $K(s)+sA-L$.
+\end{proof}
+
+\topic{12 \quad / \quad CASH, QUEUES AND MISSED PAYMENTS}{When the tax base is sufficient but late}
+
+\sign{I.22 \quad A benchmark that can be solved by hand.} Spread conversion evenly over $H$ months. Take $d=1$, start in month one and set constant monthly capacity $q$. For $v=\min(sA/H,q)$ delivery is $Y_t=\min\{sA,v(t-k)_+\}$. During the first $H$ months the gap initially rises by $L/H$ per month and then by $L/H-v$. It cannot increase once payments stop. Consequently
+\begin{equation}
+ K(s)=\frac{L}{H}\min(k,H)+(H-k)_+\left(\frac{L}{H}-v\right)_+ .
+ \label{eq:uniform}
+\end{equation}
+
+At $c=1$, $B=6$ and $s=1$, transfer receipts total 12.6. With $k=3$ and no capacity limit, opening needs are 3 for $H=12$ and .6 for $H=60$. A capacity of .2 per month raises the first need to 10.2 and leaves the second at .6. The slower rollout never generates a larger payment than can be settled in one month. Its early gap remains until delayed receipts arrive after the final cohort.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.99\linewidth,height=6.65cm,xmin=0,xmax=69,ymin=-1.1,ymax=11.1,
+ xtick={0,12,24,36,48,60,66},ytick={0,2,4,6,8,10},
+ xlabel={Months since rollout began},ylabel={Cumulative obligations less receipts},
+ legend style={at={(.98,.96)},anchor=north east,draw=none,fill=white,font=\sffamily\footnotesize,cells={anchor=west}}]
+\addplot[slate!75,thin,forget plot] coordinates {(0,0) (69,0)};
+\addplot[sea,very thick,no marks] table[x=month,y=cap12,col sep=comma]{figures/timing.csv};
+\addlegendentry{12 months, capacity .2}
+\addplot[coral,thick,dashed,no marks] table[x=month,y=open12,col sep=comma]{figures/timing.csv};
+\addlegendentry{12 months, no limit}
+\addplot[blue,thick,densely dotted,no marks] table[x=month,y=cap60,col sep=comma]{figures/timing.csv};
+\addlegendentry{60 months, capacity .2}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Synthetic cases 77, 73 and 401. Same total loss, tax receipts and delay. The peak measures the required opening stock. All paths end .6 below zero because receipts exceed the target.}
+\end{center}
+
+\sub{Which claims expire?}
+
+Suppose the treasury pays available cash towards today's obligations and lets any unpaid amount expire. From initial cash $z$ the cumulative missed amount is $M_t=\max\{M_{t-1},D_t-Y_t-z\}$, with $M_0=0$. Indeed the pre-payment balance includes all past unpaid sums. The resulting total missed is $(K(s)-z)_+$. Under a system permitting arrears the same maximum measures the peak backlog. Final arrears may then be zero despite earlier hardship.
+
+With $d=6$ and no capacity limit, the first three months of the 12-month rollout require only $(1+2+3)/6=1$ unit in total. This smaller peak follows from the later due dates. Delaying payment for an immediate household loss would be a cut in protection.
+
+\topic{13 \quad / \quad WHICH ORDERING SURVIVES?}{The role of the calendar}
+
+\begin{prop}[Dispersing the same transition]\label{prop:res}
+Hold the transfer terms, loss per cohort, delay and duration fixed. Suppose the settlement limit is constant. If the slower conversion path is a weighted average of translations of a faster path, with nonnegative weights summing to one, its minimum opening stock cannot be larger.
+\end{prop}
+\begin{proof}
+Each expression in \eqref{eq:stock} is affine in $w$ because the two cumulative flows in \eqref{eq:due} are linear. Their maximum is convex. Translating a path without clipping dates leaves the maximum unchanged under constant capacity. To compare paths, pad the common window with zeros and follow all queues through completion. Convexity bounds the stock of the average by the average of the individual stocks, which coincide.
+\end{proof}
+
+This proof allows repeated or overlapping waves. Duration alone is insufficient. A rollout covering more calendar months can still put nearly all conversions in its first month. A uniform 60-month path is the average of five 12-month paths starting in months 1, 13, 25, 37 and 49. The original 12-month path can start in month 1 or 25. The latter matches the midpoint of the longer rollout.
+
+\sub{I.23 \quad A common interruption can reverse the ordering}
+
+Suspend settlement in months 13--24, inclusive. Receipts accumulate at the sending authority and can be paid later. Let $c=1$, $B=6$, $s=1$, $k=0$, $d=1$ with unlimited capacity outside the interruption. A 12-month rollout beginning in month 1 or 25 needs no reserve. The 60-month rollout has received $12.6(12/60)=2.52$ by the suspension. By month 24 it owes $12(24/60)=4.80$. Its reserve requirement is 2.28. Geographic variation in timing or political approval could produce such an interaction. The dates were chosen to test it.
+
+\begin{center}
+\captionof{table}{Reserve in the 12-month rollout compared with 60 months. Each line contains the same 162 parameter combinations. Difference in currency units.}
+\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Alignment & Settlement & Larger & Equal & Smaller & Minimum & Maximum\\
+\midrule
+Start & Constant &109&53&0&0&9.6\\
+Midpoint & Constant &109&53&0&0&9.6\\
+Start & Suspended &120&21&21&$-2.28$&8.3\\
+Midpoint & Suspended &97&35&30&$-2.28$&7.2\\
+\bottomrule
+\end{tabular}
+\end{center}
+\minor{All residual receipts are transferred. Cross $c$ and $B$ with $k=0,3,12$, $d=1,6,12$, and capacity .2, 1 or unlimited per month. The comparisons hold the cumulative market opportunity, collection, obligations and administrative costs fixed.}
+
+A pause followed by compressed completion can raise peak pressure as in I.17. Extending the horizon helps under the translation condition. When eligibility windows, budget votes, credit conditions or settlement interruptions are tied to specific dates, the comparison requires the actual calendar.
+
+\topic{14 \quad / \quad WHAT CAN A TREATY PROMISE?}{A resource floor and a deadline test}
+
+\sign{I.24 \quad The minimum remittance.} Suppose the exporter can put $z$ into the program immediately. A larger remitted share can only weakly reduce its funding gap. For each date $j$ define
+\[
+ V_j=\max_{t\ge j}(D_t-Q_t)+Q_j.
+\]
+By \eqref{eq:stock} the program is feasible with a given $s$ precisely if $z+sC_j\ge V_j$ for every $j$. Whenever $C_j=0$ and $V_j>z$, a larger share cannot help. Even the earliest receipts allowed through later capacity would miss some deadline.
+
+If those first tests pass and $A>0$, the smallest share when the opening stock can be used up is
+\begin{equation}
+ s_{\rm spend}=\max_{j:C_j>0}\frac{(V_j-z)_+}{C_j}.
+ \label{eq:minshare}
+\end{equation}
+If a revolving facility must also be repaid at the end at zero interest, the share must reach $s_{\rm repay}=\max(s_{\rm spend},L/A)$. A requirement above one is infeasible. For $A=0$, all payments require another source. A real facility would also need authority to lend, collateral or an explicit public guarantee.
+
+\begin{center}
+\captionof{table}{Minimum fraction of uncommitted receipts sent. Immediate obligations, $H=12$, $B=6$, $k=3$. No interruptions. Full collection unless indicated.}
+\small
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Capacity & Opening & Spend (\%) & Repay (\%) & Binding issue\\
+\midrule
+Unlimited &0&---&---&First three months\\
+Unlimited &3&95.24&95.24&Month 12 and repayment\\
+Unlimited &6&63.49&95.24&Opening stock can be used\\
+.2&6&---&---&Settlement by month 12\\
+.2&12&0&95.24&Ultimate repayment\\
+Unlimited, $c=.75$&6&98.77&---&Only 8.1 can arrive\\
+\bottomrule
+\end{tabular}
+\end{center}
+\minor{An em dash means no share in $[0,1]$ suffices. The difference between the two columns is the authority to spend down a local reserve.}
+
+With $c=.75$, $A=8.1$ and $z=6$, month 12 requires at least $6/(.75\times8.1)=98.77\%$. No share permits full repayment even with perfect settlement. At full collection and capacity .2 the first nine available settlement months can transfer at most 1.8 by the final deadline, leaving a need for 10.2. Here the parties could sign away all the residual receipts and still miss the date.
+
+For each agreement in \texttt{results/agreements.csv} a cut and a deadline supply the binding inequality or a certificate of failure. A separate calculation checks feasible shares by paying claims and verifies that a smaller positive share would violate the named inequality.
+
+\topic{15 \quad / \quad SYNTHESIS}{A decision rule that can fail}
+
+\sign{I.18 \quad Conditional judgments.} Evaluate residual real household shortfalls, employment entry, time use and public liquidity separately. Show outcomes with and without the value of leisure and domestic work. A guaranteed income floor, disability access and data protection are possible constraints chosen by a decision maker. This chapter assigns neither weights nor probabilities to the following cases.
+
+{\small\begin{tabularx}{\linewidth}{@{}L{.235\linewidth}>{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+\toprule
+Condition observed before intervention & Comparison to prioritize & Observation that would reverse the case\\
+\midrule
+Temporary order shock, solvent employer & Short-time support against ordinary insurance plus a portable search option & Orders recover while hires remain depressed and treated workers earn less after expiry.\\[3pt]
+Durable task loss with verified hiring demand & Employer-linked training and worker wage insurance against repeated retention & Additional earnings disappear after counting course time and displaced workers.\\[3pt]
+Weak payroll coverage, low local demand & Accessible payments, useful public work and funded services against payroll-only relief & Unpaid claims, provider queues or higher prices absorb most transfers.\\[3pt]
+Concentrated gains held abroad & Enforceable remittances or diversified asset claims against reliance on local rent taxes & Settlement is late or domestic commitments exhaust available receipts.\\[3pt]
+High adoption risk and observable mitigation & Scoped temporary limits against supervised release and investment in readiness & Harm persists, development relocates or restart congestion outweighs risk reduction.\\
+\bottomrule
+\end{tabularx}}
+
+\sub{What would identify a policy response to speed?}
+
+Before rollout record orders, task mix, hiring, asset ownership and international clients. Establish real changes in executed tasks, quality and verification time. Distinguish a publicly announced release from actual workplace adoption. Where feasible randomize the timing of support and local offer saturation separately. For each pre-existing labor market compare eligible and ineligible residents, new entrants, employers and external suppliers, recording migration and spillovers.
+
+Measure take-up and waiting time monthly, then report 6, 12, 24 and 60 month outcomes, discounted costs and residual losses. For a 12 versus 60 month adoption comparison hold the technical endpoints explicit and vary start and midpoint alignment separately. Faster adopters can have stronger prior demand. Without exogenous speed variation or a justified model, randomized support identifies effects within observed adoption environments, leaving the causal effect of compressing the transition unresolved. Preserve pre-treatment strata, show trends and placebo dates and avoid conditioning on post-treatment survival or completion.
+
+A credible main study still needs effect thresholds, power at the assignment level, predeclared outcomes, missing-record bounds, country cost data and independent review. The decision table gives each mechanism a test. No universal policy ranking survives the distinctions above.
+
+
+\topic{RESEARCH RECORD \quad / \quad SCOPE}{What the calculations establish}
+
+\sub{Test the decision at three distinct stages}
+
+A levy can raise less money because competition reduces monopoly profits. That same loss of rent can mean lower input prices for the exposed exporter. Recompute both $A$ and $L$ before calling the smaller tax base a loss of insurability. For an imported service, identify the developer fee, foreign owner payment and local wage loss separately. A domestic tax on workers who also receive benefits can change both incidence and aggregate demand.
+
+The next constraint is access. The WP06 coverage chapter, \emph{Who can be paid after a job disappears?}, separates the recipient stock from first-month payment and actual relief. Here $Y_t$ measures the amount available to its treasury. A positive account balance says nothing about claimant identification. WP08-A, \emph{When a care place replaces a payment}, studies allocation of a budget already in hand. Missed beneficiaries, waiting lists and overlapping cash and service claims can reduce the value of that budget. Its decision weights and simulated outcomes do not enter this chapter.
+
+Finally WP08-C compares social outcomes under income support and a paid role. An employment effect cannot establish the value of the role to the worker or the impact on a family. The US income trial has several reports that share assignment. Its employment and health papers answer separate questions. A job guarantee needs an account of project quality, voluntary take-up and displaced care as well as a payroll.
+
+\sub{Design and verification}
+
+The first design was written after the source inspection. The earlier amendment added checks following the first arithmetic. Those files and the full numerical package remain in \texttt{original/}. The reserve comparison and minimum-share questions were separately recorded before their new calculations. The displayed cases and supplementary sources were selected with knowledge of the earlier work. No external registration or human referee report exists.
+
+A monthly solver follows available cash, pending transfers and expiring claims using fractions. A second implementation uses integer units of $1/600$ and cumulative deadlines. For 1,296 paths it compares the largest prefix gap, the first binding month, total transfers and the last release date. It checks 648 paired comparisons, 5,184 funding tests, the analytical cases and the original numerical examples. The checks cover published arithmetic and mathematical consistency. They cannot independently reconstruct identification from the original studies' protected records.
+
+\sub{Remaining evidence gaps}
+
+The comparison of 14 policy families omits many institutional variants. It does not assign a global population weight, infer national eligibility from a legal title, estimate firm responses to alternative taxes, or measure the probability of a settlement interruption. Enforcement costs, household price effects, financial distress abroad and the value of avoiding persistent harm remain empirical and normative questions. The source search is targeted, with unresolved versions, incomplete conflict checks and selective access described in the evidence ledger.
+
+\topic{ADDITIONAL REFERENCES \quad / \quad I.19--I.24}{Evidence on timing and adjustment}
+\newcommand{\newsrc}[2]{\medskip\hypertarget{src-#1}{\sign{#1}}\enspace #2\par}
+\newsrc{R1}{Feigenbaum, J. and D. P. Gross (2024). \href{https://doi.org/10.1093/qje/qjae005}{Answering the Call of Automation: How the Labor Market Adjusted to Mechanizing Telephone Operation}. \emph{Quarterly Journal of Economics} 139(3), 1879--1939. Journal abstract and \href{https://www.nber.org/system/files/working_papers/w28061/revisions/w28061.rev2.pdf}{NBER 28061, April 2022 revision}, abstract and introduction.}
+\newsrc{R2}{Kawaguchi, D., H. Naito and I. Yokoyama (2017). \href{https://doi.org/10.1016/j.jjie.2016.12.002}{Assessing the effects of reducing standard hours: Regression discontinuity evidence from Japan}. \emph{Journal of the Japanese and International Economies} 43, 59--76. Abstract and highlights. Related earlier \href{https://www.iza.org/conference_files/TAM2009/kawaguchi_d4984.pdf}{conference manuscript} uses variation by industry and size.}
+\newsrc{R3}{Carcillo, S., A. Hijzen and S. Thewissen (2023). \href{https://www.iza.org/en/publications/dp/16023}{The Limitations of Overtime Limits to Reduce Long Working Hours: Evidence from the 2018--2021 Working Time Reform in Korea}. IZA Discussion Paper 16023. Abstract.}
+\newsrc{R4}{European Court of Auditors (2022). \href{https://op.europa.eu/webpub/eca/special-reports/sure-28-2022/en/}{Support to mitigate Unemployment Risks in an Emergency (SURE)}. Special Report 28/2022. Paragraphs 16--23 and Figure 3 distinguish proposal, adoption and disbursement. Paragraphs 55--56 discuss the reported beneficiary counts.}
+\newsrc{R5}{European Commission (2025). \href{https://economy-finance.ec.europa.eu/document/download/65e42e9f-0ba9-4a33-8773-d89d4066630f_en}{Executive summary of the evaluation of SURE}. PDF pp.~2--3, section on effectiveness and SURE's additional impact. Retention totals rely on an unemployment counterfactual. The Commission implemented the instrument it evaluates.}
+\newsrc{R6}{Le Boudec, J.-Y. and P. Thiran (2022 edition). \href{https://leboudec.github.io/netcal/latex/netCalBook.pdf}{Network Calculus: A Theory of Deterministic Queuing Systems for the Internet}. Theorem 1.5.1, PDF p.~49. The earlier work covers the cumulative output of a greedy traffic regulator. Equation~\eqref{eq:cash} derives the dated cash case directly. No claim of a new queueing theorem.}
+
+\sub{Reading the original registers}
+
+Appendices A and B use \texttt{original/matrix.csv} and \texttt{original/evidence.csv}. Each instrument row records a comparison, conditions for use, finance, reach, implementation, possible harm and a way to challenge it. The column named lead time is a design judgment. Primary-source access and version information appear in the register. Shared research designs are linked by dependency in the CSV. The accompanying \texttt{evidence/sources.md} records specific follow-up checks and limits on reuse.
+
+Run \texttt{python3 -B replicate.py} from this study for the offline checks and \texttt{sh build-paper.sh} for the two-pass manuscript build. The complete claim register is \texttt{claims.csv}.
+
+\input{original/appendix.tex}
+
+\topic{APPENDIX C \quad / \quad CONDITIONAL ACCOUNTING}{How much can reach the exporter?}
+
+\sign{Figure C.1 \quad A synthetic financing constraint.} The two lines trace maximum delivery when the owner jurisdiction sends all uncommitted receipts abroad. The six plotted points correspond to the rows in I.15. A transfer below the horizontal line cannot close the specified 12-unit income gap without another funding source.
+
+\begin{center}
+\input{original/frontier.tex}
+\end{center}
+
+\sub{What moves the crossing?}
+
+With 100 units of rent and a 20\% levy, each additional percentage point of collection adds 0.18 deliverable units after costs. Six units of prior domestic expenditure shift the line down by 5.4. Those commitments raise the minimum collection rate by 30 percentage points, independent of the transfer cost when it applies only to the amount sent.
+
+More generally the critical rate is $c^*=(B+L/(1-f))/(tR)$. With $L>0$ and $f<1$, its sensitivities to domestic obligations and transfer costs are
+\[
+  \frac{\partial c^*}{\partial B}=\frac{1}{tR}, \qquad
+  \frac{\partial c^*}{\partial f}=\frac{L}{tR(1-f)^2}.
+\]
+A marginal increase in transfer costs matters more when existing costs are high. At $c^*>1$ no feasible rate closes the gap. If the exporter itself has taxable income, measure the remaining gap after using local capacity. When transfers arrive late, repeat the exercise by period with opening liquid balances and explicit borrowing.
+
+\sign{Limits.} The diagram holds rent location, the loss and the levy fixed. It ignores any effect of a tax on the rent base, household prices or political support for remittance. Its thresholds belong to the stated accounting example. They are neither estimated collection rates nor proposed treaty terms.
+\end{document}

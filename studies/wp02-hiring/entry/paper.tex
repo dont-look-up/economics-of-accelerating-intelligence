@@ -1,0 +1,413 @@
+\documentclass[11pt,a4paper]{article}
+\IfFileExists{../../../publications/v02/preamble.tex}
+  {\input{../../../publications/v02/preamble.tex}}{\input{preamble.tex}}
+\captionsetup{hypcap=false}
+\ifdefined\pdfcompresslevel\pdfcompresslevel=9\pdfobjcompresslevel=3\fi
+\linespread{1.13}
+\setlength{\parskip}{3.4pt plus .4pt}
+\renewcommand{\arraystretch}{1.20}
+\pgfplotsset{every axis legend/.append style={/tikz/every even column/.append style={column sep=5pt}}}
+\hypersetup{pdftitle={Who gets a start when hiring slows?},
+  pdfsubject={WP02-E. Canadian hiring shares, first jobs and evidence across labour markets}}
+\renewcommand{\draftdate}{15 December 2026}
+\paperhead{WP02 \enspace / \enspace E}{Hiring, turnover and the first job}
+\newcommand{\file}[1]{\textsf{\detokenize{#1}}}
+\newcommand{\tbl}[1]{\par\smallskip\noindent{\sffamily\bfseries\small\color{ink}#1}\par\smallskip}
+\newcommand{\caurl}{https://www150.statcan.gc.ca/n1/pub/36-28-0001/2026010/article/00003-eng.htm}
+\newcommand{\usurl}{https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf}
+\newcommand{\auditurl}{\gitroot/tree/main/studies/wp02-hiring/entry}
+\begin{document}
+\opening{WP02-E \quad / \quad LABOUR}{Who gets a start\\when hiring slows?}{What hiring shares reveal about access to work}{Research draft 0.2\quad / \quad\draftdate}
+\noindent A firm can keep its entire workforce, pay the same wages and stop recruiting beginners. A hiring slowdown can also mean that people are keeping jobs they like. To distinguish the two, we need to know who gets hired, who leaves and who keeps looking. Most available indicators measure only one part of this process.
+
+\section*{Two ways of dating a hiring slowdown}
+In Canadian occupations intensive in coding, the share of employees aged 15--29 reporting one month of tenure fell from 2.5\% to 1.9\%. The figures refer to six-month averages ending in November 2022 and August 2026. Hiring among young people also fell in less exposed occupations. After subtracting that change and the corresponding occupational difference for ages 30--49, the coding differential was $+0.10$ percentage points. On trailing years ending in the same months it was $-0.60$ points. The latter sign survives rounding against two older groups on the additive scale. Proportional comparisons disagree across those groups. Most of the change of sign reflects hiring conditions already present in the earlier part of the baseline year.
+
+The broader category of occupations scored highly exposed to artificial intelligence (AI) with low complementarity to human labour gives a different picture. Its original, six-month differential was $+0.60$ points. Its trailing-year differential was close to zero. An occupational average can hide a much sharper adjustment within one of its constituent groups.
+
+\statement{Main inference}{The Canadian series gives reason to investigate a sustained relative slowdown in youth recruitment in coding. It cannot determine even the direction of the change in first jobs without restrictions on who was recruited. The public release of ChatGPT dates a comparison. It supplies no observed treatment in these data.}
+
+\minor{Evidence spans Canadian survey data, US payrolls and graduate cohorts, Danish firms, Brazilian formal employment and online recruitment in South Asia and across income groups. Only the Canadian chart is reanalysed as a complete time series. Other checks use published aggregates. \statusline}
+
+\clearpage
+\section{What a new hire measures}\label{sec:measure}
+Mehdi and Frenette [CA1] identify hires from one month of reported tenure in the Canadian Labour Force Survey. The denominator is all employees in the same age and occupation group. A person moving directly between employers can count. A graduate searching unsuccessfully contributes to neither numerator nor denominator. A short spell between interviews can go unseen. Age groups follow successive cross sections of employees, so the people represented change over time.
+
+For each of three age groups the published chart gives four monthly series. High exposure with low complementarity (HELC) includes financial analysts and sales representatives. Its coding subset spans ten occupational categories, among them data scientists and specialists in cybersecurity and business systems. High exposure with high complementarity (HEHC) includes nurses and engineers. Low exposure (LE) includes trades. These labels use the complementarity-adjusted AI occupational exposure index. They indicate potential task overlap and the role of human input. Neither employer use nor the timing of any change in technology is observed.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,height=7.8cm,width=.99\linewidth,xmin=0,xmax=247,
+ ymin=0,ymax=6.5,ytick={0,1,2,3,4,5,6},ylabel={Share of employees (\%)},
+ xtick={0,48,96,144,192,240},xticklabels={2006,2010,2014,2018,2022,2026},
+ legend style={at={(.5,1.035)},anchor=south,legend columns=3,draw=none,font=\sffamily\small}]
+\addplot[a] table[col sep=comma,x=month,y=y_code]{results/trend.csv};
+\addlegendentry{Coding}
+\addplot[b] table[col sep=comma,x=month,y=y_helc]{results/trend.csv};
+\addlegendentry{HELC including coding}
+\addplot[c] table[col sep=comma,x=month,y=y_le]{results/trend.csv};
+\addlegendentry{LE}
+\draw[slate,densely dashed] (axis cs:202,0) -- (axis cs:202,6.25);
+\node[anchor=east,font=\sffamily\scriptsize,color=slate] at (axis cs:201,0.6) {Nov 2022};
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{One month of tenure among employees aged 15--29, Canada. Each label ends a six-month average. The dashed vertical marks November 2022. Source [CA1], Chart 1, January 2006 to August 2026.}
+\end{center}
+
+Youth coding hiring had reached 5.8\% in the six months through November 2021. It was already falling in early 2022. Anchoring a study near that high risks interpreting a retreat from unusually active hiring as a new shock. A late baseline also carries a risk. If adjustment started earlier, a late comparison omits it.
+
+\minor{The extract covers employees aged 15--64 in the ten provinces. Statistics Canada seasonally adjusted custom tabulations using X-13ARIMA-SEATS before smoothing [CA1, note 3]. Coding is nested in HELC. Aggregating the four lines would count some employees twice.}
+
+\clearpage
+\section{Why a positive difference can accompany a decline}\label{sec:scale}
+Write $h_{ag}$ for recent hires per 100 employees in age band $a$ and group $g$. Use $Y$ for ages 15--29, $M$ for 30--49 and $O$ for 50--64. Let $\Delta$ subtract the earlier six-month mean from the later one. Against an older band $A$, define
+\begin{equation}
+ B_{g,A}=(h_{Yg}-h_{Y,L})-(h_{Ag}-h_{A,L}), \qquad
+ T_{g,A}=\Delta B_{g,A}. \label{eq:T}
+\end{equation}
+Here $L$ denotes LE. Negative $T$ means younger employees lost more ground in $g$ relative to $L$ than older employees did. Additive changes common to one age band or to one occupation group cancel. A cyclical shock that hits young staff in technology firms especially hard survives both subtractions.
+
+\tbl{Published six-month averages ending November 2022 and August 2026}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{15--29 (\%)}&\multicolumn{2}{c}{30--49 (\%)}&\multicolumn{2}{c}{50--64 (\%)}&\multicolumn{2}{c}{$T$ (points)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Group&2022&2026&2022&2026&2022&2026&vs $M$&vs $O$\\
+\midrule
+LE&4.0&3.3&0.7&0.5&1.1&0.8&---&---\\
+HELC&3.2&3.0&1.2&0.9&0.7&0.6&$+0.6$&$+0.3$\\
+\quad Coding&2.5&1.9&1.4&1.2&0.4&0.1&$+0.1$&$+0.1$\\
+HEHC&2.9&2.5&0.7&0.6&0.5&0.5&$+0.2$&$0.0$\\
+\bottomrule
+\end{tabular*}
+\minor{Source [CA1] and own calculations E1, \file{canada.csv} and \file{summary.csv}. Blank comparisons against LE itself are zero by construction. Extra decimal places elsewhere show arithmetic on rounded inputs.}
+
+The original question concerned HELC versus $M$. For young employees the adjusted change was $-0.2-(-0.7)=+0.5$ points. For $M$ the corresponding change was $-0.3-(-0.2)=-0.1$. Subtracting yields $+0.6$. In coding the youth difference was $+0.1$ and the middle-age difference zero. Each $T$ contains eight displayed levels. Under nearest-tenth rounding the total error can be as large as $8(0.05)=0.40$ points. Sampling uncertainty is additional and unknown here.
+
+\subsection*{What if shocks are proportional?}
+Let $r_{ag}=h_{ag,1}/h_{ag,0}$ and evaluate $100[(r_{Yg}/r_{Y,L})/(r_{Ag}/r_{A,L})-1]$. This removes multiplicative common changes. Against $M$, HELC gives $+8.2\%$ and coding $-23.2\%$. Independent rounding intervals are $[-22.3,50.1]$ and $[-44.6,5.8]$ percent respectively. Against $O$, coding gives $+168.0\%$ because the older rate ends at just $0.1\%$. The proportional comparison is especially sensitive to small denominators. The additive comparison answers the stated question about shares.
+
+\subsection*{The choice also matters for full years}
+For the trailing years defined on the next page, the coding ratio against $M$ gives $-45.0\%$ with a rounding envelope of $[-59.0,-26.6]$. Against $O$ it gives $+9.1\%$ with an envelope of $[-36.2,95.5]$. In eleven moving comparisons against $M$, the upper envelope is negative in all eleven for coding, eight for HELC and ten for HEHC. Against $O$, none clears that threshold. A common proportional shock and a common point change are competing assumptions. The data cannot select the right counterfactual.
+
+\clearpage
+\section{How much depends on the calendar?}\label{sec:timing}
+The initial design moved the reference month through 2022 and held August 2026 fixed. Against ages 30--49 the HELC differential ranged from $-0.5$ to $+0.6$ points, coding from $-2.7$ to $+0.1$. This changes duration as well as starting conditions. An internal reviewer proposed preserving the 45-month gap by moving both dates. January 2022 then pairs with October 2025, through November 2022 paired with August 2026.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.99\linewidth,height=7.7cm,xmin=1,xmax=11,ymin=-3.5,ymax=1,
+ xtick={1,2,3,4,5,6,7,8,9,10,11},xticklabels={Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov},
+ xlabel={Reference month in 2022},ylabel={$T$ (percentage points)},
+ ytick={-3,-2,-1,0,1},
+ legend style={at={(.5,1.04)},anchor=south,legend columns=3,draw=none,font=\sffamily\small}]
+\fill[fog] (axis cs:1,-.4) rectangle (axis cs:11,.4);
+\draw[slate,thin] (axis cs:1,0)--(axis cs:11,0);
+\addplot[a,mark=*,mark size=1.6pt] table[col sep=comma,x=month,y=code_m]{results/timing.csv};
+\addlegendentry{Coding, 6 months}
+\addplot[b,mark=square*,mark size=1.4pt] table[col sep=comma,x=month,y=code_m]{results/yearplot.csv};
+\addlegendentry{Coding, 12 months}
+\addplot[c,mark=triangle*,mark size=1.8pt] table[col sep=comma,x=month,y=helc_m]{results/timing.csv};
+\addlegendentry{HELC, 6 months}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{Each point compares two averages ending 45 months apart, ages 15--29 versus 30--49. Shading marks values within 0.4 points of zero, the rounding allowance. Source [CA1], E2--E3.}
+\end{center}
+
+At constant duration, HELC ranges from $-0.5$ to $+0.7$ points and coding from $-3.1$ to $+0.1$. Every January--July coding comparison is below $-0.4$ against \emph{both} older bands. No later start clears $+0.4$. The eleven starts share months. Neither the number of negative results nor their proximity warrants an independence assumption.
+
+\subsection*{A year of activity on either side}
+Take the average of the six-month figure at each date and the figure six months earlier. This compares disjoint halves, avoiding the uneven weights that would arise from averaging twelve consecutive smoothed figures. In coding against $M$, May 2022 to February 2026 gives $-1.30$, November 2022 to August 2026 gives $+0.10$, and their average gives $-0.60$. With eleven starts the trailing-year ranges are $[-2.45,-0.60]$ against $M$ and $[-1.95,-0.60]$ against $O$. All remain below zero after allowing for rounding. HELC spans both signs against each comparator.
+
+\minor{For historical context the thirteen earlier November-to-August comparisons, starting in 2006--18, span $[-0.5,+1.1]$ points for HELC and $[-1.2,+2.5]$ for coding against $M$ on the six-month scale. Both original estimates fit inside those ranges.}
+
+\clearpage
+\section{Where the annual signal comes from}\label{sec:history}
+Let $s$ and $t$ denote the two six-month end dates. Widening to a year changes the reference period and the endpoint. For each occupation and comparator,
+\begin{equation}
+ T_{12}-T_6=\underbrace{(B_s-B_{s-6})/2}_{\text{earlier baseline}}
+          +\underbrace{(B_{t-6}-B_t)/2}_{\text{earlier endpoint}}. \label{eq:halves}
+\end{equation}
+For coding against $M$ these terms are $-0.55$ and $-0.15$ points. Against $O$ they are $-0.45$ and $-0.25$. The earlier baseline accounts for most of the reversal in either comparison. For HELC against $M$, $-0.55$ comes from the baseline and zero from the endpoint, taking $+0.60$ to $+0.05$.
+
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[journal,width=.99\linewidth,height=7.4cm,xmin=11,xmax=202,ymin=-3,ymax=3,
+ xtick={12,48,84,120,156,192},xticklabels={2007,2010,2013,2016,2019,2022},
+ xlabel={End of the reference year},ylabel={Coding differential (points)},
+ ytick={-2,-1,0,1,2},
+ legend style={at={(.5,1.03)},anchor=south,legend columns=2,draw=none,font=\sffamily\small}]
+\fill[fog] (axis cs:187,-3) rectangle (axis cs:202,3);
+\draw[slate,densely dotted] (axis cs:11,-.4)--(axis cs:202,-.4);
+\draw[slate,thin] (axis cs:11,0)--(axis cs:202,0);
+\addplot[a] table[col sep=comma,x=month,y=code_m]{results/chronoplot.csv};
+\addlegendentry{Ages 15--29 vs 30--49}
+\addplot[b] table[col sep=comma,x=month,y=code_o]{results/chronoplot.csv};
+\addlegendentry{Ages 15--29 vs 50--64}
+\end{axis}
+\end{tikzpicture}
+\captionof{figure}{All 192 pairs of trailing years ending 45 months apart. The dotted line is $-0.4$ points. Shading covers the last 16 starts, August 2021 to November 2022. Each line uses the same youth rates. Source [CA1], E4.}
+\end{center}
+
+\noindent\textbf{A retrospective check.} Among 146 pairs ending before November 2022, six fell below $-0.4$ for both older groups. The longest such run was three. None of 136 overlapping blocks of eleven starts met the rule throughout, including twelve beginning in January. Of 35 intervening pairs crossing November 2022, the last five join the eleven 2022 starts. Sixteen successive labels capture one extended comparison, selected after inspecting the results. This is a historical description with no assigned tail probability.
+
+Can a more recent baseline remove the difference? Fix the trailing year to August 2026. Compare every non-overlapping trailing year beginning after November 2022, a set of 22 starts with varying duration. For coding, 14 clear the same negative threshold in both comparisons. The closest year-on-year pair gives only $-0.25$ and $-0.35$. The evidence for deterioration over the \emph{last} year alone is weaker.
+
+\clearpage
+\section{What smoothing can hide}\label{sec:bounds}
+One cannot read a late-summer hiring shock from a line marked August. Even with unrounded six-month averages $h_t$, the relation $6(h_t-h_{t-1})=x_t-x_{t-6}$ reveals a difference between two individual months. Several paths of the underlying seasonally adjusted rate $x$ can agree on the entire published series.
+
+We ask how far apart two trailing means of the same length can be across \emph{all} paths compatible with the chart. Assume an equally weighted six-month average and nearest-tenth display. Let $S_j=\sum_{i=1}^j x_i$, $S_0=0$. For the primary calculation impose
+\begin{equation}
+ 0\le S_j-S_{j-1}\le 100,\qquad
+ 6(h_j-0.05)\le S_j-S_{j-6}\le 6(h_j+0.05),\quad j\ge6,
+ \label{eq:bounds}
+\end{equation}
+where monthly support applies from $j=1$. Both edges of the rounding interval are allowed. These closed bounds are conservative under a fixed rule for exact ties. We omit the first five displayed constraints to avoid dependence on 2005. Section~\ref{sec:proof} gives the algorithm. The results below use all later inequalities simultaneously.
+
+\tbl{Possible changes, November 2022 to August 2026, percentage points}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Trailing mean & Youth coding rate & Coding $T$ vs $M$ & HELC $T$ vs $M$ \\
+\midrule
+1 month   & $[-8.7,\ 6.9]$ & $[-38.4,\ 36.6]$ & $[-44.4,\ 44.4]$ \\
+3 months  & $[-3.7,\ 1.9]$ & $[-13.4,\ 13.0]$ & $[-15.0,\ 15.8]$ \\
+6 months  & $[-0.7,-0.5]$  & $[-0.3,\ 0.5]$   & $[0.2,\ 1.0]$ \\
+12 months & $[-1.1,-0.9]$  & $[-1.0,-0.2]$    & $[-0.35,\ 0.45]$ \\
+\bottomrule
+\end{tabular*}
+\minor{E3. Each interval answers a separate question. The wide short-run sets include abrupt swings that satisfy the display constraints. They have no probability weights or sampling interpretation.}
+
+All twelve series admit paths with non-negative monthly rates. Adding five unknown initial months and requiring all 248 displays also works. Seasonal adjustment may take a rate outside its natural range. A deliberately broad algebraic check allowing monthly values down to $-100$ leaves both six- and twelve-month comparisons above unchanged. It makes the shorter intervals even less informative. None of these alternatives imposes a model of seasonality, persistence or survey noise.
+
+\statement{Boundary of the result}{The sign for annual coding survives this test of display precision. A confidence interval for the Canadian population would require survey uncertainty and the covariance of the adjusted series over cells and months. Neither is supplied by the displayed chart.}
+
+\clearpage
+\section{Computing sharp limits for a single series}\label{sec:proof}
+An inequality $S_v-S_u\le c$ becomes a directed edge $u\to v$ of length $c$. The opposite inequality reverses the edge and negates the bound. A negative cycle makes the constraints inconsistent by addition. Otherwise shortest distances from an auxiliary source with zero-length edges to all dates yield a feasible potential [M1]. Monthly bounds make all dates mutually reachable. Write $d(u,v)$ for shortest distances in the original graph.
+
+For dates $a<b$ and a trailing length $k$, let $\delta_k$ be the change in the mean. Then $k\delta_k=S_b-S_{b-k}-S_a+S_{a-k}$. There are two positive and two negative terms. Optimizing the means separately could assign incompatible values to the same series.
+
+\begin{prop}\label{prop:bound}
+For origins $(i,j)=(b-k,a)$ and targets $(p,q)=(b,a-k)$, the maximum of $k\delta_k$ subject to \eqref{eq:bounds} equals
+\[
+ \min\{d(i,p)+d(j,q),\,d(i,q)+d(j,p)\}.
+\]
+The minimum equals the negative of the same expression with origins and targets exchanged.
+\end{prop}
+\begin{proof}
+Sum constraints on two paths. Either pairing gives an upper bound. Relabel the targets so the first sum is smaller or the two are equal. Set
+\[
+ \lambda=d(i,p)-d(j,p)\le d(i,q)-d(j,q),\qquad
+ P_v=\min\{d(i,v),\,\lambda+d(j,v)\}.
+\]
+For any edge $u\to v$, the branch attaining $P_u$ increases by at most the edge length, so $P$ is feasible. The triangle inequalities imply $-d(j,i)\le\lambda\le d(i,j)$, hence $P_i=0$ and $P_j=\lambda$. By construction $P_p=d(i,p)$ and $P_q=\lambda+d(j,q)$. The objective reaches the first sum. Subtract $P_0$ from every value to fix the origin. Negating the objective proves the lower bound. Convex combinations give every intermediate value.
+\end{proof}
+
+\subsection*{From one rate to four}
+Combining cell minima and maxima with the signs in \eqref{eq:T} is sharp for a single $T$ under a Cartesian product of cell restrictions. We impose no cross-cell constraints from survey weights, nested occupations or worker histories. Consequently the extrema for several $T$ values need not be jointly feasible. Calling the bounds sharp refers only to this explicit relaxation.
+
+Lengths are integer multiples of 0.05 points. The implementation detects negative cycles, reweights edges to be non-negative and verifies attaining paths against the original inequalities. It saves 96 example paths, two per series and width, for the primary case. A small exhaustive test checks the formula independently, including overlapping windows. The paths are mathematical witnesses, never reconstructed observations.
+
+\minor{Reproduction E3. The implementation uses Bellman--Ford relaxations and Dijkstra searches. Integer edge weights admit integer attaining potentials. Hence testing the continuous bound against a small discrete enumeration on the same grid is exact for that test system.}
+
+\clearpage
+\section{From gross hiring to a first job}\label{sec:first}
+Consider one youth group at a time. Suppose the adjusted, averaged rate can be split into non-negative components. Let $s_t\in[0,1]$ be the fraction of the measured rate attributable to people beginning their first paid job. Then $f_t=s_th_t$ is a first-hire component per 100 employees. The job must still be visible at interview. Nobody's prior work history is observed in the published series.
+
+If $s_t\in[\ell_t,u_t]$, the sharp range under independent endpoint restrictions is
+\begin{equation}
+  \ell_1h_1-u_0h_0\ \le\ \Delta f\ \le\ u_1h_1-\ell_0h_0 .
+  \label{eq:first}
+\end{equation}
+Monotonicity gives the endpoints and any mixture fills the interval. With no other restrictions, coding admits $[-2.5,1.9]$ on the displayed scale. Holding a positive initial fraction fixed, the component increases precisely when $s_1/s_0>h_0/h_1$. In coding the threshold is 1.316, or 1.256 to 1.378 allowing independent rounding. For HELC it is 1.067, or 1.033 to 1.102.
+
+\tbl{Examples for an initial first-hire fraction of 50\%}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrc@{}}
+\toprule
+&\multicolumn{3}{c}{Change per 100 employees at final fraction}& Break-even\\
+\cmidrule(lr){2-4}
+Group&35\%&50\%&55\%& final fraction\\
+\midrule
+HELC&$-0.550$&$-0.100$&$+0.050$&53.33\%\\
+Coding&$-0.585$&$-0.300$&$-0.205$&65.79\%\\
+\bottomrule
+\end{tabular*}
+\minor{E5. Hypothetical shares on the original six-month scale. The full grid varies initial levels and shifts. A break-even final fraction above 100\% cannot be reached.}
+
+\subsection*{Three additional assumptions matter}
+First, separate seasonal adjustments can break additivity. Even when adjusted components do sum, the effective fraction weights months by their contribution to the rate. It need not equal a simple average of monthly fractions.
+
+Second, if the rate has a common effective denominator $E_t$, counts rise only if $s_1/s_0>(h_0/h_1)/(E_1/E_0)$. For coding, 10\% employment growth lowers the threshold to 1.196. A 10\% contraction raises it to 1.462. A mean of monthly ratios need not equal a ratio of totals. These scenarios cannot recover employee counts.
+
+Third, a count still lacks the denominator of applicants or graduates at risk. New cohorts, migration and repeated starts can move gross hiring and the probability of a first job in opposite directions. Measuring access requires keeping unsuccessful entrants in the study.
+
+\clearpage
+\section{What the US payroll evidence settles}\label{sec:us}
+For an employment stock, separate starts and ends of worker--firm matches from changes in who belongs to the age or occupation cell. The accounting identity leaves room for several explanations of a decline. The August 2026 revision by Brynjolfsson, Chandar and Chen [US1] goes further by measuring the flows in its ADP payroll sample.
+
+\subsection*{Stocks, starts and exits}
+For ages 22--25, payroll employment in the two most exposed quintiles fell roughly 11\% between November 2022 and June 2026. The three less exposed quintiles grew roughly 10\%. These approximate figures imply
+\[
+ 100(0.89/1.10-1)=-19.1\%\quad\text{and}\quad
+ (-11)-(+10)=-21\text{ percentage points}.
+\]
+The first is the reported relative shortfall. The release gives 15\% at the July 2025 vintage on that descriptive basis. Subtracting an earlier regression headline would mix quantities. A dashboard marked 21 October 2026 is a separate update. We hold the manuscript vintage fixed.
+
+The authors count new and broken matches across consecutive months. They cumulate twelve months of starts or exits and divide by headcount a year earlier. Neither ageing across bands nor moves between exposure quintiles explain the divergence in their accounting. Separations declined at least as much for the most exposed as for the least exposed young workers. Weaker hiring accounts for the divergence [US1, Fact 4 and Appendix K]. This is substantial evidence about the margin of adjustment in this sample. An employer change can qualify at any point in a career.
+
+\tbl{Within-firm employment regressions, ages 22--25 versus quintile 1}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Data or release and sample & Q5 log points &$p$& Q4 log points &$p$\\
+\midrule
+August 2025 release, strict & $-11.7$ & .02 & $-10.5$ & .02\\
+June 2026 data, strict      & $-5.3$ & .26 & $-12.8$ & .02\\
+June 2026 data, minimal     & $-6.8$ & .03 & $-11.3$ & .003\\
+\bottomrule
+\end{tabular*}
+\minor{Reported in [US1], pp. 82 and 140. Poisson specification with firm--quintile and firm--month effects, errors clustered by firm. The first row is reconstructed by the authors in Appendix L.}
+
+A log coefficient of $-0.068$ translates to $-6.57\%$. Under minimal filters Q4 falls more than Q5. Without the covariance the difference cannot be tested from these entries. The non-monotone ordering and sensitivity to filters merit attention alongside the larger stock gap. Common employer contractions are absorbed by firm--month effects, even when adoption contributes to them.
+
+\clearpage
+\section{The strongest rival readings}\label{sec:challenge}
+\subsection*{A common contraction can fall on later entrants}
+If recruiting slows across firms, a role that usually recruits graduates at 23 may lose more hires in the 22--25 band than a role where many have joined by 19. Equal percentage cuts to starts need not imply equal changes in age-specific headcounts. Education controls attenuate parts of the US pattern. Differential pandemic movements and smaller differences in national surveys also limit extrapolation [US1]. For example, if recent hires constitute 40\% of one cell and 10\% of another, cutting those hires by one quarter removes 10\% and 2.5\% of the respective stocks, all else equal. This illustration requires no technology difference. Pre-shock entry ages and tenure distributions would let us test its scale.
+
+Sample restrictions add a further complication. The strict payroll specification requires at least ten hires in the age group in every period and at least 100 summed worker observations for each quintile across periods. Minimal filters require positive totals for each firm--month and firm--quintile. Demanding continued hiring can itself select against firms that cut recruitment. The occupational crosswalk, imputation from employment histories and final observation date also changed. The table cannot isolate what a particular correction did.
+
+\subsection*{Remote work and the cost of supervision}
+Lambert and Schindler [RW1] use 2017--25 data for Australia, Canada, the UK and the US. Revelio Labs infers seniority from job titles and employment histories. The bottom two of seven grades define juniors. A second panel tracks advertisements asking for up to three years' experience. Occupations that can be done remotely also tend to score as exposed to generative AI. In their joint models the AI association attenuates sharply and the remote-work association persists. More costly coaching or slower learning could reduce junior recruitment even at unchanged demand for output.
+
+The Stanford team adapts the state--occupation exercise to ADP. Relative to 2019, the 2025 AI gradient for the junior share of starts goes from $-1.06$ points per standard deviation (SE 0.30) to $-1.52$ (0.38) with remote-work potential included [US1, Table I.1]. The joint gradient was already $-0.64$ in 2022. This comparison concerns the \emph{composition} of hiring. These studies disagree even about how adjustment changes the coefficient. Payroll coverage, the definition of a junior and the markets represented require harmonisation before choosing between explanations.
+
+\statement{What would change the reading}{Hold the occupation crosswalk, market, periods, junior definition and cell weights fixed across data providers. Estimate the same model on their common support. Follow it with observed deployment and remote-work dates measured separately. If a gradient only appears after selecting one provider's continuing firms, it cannot be generalised to entrants at new or closing firms.}
+
+\clearpage
+\section{Observing people who never start}\label{sec:graduates}
+\subsection*{A baseline assigned before the first destination}
+Orr, Tucker and Warren [US4] follow graduates from institutions representing about 29\% of US bachelor's degrees awarded in 2016--24. The analysis assigns AI exposure by college major using 2018--22 occupational distributions of 21--29-year-olds with a bachelor's as their highest degree. A graduate can therefore be classified even if no job appears in the records. The main ranking uses a measure of the potential for language models to assist tasks.
+
+Their Figure 3 tracks any non-zero covered earnings in the quarter after graduation. Against the bottom six deciles of majors and relative to 2022, the most exposed decile shows an average post-release decline of about five percentage points. This decile includes many computer science and related graduates. The design includes institution--major, institution--quarter and major--quarter-of-year effects, with errors clustered by major. Differential paths before the pandemic are generally small. Divergent pandemic recoveries matter, especially for interpreting decile nine.
+
+This outcome is closer to access than a share conditional on employment. A student already earning wages before graduation can count, even in the same job. A brief paid spell suffices. The authors' survey checks suggest graduate study and self-employment could explain up to roughly half the measured decline. Either can also be a response to difficulty finding paid work. A shift to less desirable work remains possible even when covered employment recovers.
+
+\subsection*{Two questions for the same US survey}
+The Current Population Survey permits a different comparison. Massenkoff and McCrory [US2] count jobs held this month but not last month, including switches. Among 22--25-year-olds, they report a tentative 14\% relative decline in starts in highly exposed occupations after ChatGPT versus 2022. The exposure measure draws on use of the authors' employer's platform. What its customers do may differ systematically from what other firms do.
+
+Fairlie and Wu [US3] study unemployment for graduates outside education. Comparing ages 22--25 with 30--49, their summer 2026 event interaction is $-0.005$ (SE 0.009). A normal approximation spans $[-2.26,+1.26]$ points. The expanded measure including people outside the labour force who want work gives $+0.004$ (0.010). A stable unemployment gap is compatible with occupational switching, fewer hours or renewed study. The two papers draw from a common survey. Their denominators, comparison groups and exposure assignments differ.
+
+\minor{E6. Source locators are [US4, pp. 3, 9, 17--19, 33--34 and 42], [US2, Fig. 7] and [US3, Table 2, columns 2 and 4]. We did not reconstruct the underlying records.}
+
+\clearpage
+\section{When the same word describes different flows}\label{sec:flows}
+\subsection*{Canada and Denmark}
+For young Canadian employees in coding, reported separation rates rise from 2.4\% to 3.5\% between the original six-month windows. The authors caution about volatility and small samples. Separations are inferred from new hires minus the change in paid employment [CA1, Chart 2 discussion]. This evidence weakens a simple story of unchanged exits in every country. It reuses hiring information, so it cannot independently validate our calculated changes.
+
+A Bank of Canada comparison [CA2] uses a different exposure index and a different denominator. The estimated gap in transitions from unemployment to employment moves from $-2.2$ points on average in 2015--19 to $-13.9$ in 2025. The gap for employment to unemployment moves from zero to $+0.1$. These are regressions evaluated at hypothetical full versus zero exposure. Nobody is observed at either extreme. The study shares a survey with [CA1]. It measures neither a youth-specific hiring share nor a first-ever job.
+
+Danish evidence measures adoption more directly. A study of firms adopting AI in 2023 reports slower recruitment concentrated among smaller firms [DK1]. Linked surveys of chatbot use and administrative records show little early response of earnings or recorded hours [DK2]. Differences in populations and technologies prevent a direct comparison. Even within one firm, unchanged pay for continuing staff could coexist with a fall in recruitment.
+
+\subsection*{Brazilian formal employment}
+A Brazilian analysis of Novo CAGED records [BR1] reports that workers aged 18--24 accounted for 35.2\% of admissions to highly exposed occupational groups in 2022 and 35.0\% in 2025. This fraction uses \emph{all admissions} as its denominator. For development occupations the report gives rounded totals of 194,000 and 167,000, with a youth share around 21\%. The subgroup age wording is inconsistent, so the following calculation illustrates a denominator problem only.
+
+At exactly 21\% in both years, the implied youth counts would fall from about 40,700 to 35,100. Preserving the initial count would require a final share of $21(194/167)=24.4\%$. A stable composition can therefore accompany a considerable fall in starts. Administrative movements may repeatedly count one person and omit informal work.
+
+Duque [BR2] finds a relative decline in employment for more exposed profiles aged 18--29 in repeated household surveys, using a predictor estimated in 2022 Q3. A population employment comparison can move differently from a formal-hire share. Both designs leave sector-specific demand shocks as a competing explanation.
+
+\clearpage
+\section{A different margin in service-export markets}\label{sec:adverts}
+An overseas customer can cut outsourcing, a supplier can automate some tasks locally, or both firms can expand output with unchanged recruiting. A decline in advertisements at the supplier cannot distinguish these mechanisms. The location of the buyer, ownership of the technology, contract volumes and the share of advertised positions filled are all missing from an occupation-by-month chart.
+
+\subsection*{Experience requirements in South Asia}
+World Bank [SA1] describes 28 million online advertisements, overwhelmingly urban and concentrated in India. The study compares log listing counts by occupational exposure after November 2022 with those before, controlling for occupation and month effects. The authors illustrate their estimates using the exposure levels of software developers and electricians. A site visit and physical installation make the latter a useful contrast for a text-based tool. Hiring cycles and vocational qualifications differ as well. The illustration compares \emph{exposure scores} across a fitted relationship, without tracking a matched pair of employers.
+
+\tbl{Reported slopes on exposure interacted with the post-period indicator}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Experience requested & Log postings slope & Clustered SE & Observations \\
+\midrule
+0--5 years & $-0.290$ & 0.058 & 16,853\\
+5--10 years & $-0.078$ & 0.048 & 15,123\\
+10--15 years & $+0.076$ & 0.052 & 12,424\\
+\bottomrule
+\end{tabular*}
+\minor{[SA1], Annex Table A2.12, first three estimates. Occupation clusters. Categories follow the printed labels. The experience measure describes requirements, with no observed experience of the person ultimately hired.}
+
+The difference between the first and third slopes is $-0.366$ in the table's log units. It would be misleading to convert the first row directly into a 29\% loss of junior jobs. The report's 21\% illustration for the two exposure levels is a different scaling. We could not verify that precise exposure distance from Table A2.12. We retain the slopes and keep the illustration separate.
+
+\subsection*{A check against overgeneralisation}
+Huang and co-authors [GL1] analyse online advertisements in 84 countries during 2021 Q1--2025 Q2. The outcome includes all experience levels. Their Poisson coefficients comparing above-median substitution potential with lower potential are $-0.058$ (SE 0.007) for 42 high-income economies and $-0.015$ (0.010) for 42 others. Exponentiation gives $-5.64\%$ and $-1.49\%$. A smaller pooled estimate for the second group can coexist with a large local fall in one experience band. Both studies rely on Lightcast. Their results share measurement risks.
+
+\clearpage
+\section{How much does unknown covariance matter?}\label{sec:covariance}
+The comparisons just made involve coefficients estimated from potentially correlated shocks. Treating two marginal errors as independent would give false precision when the errors are negatively correlated. The published tables do allow a conservative scale calculation.
+
+Let $d=\hat\beta_1-\hat\beta_2$ with reported marginal standard errors $s_1,s_2$. By Cauchy--Schwarz, for any admissible correlation,
+\[
+ |s_1-s_2| \le \operatorname{SE}(d) =
+ \sqrt{s_1^2+s_2^2-2\rho s_1s_2} \le s_1+s_2.
+\]
+These are algebraic limits with the inputs treated as given. Allow each printed coefficient and marginal error to vary by 0.0005. A conservative upper endpoint for a symmetric scale check with multiplier $z$ is $d+0.001+z(s_1+s_2+0.001)$. The lower endpoint subtracts the same allowance.
+
+\tbl{Published contrasts and upper endpoints after display rounding}
+\noindent\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Contrast & $d$ & $s_1+s_2$ & $z=1.96$ & $z=2.58$\\
+\midrule
+South Asia, 0--5 less 5--10     & $-0.212$ & .106 & $-0.0013$ & $+0.0651$\\
+South Asia, 0--5 less 10--15    & $-0.366$ & .110 & $-0.1474$ & $-0.0786$\\
+South Asia, 5--10 less 10--15   & $-0.154$ & .100 & $+0.0450$ & $+0.1076$\\
+\midrule
+High income less other         & $-0.043$ & .017 & $-0.0067$ & $+0.0044$\\
+\bottomrule
+\end{tabular*}
+\minor{E7, \file{comparisons.csv} and \file{results/published_gaps.csv}. The first three rows compare estimated slopes within [SA1]. The last compares indicator coefficients within [GL1]. No common unit is assumed between studies.}
+
+The least-versus-most experienced comparison remains negative at either multiplier, even under the largest error consistent with the reported marginals. The adjacent low-experience comparison is much closer. The income split likewise depends on the multiplier. These are diagnostics chosen after seeing the tables. They carry no simultaneous coverage claim.
+
+\subsection*{What the calculation leaves unresolved}
+The South Asian regressions have different observation counts. A coefficient difference can reflect which occupations report experience or have positive listings. The broader study includes zeros in active cells and uses employment shares with equal country weighting. It controls for occupation-specific exposure and monetary sensitivity deciles interacted with quarter, plus country--industry interactions with quarter and with occupation. This can remove common business-cycle variation. Selective platform coverage, changing reporting and the timing of local adoption still threaten inference.
+
+\clearpage
+\section{The observation that would distinguish entry from churn}\label{sec:design}
+For each age--occupation cell, reconcile the stock of paid jobs before interpreting a recruitment gap. In a linked panel a mutually exclusive accounting scheme could use
+\[
+ \Delta N = F + R + J^{+} - J^{-} - D - V + M + U .
+\]
+$F$ denotes first-ever paid starts, $R$ returns after a gap and $J$ direct changes of employer. $D$ and $V$ are involuntary and other departures without an immediate new employer. $M$ is net movement of continuing matches between cells through ageing, reassignment or reclassification. $U$ retains unresolved entries, departures and coverage changes. Classify external changes first and within-employer changes only for continuing matches. Record training alongside these states so a trainee who stays in place never becomes a new hire by construction.
+
+\subsection*{A prospective design for the next data release}
+\textbf{Start with a risk set.} Enrol cohorts before graduation or completion of vocational training. Keep previous paid spells, internships and informal work as separate histories. Assign exposure using pre-period field, location and destination weights. Measure the chance of starting three consecutive paid months within twelve months of completion. This requires fourteen observed months when the first qualifying start can occur in month twelve. Count first recorded jobs separately from first-ever jobs. Report exits to further training, migration and missing histories.
+
+\textbf{Follow the market, including alternative destinations.} Link client and supplier orders by destination and employer. Separate a fall in local starts from a shift to another occupation, country or contract type. Measure unsuccessful search, earnings including zeros, starting pay, hours and retention. If the exposed occupation loses starts but total sustained employment holds, test for worsening matches and pay before concluding that reallocation was costless.
+
+\textbf{Measure adoption itself.} Use documented rollout dates and actual use, distinguish pilots from routine use and compare cohorts with similarly situated firms yet to adopt. Test anticipation, prior hiring trajectories, pandemic rebounds, financing exposure, remote work and spillovers. A comparison of faster and slower deployment also requires a common eventual technology level. A date shared by every country cannot supply that variation.
+
+\statement{Decision rule}{An entry barrier becomes more credible if sustained starts fall among preassigned cohorts and losses persist across destinations, even after accounting for demand. Stable first starts alongside fewer switches would favour lower turnover. If deployment timing follows hiring cuts, the causal comparison remains open. The current evidence distinguishes some margins of adjustment but leaves this decision unresolved.}
+
+\clearpage
+\section*{Sources and reproducibility}
+\noindent\small All sources below were checked on 14 or 15 December 2026. The links identify the specific versions used. These are targeted readings of identified sections. The companion \href{\auditurl}{research directory} records the search, source families, disclosure limits, exact input, calculations, claim map and responses to internal criticism.
+
+\subsection*{Canadian observations and computational method}
+\record{CA1}{T. Mehdi and M. Frenette, \href{\caurl}{Hiring and job separation rates in the era of generative artificial intelligence: Early evidence}. Statistics Canada, 28 October 2026. Chart 1 table and notes, discussion of Chart 2, notes 3--4. Labour Force Survey and O*NET. \href{https://doi.org/10.25318/36280001202601000003-eng}{DOI 10.25318/36280001202601000003-eng}.}
+\record{CA2}{D. Brouillette, T. Dahlhaus and G. Galassi, \href{https://www.bankofcanada.ca/2026/08/sparks-at-bank-article-2026-19/}{Early signs of AI-driven adjustments in Canada's labour market}. Bank of Canada, August 2026. Table 2 and exposure definition.}
+\record{M1}{E. D. Demaine, \href{https://ocw.mit.edu/courses/6-046j-introduction-to-algorithms-sma-5503-fall-2005/512c0e7956cecb119d5478dc30255901_lec18.pdf}{Shortest Paths II}, MIT 6.046J, lecture 18, November 2005. Background on difference constraints. The two-pair argument is given in full on p.~\pageref{sec:proof}.}
+
+\subsection*{Payroll, graduate and household evidence}
+\record{US1}{E. Brynjolfsson, B. Chandar and R. Chen, \href{\usurl}{Canaries in the Coal Mine?} Stanford, revised 12 August 2026. Fact 4, pp. 16, 32, 82, 131--132 and 140. See the authors' \href{https://digitaleconomy.stanford.edu/news/canariesaug26/}{release} and \href{https://digitaleconomy.stanford.edu/project/indicators/canaries-dashboard/}{dashboard}. ADP supplied data and supports the lab. Its confidentiality review right is disclosed on p. 32.}
+\record{RW1}{P. J. Lambert and Y. Schindler, \href{https://warwick.ac.uk/fac/soc/economics/research/centres/cage/manage/publications/wp808.2026.pdf}{The Broken Ladder}. CAGE WP 808, May 2026. Introduction, \S4.1 and Table 1.}
+\record{US2}{M. Massenkoff and P. McCrory, \href{https://www.anthropic.com/research/labor-market-impacts}{Labor market impacts of AI}. Anthropic, 5 March 2026, Fig. 7.}
+\record{US3}{R. W. Fairlie and J. Wu, \href{https://doi.org/10.3386/w35796}{The Early Impacts of AI on Employment among Recent College Graduates}. NBER WP 35796, September 2026, Table 2.}
+\record{US4}{C. Orr, L. C. Tucker and L. Warren, \href{https://www2.census.gov/ces/wp/2026/CES-WP-26-56.pdf}{Graduating into Disruption}. US Census CES 26-56, September 2026, Fig. 3, note 18 and \S6.}
+\record{DK1--2}{Danmarks Nationalbank, \href{https://www.nationalbanken.dk/en/news-and-knowledge/publications-and-speeches/working-paper/2026/ai-adoption-and-firm-size-employment-effects-in-monthly-administrative-data}{AI Adoption and Firm Size}, WP 223, 16 September 2026, publisher summary. A. Humlum and E. Vestergaard, \href{https://doi.org/10.3386/w33777}{Still Waters, Rapid Currents}, NBER WP 33777, March 2026 revision, abstract.}
+\record{BR1--2}{F. Mello Castro, \href{https://scintilla.org.br/casos/pesquisa_ia_mercado_trabalho.pdf}{Inteligência Artificial e Mercado de Trabalho}, Scintilla, June 2026, pp. 21--23, 30. D. Duque, \href{https://blogdoibre.fgv.br/posts/inteligencia-artificial-generativa-e-mercado-de-trabalho-no-brasil-evidencias-iniciais-sobre}{Inteligência artificial generativa e mercado de trabalho no Brasil}, FGV IBRE, 27 April 2026, method and employment graph.}
+
+\subsection*{Demand for advertised positions}
+\record{SA1}{World Bank, \href{https://thedocs.worldbank.org/en/doc/029dbb0faf2410c6530b32d58325ecc5-0310012025/original/South-Asia-Development-Update.pdf}{South Asia Development Update}, October 2025. Chapter 2, Fig. 2.11, Annex 2.2 and Table A2.12.}
+\record{GL1}{J. Huang, Y. Liu, H. Wang and S. Yu, \href{https://thedocs.worldbank.org/en/doc/07f7fe676b8331172af31de2c3fc11e1-0050062026/original/Cross-country-Labor-Demand-in-the-age-of-GenAI-0727.pdf}{Who Takes the Hit?} 27 July 2026 version, pp. 11--14, Table 1, panel A, columns 4 and 6.}
+
+\minor{Adapted from Statistics Canada, Hiring and job separation rates in the era of generative artificial intelligence: Early evidence, 28 October 2026. This does not constitute an endorsement by Statistics Canada of this product. \href{https://www.statcan.gc.ca/en/terms-conditions/open-licence}{Open Licence}.}
+\end{document}

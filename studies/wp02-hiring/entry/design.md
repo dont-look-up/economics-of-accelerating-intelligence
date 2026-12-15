@@ -1,0 +1,7 @@
+# ENTRY-CA exploratory design, 14 December 2026
+
+Recorded before calculating our contrasts, after reading the Canadian authors' descriptive results and selected table cells. No external preregistration. Question: did younger employees' hiring share move differently than older employees' in high-exposure, low-complementarity (HELC) occupations relative to low exposure (LE)?
+
+Use Statistics Canada 2026 Chart 1 seasonally adjusted six-month moving averages. Compare November 2022 and August 2026. Primary descriptive contrast is [(HELC minus LE in 15–29) minus (HELC minus LE in 30–49)] at end minus start in percentage points. Negative means relative youth deterioration. Repeat with coding-intensive (nested in HELC) and high-complementarity groups, with 50–64 comparison, and by replacing the start month in turn by each month in 2022. Use all November-to-August 45-month windows ending before November 2022 as historical diagnostics. No causal test or event date identification. Worst-case rounding bound ±0.4 points for each eight-cell contrast. No unrounded errors or replicate weights. No population inference.
+
+Bound the first-hire component of youth gross hiring per 100 employees assuming only nonnegative additive components on the published scale. Stress unknown first-hire shares moving by 0, ±.05 and ±.15 from 25%, 50%, 75%. These are hypothetical, with no transfer of US data to Canada. Report stability threshold algebraically. Where seasonal adjustment precludes additivity, the exercise is conditional accounting only.

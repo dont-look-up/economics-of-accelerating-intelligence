@@ -1,0 +1,157 @@
+{
+  "date_utc": "2026-12-15",
+  "scope": "Targeted web index results. Counts refer to returned cards per joint request, not total estimated hits or unique studies. Phrases inside one request were not run independently. No time filter. Site restrictions are in the literal queries. The 14 December strings in searches.json have no reconstructed counts.",
+  "batches": [
+    {
+      "batch": "cc",
+      "queries": [
+        "site:statcan.gc.ca hiring job separation rates artificial intelligence early evidence October 2026 young employees November December 2026 updated series",
+        "site:statcan.gc.ca \"coding\" \"hiring\" labour force survey AI generative 2026 December"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "us",
+      "queries": [
+        "site:digitaleconomy.stanford.edu Canaries 2026 December November AI employment age 22-25 update August 2026 Stanford ADP December",
+        "site:digitaleconomy.stanford.edu Canaries latest ADP data adoption young employment 2026 revisions November 2026"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "fair",
+      "queries": [
+        "site:nber.org Fairlie Wu AI employment graduates w35796 September 2026 -0.005 unemployment working paper",
+        "site:anthropic.com March 2026 job finding new jobs 14% AI age 22 25 revised 2026 Labor market impact"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "denmark",
+      "queries": [
+        "site:nationalbanken.dk AI Adoption and Firm Size Employment Effects Smaller firms 2026 hiring controls pdf",
+        "site:nber.org still waters rapid currents Humlum Vestergaard working paper 33777 revisions December 2026"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "newentry",
+      "queries": [
+        "2026 2025 entry first-ever jobs school leavers generative AI exposure direct measure graduates first stable job administrative labor market employer entry recent study Sweden Australia Netherlands Finland Singapore working paper AI",
+        "2026 AI exposure first employment school-to-work data monthly graduates jobs first employed school leavers entry administrative labour market register Scandinavian Latin America Europe study 2026"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "canflow",
+      "queries": [
+        "site:bankofcanada.ca Brouillette unemployed AI exposure Canada entry wages hiring 2026 job transitions rates denominator",
+        "site:banqueducanada.ca transition chômage embauche intelligence artificielle exposition Brouillette 2026 faible emploi jeunes"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "cesrev",
+      "queries": [
+        "\"Graduating into disruption\" Census WP college majors updated November December graduate AI revision employment data 2026",
+        "Graduating into disruption Labor AI majors graduate employment 2026 robustness first-year estimates November author page detailed enrollment job employment"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "spref",
+      "queries": [
+        "temporal disaggregation partial identification rolling average feasible bounds difference constraints shortest paths system difference constraints graph cumulative network flow",
+        "site:mit.edu 6.006 shortest paths difference constraints negative cycles feasible Bellman Ford proof lecture 18",
+        "temporal disaggregation aggregate flows annual interpolation benchmarking monthly series preserve short term movements Denton Dagum IMF quarterly methodology"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "receipt",
+      "queries": [
+        "site:ocw.mit.edu Lecture 18 shortest path difference constraints MIT 6.046 lecture 18 Bellman Ford feasible solution 2005",
+        "site:ocw.mit.edu difference constraints graphs feasibility shortest paths lecture dag negative cycle Bellman Ford 6.046"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "canlatest",
+      "queries": [
+        "site:digitaleconomy.stanford.edu Canaries September October November 2026 Brynjolfsson Chandar revised Canary AI high exposure Jobs updated",
+        "site:digitaleconomy.stanford.edu 2026 December revised canaries Chen working paper payroll update.",
+        "site:stanford.edu AI employment ADP November 2026 canaries September Cohort hiring young"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "latam",
+      "queries": [
+        "Brasil trabalho inteligência artificial trabalhadores jovens emprego 2026 admissão ocupações programação CAGED estudo",
+        "site:publications.iadb.org generative AI 2026 employment Latin America administrative hires young jobs entry level impacts",
+        "site:worldbank.org Philippines IT BPO jobs generative AI youth entry level hiring 2026 vacancies employment"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "southasia",
+      "queries": [
+        "site:worldbank.org India entry level software developers exposed export services jobs AI hiring South Asia prospects daily vacancies South Asia 2026",
+        "India service exports generative AI junior workers actual hiring young employment India early career firm-level IT data NASSCOM 2026 paper CEPR NBER",
+        "site:ideas.repec.org India hiring automation entry software AI junior workers technology output exports vacancies 2026"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "otherbr",
+      "queries": [
+        "2026 Brasil IA efeitos emprego jovem queda ocupações expostas CAGED desenvolvedores salários demanda trabalho inteligência artificial Brasil papel FGV IPEA estudo pdf",
+        "Brasil mercado de trabalho exposição IA juventude porta de entrada ocupações inteligência artificial 2026 \"admissões\" economia 2024 governo pesquisadores 2025 Agência"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "safollow",
+      "queries": [
+        "site:worldbank.org South Asia entry level 2026 AI Lightcast 0 to 5 years job postings electrician developer effects 2026 research working paper 2026",
+        "\"Lightcast\" hiring \"South Asia\" ChatGPT 2026 working paper 5 years experience entry idbs CEPR IMF Adverts developing India"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "Stanfordcounter",
+      "queries": [
+        "site:nber.org 2026 paper junior workers canaries Hassell Lambert Bick AI young hiring triple differences fear outsourcing age comparator",
+        "site:papers.ssrn.com AI Canaries explanations hiring critique collapse entry 2026 crosswalk young workers remote",
+        "site:cepr.org Generative AI hiring entry level 2026 adopters young workers payroll labour causal"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "globnew",
+      "queries": [
+        "\"Who Takes the Hit\" Lightcast Generative AI employment Labor demand 84 countries 2026 latest research World Bank GDP effects"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "WFH",
+      "queries": [
+        "Lambert Schindler AI junior hiring remote work paper 2026 SSRN state age hires share authors pdf AI work from home young exposure",
+        "\"Remote Work Leaves Young Workers Behind\" hiring work from home pdf Lambert Schindler 2026"
+      ],
+      "cards": 10
+    },
+    {
+      "batch": "database",
+      "queries": [
+        "site:arxiv.org AI adoption jobs youth hiring administrative data first-time employment software remote work entrants",
+        "site:openalex.org Generative AI labour hiring early career canaries",
+        "site:crossref.org AI payroll canaries June 2026 Stanford ADP data Chen"
+      ],
+      "cards": 10
+    }
+  ],
+  "cards": 180,
+  "unique_urls": 124
+}
